@@ -1,0 +1,40 @@
+{
+  "files": {
+    "code": [],
+    "document": [
+      "E:\\Thesis\\Panduan_Lengkap_ML_NVDA.html"
+    ],
+    "paper": [
+      "E:\\Thesis\\DAFTAR_REFERENSI_LENGKAP.md"
+    ],
+    "image": [],
+    "video": []
+  },
+  "total_files": 2,
+  "total_words": 20743,
+  "needs_graph": false,
+  "warning": "Corpus is ~20,743 words - fits in a single context window. You may not need a graph.",
+  "skipped_sensitive": [
+    "E:\\Thesis\\SKRIPSI_FINAL_v4.docx [office conversion failed - pip install graphifyy[office]]",
+    "E:\\Thesis\\SKRIPSI_FINAL_v5.docx [office conversion failed - pip install graphifyy[office]]",
+    "E:\\Thesis\\SKRIPSI_FINAL_v6.docx [office conversion failed - pip install graphifyy[office]]"
+  ],
+  "unclassified": [
+    "E:\\Thesis\\.graphifyignore",
+    "E:\\Thesis\\ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+    "E:\\Thesis\\NVidia_stock_history.csv",
+    "E:\\Thesis\\SOP Jur TI-20260916T171732Z-1-001.zip",
+    "E:\\Thesis\\Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb"
+  ],
+  "walk_errors": [],
+  "ignored": [
+    "E:\\Thesis\\logs\\",
+    "E:\\Thesis\\working\\"
+  ],
+  "pruned_noise_dirs": [
+    "E:\\Thesis\\.git\\",
+    "E:\\Thesis\\graphify-out\\"
+  ],
+  "graphifyignore_patterns": 4,
+  "scan_root": "E:\\Thesis"
+}

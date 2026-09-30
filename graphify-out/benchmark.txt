@@ -1,0 +1,10 @@
+
+graphify token reduction benchmark
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  Corpus:          950 words â†’ ~1,266 tokens (naive)
+  Graph:           19 nodes, 20 edges
+  Avg query cost:  ~568 tokens
+  Reduction:       2.2x fewer tokens per query
+
+  Per question:
+    [2.2x] what is the main entry point

@@ -1,0 +1,29 @@
+# File provenance
+
+Freeze date: 2026-10-01, Asia/Jakarta. Root E:/Thesis. Raw-byte SHA-256; no original moved or edited. Both working copies are byte-identical, not re-saved.
+
+| Exact relative path | Bytes | SHA-256 | Role |
+|---|---:|---|---|
+| `DAFTAR_REFERENSI_LENGKAP.md` | 12464 | `68f6f14770fc938735f80680aac2edd9d7152a5f42aa2858687cb2254e6ad706` | Original retained in root |
+| `ML_Algoritma_Prediksi_NVDA_Fixed.ipynb` | 248121 | `8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57` | Original retained in root |
+| `NVidia_stock_history.csv` | 776541 | `ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac` | Original retained in root |
+| `Panduan_Lengkap_ML_NVDA.html` | 230818 | `dc469be05afd0d2457bb21b97e17e7f6c3a71c0692b8a0b894f6d9573c99d4ec` | Original retained in root |
+| `Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb` | 2101887 | `2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce` | Original retained in root |
+| `SKRIPSI_FINAL_v4.docx` | 2357842 | `f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a` | Original retained in root |
+| `SKRIPSI_FINAL_v5.docx` | 2195821 | `163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708` | Original retained in root |
+| `SKRIPSI_FINAL_v6.docx` | 1995824 | `ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175` | Original retained in root |
+| `SOP Jur TI-20260916T171732Z-1-001.zip` | 8371565 | `2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98` | Original retained in root |
+| `working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb` | 248121 | `8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57` | Working copy of `ML_Algoritma_Prediksi_NVDA_Fixed.ipynb` |
+| `working/SKRIPSI_MASTER_WORKING.docx` | 2195821 | `163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708` | Working copy of `SKRIPSI_FINAL_v5.docx` |
+## Missing exact candidates
+
+- semua_gambar_skripsi.zip
+- SOP Jur TI.zip
+
+SOP Jur TI-20260916T171732Z-1-001.zip is separately discovered and hashed, not silently substituted. All nine originals and two working copies are in logs/sha256_manifest.json. logs/source_inventory.json captures initial filenames.
+
+## Derivative evidence
+
+Notebook JSON/text extracts record source and stored text output; original images are preserved in notebook bytes. DOCX text logs index document.xml paragraphs, not rendered pages. Timestamped SOP member manifest lists38 members without altering/extracting originals. CSV inspection is parsing/statistics only. Graphify covers supported HTML/reference MD; three DOCX conversions failed, and notebooks/CSV/ZIP are outside that graph's coverage.
+
+Source directories are reserved, not copies. External skill/template assets were read only. logs contains inspection helpers and evidence, not new model results. Git source attributes disable text normalization for originals/working copies; verification compares Git blob bytes after staging.

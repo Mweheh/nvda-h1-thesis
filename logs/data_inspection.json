@@ -1,0 +1,85 @@
+{
+  "rows": 6442,
+  "columns": [
+    "Date",
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "Dividends",
+    "Stock Splits"
+  ],
+  "first_row": {
+    "Date": "1999-01-22 00:00:00-05:00",
+    "Open": "0.0401286768440467",
+    "High": "0.044786354278883514",
+    "Low": "0.035590240243213986",
+    "Close": "0.03762098029255867",
+    "Volume": "2714688000",
+    "Dividends": "0.0",
+    "Stock Splits": "0.0"
+  },
+  "last_row": {
+    "Date": "2024-08-28 00:00:00-04:00",
+    "Open": "128.1199951171875",
+    "High": "128.3300018310547",
+    "Low": "122.63999938964844",
+    "Close": "125.17500305175781",
+    "Volume": "241795982",
+    "Dividends": "0.0",
+    "Stock Splits": "0.0"
+  },
+  "empty_counts": {
+    "Date": 0,
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0,
+    "Dividends": 0,
+    "Stock Splits": 0
+  },
+  "duplicate_dates": 0,
+  "date_min": "1999-01-22 00:00:00-05:00",
+  "date_max": "2024-08-28 00:00:00-04:00",
+  "ascending_dates": true,
+  "descending_dates": false,
+  "numeric": {
+    "Open": {
+      "min": 0.032007538361181906,
+      "max": 139.8000030517578,
+      "nonpositive": 0
+    },
+    "High": {
+      "min": 0.03260466019125048,
+      "max": 140.75999450683594,
+      "nonpositive": 0
+    },
+    "Low": {
+      "min": 0.030573921272355625,
+      "max": 132.4199981689453,
+      "nonpositive": 0
+    },
+    "Close": {
+      "min": 0.03129119426012039,
+      "max": 135.5800018310547,
+      "nonpositive": 0
+    },
+    "Volume": {
+      "min": 19680000.0,
+      "max": 9230856000.0,
+      "nonpositive": 0
+    },
+    "Dividends": {
+      "min": 0.0,
+      "max": 0.01,
+      "nonpositive": 6395
+    },
+    "Stock Splits": {
+      "min": 0.0,
+      "max": 10.0,
+      "nonpositive": 6436
+    }
+  }
+}

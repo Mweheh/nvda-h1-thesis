@@ -1,0 +1,152 @@
+{
+  "communities": {
+    "0": [
+      "daftar_referensi_lengkap_catalogue",
+      "daftar_referensi_lengkap_chen_guestrin_2016",
+      "daftar_referensi_lengkap_gu_kelly_xiu_2020",
+      "daftar_referensi_lengkap_muncharaz_2020",
+      "panduan_lengkap_ml_nvda_xgboost"
+    ],
+    "1": [
+      "daftar_referensi_lengkap_cho_2014",
+      "daftar_referensi_lengkap_fischer_krauss_2018",
+      "panduan_lengkap_ml_nvda_gru",
+      "panduan_lengkap_ml_nvda_lstm",
+      "panduan_lengkap_ml_nvda_sequence_target"
+    ],
+    "2": [
+      "panduan_lengkap_ml_nvda_chronological_split",
+      "panduan_lengkap_ml_nvda_filtered_dataset",
+      "panduan_lengkap_ml_nvda_guide",
+      "panduan_lengkap_ml_nvda_historical_results",
+      "panduan_lengkap_ml_nvda_raw_dataset"
+    ],
+    "3": [
+      "daftar_referensi_lengkap_breiman_2001",
+      "panduan_lengkap_ml_nvda_flat_target",
+      "panduan_lengkap_ml_nvda_random_forest",
+      "panduan_lengkap_ml_nvda_target_leakage"
+    ]
+  },
+  "cohesion": {
+    "0": 0.4,
+    "1": 0.4,
+    "2": 0.5,
+    "3": 0.5
+  },
+  "gods": [
+    {
+      "id": "daftar_referensi_lengkap_catalogue",
+      "label": "Local thesis bibliography catalogue",
+      "degree": 6
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_guide",
+      "label": "Legacy NVDA notebook guide",
+      "degree": 4
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_flat_target",
+      "label": "Legacy flat target: same-row Close exposed in features",
+      "degree": 3
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_raw_dataset",
+      "label": "Guide claim: 6,442 raw NVDA rows, 1999\u20132024",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_filtered_dataset",
+      "label": "Guide claim: 2,430 filtered NVDA rows, 2015\u20132024",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_lstm",
+      "label": "LSTM",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_gru",
+      "label": "GRU",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_xgboost",
+      "label": "XGBoost",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_random_forest",
+      "label": "Random Forest",
+      "degree": 2
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_sequence_target",
+      "label": "Legacy sequence target: next Close after 60 input rows",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Catalogue entry: Fischer Krauss financial-market LSTM 2018",
+      "target": "LSTM",
+      "source_files": [
+        "DAFTAR_REFERENSI_LENGKAP.md",
+        "Panduan_Lengkap_ML_NVDA.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Catalogue entry: Cho et al RNN encoder decoder 2014",
+      "target": "GRU",
+      "source_files": [
+        "DAFTAR_REFERENSI_LENGKAP.md",
+        "Panduan_Lengkap_ML_NVDA.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Catalogue entry: Chen and Guestrin XGBoost 2016",
+      "target": "XGBoost",
+      "source_files": [
+        "DAFTAR_REFERENSI_LENGKAP.md",
+        "Panduan_Lengkap_ML_NVDA.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Catalogue entry: Breiman Random Forests 2001",
+      "target": "Random Forest",
+      "source_files": [
+        "DAFTAR_REFERENSI_LENGKAP.md",
+        "Panduan_Lengkap_ML_NVDA.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Local thesis bibliography catalogue` connect `Reference catalogue` to `Temporal sequence targets`, `Legacy flat targets`?",
+      "why": "High betweenness centrality (0.373) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Catalogue entry: Breiman Random Forests 2001` connect `Legacy flat targets` to `Reference catalogue`?",
+      "why": "High betweenness centrality (0.108) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Guide description: chronological 80/20 split`, `Unvalidated legacy model rankings and metric claims`, `Unverified catalogue entry: Muncharaz time-series LSTM 2020` to the rest of the system?",
+      "why": "4 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

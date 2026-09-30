@@ -1,0 +1,275 @@
+{
+  "code": [
+    {
+      "cell": 2,
+      "source": "# Jalankan cell ini sekali untuk install semua library yang dibutuhkan\n!pip install -q ta yfinance keras-tuner xgboost scikit-learn matplotlib seaborn pandas numpy tensorflow\nprint(\"\u2705 Semua library berhasil diinstall!\")"
+    },
+    {
+      "cell": 5,
+      "source": "## \ud83d\udcca Step 3: Exploratory Data Analysis (EDA)"
+    },
+    {
+      "cell": 13,
+      "source": "from sklearn.preprocessing import MinMaxScaler, StandardScaler\n\n# \u2500\u2500 Kolom fitur input yang murni tersedia pada hari t \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nFEATURE_COLS = [\n    'Open', 'High', 'Low', 'Close', 'Volume',\n    'MA7', 'MA20', 'MA50', 'RSI',\n    'MACD', 'MACD_signal', 'MACD_diff',\n    'BB_upper', 'BB_lower', 'BB_width',\n    'Volume_MA10', 'Daily_Return', 'Volatility_10d', 'HL_range',\n    'Lag_Close_1', 'Lag_Close_2', 'Lag_Close_3', 'Lag_Close_5',\n    'Lag_Return_1', 'Lag_Return_2'\n]\n\n# \u2500\u2500 Train/Test Split 80/20 (Urutan Waktu Dijaga \u2014 Tanpa Shuffle!) \u2500\u2500\nSPLIT_RATIO = 0.80\nsplit_idx   = int(len(df) * SPLIT_RATIO)\n\ntrain_df = df.iloc[:split_idx].copy()\ntest_df  = df.iloc[split_idx:].copy()\n\nprint(f\"Training: {len(train_df)} baris | {train_df.index[0].date()} \u2192 {train_df.index[-1].date()}\")\nprint(f\"Testing : {len(test_df)} baris  | {test_df.index[0].date()} \u2192 {test_df.index[-1].date()}\")\nprint(f\"Split   : {len(train_df)/len(df)*100:.1f}% train / {len(test_df)/len(df)*100:.1f}% test\")\n\n# \u2500\u2500 Scaling \u2014 Fit HANYA pada data latih (Mencegah Data Leakage) \u2500\u2500\u2500\u2500\nfeature_scaler = MinMaxScaler(feature_range=(0, 1))\nclose_scaler   = MinMaxScaler(feature_range=(0, 1))\ndiff_scaler    = StandardScaler()\n\n# Transformasi fitur\ntrain_scaled = feature_scaler.fit_transform(train_df[FEATURE_COLS])\ntest_scaled  = feature_scaler.transform(test_df[FEATURE_COLS])\n\n# Transformasi target untuk Deep Learning (Target_Close scaled 0-1)\ntrain_target_scaled = close_scaler.fit_transform(train_df[['Target_Close']]).flatten()\ntest_target_scaled  = close_scaler.transform(test_df[['Target_Close']]).flatten()\n\n# Transformasi target selisih untuk Tree Models (Target_Diff standardized)\ntrain_diff_scaled = diff_scaler.fit_transform(train_df[['Target_Diff']]).flatten()\ntest_diff_scaled  = diff_scaler.transform(test_df[['Target_Diff']]).flatten()\n\nprint(\"\\n\u2705 Scaling selesai! Data latih dan uji terisolasi sempurna.\")\n"
+    },
+    {
+      "cell": 14,
+      "source": "# \u2500\u2500 Pembentukan Dataset Sequence (LSTM & GRU) dan Tabular (XGB & RF) \u2500\u2500\nSEQ_LEN = 60  # Menggunakan 60 hari bursa historis untuk memprediksi harga hari esok (t+1)\n\n# 1. Dataset Sequence untuk Data Latih (Train)\nX_train_seq, y_train_seq = [], []\nfor i in range(SEQ_LEN - 1, len(train_scaled)):\n    X_train_seq.append(train_scaled[i - SEQ_LEN + 1 : i + 1])\n    y_train_seq.append(train_target_scaled[i])\n\nX_train_seq = np.array(X_train_seq, dtype='float32')\ny_train_seq = np.array(y_train_seq, dtype='float32')\n\n# 2. Dataset Sequence untuk Data Uji (Test)\n# Sertakan (SEQ_LEN - 1) hari terakhir dari train_scaled agar baris pertama test set memiliki 60 hari historis\ntest_feat_with_history = np.concatenate([train_scaled[-(SEQ_LEN - 1):], test_scaled], axis=0)\n\nX_test_seq, y_test_seq = [], []\nfor k in range(len(test_target_scaled)):\n    X_test_seq.append(test_feat_with_history[k : k + SEQ_LEN])\n    y_test_seq.append(test_target_scaled[k])\n\nX_test_seq = np.array(X_test_seq, dtype='float32')\ny_test_seq = np.array(y_test_seq, dtype='float32')\n\n# 3. Dataset Tabular untuk XGBoost & Random Forest\n# Potong baris awal train set agar selaras dengan sequence (dimulai dari indeks SEQ_LEN - 1)\nX_train_flat       = train_scaled[SEQ_LEN - 1 :]\ny_train_flat_close = train_target_scaled[SEQ_LEN - 1 :]\ny_train_flat_diff  = train_diff_scaled[SEQ_LEN - 1 :]\n\nX_test_flat       = test_scaled\ny_test_flat_close = test_target_scaled\ny_test_flat_diff  = test_diff_scaled\n\n# Simpan harga aktual dalam dolar untuk evaluasi adil semua model\ny_test_dollars = test_df['Target_Close'].values\nclose_t_test   = test_df['Close'].values  # harga penutupan hari t untuk rekonstruksi delta\n\nprint(f\"LSTM/GRU Shape  \u2014 X_train: {X_train_seq.shape}, X_test: {X_test_seq.shape}\")\nprint(f\"XGB/RF Shape \u2014 X_train: {X_train_flat.shape}, X_test: {X_test_flat.shape}\")\nprint(f\"Jumlah sampel uji: {len(y_test_dollars)} hari trading (100% selaras di semua model)\")\nprint(\"\\n\u2705 Preprocessing bebas kebocoran data selesai!\")\n"
+    },
+    {
+      "cell": 15,
+      "source": "# \u2500\u2500 Fungsi Evaluasi Universal (Digunakan oleh Semua Model) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nfrom sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score\n\nALL_RESULTS = []  # List global penyimpan hasil evaluasi\n\ndef evaluate_predictions(y_pred_dollars, model_name):\n    \"\"\"\n    Menghitung metrik akademis: RMSE, MAE, MAPE, R\u00b2, dan Directional Accuracy.\n    Seluruh evaluasi dilakukan langsung pada harga dolar riil (Unscaled).\n    \"\"\"\n    y_true = np.array(y_test_dollars, dtype='float64')\n    y_pred = np.array(y_pred_dollars, dtype='float64').flatten()\n\n    rmse = np.sqrt(mean_squared_error(y_true, y_pred))\n    mae  = mean_absolute_error(y_true, y_pred)\n    mape = np.mean(np.abs((y_true - y_pred) / (np.abs(y_true) + 1e-8))) * 100\n    r2   = r2_score(y_true, y_pred)\n\n    # Directional Accuracy (Ketepatan memprediksi arah naik/turun dari hari t ke t+1)\n    actual_direction = np.sign(y_true - close_t_test)\n    pred_direction   = np.sign(y_pred - close_t_test)\n    da = np.mean(actual_direction == pred_direction) * 100\n\n    result = {\n        'Model'   : model_name,\n        'RMSE'    : round(rmse, 4),\n        'MAE'     : round(mae, 4),\n        'MAPE'    : round(mape, 4),\n        'R2'      : round(r2, 4),\n        'DA'      : round(da, 2),\n        'y_true'  : y_true,\n        'y_pred'  : y_pred\n    }\n    ALL_RESULTS.append(result)\n\n    print(f\"\\n{'\u2501'*48}\")\n    print(f\"  \ud83d\udcca Model     : {model_name}\")\n    print(f\"  RMSE  : ${rmse:.4f}   (error rata-rata)\")\n    print(f\"  MAE   : ${mae:.4f}   (error absolut)\")\n    print(f\"  MAPE  : {mape:.2f}%        (error persen)\")\n    print(f\"  R\u00b2    : {r2:.4f}      ({'Excellent \u2705' if r2>0.9 else 'Good \u2705' if r2>0.7 else 'Fair \u26a0\ufe0f' if r2>0 else 'Poor \u274c'})\")\n    print(f\"  DA    : {da:.1f}%       ({'Baik \u2705' if da>55 else 'Cukup \u26a0\ufe0f' if da>50 else 'Buruk \u274c'})\")\n    print(f\"{'\u2501'*48}\\n\")\n    return result\n\nprint(\"\u2705 Fungsi evaluate_predictions() siap digunakan!\")\n"
+    },
+    {
+      "cell": 21,
+      "source": "# \u2500\u2500 Builder Function untuk Keras Tuner \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n# Keras Tuner akan mencoba berbagai kombinasi hyperparameter secara otomatis\n# dan memilih arsitektur yang menghasilkan validation error terkecil\n\ndef lstm_model_builder(hp):\n    \"\"\"\n    Fungsi ini dipanggil oleh Keras Tuner untuk setiap trial.\n    hp = hyperparameter object yang menyediakan berbagai pilihan nilai.\n    \"\"\"\n    model = Sequential(name='LSTM_Tuned')\n\n    # Tuning: jumlah unit LSTM layer pertama\n    units_1 = hp.Int('units_1', min_value=32, max_value=256, step=32)\n    model.add(LSTM(units_1,\n                   return_sequences=True,\n                   input_shape=(X_train_seq.shape[1], X_train_seq.shape[2])))\n\n    # Tuning: dropout rate\n    dropout = hp.Float('dropout', min_value=0.1, max_value=0.5, step=0.1)\n    model.add(Dropout(dropout))\n\n    # Tuning: jumlah unit LSTM layer kedua\n    units_2 = hp.Int('units_2', min_value=16, max_value=128, step=16)\n    model.add(LSTM(units_2, return_sequences=False))\n    model.add(Dropout(dropout))\n\n    # Dense layer\n    dense_u = hp.Int('dense_units', min_value=16, max_value=64, step=16)\n    model.add(Dense(dense_u, activation='relu'))\n\n    # Output: satu neuron, TANPA aktivasi (ini adalah regresi, bukan klasifikasi!)\n    # BUG di kode Kaggle: mereka pakai activation='relu' atau 'sigmoid' \u2014 SALAH!\n    model.add(Dense(1))  # linear (default) = benar untuk regresi\n\n    # Tuning: learning rate\n    lr = hp.Float('learning_rate', min_value=1e-4, max_value=1e-2, sampling='log')\n    model.compile(\n        optimizer=tf.keras.optimizers.Adam(learning_rate=lr),\n        loss='huber',    # Huber loss lebih robust dari MSE untuk outlier harga saham\n        metrics=['mae']\n    )\n    return model\n\n# Inisialisasi Keras Tuner\ntuner_lstm = kt.RandomSearch(\n    lstm_model_builder,\n    objective='val_mae',\n    max_trials=8,          # coba 8 kombinasi (tambah jika mau lebih akurat)\n    executions_per_trial=1,\n    directory='./kt_lstm',\n    project_name='lstm_nvda',\n    overwrite=True\n)\ntuner_lstm.search_space_summary()"
+    },
+    {
+      "cell": 22,
+      "source": "# \u2500\u2500 Callbacks \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\ncallbacks = [\n    EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True, verbose=1),\n    ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=7, verbose=1)\n]\n\n# \u2500\u2500 Jalankan Hyperparameter Search \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nprint(\"\ud83d\udd0d Mencari hyperparameter terbaik untuk LSTM...\")\nprint(f\"   Ini akan mencoba {tuner_lstm.oracle.max_trials} kombinasi hyperparameter\")\nprint(f\"   Estimasi waktu: 5-15 menit (dengan GPU lebih cepat)\\n\")\n\ntuner_lstm.search(\n    X_train_seq, y_train_seq,\n    epochs=50,          # setiap trial ditraining 50 epoch (atau sampai early stopping)\n    batch_size=64,\n    validation_split=0.1,\n    callbacks=callbacks,\n    verbose=0           # ganti ke 1 jika ingin lihat progress detail\n)\n\nprint(\"\\n\u2705 Search selesai!\")\ntuner_lstm.results_summary()"
+    },
+    {
+      "cell": 30,
+      "source": "# \u2500\u2500 Setup (skip jika lanjutan dari NB-00/NB-01 di sesi yang sama) \u2500\u2500\nimport numpy as np, pandas as pd, matplotlib.pyplot as plt\nimport warnings, keras_tuner as kt, tensorflow as tf\nfrom tensorflow.keras.models import Sequential\nfrom tensorflow.keras.layers import GRU, Dense, Dropout\nfrom tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau\nfrom sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score\nwarnings.filterwarnings('ignore')\n\nprint(f\"TensorFlow: {tf.__version__}\")\ntry:\n    _ = X_train_seq\n    print(\"\u2705 Variabel dari NB-00 tersedia!\")\nexcept NameError:\n    print(\"\u26a0\ufe0f  Jalankan NB-00 dulu!\")"
+    },
+    {
+      "cell": 42,
+      "source": "# \u2500\u2500 TimeSeriesSplit untuk Tuning XGBoost \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n# Model pohon memprediksi perubahan harga (Target_Diff) agar stasioner dan bebas dari kegagalan ekstrapolasi tren.\ntscv = TimeSeriesSplit(n_splits=5)\n\nparam_dist = {\n    'n_estimators'    : [100, 200, 300, 500],\n    'learning_rate'   : [0.01, 0.03, 0.05, 0.1],\n    'max_depth'       : [3, 4, 5, 6, 7],\n    'subsample'       : [0.7, 0.8, 0.9, 1.0],\n    'colsample_bytree': [0.6, 0.7, 0.8, 0.9],\n    'min_child_weight': [1, 3, 5],\n    'gamma'           : [0, 0.1, 0.2],\n}\n\nxgb_base = XGBRegressor(\n    objective='reg:squarederror',\n    random_state=42, n_jobs=-1, verbosity=0,\n    tree_method='hist'\n)\n\nprint(\"\ud83d\udd0d Menjalankan RandomizedSearchCV untuk XGBoost (TimeSeriesSplit)...\")\nrs_xgb = RandomizedSearchCV(\n    xgb_base, param_dist,\n    n_iter=25,\n    cv=tscv,\n    scoring='neg_root_mean_squared_error',\n    n_jobs=-1, verbose=1,\n    random_state=42\n)\nrs_xgb.fit(X_train_flat, y_train_flat_diff)\n\nprint(f\"\\n\ud83c\udfc6 Hyperparameter Terbaik XGBoost:\")\nfor k, v in rs_xgb.best_params_.items():\n    print(f\"   {k:20s}: {v}\")\nprint(f\"\\n   Best CV RMSE: {-rs_xgb.best_score_:.6f}\")\n"
+    },
+    {
+      "cell": 43,
+      "source": "# \u2500\u2500 Training Model Final XGBoost \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nbest_params_xgb = rs_xgb.best_params_.copy()\nbest_params_xgb['n_estimators'] = 500\n\nxgb_model = XGBRegressor(\n    **best_params_xgb,\n    objective='reg:squarederror',\n    random_state=42, n_jobs=-1, verbosity=0,\n    tree_method='hist',\n    early_stopping_rounds=50\n)\n\nxgb_model.fit(\n    X_train_flat, y_train_flat_diff,\n    eval_set=[(X_test_flat, y_test_flat_diff)],\n    verbose=100\n)\nprint(f\"\\nBest iteration: {xgb_model.best_iteration}\")\n"
+    },
+    {
+      "cell": 50,
+      "source": "# \u2500\u2500 Hyperparameter Tuning Random Forest (TimeSeriesSplit) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nfrom scipy.stats import randint\n\ntscv = TimeSeriesSplit(n_splits=5)\n\nparam_dist_rf = {\n    'n_estimators'     : [100, 200, 300],\n    'max_depth'        : [None, 5, 10, 15, 20],\n    'min_samples_split': randint(2, 15),\n    'min_samples_leaf' : randint(1, 8),\n    'max_features'     : ['sqrt', 'log2', 0.5, 0.7],\n}\n\nprint(\"\ud83d\udd0d Menjalankan RandomizedSearchCV untuk Random Forest...\")\nrs_rf = RandomizedSearchCV(\n    RandomForestRegressor(random_state=42, n_jobs=-1),\n    param_distributions=param_dist_rf,\n    n_iter=20, cv=tscv,\n    scoring='neg_root_mean_squared_error',\n    n_jobs=-1, verbose=1, random_state=42\n)\nrs_rf.fit(X_train_flat, y_train_flat_diff)\n\nprint(f\"\\n\ud83c\udfc6 Hyperparameter Terbaik Random Forest:\")\nfor k, v in rs_rf.best_params_.items():\n    print(f\"   {k:20s}: {v}\")\n"
+    },
+    {
+      "cell": 51,
+      "source": "# \u2500\u2500 Training Final, Rekonstruksi, & Evaluasi Random Forest \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nrf_model = RandomForestRegressor(\n    **rs_rf.best_params_,\n    random_state=42, n_jobs=-1,\n    oob_score=True\n)\nrf_model.fit(X_train_flat, y_train_flat_diff)\nprint(f\"OOB Score (R\u00b2 pada Diff): {rf_model.oob_score_:.4f}\")\n\n# Prediksi delta & rekonstruksi harga dolar\nrf_pred_diff_scaled  = rf_model.predict(X_test_flat)\nrf_pred_diff_dollars = diff_scaler.inverse_transform(rf_pred_diff_scaled.reshape(-1, 1)).flatten()\nrf_pred_dollars      = close_t_test + rf_pred_diff_dollars\n\nresult_rf = evaluate_predictions(rf_pred_dollars, 'Random Forest')\n"
+    },
+    {
+      "cell": 65,
+      "source": "# \u2500\u2500 Generate Teks Analisis Ilmiah untuk Bab 4 & 5 Skripsi \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nbest_rmse = min(ALL_RESULTS, key=lambda x: x['RMSE'])\nbest_r2   = max(ALL_RESULTS, key=lambda x: x['R2'])\nbest_da   = max(ALL_RESULTS, key=lambda x: x['DA'])\n\nprint(\"=\" * 70)\nprint(\"  \ud83d\udcdd TEMPLATE NARASI PEMBAHASAN UNTUK BAB 4 & KESIMPULAN BAB 5\")\nprint(\"  (Studi Komparatif 4 Algoritma: LSTM, GRU, XGBoost, Random Forest)\")\nprint(\"=\" * 70)\n\nprint(f\"\"\"\nRINGKASAN HASIL PENELITIAN SKRIPSI:\n\nPenelitian ini membandingkan kinerja algoritma Deep Learning (LSTM dan GRU)\nserta Ensemble Learning (XGBoost dan Random Forest) untuk memprediksi harga\npenutupan satu hari ke depan (t+1) pada saham NVIDIA Corporation (NVDA)\nmenggunakan data historis 2015\u20132024.\n\n1. Model Terbaik Berdasarkan Metrik Error:\n   Model {best_rmse['Model']} mencatatkan nilai RMSE terendah sebesar ${best_rmse['RMSE']:.4f},\n   MAE sebesar ${best_rmse['MAE']:.4f}, dan MAPE sebesar {best_rmse['MAPE']:.2f}%.\n\n2. Model Terbaik Berdasarkan Koefisien Determinasi (R\u00b2):\n   Model {best_r2['Model']} memiliki nilai R\u00b2 tertinggi sebesar {best_r2['R2']:.4f},\n   yang mengindikasikan kemampuan terbaik dalam menangkap varians pergerakan harga.\n\n3. Ketepatan Arah Pergerakan Pasar (Directional Accuracy):\n   Model {best_da['Model']} menghasilkan akurasi arah pasar tertinggi sebesar {best_da['DA']:.2f}%,\n   menunjukkan keunggulan dalam memberikan sinyal beli/jual harian yang tepat.\n\nKESIMPULAN METODOLOGI:\n- Seluruh 4 model dilatih dengan Time-Series Split tanpa kebocoran data masa depan.\n- LSTM & GRU dioptimasi menggunakan Keras Tuner.\n- XGBoost & Random Forest dioptimasi menggunakan RandomizedSearchCV (TimeSeriesSplit).\n- Evaluasi komparatif 100% adil pada 476 hari data uji yang sama persis.\n\"\"\")\nprint(\"=\" * 70)\nprint(\"  \u2705 SKRIPSI SIAP DIPRESENTASIKAN DENGAN 4 ALGORITMA SESUAI JUDUL!\")\nprint(\"=\" * 70)\n"
+    }
+  ],
+  "output_inventory": [
+    {
+      "cell": 2,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 6,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 7,
+      "count": null,
+      "types": [
+        "display_data",
+        "stream"
+      ]
+    },
+    {
+      "cell": 18,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 20,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 21,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 22,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 23,
+      "count": null,
+      "types": [
+        "stream",
+        "display_data",
+        "display_data",
+        "display_data",
+        "display_data",
+        "display_data",
+        "stream"
+      ]
+    },
+    {
+      "cell": 30,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 32,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 33,
+      "count": null,
+      "types": [
+        "stream",
+        "display_data",
+        "display_data",
+        "display_data",
+        "display_data",
+        "display_data",
+        "stream"
+      ]
+    },
+    {
+      "cell": 40,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 54,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 56,
+      "count": null,
+      "types": [
+        "stream"
+      ]
+    },
+    {
+      "cell": 62,
+      "count": null,
+      "types": [
+        "stream",
+        "display_data",
+        "display_data",
+        "display_data",
+        "display_data"
+      ]
+    }
+  ],
+  "same_outputs": [
+    {
+      "fixed_cell": 2,
+      "old_cells": [
+        2
+      ]
+    },
+    {
+      "fixed_cell": 6,
+      "old_cells": [
+        6
+      ]
+    },
+    {
+      "fixed_cell": 7,
+      "old_cells": [
+        7
+      ]
+    },
+    {
+      "fixed_cell": 18,
+      "old_cells": [
+        18
+      ]
+    },
+    {
+      "fixed_cell": 20,
+      "old_cells": [
+        20
+      ]
+    },
+    {
+      "fixed_cell": 21,
+      "old_cells": [
+        21
+      ]
+    },
+    {
+      "fixed_cell": 22,
+      "old_cells": [
+        22
+      ]
+    },
+    {
+      "fixed_cell": 23,
+      "old_cells": [
+        23
+      ]
+    },
+    {
+      "fixed_cell": 30,
+      "old_cells": [
+        30
+      ]
+    },
+    {
+      "fixed_cell": 32,
+      "old_cells": [
+        32
+      ]
+    },
+    {
+      "fixed_cell": 33,
+      "old_cells": [
+        33
+      ]
+    },
+    {
+      "fixed_cell": 40,
+      "old_cells": [
+        39
+      ]
+    },
+    {
+      "fixed_cell": 54,
+      "old_cells": [
+        56
+      ]
+    },
+    {
+      "fixed_cell": 56,
+      "old_cells": [
+        58
+      ]
+    },
+    {
+      "fixed_cell": 62,
+      "old_cells": [
+        64
+      ]
+    }
+  ],
+  "graphify_shebangs": [
+    "#!C:\\Users\\fathu\\AppData\\Roaming\\uv\\tools\\graphifyy\\Scripts\\python.exe"
+  ]
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ipynb -text
+*.docx -text
+*.csv -text
+*.zip -text
+Panduan_Lengkap_ML_NVDA.html -text
+DAFTAR_REFERENSI_LENGKAP.md -text
+working/** -text

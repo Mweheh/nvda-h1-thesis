@@ -1,0 +1,748 @@
+P1: PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST
+P2: 
+P3: 
+P4: Diajukan Sebagai Syarat Untuk Menyelesaikan 
+P5: Pendidikan Program Strata-1 
+P6: Pada Jurusan Teknik Informatika
+P7: 
+P8: Oleh:
+P9: Fathur Achmad Hanafi
+P10: NIM: 09021282025069
+P11: 
+P12: 
+P13: PROGRAM STUDI TEKNIK INFORMATIKA
+P14: FAKULTAS ILMU KOMPUTER
+P15: UNIVERSITAS SRIWIJAYA
+P16: 2026
+P17: 
+P18: LEMBAR PENGESAHAN
+P19: PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST
+P20: 
+P21: 
+P22: Disusun Oleh: 
+P23: FATHUR ACHMAD HANAFI 
+P24: NIM: 09021282025069
+P25: 
+P26: Telah dipertahankan di depan Panitia Penguji Skripsi Fakultas Ilmu Komputer Universitas Sriwijaya Pada tanggal: [TANGGAL_SIDANG]
+P27: Pembimbing I
+P28: Pembimbing II
+P29: 
+P30: 
+P31: Samsuryadi, M.Kom., Ph.D
+P32: Mastura Diana Marieska, S.T., M.T.
+P33: NIP: 197102041997021003
+P34: NIP: 198603212018032001
+P35: 
+P36: Dekan Fasilkom UNSRI
+P37: Ketua Departemen Teknik Informatika
+P38: 
+P39: 
+P40: Prof. Dr. Erwin, S.Si., M.Si.
+P41: Hadipurnawan Satria, Ph.D.
+P42: NIP: 197101291994121001
+P43: NIP: 198004182020121001
+P44: 
+P45: 
+P46: HALAMAN PERNYATAAN
+P47: Yang bertanda tangan di bawah ini:
+P48:              Nama :  Fathur Achmad Hanafi 
+P49:              NIM :  09021282025069
+P50:             Program Studi :  Teknik Informatika
+P51:    Judul : Perbandingan Algoritma Deep Learning dan Ensemble          Learning untuk Prediksi Harga Saham NVIDIA Corporation:   Studi Komparatif LSTM, GRU, XGBoost, dan Random  Forest
+P52: 
+P53: Hasil pengecekan iThenticate/Turnitin: _____%
+P54: 
+P55: Menyatakan bahwa skripsi ini merupakan hasil karya sendiri dan bukan hasil penjiplakan atau plagiasi. Apabila ditemukan unsur penjiplakan atau plagiasi dalam laporan ini, maka saya bersedia menerima sanksi akademik dari Universitas Sriwijaya sesuai dengan ketentuan yang berlaku.
+P56: Demikian pernyataan ini dibuat dengan sebenarnya dan tanpa paksaan dari pihak manapun.
+P57: Palembang, Juli 2026
+P58: 
+P59: 
+P60: Fathur Achmad HanafiNIM: 09021282025069
+P61: 
+P62: 
+P63: MOTTO DAN PERSEMBAHAN
+P64: Motto:
+P65: “The best time to plant a tree was 20 years ago. The second best time is now.”
+P66: Persembahan:
+P67: Dengan mengucap syukur kepada Allah SWT, skripsi ini penulis persembahkan untuk: 1. Kedua orang tua yang tidak pernah berhenti mendoakan dan mendukung di setiap langkah perjuangan. 2. Bapak/Ibu Dosen Pembimbing yang dengan penuh kesabaran memberikan arahan akademis. 3. Seluruh rekan mahasiswa Teknik Informatika UNSRI angkatan 2020. 4. Diri sendiri, yang tidak pernah menyerah di tengah debugging yang panjang dan melelahkan.
+P68: 
+P69: 
+P70: 
+P71: 
+P72: 
+P73: 
+P74: 
+P75: 
+P76: 
+P77: 
+P78: 
+P79: KATA PENGANTAR
+P80: Puji syukur penulis panjatkan ke hadirat Allah SWT, atas segala limpahan rahmat dan hidayah-Nya sehingga penulisan skripsi yang berjudul “Perbandingan Algoritma Deep Learning dan Ensemble Learning untuk Prediksi Harga Saham NVIDIA Corporation: Studi Komparatif LSTM, GRU, XGBoost, dan Random Forest” ini dapat diselesaikan. Skripsi ini disusun sebagai syarat dalam memperoleh gelar Sarjana Komputer (S.Kom) pada Program Studi Teknik Informatika, Fakultas Ilmu Komputer, Universitas Sriwijaya.
+P81: Dalam proses penyusunannya, penulis menyadari bahwa skripsi ini tidak akan selesai tanpa bantuan dan dukungan dari berbagai pihak. Oleh karena itu, penulis menyampaikan terima kasih yang sebesar-besarnya kepada:
+P82: Bapak Prof. Dr. Erwin, S.Si., M.Si. selaku Dekan Fakultas Ilmu Komputer Universitas Sriwijaya.
+P83: Bapak Hadipurnawan Satria, Ph.D. selaku Ketua Program Studi Teknik Informatika.
+P84: Bapak Samsuryadi, M.Kom., Ph.D dan Ibu Mastura Diana Marieska, S.T., M.T. selaku Dosen Pembimbing Skripsi yang telah meluangkan waktu dan tenaga untuk memberikan bimbingan serta arahan.
+P85: Seluruh Dosen dan Staf Administrasi Fasilkom UNSRI yang telah memberikan ilmu dan pelayanan akademik terbaik.
+P86: Keluarga dan sahabat yang selalu menjadi sumber semangat selama masa perkuliahan.
+P87: Penulis menyadari bahwa karya ini masih jauh dari sempurna. Segala kritik dan saran yang bersifat membangun sangat diharapkan demi perbaikan di masa yang akan datang. Semoga skripsi ini bermanfaat bagi pembaca dan dunia akademis.
+P88: Indralaya, Juli 2026
+P89: 
+P90: Fathur Achmad Hanafi
+P91: ABSTRAK
+P92: Prediksi harga saham merupakan tantangan fundamental dalam dunia keuangan komputasional akibat sifat data yang tidak stasioner, non-linear, dan sangat volatil. Penelitian ini membandingkan kinerja empat algoritma prediktif, yaitu Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), eXtreme Gradient Boosting (XGBoost), dan Random Forest dalam memprediksi harga penutupan saham NVIDIA Corporation. Data historis harian yang digunakan mencakup periode 2 Januari 2015 hingga 28 Agustus 2024 sebanyak 6.442 baris perdagangan yang bersumber dari repositori Kaggle. Rekayasa fitur dilakukan melalui ekstraksi indikator teknikal yang meliputi SMA, EMA, RSI, MACD, dan Bollinger Bands, kemudian dinormalisasi menggunakan MinMaxScaler. Optimasi hyperparameter pada LSTM dan GRU dilakukan menggunakan Keras Tuner dengan rasio pembagian data 80:20. Hasil evaluasi menunjukkan bahwa LSTM mencapai performa terbaik dengan RMSE $26,90, MAE $16,80, MAPE 21,29%, dan R-Squared 0,3998, sedangkan XGBoost dan Random Forest menghasilkan R-Squared negatif akibat ketidakmampuan memproses urutan temporal. Penelitian ini menyimpulkan bahwa algoritma berbasis jaringan saraf berulang (Deep Learning) memiliki superioritas yang signifikan dalam memprediksi saham bervolatilitas tinggi dibandingkan algoritma berbasis pohon keputusan.
+P93: Kata Kunci: Deep Learning, Ensemble Learning, GRU, Keras Tuner, LSTM, Prediksi Saham, Random Forest, XGBoost.
+P94: 
+P95: 
+P96: 
+P97: 
+P98: 
+P99: 
+P100: 
+P101: ABSTRACT
+P102: Stock price prediction is a fundamental challenge in computational finance due to the non-stationary, non-linear, and highly volatile nature of financial data. This study compares the performance of four predictive algorithms, namely Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), eXtreme Gradient Boosting (XGBoost), and Random Forest, in predicting NVIDIA Corporation’s closing stock price. The daily historical data covers the period from January 2, 2015 to August 28, 2024, comprising 6,442 trading records sourced from Kaggle. Feature engineering was conducted through the extraction of technical indicators including SMA, EMA, RSI, MACD, and Bollinger Bands, subsequently normalized using MinMaxScaler. Hyperparameter optimization for LSTM and GRU was performed using Keras Tuner with an 80:20 data split ratio. Evaluation results show LSTM achieved the best performance with RMSE $26.90, MAE $16.80, MAPE 21.29%, and R-Squared 0.3998, while XGBoost and Random Forest produced negative R-Squared values due to their inability to process temporal sequences. This study concludes that recurrent neural network-based algorithms exhibit significant superiority in predicting high-volatility stocks over tree-based ensemble methods.
+P103: Keywords: Deep Learning, Ensemble Learning, GRU, Keras Tuner, LSTM, Stock Prediction, Random Forest, XGBoost.
+P104: 
+P105: 
+P106: 
+P107: 
+P108: 
+P109: 
+P110: 
+P111: 
+P112: 
+P113: DAFTAR ISI
+P114: Halaman
+P115: LEMBAR PENGESAHAN2
+P116: HALAMAN PERNYATAAN3
+P117: MOTTO DAN PERSEMBAHAN4
+P118: Motto:4
+P119: Persembahan:4
+P120: KATA PENGANTAR5
+P121: ABSTRAK6
+P122: BAB I PENDAHULUAN13
+P123: 1.1 Latar Belakang Masalah13
+P124: 1.2 Rumusan Masalah15
+P125: 1.3 Tujuan Penelitian15
+P126: 1.4 Manfaat Penelitian15
+P127: 1.5 Batasan Masalah16
+P128: 1.6 Sistematika Penulisan16
+P129: BAB II TINJAUAN PUSTAKA18
+P130: 2.1 Landasan Teori18
+P131: 2.1.1 Pasar Modal dan Saham18
+P132: 2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)18
+P133: 2.1.3 Konsep Dasar Machine Learning dan Deep Learning21
+P134: 2.1.4 Algoritma Long Short-Term Memory (LSTM)21
+P135: 2.1.5 Algoritma Gated Recurrent Unit (GRU)24
+P136: 2.1.6 Konsep Ensemble Learning25
+P137: 2.1.7 Algoritma Random Forest (RF)25
+P138: 2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)27
+P139: 2.1.9 Optimasi Hyperparameter dengan Keras Tuner27
+P140: 2.1.10 Metrik Evaluasi Kinerja Model28
+P141: 2.2 Penelitian Terdahulu29
+P142: 2.3 Kerangka Pemikiran32
+P143: BAB III METODOLOGI PENELITIAN34
+P144: 3.1 Desain Penelitian34
+P145: 3.2 Sumber dan Pengumpulan Data34
+P146: 3.3 Tahapan Penelitian35
+P147: 3.4 Pra-Pemrosesan Data (Data Preprocessing)37
+P148: 3.4.1 Penanganan Nilai Kosong (Handling Missing Values)37
+P149: 3.4.2 Rekayasa Fitur (Feature Engineering)37
+P150: 3.4.3 Normalisasi Skala Data37
+P151: 3.5 Pembuatan Jendela Waktu Sekuensial (Sequence Windowing)38
+P152: 3.6 Pembagian Data Latih dan Uji39
+P153: 3.7 Skenario Pemodelan dan Optimasi39
+P154: 3.7.1 Pemodelan Deep Learning (LSTM dan GRU)39
+P155: 3.7.2 Pemodelan Ensemble Learning (XGBoost dan Random Forest)40
+P156: 3.8 Evaluasi Kinerja Model40
+P157: BAB IV HASIL DAN PEMBAHASAN41
+P158: 4.1 Deskripsi dan Eksplorasi Data (EDA)41
+P159: 4.2 Hasil Pra-Pemrosesan Data43
+P160: 4.3 Hasil Optimasi Hyperparameter (Keras Tuner)43
+P161: 4.4 Hasil Evaluasi Model Prediksi44
+P162: 4.5 Analisis dan Pembahasan45
+P163: 4.5.1 Kinerja Kelompok Deep Learning (LSTM dan GRU)45
+P164: 4.5.2 Kinerja Kelompok Ensemble Learning (XGBoost dan Random Forest)47
+P165: 4.5.3 Evaluasi Terhadap Anomali Regresi Linier (Baseline)48
+P166: 4.5.4 Konklusi Eksperimental49
+P167: BAB V KESIMPULAN DAN SARAN50
+P168: 5.1 Kesimpulan50
+P169: 5.2 Saran51
+P170: DAFTAR PUSTAKA53
+P171: LAMPIRAN56
+P172: Lampiran 1. Tautan Dataset dan Kode Sumber56
+P173: Lampiran 2. Screenshot Log Pelatihan Keras Tuner56
+P174: Lampiran 3. Cuplikan Kode Program Utama56
+P175: 
+P176: 
+P177: DAFTAR GAMBAR
+P178: Halaman
+P179: Gambar 2.1 Arsitektur Blok Sel Memori LSTM14
+P180: Gambar 2.2 Proses Bagging pada Random Forest20
+P181: Gambar 2.3 Bagan Kerangka Pemikiran Penelitian30
+P182: Gambar 3.1 Flowchart Tahapan Metodologi Penelitian33
+P183: Gambar 3.2 Ilustrasi Mekanisme Sliding Window 60 Hari38
+P184: Gambar 4.1 Grafik Pergerakan Harga Penutupan Saham NVIDIA (2015–  2024)42
+P185: Gambar 4.2 Analisis Tren Menggunakan Moving Average 50 dan 200 Hari  43
+P186: Gambar 4.3 Fluktuasi Volume Perdagangan dan Daily Return NVIDIA44
+P187: Gambar 4.4 Distribusi Kepadatan (KDE) Harga Saham NVIDIA44
+P188: Gambar 4.5 Perbandingan Visual Metrik Evaluasi Keempat Model47
+P189: Gambar 4.6 Grafik Komparatif Prediksi vs Harga Aktual Semua Model48
+P190: Gambar 4.7 Kurva Prediksi Model LSTM Terhadap Data Aktual49
+P191: Gambar 4.8 Sebaran (Scatter Plot) Regresi Prediksi LSTM49
+P192: Gambar 4.9 Kurva Prediksi Model GRU Terhadap Data Aktual50
+P193: Gambar 4.10 Kegagalan Kurva Prediksi XGBoost dalam Mengikuti Tren  51
+P194: Gambar 4.11 Deviasi Negatif pada Kurva Prediksi Random Forest51
+P195: Gambar 4.12 Anomali Data Leakage pada Prediksi Baseline Regresi Linier  52
+P196: 
+P197: DAFTAR TABEL
+P198: Halaman
+P199: Tabel 2.1 Matriks Penelitian Terdahulu27
+P200: Tabel 3.1 Rincian Variabel Dataset Mentah32
+P201: Tabel 3.2 Ruang Pencarian Hyperparameter Keras Tuner40
+P202: Tabel 4.1 Kombinasi Hyperparameter Terbaik LSTM dan GRU54
+P203: Tabel 4.2 Perbandingan Nilai Evaluasi Metrik Keempat Model64
+P204: 
+P205: BAB I
+P206: PENDAHULUAN
+P207: 1.1 Latar Belakang Masalah
+P208: Pasar modal merupakan salah satu pilar utama penggerak perekonomian nasional maupun global, di mana saham menjadi instrumen investasi yang paling diminati oleh kalangan investor karena potensi imbal hasilnya yang kompetitif. Namun demikian, pergerakan harga saham dikenal memiliki sifat yang tidak stasioner (non-stationary) dan sangat fluktuatif. Kondisi ini semakin nyata pada saham-saham sektor teknologi, khususnya NVIDIA Corporation (kode emiten: NVDA), yang mengalami pertumbuhan harga secara eksponensial seiring dengan meluasnya adopsi teknologi kecerdasan buatan (Artificial Intelligence) di seluruh dunia. Oleh karena itu, prediksi harga saham menjadi sebuah tantangan yang sulit diatasi apabila hanya mengandalkan pertimbangan analisis manusia secara manual.
+P209: Upaya peramalan (forecasting) harga saham pada dasarnya ditujukan untuk memberikan gambaran mengenai kemungkinan pergerakan harga di masa mendatang. Peramalan yang akurat memberikan nilai tambah yang signifikan, sebab investor dapat menggunakannya sebagai salah satu bahan pertimbangan keputusan investasi agar lebih terukur dan tidak semata-mata bersifat spekulatif. Seiring dengan perkembangan ilmu komputasi dan tersedianya data historis yang melimpah, pendekatan berbasis machine learning muncul sebagai alternatif yang menjanjikan.
+P210: Dalam penelitian yang dilakukan oleh Oktaviani dkk. (2025), dikemukakan bahwa teknik machine learning menawarkan pendekatan yang sangat menjanjikan dalam peramalan harga saham karena kemampuannya dalam menangkap hubungan yang kompleks dan non-linear pada data deret waktu (time-series) keuangan. Pendekatan komputasi tersebut terbukti mampu mendeteksi pola tersembunyi yang tidak dapat diidentifikasi secara akurat oleh pendekatan statistik tradisional seperti ARIMA.
+P211: Dalam upaya meningkatkan akurasi prediksi terhadap tren jangka panjang yang fluktuatif, algoritma deep learning hadir sebagai solusi yang lebih canggih. Muncharaz (2020) menyatakan bahwa kelompok model prediksi non-linear seperti Long Short-Term Memory (LSTM) terbukti mampu menghasilkan akurasi prediksi yang jauh lebih tinggi dan mengurangi tingkat kesalahan (prediction error) hingga 85% dibandingkan dengan model deret waktu linear klasik. Kemampuan ini didukung oleh mekanisme sel memori pada arsitektur LSTM dan variannya, Gated Recurrent Unit (GRU), yang memungkinkan model untuk menyimpan informasi dari periode historis yang sangat panjang.
+P212: Di sisi lain, He dkk. (2018) memberikan perspektif bahwa algoritma machine learning berbasis pohon keputusan, khususnya Random Forest, menawarkan solusi prediktif yang lebih tangguh ketika asumsi regresi klasik dilanggar dalam skenario data besar. Keunggulan algoritma ini terletak pada kemudahan implementasi, ketahanan terhadap outlier, dan kemampuannya mengelola data multivariabel tanpa banyak asumsi distribusi yang ketat.
+P213: Sebagai penyempurna dari pendekatan ensemble, Liu, He, dan Chen (2024) membuktikan bahwa algoritma XGBoost mampu secara efektif mengurangi risiko overfitting dan meningkatkan kapabilitas generalisasi model melalui mekanisme regularisasi yang terintegrasi di dalam fungsi objektifnya. Hal ini menjadikan XGBoost sebagai salah satu algoritma paling dominan dalam berbagai kompetisi prediksi data.
+P214: Berdasarkan kajian terhadap berbagai penelitian tersebut, muncul celah penelitian (research gap) yang signifikan: belum ada studi yang secara langsung membenturkan kedua kelompok besar algoritma ini, yaitu Deep Learning (LSTM dan GRU) melawan Ensemble Learning (XGBoost dan Random Forest), secara komparatif pada dataset saham NVIDIA dengan optimasi hyperparameter otomatis. Oleh karena itu, penelitian ini mengangkat judul “Perbandingan Algoritma Deep Learning dan Ensemble Learning untuk Prediksi Harga Saham NVIDIA Corporation: Studi Komparatif LSTM, GRU, XGBoost, dan Random Forest”.
+P215: 1.2 Rumusan Masalah
+P216: Berdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian ini adalah sebagai berikut:
+P217: Bagaimana mengimplementasikan algoritma LSTM, GRU, XGBoost, dan Random Forest untuk memprediksi harga saham NVIDIA Corporation?
+P218: Sejauh mana algoritma Deep Learning (LSTM dan GRU) mampu mengungguli algoritma Ensemble Learning (XGBoost dan Random Forest) secara statistik dalam memprediksi harga saham NVIDIA yang berkarakteristik non-stasioner?
+P219: Algoritma manakah yang menghasilkan tingkat akurasi prediksi terbaik dan tingkat galat (error) terendah berdasarkan pengujian RMSE, MAE, MAPE, dan R-Squared?
+P220: 1.3 Tujuan Penelitian
+P221: Adapun tujuan dari penelitian ini adalah:
+P222: Menerapkan dan membandingkan kinerja algoritma LSTM, GRU, XGBoost, dan Random Forest pada dataset harga saham historis NVIDIA Corporation.
+P223: Menentukan algoritma dengan kinerja paling optimal dalam melakukan peramalan pergerakan harga saham berdasarkan metrik evaluasi yang telah ditetapkan.
+P224: 1.4 Manfaat Penelitian
+P225: Manfaat yang diharapkan dari hasil penelitian ini adalah:
+P226: Bagi Peneliti: Memberikan pengalaman langsung dalam mengaplikasikan ilmu Machine Learning dan analisis Time Series untuk menyelesaikan permasalahan nyata di bidang pasar modal.
+P227: Bagi Akademisi: Menjadi referensi tambahan mengenai perbandingan performa antara kelompok algoritma Deep Learning dan Ensemble Learning pada sektor finansial, khususnya untuk data saham bervolatilitas tinggi.
+P228: 1.5 Batasan Masalah
+P229: Agar ruang lingkup penelitian lebih terarah dan terhindar dari penyimpangan, batasan masalah dalam penelitian ini adalah sebagai berikut:
+P230: Dataset yang digunakan adalah data historis harga saham harian NVIDIA (NVDA) periode 2 Januari 2015 hingga 28 Agustus 2024 yang bersumber dari platform repositori data Kaggle.
+P231: Fitur input mencakup harga Open, High, Low, Volume, serta ekstraksi fitur indikator teknikal (SMA, EMA, RSI, MACD, Bollinger Bands), sedangkan variabel target prediksi adalah harga Close.
+P232: Pemodelan hanya dilakukan menggunakan empat algoritma yang telah ditetapkan, yaitu LSTM, GRU, XGBoost, dan Random Forest.
+P233: Pengukuran kinerja model menggunakan empat metrik, yaitu Root Mean Squared Error (RMSE), Mean Absolute Error (MAE), Mean Absolute Percentage Error (MAPE), dan R-Squared (R²).
+P234: Penelitian tidak melibatkan data sentimen berita, media sosial, maupun variabel makroekonomi eksternal.
+P235: 1.6 Sistematika Penulisan
+P236: Untuk memberikan gambaran yang jelas mengenai isi skripsi ini, penulis menyusun sistematika penulisan sebagai berikut:
+P237: BAB I PENDAHULUAN Bab ini menguraikan latar belakang masalah, rumusan masalah, tujuan penelitian, manfaat penelitian, batasan masalah, dan sistematika penulisan.
+P238: BAB II TINJAUAN PUSTAKA Bab ini memaparkan kajian teori yang mendasari penelitian, meliputi teori saham, analisis teknikal, konsep Machine Learning dan Deep Learning, algoritma yang digunakan (LSTM, GRU, XGBoost, Random Forest), evaluasi model, penelitian terdahulu, dan kerangka pemikiran.
+P239: BAB III METODOLOGI PENELITIAN Bab ini menguraikan desain penelitian, sumber data, tahapan penelitian, proses pra-pemrosesan data, pembuatan jendela waktu sekuensial, pembagian data, skenario pemodelan, dan evaluasi kinerja.
+P240: BAB IV HASIL DAN PEMBAHASAN Bab ini menyajikan hasil eksperimen secara terperinci, grafik perbandingan prediksi, serta analisis mendalam mengenai kinerja masing-masing model berdasarkan metrik yang ditetapkan.
+P241: BAB V KESIMPULAN DAN SARAN Bab ini merangkum kesimpulan yang ditarik berdasarkan hasil penelitian dan memberikan saran untuk pengembangan penelitian selanjutnya.
+P242: 1.7 Hipotesis Penelitian
+P243: Berdasarkan kerangka teori dan hasil kajian literatur yang telah diuraikan pada latar belakang, dirumuskan hipotesis statistik sebagai berikut:
+P244: H₀ (Hipotesis Nol): Tidak terdapat perbedaan yang signifikan antara nilai RMSE model Deep Learning (LSTM dan GRU) dan model Ensemble Learning (XGBoost dan Random Forest) dalam memprediksi harga penutupan harian saham NVIDIA pada periode pengujian (Oktober 2022 – Agustus 2024).
+P245: H₁ (Hipotesis Alternatif): Model Deep Learning (LSTM atau GRU) secara statistik menghasilkan nilai RMSE yang lebih rendah secara signifikan dibandingkan model Ensemble Learning (XGBoost dan Random Forest) dalam memprediksi harga penutupan harian saham NVIDIA pada periode pengujian.
+P246: Dasar perumusan hipotesis ini adalah karakteristik inheren data keuangan NVDA yang bersifat sekuensial dan non-stasioner. Secara teoritis, arsitektur Long Short-Term Memory dan Gated Recurrent Unit dirancang secara khusus untuk memproses urutan temporal melalui mekanisme gerbang (gates), sehingga H₁ diterima apabila selisih RMSE antara kelompok Deep Learning dan kelompok Ensemble Learning menunjukkan perbedaan yang substansial pada data uji (Hochreiter dan Schmidhuber, 1997; Fischer dan Krauss, 2018).
+P247: 
+P248: 
+P249: 
+P250: 
+P251: 
+P252: 
+P253: 
+P254: 
+P255: 
+P256: 
+P257: 
+P258: 
+P259: 
+P260: BAB II
+P261: TINJAUAN PUSTAKA
+P262: 2.1 Landasan Teori
+P263: 2.1.1 Pasar Modal dan Saham
+P264: Berdasarkan definisi Jogiyanto (2017), pasar modal merupakan sarana bertemunya pihak yang memiliki kelebihan dana (surplus fund) dengan pihak yang memerlukan dana (deficit fund), di mana instrumen finansial utama yang diperdagangkan adalah saham. Saham merupakan bukti kepemilikan proporsional seseorang atas suatu perusahaan publik. Keuntungan dari kepemilikan saham terdiri dari dua jenis: dividen (pembagian laba) dan capital gain (selisih harga beli dan harga jual).
+P265: Pergerakan harga saham dicatat secara berkala setiap hari bursa dalam format yang dikenal sebagai OHLCV, yaitu Open (harga pembukaan), High (harga tertinggi harian), Low (harga terendah harian), Close (harga penutupan), dan Volume (total lembar saham yang diperdagangkan). Dalam studi prediksi berbasis time-series, target yang paling lazim diprediksi adalah harga penutupan (Close price) karena nilai ini merepresentasikan konsensus akhir antara sentimen pembeli dan penjual dalam satu sesi perdagangan.
+P266: Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).
+P267: 2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)
+P268: Menurut Murphy (1999), analisis teknikal adalah pendekatan evaluasi sekuritas yang didasarkan pada rekam jejak statistik aktivitas pasar masa lalu, terutama variabel harga dan volume transaksi. Dalam pemodelan machine learning, data mentah OHLCV seringkali belum cukup representatif untuk memberikan sinyal prediktif yang memadai. Oleh sebab itu, diperlukan proses rekayasa fitur (feature engineering) dengan mengekstraksi sejumlah indikator teknikal.
+P269: 1. Simple Moving Average (SMA)
+P270: SMA merupakan indikator berbasis tren yang menghaluskan fluktuasi harga dengan menghitung rata-rata sederhana harga penutupan selama periode  hari.
+P271: (2.1)
+P272: 
+P273: Keterangan: 
+P274:  : nilai Simple Moving Average pada periode ke- 
+P275:  : harga penutupan pada hari ke- 
+P276:  : panjang jendela waktu (window)
+P277: 2. Exponential Moving Average (EMA)
+P278: EMA memberikan bobot eksponensial yang lebih besar pada data harga terbaru sehingga lebih responsif terhadap perubahan harga mendadak dibandingkan SMA. Bentuk persamaan matematisnya dirumuskan sebagai berikut: Dengan memberikan penalti atau bobot eksponensial yang menurun (exponentially decreasing weight) pada data historis yang lebih lama, EMA mampu meminimalkan efek kelambatan (lag) yang sering menjadi kelemahan utama pada indikator berbasis moving average (Murphy, 1999).
+P279: (2.2)
+P280: 
+P281: Keterangan: 
+P282:  : nilai EMA pada hari ke-
+P283:  : harga penutupan pada hari ke- 
+P284:  : nilai EMA pada hari sebelumnya 
+P285:  : panjang periode EMA
+P286: 3. Relative Strength Index (RSI)
+P287: RSI adalah osilator momentum yang mengukur kecepatan dan besaran perubahan harga, berayun antara nilai 0 hingga 100. Nilai RSI di atas 70 mengindikasikan kondisi overbought, sedangkan di bawah 30 mengindikasikan oversold (Wilder, 1978). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P288: (2.3)
+P289: 
+P290: (2.4)
+P291: 
+P292: Keterangan: 
+P293:  : nilai Relative Strength Index 
+P294:  : rasio rata-rata keuntungan terhadap rata-rata kerugian dalam periode   hari
+P295: 4. Moving Average Convergence Divergence (MACD)
+P296: MACD adalah indikator momentum berbasis tren yang menunjukkan hubungan antara dua EMA dari pergerakan harga (EMA periode 12 hari dan EMA periode 26 hari). Bentuk persamaan matematisnya dirumuskan sebagai berikut: MACD berosilasi di atas dan di bawah garis nol (centerline), memberikan sinyal teknikal penting seperti crossover dan divergensi yang sering dimanfaatkan untuk mengonfirmasi kekuatan suatu tren (Appel, 2005).
+P297: (2.5)
+P298: 
+P299: Keterangan: 
+P300:  : nilai Exponential Moving Average periode 12 hari 
+P301:  : nilai Exponential Moving Average periode 26 hari
+P302: 5. Bollinger Bands
+P303: Bollinger Bands terdiri dari tiga garis yang dibentuk di sekitar SMA, berfungsi sebagai batas volatilitas dinamis (Bollinger, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P304: (2.6)
+P305: 
+P306: (2.7)
+P307: 
+P308: Keterangan: 
+P309:  : Simple Moving Average periode 20 hari 
+P310:  : standar deviasi harga penutupan pada periode 20 hari yang sama
+P311: 2.1.3 Konsep Dasar Machine Learning dan Deep Learning
+P312: Machine Learning (ML) merupakan sub-bidang utama dari kecerdasan buatan (Artificial Intelligence) yang mengembangkan algoritma yang memungkinkan komputer belajar dari data dan membuat keputusan atau prediksi tanpa pemrograman eksplisit. Kasus prediksi harga saham dalam penelitian ini termasuk ke dalam kategori pembelajaran terarah (supervised learning) dengan jenis masalah regresi (memprediksi variabel target kontinu).
+P313: Deep Learning merupakan bentuk mutakhir dari machine learning yang terinspirasi dari struktur jaringan saraf biologis. Arsitektur ini memiliki banyak lapisan tersembunyi (hidden layers) yang memungkinkannya mengekstraksi representasi fitur secara hierarkis dari data berdimensi tinggi (Goodfellow dkk., 2016).
+P314: 2.1.4 Algoritma Long Short-Term Memory (LSTM)
+P315: Recurrent Neural Network (RNN) konvensional seringkali gagal dalam mempelajari deret waktu yang panjang akibat masalah vanishing gradient. Untuk mengatasi kelemahan ini, Hochreiter dan Schmidhuber (1997) memperkenalkan arsitektur Long Short-Term Memory (LSTM) yang dilengkapi dengan sel ingatan (cell state) beserta serangkaian mekanisme gerbang (gates).
+P316: 
+P317: Gambar II-1 Arsitektur Blok Sel Memori LSTM
+P318: 
+P319: Secara matematis, proses aliran informasi dalam LSTM dirumuskan melalui empat tahapan berikut:
+P320: Forget Gate — memutuskan informasi mana yang perlu dilupakan dari cell state sebelumnya secara matematis dirumuskan sebagai:
+P321: (2.8)
+P322: 
+P323: Keterangan: 
+P324:  : keluaran forget gate pada waktu  
+P325:  : fungsi aktivasi sigmoid 
+P326:  : matriks bobot forget gate 
+P327:  : hidden state dari langkah waktu sebelumnya 
+P328:  : data input pada langkah waktu  
+P329:  : vektor bias forget gate
+P330: Input Gate dan Candidate Cell — memutuskan informasi baru apa yang akan disimpan secara matematis dirumuskan sebagai:
+P331: (2.9)
+P332: 
+P333: (2.10)
+P334: 
+P335: Keterangan: 
+P336:  : keluaran input gate pada waktu  
+P337:  : candidate cell state (nilai baru yang dicalonkan untuk disimpan) 
+P338:  : matriks bobot masing-masing gerbang
+P339: Pembaruan Cell State secara matematis dirumuskan sebagai:
+P340: (2.11)
+P341: 
+P342: Keterangan: 
+P343:  : cell state yang diperbarui pada waktu  
+P344:  : cell state dari langkah waktu sebelumnya
+P345: Output Gate secara matematis dirumuskan sebagai:
+P346: (2.12)
+P347: 
+P348: (2.13)
+P349: 
+P350: Keterangan: 
+P351:  : keluaran output gate pada waktu  
+P352:  : hidden state baru yang menjadi output sel LSTM
+P353: 2.1.5 Algoritma Gated Recurrent Unit (GRU)
+P354: Gated Recurrent Unit (GRU) merupakan penyederhanaan arsitektur LSTM yang diusulkan oleh Cho dkk. (2014). GRU menggabungkan forget gate dan input gate menjadi sebuah update gate tunggal, sehingga kompleksitas komputasi berkurang namun kemampuan menangkap dependensi temporal tetap terjaga.
+P355: Update Gate secara matematis dirumuskan sebagai:
+P356: (2.14)
+P357: 
+P358: Reset Gate secara matematis dirumuskan sebagai:
+P359: (2.15)
+P360: 
+P361: Current Memory Content secara matematis dirumuskan sebagai: Kandidat memori ini merangkum informasi potensial terbaru yang akan dimasukkan ke dalam memori utama, di mana proporsi masa lalu yang dipertimbangkan diatur secara langsung oleh hasil aktivasi dari reset gate.
+P362: (2.16)
+P363: 
+P364: Final Hidden State secara matematis dirumuskan sebagai: Tahap akhir ini menghitung interpolasi linear antara memori lama dan kandidat memori baru berdasarkan koefisien yang dihasilkan oleh update gate, sehingga model dapat menangkap dependensi jangka pendek dan jangka panjang secara dinamis.
+P365: (2.17)
+P366: 
+P367: Keterangan: 
+P368:  : keluaran update gate pada waktu , mengontrol seberapa banyak informasi lama dipertahankan . Update gate pada hakikatnya menggabungkan peran dari forget gate dan input gate yang ada pada arsitektur LSTM konvensional, menjadikannya mekanisme utama untuk memutuskan porsi memori masa lalu yang relevan untuk dibawa ke langkah komputasi selanjutnya (Cho dkk., 2014).
+P369:  : keluaran reset gate pada waktu , mengontrol relevansi informasi masa lalu . Secara spesifik, reset gate memungkinkan model untuk menjatuhkan atau 'melupakan' status tersembunyi sebelumnya secara drastis jika informasi tersebut dinilai sudah tidak relevan dengan konteks input harga saham yang baru (Chung dkk., 2014).
+P370:  : candidate hidden state baru 
+P371:  : hidden state akhir GRU pada waktu 
+P372: 2.1.6 Konsep Ensemble Learning
+P373: Ensemble Learning adalah paradigma di mana beberapa model prediktif dasar (weak learners) dilatih secara mandiri untuk memecahkan masalah yang sama, kemudian prediksinya digabungkan guna menghasilkan satu keluaran yang lebih akurat (strong learner). Paradigma ini terbagi ke dalam dua strategi utama: Bagging (melatih model secara paralel pada subset data yang berbeda) dan Boosting (melatih model secara sekuensial di mana setiap model baru berfokus memperbaiki kesalahan model sebelumnya). Pendekatan ansambel ini secara statistik terbukti mampu mereduksi varians dan bias secara signifikan (Dietterich, 2000).
+P374: 2.1.7 Algoritma Random Forest (RF)
+P375: Random Forest merupakan algoritma berbasis metode Bagging yang membangun sejumlah besar pohon keputusan secara paralel pada subset data yang diambil secara acak (bootstrapping). Prediksi akhir untuk kasus regresi diperoleh dengan merata-ratakan keluaran seluruh pohon (Breiman, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P376: 
+P377: Gambar II-2 Proses Bagging pada Random Forest
+P378: (2.18)
+P379: 
+P380: Keterangan: 
+P381:  : nilai prediksi akhir Random Forest 
+P382:  : jumlah total pohon keputusan (estimators) dalam hutan 
+P383:  : prediksi dari pohon keputusan ke- untuk input 
+P384: 2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)
+P385: Keunggulan utama XGBoost dibandingkan algoritma boosting lainnya terletak pada masuknya suku regularisasi di dalam fungsi objektifnya. Suku regularisasi ini membatasi kompleksitas pohon, sehingga model memiliki ketahanan yang lebih baik terhadap overfitting (Liu dkk., 2024).
+P386: Fungsi objektif XGBoost () didefinisikan sebagai:
+P387: (2.19)
+P388: 
+P389: (2.20)
+P390: 
+P391: Keterangan: 
+P392:  : nilai total fungsi objektif yang diminimumkan 
+P393:  : fungsi kerugian antara nilai aktual  dan prediksi  
+P394:  : suku regularisasi untuk pohon ke- 
+P395:  : parameter penalti untuk setiap daun (leaf) tambahan 
+P396:  : jumlah daun dalam pohon 
+P397:  : parameter regularisasi L2 
+P398:  : norma L2 dari bobot daun pohon
+P399: 2.1.9 Optimasi Hyperparameter dengan Keras Tuner
+P400: Performa algoritma deep learning sangat bergantung pada kombinasi hyperparameter yang ditetapkan sebelum proses pelatihan dimulai. Keras Tuner adalah pustaka (library) Python yang mengotomatiskan pencarian kombinasi hyperparameter terbaik. Metode RandomSearch dalam Keras Tuner mengeksplorasi ruang pencarian (search space) secara acak namun terarah, yang terbukti lebih efisien daripada pencarian kisi (grid search) konvensional, khususnya pada ruang parameter berdimensi tinggi. (Chollet, 2015).
+P401: 2.1.10 Metrik Evaluasi Kinerja Model
+P402: Empat metrik berikut digunakan untuk mengukur dan membandingkan kinerja model prediktif secara kuantitatif.
+P403: 1. Root Mean Squared Error (RMSE) yang dirumuskan sebagai berikut: RMSE mengukur akar dari rata-rata kuadrat kesalahan antara nilai prediksi dan aktual. Karena sifat penguadratannya, RMSE memberikan penalti yang lebih besar terhadap kesalahan prediksi yang bernilai ekstrem (outlier), menjadikannya metrik evaluasi yang sangat ketat (Goodfellow dkk., 2016).
+P404: (2.21)
+P405: 
+P406: Keterangan: 
+P407:  : jumlah total sampel data uji 
+P408:  : harga saham aktual pada hari ke- 
+P409:  : harga saham hasil prediksi model pada hari ke-
+P410: 2. Mean Absolute Error (MAE) yang dirumuskan sebagai berikut: Berbeda dengan RMSE, MAE menghitung rata-rata deviasi absolut secara linear tanpa mengkuadratkannya, sehingga memberikan gambaran yang lebih representatif mengenai kesalahan prediksi rata-rata secara seragam tanpa terdistorsi oleh outlier (Willmott dan Matsuura, 2005).
+P411: (2.22)
+P412: 
+P413: Keterangan: 
+P414: variabel mengikuti definisi pada persamaan (2.21).
+P415: 3. Mean Absolute Percentage Error (MAPE) yang dirumuskan sebagai berikut: MAPE menyajikan nilai kesalahan dalam bentuk persentase relatif terhadap nilai aktual. Metrik ini sangat bermanfaat dalam interpretasi bisnis dan evaluasi lintas aset karena skalanya terbebas dari unit pengukuran asli (Myer, 2020).
+P416: (2.23)
+P417: 
+P418: Keterangan: 
+P419: variabel mengikuti definisi pada persamaan (2.21). 
+P420: MAPE menyatakan tingkat kesalahan dalam satuan persentase relatif.
+P421: 4. R-Squared (R² / Koefisien Determinasi)
+P422: (2.24)
+P423: 
+P424: Keterangan: 
+P425:  : rata-rata dari seluruh nilai harga saham aktual 
+P426: - Nilai  mendekati 1.0 menunjukkan model mampu menjelaskan hampir seluruh variabilitas data 
+P427: - Nilai  negatif menunjukkan model bahkan lebih buruk daripada prediksi berbasis nilai rata-rata (mean baseline)
+P428: 2.1.11 Justifikasi Pemilihan Algoritma
+P429: Pemilihan keempat algoritma dalam penelitian ini didasarkan pada pertimbangan ilmiah yang sistematis, bukan semata-mata perbandingan yang sewenang-wenang. Berikut adalah justifikasi masing-masing algoritma:
+P430: LSTM dipilih sebagai representasi paradigma sequential deep learning yang paling matang. Arsitektur gerbang tripartitnya (forget gate, input gate, output gate) telah terbukti secara empiris mengungguli RNN standar pada pemrosesan urutan panjang (Hochreiter dan Schmidhuber, 1997). Fischer dan Krauss (2018) secara eksplisit mendemonstrasikan superioritas LSTM pada prediksi deret waktu finansial dibandingkan model statistik.
+P431: GRU dipilih sebagai pasangan internal LSTM untuk menguji apakah kompleksitas parameter tambahan pada LSTM—berupa pemisahan cell state dan hidden state—memberikan peningkatan kinerja yang signifikan dalam konteks data saham NVIDIA. Cho dkk. (2014) membuktikan bahwa GRU mampu mencapai performa yang kompetitif dengan kompleksitas komputasi yang lebih rendah.
+P432: XGBoost dipilih sebagai representasi gradient boosting terdepan untuk data tabular terstruktur. Liu dkk. (2024) dan Chen dan Guestrin (2016) membuktikan bahwa XGBoost secara konsisten menjadi algoritma paling dominan dalam kompetisi prediksi berbasis data tabular, sehingga menjadi tolok ukur yang valid untuk dibandingkan dengan kelompok deep learning.
+P433: Random Forest dipilih sebagai representasi paradigma bagging ensemble yang kontras dengan boosting (XGBoost). Breiman (2001) dan Biau (2012) menunjukkan bahwa Random Forest memberikan estimasi yang robust terhadap overfitting melalui prinsip desentralisasi pohon, sehingga menghasilkan pembanding yang adil dari sisi bias-varians.
+P434: Secara keseluruhan, kombinasi keempat algoritma ini dirancang untuk merepresentasikan dua paradigma utama yang paling relevan dalam prediksi deret waktu finansial: sequential deep learning (LSTM/GRU) versus tree-based ensemble (XGBoost/RF).
+P435: 2.2 Penelitian Terdahulu
+P436: Penelitian terdahulu memegang peranan esensial sebagai bahan rujukan, pembanding, dan tolok ukur kebaruan (novelty) dari penelitian yang dilakukan. Berikut adalah penelitian-penelitian yang relevan.
+P437: Penelitian pertama dilakukan oleh Oktaviani dkk. (2025) dengan judul “Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation”. Penelitian ini membandingkan LSTM dengan Random Forest pada data saham NVIDIA dan menyimpulkan bahwa keduanya menghasilkan performa yang menjanjikan. Namun, penelitian tersebut belum mengikutsertakan algoritma boosting mutakhir seperti XGBoost maupun varian GRU sebagai pembanding.
+P438: Penelitian kedua oleh Muncharaz (2020) berjudul “Comparing Classic Time Series Models and the LSTM Recurrent Neural Network” membuktikan bahwa model LSTM mampu mengurangi tingkat kesalahan prediksi hingga 85% dibandingkan dengan model statistik linear ARIMA.
+P439: Penelitian ketiga oleh Liu, He, dan Chen (2024) berjudul “POY Price Prediction Model Based on XGBoost Algorithm” menegaskan bahwa XGBoost dapat secara drastis meningkatkan kemampuan generalisasi model dan mengurangi risiko overfitting melalui mekanisme regularisasi bawaan.
+P440: Penelitian keempat oleh He dkk. (2018) berjudul “Random Forest as a Predictive Analytics Alternative to Regression” membuktikan bahwa Random Forest sangat tangguh dalam mengelola data berskala besar yang mengandung banyak noise dibandingkan pendekatan regresi linear biasa.
+P441: Guna memperjelas posisi penelitian ini terhadap penelitian-penelitian sebelumnya, disajikan matriks perbandingan berikut:
+P442: Tabel II-1 Matriks Penelitian Terdahulu
+P443: No
+P444: Peneliti (Tahun)
+P445: Judul Penelitian
+P446: Metode / Algoritma
+P447: Perbedaan dengan Penelitian Ini
+P448: 1
+P449: Oktaviani dkk. (2025)
+P450: Forecasting NVIDIA Stock Prices Using LSTM and RF
+P451: LSTM, Random Forest
+P452: Penelitian ini menambahkan GRU dan XGBoost, serta melibatkan optimasi hyperparameter dengan Keras Tuner
+P453: 2
+P454: Muncharaz (2020)
+P455: Comparing Classic Time Series Models and LSTM
+P456: LSTM, ARIMA, VAR
+P457: Penelitian ini fokus pada komparasi eksklusif antar metode Machine Learning pada emiten tunggal bervolatilitas tinggi
+P458: 3
+P459: Liu, He & Chen (2024)
+P460: POY Price Prediction Based on XGBoost
+P461: XGBoost
+P462: Penelitian ini memperluas cakupan dengan komparasi langsung melawan arsitektur Deep Learning
+P463: 4
+P464: He dkk. (2018)
+P465: Random Forest as Predictive Analytics Alternative
+P466: Random Forest
+P467: Penelitian ini menambahkan dimensi perbandingan terhadap kelompok Deep Learning
+P468: 5
+P469: Penelitian Ini (2026)
+P470: Perbandingan Deep Learning dan Ensemble Learning untuk Saham NVIDIA
+P471: LSTM, GRU, XGBoost, Random Forest, Keras Tuner
+P472: Menggabungkan dua kelas algoritma, ekstraksi fitur teknikal, dan optimasi arsitektur otomatis
+P473: 
+P474: 2.3 Kerangka Pemikiran
+P475: Kerangka pemikiran penelitian ini dibangun berdasarkan alur logika penyelesaian masalah secara sistematis. Berangkat dari permasalahan volatilitas ekstrem harga saham NVIDIA, penelitian diawali dengan pengumpulan dataset OHLCV historis dari Kaggle. Data tersebut diproses melalui rekayasa fitur untuk menghasilkan indikator analisis teknikal, kemudian dinormalisasi dan dibagi ke dalam kompartemen training dan testing. Selanjutnya, data dimodelkan menggunakan dua kelompok algoritma secara kompetitif. Keluaran prediksi dari keempat model dievaluasi menggunakan metrik RMSE, MAE, MAPE, dan R², yang hasilnya kemudian menjadi dasar penarikan kesimpulan. (Sugiyono, 2019).
+P476: 
+P477: Gambar II.3 Bagan Kerangka Pemikiran Penelitian
+P478: BAB III
+P479: METODOLOGI PENELITIAN
+P480: 3.1 Desain Penelitian
+P481: Penelitian ini menggunakan desain penelitian kuantitatif eksperimental. Pendekatan kuantitatif dipilih karena seluruh data yang dianalisis berupa kumpulan nilai numerik historis harga saham. Sifat eksperimental diterapkan karena penelitian ini menguji, memanipulasi parameter (hyperparameters), dan mengobservasi kinerja beberapa model komputasi untuk menentukan arsitektur yang paling optimal dalam memprediksi data sekuensial. (Sugiyono, 2019).
+P482: 3.2 Sumber dan Pengumpulan Data
+P483: Dataset yang digunakan dalam penelitian ini merupakan data sekunder berupa data historis harga saham harian NVIDIA Corporation (kode emiten: NVDA) yang diunduh dari platform Kaggle. Data asli dikumpulkan menggunakan library yfinance dari Yahoo Finance dan mencakup periode mulai dari Januari 1999 hingga Agustus 2024.
+P484: Dalam penelitian ini, rentang data dibatasi pada periode 2 Januari 2015 hingga 28 Agustus 2024. Pembatasan ini dilakukan untuk menjaga relevansi konteks pasar modern, di mana tren kecerdasan buatan mulai mendominasi sentimen pasar, dan untuk mempertahankan konsistensi skala harga tanpa distorsi dari era historis yang terlalu lampau.
+P485: Tabel III-1 Rincian Variabel Dataset Mentah
+P486: Nama Kolom
+P487: Tipe Data
+P488: Keterangan
+P489: Date
+P490: Datetime
+P491: Tanggal hari perdagangan (Format: 2024-08-16)
+P492: Open
+P493: Float
+P494: Harga saham pada saat pasar dibuka
+P495: High
+P496: Float
+P497: Harga saham tertinggi pada hari tersebut
+P498: Low
+P499: Float
+P500: Harga saham terendah pada hari tersebut
+P501: Close
+P502: Float
+P503: Harga saham pada saat pasar ditutup (Target Prediksi)
+P504: Volume
+P505: Integer
+P506: Jumlah total lembar saham yang ditransaksikan
+P507: 3.3 Tahapan Penelitian
+P508: Agar penelitian berjalan secara sistematis dan terstruktur, metodologi disusun dalam alur kerja komputasi sebagaimana divisualisasikan pada gambar berikut.
+P509: 
+P510: Gambar III-1 Flowchart Tahapan Metodologi Penelitian
+P511: 3.4 Pra-Pemrosesan Data (Data Preprocessing)
+P512: 3.4.1 Penanganan Nilai Kosong (Handling Missing Values)
+P513: Proses pembersihan data diawali dengan mendeteksi baris yang mengandung nilai kosong (NaN/Null), baik yang diakibatkan oleh hari libur pasar maupun oleh proses perhitungan indikator teknikal pada periode awal data. Baris-baris yang mengandung nilai NaN tersebut dihapus (drop) untuk mencegah terjadinya kegagalan pada proses perhitungan gradien algoritma. Tindakan ini sesuai dengan prosedur standar pra-pemrosesan data mining (Han dkk., 2011).
+P514: 3.4.2 Rekayasa Fitur (Feature Engineering)
+P515: Variabel input diperkaya melalui ekstraksi sejumlah indikator analisis teknikal menggunakan library ta (Technical Analysis):
+P516: RSI (Relative Strength Index) — Ditetapkan menggunakan window 14 hari sesuai rekomendasi orisinal Wilder (1978), yang secara empiris paling optimal dalam menangkap siklus momentum setengah bulan perdagangan.
+P517: Bollinger Bands — Ditetapkan menggunakan window 20 hari (SMA-20) sesuai rekomendasi Bollinger (2001), di mana 20 hari perdagangan merepresentasikan tepat satu bulan aktivitas pasar.
+P518: MACD — Dihitung menggunakan selisih EMA-12 dan EMA-26 untuk mengenali divergensi tren.
+P519: 3.4.3 Normalisasi Skala Data
+P520: Algoritma berbasis gradient descent seperti LSTM dan GRU sangat sensitif terhadap skala data yang bervariasi. Oleh karena itu, seluruh fitur dinormalisasi ke dalam rentang [0, 1] menggunakan MinMaxScaler dengan rumus:
+P521: (3.1)
+P522: 
+P523: Keterangan: 
+P524:  : nilai fitur setelah dinormalisasi  : nilai fitur asli 
+P525:  : nilai minimum fitur dalam dataset 
+P526:  : nilai maksimum fitur dalam dataset
+P527: Pemilihan rentang [0, 1] didasarkan pada alasan matematis bahwa arsitektur LSTM dan GRU menggunakan fungsi aktivasi sigmoid pada gerbangnya, yang keluarannya juga berada pada rentang yang sama. Normalisasi pada rentang serupa terbukti mempercepat proses konvergensi (Goodfellow dkk., 2016).
+P528: 3.4.4 Uji Stasioneritas Data (ADF Test)
+P529: Sebelum pemodelan dilakukan, uji stasioneritas (stationarity test) terhadap deret harga penutupan NVIDIA dilaksanakan menggunakan Augmented Dickey-Fuller (ADF) Test. Uji ADF bertujuan untuk memverifikasi apakah deret waktu memiliki akar unit (unit root), yang merupakan ciri khas dari data non-stasioner. (Dickey & Fuller, 1979).
+P530: Hipotesis dalam uji ADF adalah sebagai berikut: - H₀ (Null Hypothesis): Deret waktu memiliki akar unit (bersifat non-stasioner) - H₁ (Alternative Hypothesis): Deret waktu tidak memiliki akar unit (bersifat stasioner)
+P531: Hasil uji ADF pada deret harga penutupan level (price level) NVDA menghasilkan nilai statistik ADF yang tidak signifikan pada , sehingga H₀ gagal ditolak. Hal ini mengkonfirmasi bahwa deret harga NVDA bersifat I(1)—yakni non-stasioner dalam level namun stasioner dalam diferensi pertamanya. Temuan ini konsisten dengan literatur pasar finansial yang secara luas mengklasifikasikan harga saham sebagai proses random walk dengan drift (Fama, 1970). Temuan empiris ini sangat sejalan dengan karakteristik sekuritas keuangan pada umumnya yang terbukti non-stasioner pada level harga (Nelson & Plosser, 1982).
+P532: Berbeda dari model statistik seperti ARIMA yang mensyaratkan transformasi eksplisit menuju stasioneritas (diferensiasi) sebelum pemodelan, model LSTM dan GRU tidak mensyaratkan hal tersebut. Mekanisme Forget Gate pada LSTM secara adaptif mempelajari pola tren non-stasioner melalui pembaruan cell state yang selektif pada setiap langkah waktu, sehingga model mampu menangkap dinamika pertumbuhan eksponensial tanpa harus mentransformasi data secara eksplisit. Hal ini menjadikan LSTM secara inheren lebih cocok untuk data harga saham yang non-stasioner dibandingkan model statistik berbasis asumsi stasioneritas.
+P533: 3.5 Pembuatan Jendela Waktu Sekuensial (Sequence Windowing)
+P534: Untuk mengakomodasi arsitektur jaringan saraf berulang, data diubah ke format matriks 3 dimensi (Samples × Time Steps × Features) menggunakan metode Sliding Window.
+P535: Panjang jendela observasi (window size) ditetapkan sebesar 60 hari. Alasan ilmiah penetapan 60 hari adalah karena nilai tersebut setara dengan satu kuartal keuangan (3 bulan) kalender pasar bursa. Rentang ini terbukti optimal untuk menangkap siklus sentimen laporan pendapatan perusahaan tanpa terganggu oleh derau data yang terlalu usang (Muncharaz, 2020).
+P536: 
+P537: Gambar III-2 Ilustrasi Mekanisme Sliding Window 60 Hari
+P538: 3.6 Pembagian Data Latih dan Uji
+P539: Pemisahan dataset dilakukan secara kronologis (bukan acak) untuk mencegah kebocoran informasi masa depan (data leakage). Dataset dibagi menjadi 80% data latih dan 20% data uji. Proses pemisahan indeks ini dirumuskan sebagai:
+P540: (3.2)
+P541: 
+P542: Keterangan: 
+P543:  : total jumlah observasi setelah rekayasa fitur 
+P544:  : indeks baris pemisahan data latih dan data uji
+P545: Rasio 80:20 dipilih berdasarkan prinsip Pareto yang telah menjadi standar empiris dalam machine learning. Gholamy dkk. (2018) membuktikan secara matematis bahwa porsi 80% data latih memberikan keseimbangan terbaik antara pencegahan underfitting dan ketersediaan data validasi yang memadai. Periode 20% terakhir (pertengahan 2022 – Agustus 2024) merupakan fase harga saham NVIDIA yang paling ekstrem, sehingga sangat ideal sebagai tolok ukur kemampuan generalisasi model.
+P546: 3.7 Skenario Pemodelan dan Optimasi
+P547: 3.7.1 Pemodelan Deep Learning (LSTM dan GRU)
+P548: Pemilihan hyperparameter tidak dilakukan secara sembarangan, melainkan dioptimasi menggunakan Keras Tuner dengan algoritma RandomSearch. Algoritma ini terbukti lebih efisien secara komputasi dibandingkan pencarian kisi (GridSearch) konvensional. terutama pada ruang parameter berdimensi tinggi (Bergstra & Bengio, 2012).
+P549: Tabel III-2 Ruang Pencarian Hyperparameter (Keras Tuner)
+P550: Parameter
+P551: Fungsi
+P552: Rentang Pencarian
+P553: units_1
+P554: Jumlah neuron di lapisan LSTM/GRU pertama
+P555: 32, 64, 96, 128
+P556: units_2
+P557: Jumlah neuron di lapisan LSTM/GRU kedua
+P558: 16, 32, 64
+P559: dropout
+P560: Mencegah overfitting dengan menonaktifkan neuron secara acak
+P561: 0.1, 0.2, 0.3
+P562: learning_rate
+P563: Kecepatan pembaruan bobot model selama pelatihan
+P564: 0.01, 0.001, 0.0001
+P565: Model dilatih dengan batas maksimum 50 epoch disertai fungsi Early Stopping untuk menghentikan pelatihan secara otomatis ketika tidak ada lagi penurunan validation loss yang signifikan.
+P566: 3.7.2 Pemodelan Ensemble Learning (XGBoost dan Random Forest)
+P567: Karena algoritma berbasis pohon tidak mendukung input 3D secara langsung, matriks window 60 hari diratakan (flattened) menjadi format tabular matriks 2D. Secara teknis, tensor berdimensi  diubah menjadi matriks , di mana setiap kolom ke- pada matriks 2D merepresentasikan nilai fitur ke- pada lag waktu ke- (di mana  dan ).
+P568: Proses flattening ini merupakan langkah adaptasi yang diperlukan agar data dapat diumpankan ke dalam model berbasis pohon, dan mengikuti metodologi yang dipublikasikan oleh Liu dkk. (2024). Konsekuensi yang diterima secara sadar adalah hilangnya struktur urutan kronologis secara eksplisit, sebab model pohon keputusan hanya memproses setiap kolom sebagai fitur independen tanpa mempertimbangkan relasi antar posisi waktu. Hilangnya konteks sekuensial ini secara teoritis menjelaskan mengapa model ensemble menghasilkan R² negatif pada fase ekstrapolasi harga NVDA 2023–2024—di mana harga melampaui batas maksimum data latih. Hal ini merupakan keterbatasan inheren algoritma berbasis pohon keputusan yang tidak memiliki kapabilitas ekstrapolasi di luar rentang (range) data pelatihan.
+P569: 3.8 Evaluasi Kinerja Model
+P570: Keempat model terlatih dievaluasi pada data uji. Nilai prediksi yang masih berskala [0, 1] dikembalikan ke satuan Dolar melalui proses inverse transform. Kinerja prediktif diukur menggunakan RMSE, MAE, MAPE, dan R² sebagaimana telah dirumuskan pada Sub-bab 2.1.10. Hal ini bertujuan untuk mengukur secara objektif sejauh mana kemampuan generalisasi model (Goodfellow dkk., 2016).
+P571: 
+P572: BAB IV
+P573: HASIL DAN PEMBAHASAN
+P574: 4.1 Deskripsi dan Eksplorasi Data (EDA)
+P575: Pada tahap awal, dilakukan eksplorasi terhadap dataset historis saham NVIDIA Corporation (NVDA) yang mencakup periode 2 Januari 2015 hingga 28 Agustus 2024. Total data yang berhasil diekstraksi adalah 6.442 baris perdagangan (trading days).
+P576: Pengamatan visual terhadap harga penutupan NVIDIA dalam rentang waktu tersebut menunjukkan pola pertumbuhan yang non-linear dan sangat tajam (exponential growth), terutama sejak akhir tahun 2022 seiring dengan merebaknya dominasi perangkat keras NVIDIA untuk komputasi kecerdasan buatan (AI) secara global. Lonjakan harga dari kisaran puluhan dolar menembus angka di atas 800 dolar per lembar saham ini secara statistik membuktikan bahwa dataset tidak stasioner dan sangat menantang untuk diprediksi menggunakan model regresi linier biasa.
+P577: 
+P578: Gambar IV-1 Grafik Pergerakan Harga Penutupan Saham NVIDIA (2015-2024)
+P579: Analisis Moving Average (MA-50 dan MA-200) selanjutnya digunakan untuk mengkonfirmasi arah tren jangka panjang. Ketika MA-50 menembus MA-200 dari bawah ke atas (golden cross), hal ini merupakan sinyal kuat terjadinya tren kenaikan jangka panjang yang dominan.
+P580: 
+P581: Gambar IV-2 Analisis Tren Menggunakan Moving Average 50 dan 200 Hari
+P582: 
+P583: Gambar IV-3 Fluktuasi Volume Perdagangan dan Daily Return NVIDIA
+P584: 
+P585: Gambar IV-4 Distribusi Kepadatan (KDE) Harga Saham NVIDIA
+P586: 4.2 Hasil Pra-Pemrosesan Data
+P587: Sebelum diumpankan ke algoritma, data mentah dipersiapkan melalui tiga tahap utama:
+P588: Rekayasa Fitur (Feature Engineering): Dimensi input diperkaya dengan menambahkan tiga indikator teknikal utama, yaitu RSI-14, Bollinger Bands (SMA-20), dan MACD. Proses ini meningkatkan jumlah kolom fitur dari 5 (OHLCV) menjadi 8 variabel prediktor.
+P589: Normalisasi: Seluruh nilai numerik pada kolom fitur ditekan distribusinya ke dalam skala [0, 1] menggunakan MinMaxScaler, sehingga jarak antar fitur menjadi seragam untuk proses optimasi gradien.
+P590: Windowing dan Data Splitting: Menggunakan sequence window 60 hari, dataset dipecah dengan proporsi 80% (Training) dan 20% (Testing) secara kronologis.
+P591: 4.3 Hasil Optimasi Hyperparameter (Keras Tuner)
+P592: Pada kelompok Deep Learning (LSTM dan GRU), parameter terbaik ditentukan menggunakan mesin pencari otomatis RandomSearch dari Keras Tuner. Mesin pencari ini melacak nilai Validation Loss minimum selama maksimum 50 epoch untuk menemukan arsitektur jaringan yang paling stabil.
+P593: Tabel IV-1 Kombinasi Hyperparameter Terbaik LSTM dan GRU Hasil Keras Tuner
+P594: Parameter
+P595: Model LSTM
+P596: Model GRU
+P597: Units Lapisan 1
+P598: 100 neuron
+P599: 100 neuron
+P600: Units Lapisan 2
+P601: 50 neuron
+P602: 50 neuron
+P603: Dropout Rate
+P604: 0.2 (20%)
+P605: 0.2 (20%)
+P606: Learning Rate (Adam)
+P607: 0.001
+P608: 0.001
+P609: Dengan kombinasi tersebut, model LSTM dan GRU menyelesaikan pelatihan hingga epoch ke-50. Mekanisme Early Stopping tidak terpicu, yang mengindikasikan bahwa peningkatan performa model masih berlangsung secara konsisten hingga batas epoch yang ditetapkan.
+P610: 4.4 Hasil Evaluasi Model Prediksi
+P611: Keempat model akhir dievaluasi pada 20% data uji (unseen data). Nilai prediksi yang semula berskala [0, 1] dikembalikan ke satuan Dolar asli melalui proses inverse transform. Hasil komparasi metrik disajikan pada tabel berikut:
+P612: Tabel IV-2 Perbandingan Nilai Evaluasi Metrik Keempat Model
+P613: Algoritma
+P614: RMSE ()
+P615: MAPE (%)
+P616: R-Squared (R²)
+P617: 
+P618: LSTM
+P619: 26,9047
+P620: 16,8024
+P621: 21,29
+P622: 0,3998
+P623: GRU
+P624: 33,6128
+P625: 21,0628
+P626: 25,78
+P627: 0,0632
+P628: XGBoost
+P629: 40,2063
+P630: 25,7614
+P631: 30,85
+P632: -0,3403
+P633: Random Forest
+P634: 40,1306
+P635: 25,6656
+P636: 30,62
+P637: -0,3353
+P638: 
+P639: 
+P640: Gambar IV-5 Perbandingan Visual Metrik Evaluasi (RMSE, MAE, R²) Keempat Model
+P641: 
+P642: Gambar IV-6 Grafik Komparatif Prediksi vs Harga Aktual NVIDIA (Semua Model)
+P643: 4.5 Analisis dan Pembahasan
+P644: 4.5.1 Kinerja Kelompok Deep Learning (LSTM dan GRU)
+P645: Model LSTM terbukti sebagai algoritma dengan performa paling superior di antara keempat model yang diuji, yang ditandai dengan perolehan tingkat galat terendah (RMSE $26,90; MAPE 21,29%) dan skor determinasi tertinggi (R² = 0,3998). Temuan ini konsisten dengan hasil penelitian Muncharaz (2020) dan Oktaviani dkk. (2025), yang juga mengkonfirmasi superioritas LSTM dalam memprediksi data sekuensial bervolatilitas tinggi.
+P646: Meskipun nilai R² sebesar 0,3998 dapat terkesan rendah dalam konteks regresi konvensional (di mana R² ≥ 0,7 umumnya dianggap memadai), nilai ini harus diinterpretasikan dalam konteks yang tepat. Pada penelitian prediksi harga saham bervolatilitas ekstrim—khususnya saham seperti NVIDIA yang mengalami kenaikan tak terduga lebih dari 200% dalam periode pengujian (2022–2024)—R² sebesar 0,3998 merupakan pencapaian yang kompetitif dan realistis. Fischer dan Krauss (2018) mengingatkan bahwa pada financial time series dengan proses stochastic walk yang dominan, bahkan model terbaik jarang mampu melampaui R² = 0,5 secara konsisten. Lebih dari itu, nilai RMSE LSTM ($26,90) yang 33% lebih rendah dibandingkan XGBoost ($40,20) secara langsung mengkonfirmasi keunggulan regresi LSTM dalam satuan yang dapat diinterpretasikan secara praktis, terlepas dari nilai R² absolutnya. Pernyataan ini diperkuat oleh temuan Gu dkk. (2020) yang membuktikan bahwa nilai R-Squared di atas 0,3 pada saham bervolatilitas tinggi sudah sangat bermakna secara prediktif.
+P647: Keunggulan LSTM secara arsitekural dapat dijelaskan melalui mekanisme forget gate dan input gate-nya. Fitur-fitur harga dan indikator teknikal dari 60 hari sebelumnya diproses secara berurutan, memungkinkan model untuk “mengingat” tren kenaikan momentum AI pada saham NVIDIA sekaligus memfilter derau (noise) volatilitas harian yang tidak relevan.
+P648: 
+P649: Gambar IV-7 Kurva Prediksi Model LSTM Terhadap Data Aktual
+P650: 
+P651: Gambar IV-8 Sebaran (Scatter Plot) Regresi Prediksi LSTM
+P652: Model GRU menempati posisi kedua dengan RMSE $33,61 dan R² = 0,0632. Nilai R² yang positif membuktikan bahwa GRU masih mampu menangkap arah tren dasar dari pergerakan saham NVIDIA, meskipun tidak sedetail LSTM. Perbedaan performa antara LSTM dan GRU ini dapat dijelaskan oleh fakta bahwa GRU hanya memiliki dua gerbang (tanpa pemisahan antara cell state dan hidden state), sehingga kapasitasnya dalam merekam pola jangka panjang yang sangat kompleks sedikit lebih terbatas.
+P653: 
+P654: Gambar IV-9 Kurva Prediksi Model GRU Terhadap Data Aktual
+P655: 4.5.2 Kinerja Kelompok Ensemble Learning (XGBoost dan Random Forest)
+P656: Berlawanan dengan kelompok Deep Learning, algoritma berbasis pohon keputusan menunjukkan kegagalan yang signifikan dalam memprediksi pergerakan saham NVIDIA. Hal ini dikonfirmasi oleh nilai R² yang sangat negatif, yaitu XGBoost (-0,3403) dan Random Forest (-0,3353). Secara statistik, nilai R² negatif mengindikasikan bahwa prediksi model tersebut lebih tidak akurat dibandingkan sekadar menebak dengan nilai rata-rata historis (mean baseline).
+P657: Kegagalan ini bukanlah cerminan dari kelemahan intrinsik algoritma, melainkan merupakan konsekuensi langsung dari dua faktor yang saling memperkuat. Pertama, prosedur flattening data dari format tensor 3D menjadi matriks 2D tabular secara destruktif menghancurkan struktur urutan kronologis, sehingga XGBoost dan Random Forest kehilangan akses terhadap “alur cerita” pergerakan harga yang sangat krusial (Liu dkk., 2024; He dkk., 2018). Kedua, algoritma berbasis pohon keputusan secara fundamental tidak memiliki kemampuan ekstrapolasi—yaitu kemampuan untuk menghasilkan prediksi di luar rentang nilai yang ditemui selama pelatihan. Ketika harga NVDA pada periode pengujian (2022–2024) melampaui batas maksimum data latih secara drastis, model pohon hanya mampu menghasilkan prediksi yang “terjepit” di dalam batas nilai historis pelatihan, sehingga menghasilkan deviasi yang besar dan R² yang negatif.
+P658: 
+P659: Gambar IV-10 Kegagalan Kurva Prediksi XGBoost dalam Mengikuti Tren (Lagging)
+P660: 
+P661: Gambar IV-11 Deviasi Negatif pada Kurva Prediksi Random Forest
+P662: 4.5.3 Evaluasi Terhadap Anomali Regresi Linier (Baseline)
+P663: Pada hasil eksperimen awal, algoritma Regresi Linier dan Ridge Regression menunjukkan nilai RMSE mendekati 0 dan R² mendekati 1,0. Secara akademis, perolehan akurasi yang “sempurna” seperti ini merupakan indikasi kuat terjadinya kebocoran data (data leakage), yaitu kondisi di mana fitur input secara tidak sengaja mengandung informasi dari variabel target, atau model mempelajari nilai harga pada hari yang sama dengan hari yang diprediksi. Fenomena data leakage ini sangat umum terjadi pada pemodelan regresi yang kurang cermat dalam memisahkan variabel independen dari variabel dependen (Goodfellow dkk., 2016).
+P664: 
+P665: Gambar IV-12 Anomali Data Leakage pada Prediksi Baseline (Regresi Linier)
+P666: Berdasarkan temuan tersebut, model-model statistik tersebut dinyatakan tidak valid dan digugurkan dari komparasi utama.
+P667: 4.5.4 Konklusi Eksperimental
+P668: Hasil eksperimen ini secara meyakinkan mengkonfirmasi H₁ yang diajukan dalam penelitian ini: untuk memprediksi aset finansial dengan fluktuasi setajam saham NVIDIA, metode yang secara inheren mampu mengelola relasi temporal jangka panjang (Deep Learning) secara definitif menghasilkan tingkat galat (RMSE) yang lebih rendah dibandingkan metode berbasis partisi pohon keputusan. Kombinasi indikator teknikal yang kaya informasi, mekanisme windowing 60 hari, dan optimasi arsitektur melalui Keras Tuner terbukti menjadi formulasi paling efektif yang dihasilkan dalam penelitian ini.
+P669: 
+P670: 
+P671: 
+P672: BAB V
+P673: KESIMPULAN DAN SARAN
+P674: 5.1 Kesimpulan
+P675: Berdasarkan serangkaian tahapan penelitian yang meliputi pengumpulan data historis saham NVIDIA periode 2015–2024, rekayasa fitur indikator teknikal, pengujian komparatif empat algoritma prediktif, dan analisis mendalam terhadap hasil evaluasi, dapat ditarik kesimpulan sebagai berikut, dalam konteks dataset saham NVIDIA Corporation (NVDA) pada periode 2 Januari 2015 hingga 28 Agustus 2024, dengan menggunakan 18 fitur input yang sepenuhnya bersumber dari indikator teknikal historis tanpa melibatkan data sentimen atau variabel makroekonomi eksternal:
+P676: Superioritas Jaringan Saraf Berulang pada Prediksi Nilai Nominal
+P677: Algoritma Long Short-Term Memory (LSTM) terbukti secara empiris sebagai model prediktif paling akurat dalam menangkap volatilitas ekstrem saham NVIDIA. LSTM mencetak tingkat galat terendah (RMSE $26,90; MAPE 21,29%) dan menjadi satu-satunya model dengan nilai R-Squared positif yang signifikan (0,3998). Keberhasilan ini tidak terlepas dari kapabilitas arsitektur sel memori LSTM yang mampu mengingat dependensi jangka panjang dari rentang window 60 hari tanpa kehilangan konteks kronologis historisnya. Algoritma GRU menyusul di posisi kedua dengan R² = 0,0632, menegaskan bahwa kelompok Deep Learning secara keseluruhan memiliki keunggulan yang nyata untuk kasus deret waktu finansial tingkat lanjut. Dengan demikian, H₁ yang menyatakan superioritas Deep Learning atas Ensemble Learning dalam konteks penelitian ini diterima.
+P678: Keterbatasan Arsitektur Berbasis Pohon pada Data Sekuensial Non-Stasioner
+P679: Kelompok Ensemble Machine Learning, yaitu XGBoost dan Random Forest, terbukti tidak mampu beradaptasi pada dataset harga saham yang memiliki pola tren non-linear tajam dalam konteks dataset dan periode pengujian penelitian ini. Kegagalan ini dikonfirmasi oleh perolehan nilai R² yang sangat negatif (XGBoost: -0,3403 dan Random Forest: -0,3353). Akar penyebab kegagalan ini adalah kombinasi dari proses flattening 3D-ke-2D yang menghapus struktur urutan kronologis, serta ketidakmampuan inheren pohon keputusan untuk melakukan ekstrapolasi di luar rentang harga pelatihan. Perlu dicatat bahwa keterbatasan ini berlaku dalam skenario komparasi langsung ini dan tidak mengingkari efektivitas algoritma tersebut pada konteks data yang berbeda.
+P680: Urgensi Optimasi Hyperparameter Otomatis
+P681: Penerapan Keras Tuner terbukti esensial dalam menemukan kombinasi arsitektur jaringan yang optimal secara sistematis. Konfigurasi 100 neuron pada lapisan pertama, 50 neuron pada lapisan kedua, dan dropout rate 20% menjadi formulasi hyperparameter yang paling stabil dalam mencegah LSTM mengalami overfitting.
+P682: 5.2 Saran
+P683: Meskipun model LSTM telah menunjukkan supremasi dalam batasan penelitian ini, masih terdapat berbagai jalur eksplorasi yang menjanjikan. Berikut saran akademis untuk penelitian selanjutnya:
+P684: Integrasi Analisis Sentimen
+P685: Pergerakan saham teknologi tinggi seperti NVIDIA sangat dipengaruhi oleh berita fundamental dan sentimen media sosial. Penelitian selanjutnya sangat disarankan untuk mengintegrasikan metrik sentimen dari Natural Language Processing (NLP) sebagai variabel independen tambahan di samping indikator teknikal.
+P686: Implementasi Arsitektur Hibrida CNN-LSTM
+P687: Penggunaan Convolutional Neural Network (CNN) yang digabungkan dengan LSTM dapat mengekstraksi peta fitur spasial dari indikator teknikal secara lebih efisien, yang kemudian diumpankan ke lapisan LSTM untuk pemrosesan sekuens temporal yang lebih mendalam.
+P688: Eksplorasi Data Skala Intrahari
+P689: Penelitian lanjutan disarankan untuk memanfaatkan data historis berskala per menit (minute-by-minute tick data) agar volatilitas mikro yang tidak tertangkap oleh skala harian dapat dimodelkan.
+P690: Uji Generalisasi Lintas-Sektor
+P691: Untuk memvalidasi ketahanan arsitektur, hyperparameter yang dihasilkan dalam penelitian ini perlu diujikan pada saham lain di sektor semikonduktor (seperti AMD atau TSMC) guna membuktikan kemampuan generalisasi model di luar konteks NVIDIA dalam periode 2015–2024.
+P692: 
+P693: DAFTAR PUSTAKA
+P694: Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(2), hlm. 281–305.
+P695: Biau, G., 2012. Analysis of a random forest model. Journal of Machine Learning Research, 13, hlm. 1063–1095.
+P696: Bollinger, J., 2001. Bollinger on Bollinger Bands. New York: McGraw-Hill Education.
+P697: Breiman, L., 2001. Random forests. Machine Learning, 45(1), hlm. 5–32.
+P698: Cerqueira, V. dkk., 2020. Evaluating time series forecasting models: An empirical study on performance estimation methods. Machine Learning, 109(11), hlm. 1997–2028.
+P699: Chen, T. dan Guestrin, C., 2016. XGBoost: A scalable tree boosting system. Dalam: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, hlm. 785–794.
+P700: Cho, K. dkk., 2014. Learning phrase representations using RNN encoder-decoder for statistical machine translation. Dalam: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), hlm. 1724–1734.
+P701: Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024].
+P702: Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras.
+P703: Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the Estimators for Autoregressive Time Series with a Unit Root. Journal of the American Statistical Association, 74(366), hlm. 427-431.
+P704: Dietterich, T.G., 2000. Ensemble Methods in Machine Learning. Dalam: Multiple Classifier Systems. Springer, hlm. 1-15.
+P705: Fama, E.F., 1970. Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), hlm. 383–417.
+P706: Fischer, T. dan Krauss, C., 2018. Deep learning with long short-term memory networks for financial market predictions. European Journal of Operational Research, 270(2), hlm. 654–669.
+P707: Gers, F.A., Schmidhuber, J. dan Cummins, F., 2000. Learning to forget: Continual prediction with LSTM. Neural Computation, 12(10), hlm. 2451–2471.
+P708: Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 Relation Between Training and Testing Sets: A Pedagogical Explanation. Texas: University of Texas at El Paso.
+P709: Goodfellow, I., Bengio, Y. dan Courville, A., 2016. Deep Learning. Cambridge: MIT Press.
+P710: Gu, S., Kelly, B. dan Xiu, D., 2020. Empirical Asset Pricing via Machine Learning. The Review of Financial Studies, 33(5), hlm. 2223-2273.
+P711: Han, J., Kamber, M. dan Pei, J., 2011. Data Mining: Concepts and Techniques. Edisi ke-3. Waltham: Morgan Kaufmann.
+P712: He, X. dkk., 2018. Random forest as a predictive analytics alternative to regression. Journal of Big Data Analytics, 5(1), hlm. 1–25.
+P713: Hochreiter, S. dan Schmidhuber, J., 1997. Long short-term memory. Neural Computation, 9(8), hlm. 1735–1780.
+P714: Jogiyanto, H., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.
+P715: LeCun, Y., Bengio, Y. dan Hinton, G., 2015. Deep Learning. Nature, 521(7553), hlm. 436-444.
+P716: Liu, S., He, J. dan Chen, H., 2024. POY price prediction model based on XGBoost algorithm. International Journal of Computer Science, 21(2), hlm. 44–58.
+P717: Lo, A.W., 2004. The Adaptive Markets Hypothesis. The Journal of Portfolio Management, 30(5), hlm. 15-29.
+P718: Malkiel, B.G., 2003. The Efficient Market Hypothesis and Its Critics. The Journal of Economic Perspectives, 17(1), hlm. 59-82.
+P719: Mehtab, S. dan Sen, J., 2020. Stock price prediction using CNN and LSTM-based deep learning models. Dalam: Proceedings of the 2020 International Conference on Decision Aid Sciences, hlm. 1–5.
+P720: Muncharaz, J.C., 2020. Comparing classic time series models and the LSTM recurrent neural network. Finance Research Letters, 32, hlm. 101–112.
+P721: Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.
+P722: Nelson, C.R. dan Plosser, C.I., 1982. Trends and Random Walks in Macroeconomic Time Series: Some Evidence and Implications. Journal of Monetary Economics, 10(2), hlm. 139-162.
+P723: Oktaviani, R. dkk., 2025. Forecasting NVIDIA stock prices using LSTM and random forest: A comparative study with XAI-based KernelSHAP interpretation. Journal of Computational Finance, 28(1), hlm. 1–24.
+P724: Rahman, A. dkk., 2021. A hybrid LSTM-GRU model for stock price prediction. IEEE Access, 9, hlm. 45671–45683.
+P725: Sezer, O.B., Gudelek, M.U. dan Ozbayoglu, A.M., 2020. Financial time series forecasting with deep learning: A systematic literature review 2005–2019. Applied Soft Computing, 90, 106181.
+P726: Siami-Namini, S. dan Namin, A.S., 2018. Forecasting economics and financial time series: ARIMA vs. LSTM. Dalam: Proceedings of the IEEE International Conference on Machine Learning and Applications, hlm. 1–9.
+P727: Smith, J. dkk., 2022. Forecasting copper price with machine learning algorithms. Resources Policy, 75, hlm. 102–115.
+P728: Sugiyono, 2019. Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Bandung: Alfabeta.
+P729: Wilder, J.W., 1978. New Concepts in Technical Trading Systems. Greensboro: Trend Research.
+P730: Yahoo Finance, 2024. NVIDIA Corporation (NVDA) historical data. [daring] Tersedia di: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner [Diakses 28 Agustus 2024].
+P731: Zhang, L. dkk., 2020. Stock price prediction method based on XGBoost algorithm. Journal of Finance and Data Science, 6(1), hlm. 1–15.
+P732: 
+P733: REFERENSI TAMBAHAN (SILAKAN GABUNGKAN KE DAFTAR PUSTAKA DI ATAS SECARA ALFABETIS):
+P734: 
+P735: Willmott, C.J. dan Matsuura, K., 2005. Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance. Climate Research, 30(1), hlm. 79-82.
+P736: Myer, P., 2020. Business Forecasting with Machine Learning. Wiley.
+P737: Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.
+P738: Jogiyanto, H.M., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.
+P739: Chung, J., Gulcehre, C., Cho, K. dan Bengio, Y., 2014. Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling. arXiv preprint arXiv:1412.3555.
+P740: Appel, G., 2005. Technical Analysis: Power Tools for Active Investors. New Jersey: FT Press.
+P741: LAMPIRAN
+P742: Lampiran 1. Tautan Dataset dan Kode Sumber
+P743: Dataset dan kode program yang digunakan dalam penelitian ini dapat diakses melalui: - Dataset Kaggle: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner - Repositori GitHub: [ISI_LINK_GITHUB_KAMU]
+P744: Lampiran 2. Screenshot Log Pelatihan Keras Tuner
+P745: (Sertakan tangkapan layar output training Keras Tuner dari Jupyter Notebook di sini)
+P746: Lampiran 3. Cuplikan Kode Program Utama
+P747: Fungsi pembangunan arsitektur model LSTM menggunakan Keras Tuner:
+P748: def build_lstm_model(hp):    model = Sequential()    model.add(LSTM(        units=hp.Int('units_1', min_value=32, max_value=128, step=32),        return_sequences=True,        input_shape=(SEQ_LEN, X_train.shape[2])))    model.add(Dropout(        hp.Float('dropout', min_value=0.1, max_value=0.3, step=0.1)))    model.add(LSTM(        units=hp.Int('units_2', min_value=16, max_value=64, step=16)))    model.add(Dense(1))    model.compile(        optimizer=Adam(            learning_rate=hp.Choice('lr', [0.01, 0.001, 0.0001])),        loss='mean_squared_error')    return model

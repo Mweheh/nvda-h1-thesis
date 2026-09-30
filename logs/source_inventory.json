@@ -1,0 +1,66 @@
+{
+  "root": "E:\\Thesis",
+  "expected": [
+    "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+    "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+    "SKRIPSI_FINAL_v4.docx",
+    "SKRIPSI_FINAL_v5.docx",
+    "SKRIPSI_FINAL_v6.docx",
+    "NVidia_stock_history.csv",
+    "semua_gambar_skripsi.zip",
+    "DAFTAR_REFERENSI_LENGKAP.md",
+    "Panduan_Lengkap_ML_NVDA.html",
+    "SOP Jur TI.zip"
+  ],
+  "missing": [
+    "semua_gambar_skripsi.zip",
+    "SOP Jur TI.zip"
+  ],
+  "sources": [
+    {
+      "path": "DAFTAR_REFERENSI_LENGKAP.md",
+      "bytes": 12464,
+      "sha256": "68f6f14770fc938735f80680aac2edd9d7152a5f42aa2858687cb2254e6ad706"
+    },
+    {
+      "path": "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "bytes": 248121,
+      "sha256": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57"
+    },
+    {
+      "path": "NVidia_stock_history.csv",
+      "bytes": 776541,
+      "sha256": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+    },
+    {
+      "path": "Panduan_Lengkap_ML_NVDA.html",
+      "bytes": 230818,
+      "sha256": "dc469be05afd0d2457bb21b97e17e7f6c3a71c0692b8a0b894f6d9573c99d4ec"
+    },
+    {
+      "path": "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "bytes": 2101887,
+      "sha256": "2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v4.docx",
+      "bytes": 2357842,
+      "sha256": "f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v5.docx",
+      "bytes": 2195821,
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v6.docx",
+      "bytes": 1995824,
+      "sha256": "ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175"
+    },
+    {
+      "path": "SOP Jur TI-20260916T171732Z-1-001.zip",
+      "bytes": 8371565,
+      "sha256": "2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98"
+    }
+  ]
+}

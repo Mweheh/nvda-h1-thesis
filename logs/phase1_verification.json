@@ -1,0 +1,77 @@
+{
+  "phase": "Phase 1",
+  "foundation_status": "PASS",
+  "training_executed": false,
+  "model_repairs": false,
+  "original_files_modified": false,
+  "research_readiness": "BLOCKED; not sidang-ready",
+  "checks": {
+    "source_and_working_sha256": true,
+    "exact_working_directory": true,
+    "working_copy_equality": true,
+    "notebook_json_parse": true,
+    "fifteen_documents_present": true,
+    "eleven_directories": true,
+    "source_directories_reserved": true,
+    "frozen_contract_fields": true,
+    "phase_boundary": true,
+    "decision_format": true,
+    "static_feature_split_window": true,
+    "static_targets": true,
+    "test_stopping_evidence": true,
+    "stale_output_evidence": true,
+    "missing_names_reported": true,
+    "graph_artifacts": true,
+    "graph_health": true,
+    "git_initialized": true,
+    "commit_identity_available": true,
+    "canonical_and_final_not_ignored": true,
+    "git_staged_source_and_copy_hashes": true,
+    "git_generated_diff_check": true
+  },
+  "notebook_json": {
+    "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb": {
+      "nbformat": 4,
+      "cells": 68,
+      "code_cells": 42
+    },
+    "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb": {
+      "nbformat": 4,
+      "cells": 66,
+      "code_cells": 41
+    },
+    "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": {
+      "nbformat": 4,
+      "cells": 66,
+      "code_cells": 41
+    }
+  },
+  "source_count": 9,
+  "manifest_count": 11,
+  "missing": [
+    "semua_gambar_skripsi.zip",
+    "SOP Jur TI.zip"
+  ],
+  "created_documents": [
+    "README.md",
+    "PROJECT_STATE.md",
+    "PHASES.md",
+    "RESEARCH_CONTRACT.md",
+    "DECISIONS.md",
+    "FILE_PROVENANCE.md",
+    "DATA_DICTIONARY.md",
+    "EXPERIMENT_PROTOCOL.md",
+    "EVALUATION.md",
+    "LEAKAGE_CHECKLIST.md",
+    "CLAIM_EVIDENCE_MATRIX.md",
+    "REFERENCES_AUDIT.md",
+    "CODE_WALKTHROUGH.md",
+    "PAPER_WALKTHROUGH.md",
+    "SIDANG_QA.md"
+  ],
+  "git_full_diff_check": {
+    "returncode": 2,
+    "original_source_or_faithful_derivative_whitespace_preserved": true,
+    "generated_diff_check_returncode": 0
+  }
+}

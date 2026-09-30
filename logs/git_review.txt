@@ -1,0 +1,319 @@
+Status before staging
+A  .gitattributes
+AM .gitignore
+A  .graphifyignore
+A  CLAIM_EVIDENCE_MATRIX.md
+A  CODE_WALKTHROUGH.md
+A  DAFTAR_REFERENSI_LENGKAP.md
+A  DATA_DICTIONARY.md
+A  DECISIONS.md
+A  EVALUATION.md
+A  EXPERIMENT_PROTOCOL.md
+A  FILE_PROVENANCE.md
+A  LEAKAGE_CHECKLIST.md
+A  ML_Algoritma_Prediksi_NVDA_Fixed.ipynb
+A  NVidia_stock_history.csv
+A  PAPER_WALKTHROUGH.md
+A  PHASES.md
+A  PROJECT_STATE.md
+A  Panduan_Lengkap_ML_NVDA.html
+A  README.md
+A  REFERENCES_AUDIT.md
+A  RESEARCH_CONTRACT.md
+A  SIDANG_QA.md
+A  SKRIPSI_FINAL_v4.docx
+A  SKRIPSI_FINAL_v5.docx
+A  SKRIPSI_FINAL_v6.docx
+A  "SOP Jur TI-20260916T171732Z-1-001.zip"
+A  Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb
+A  archive/.gitkeep
+A  figures/.gitkeep
+A  graphify-out/.graphify_analysis.json
+A  graphify-out/.graphify_ast.json
+A  graphify-out/.graphify_detect.json
+A  graphify-out/.graphify_labels.json
+A  graphify-out/.graphify_python
+A  graphify-out/.graphify_root
+A  graphify-out/.graphify_semantic_new.json
+A  graphify-out/.graphify_uncached.txt
+A  graphify-out/GRAPH_REPORT.md
+AM graphify-out/benchmark.txt
+A  graphify-out/cost.json
+A  graphify-out/graph.html
+A  graphify-out/graph.json
+A  graphify-out/graph_health.json
+A  graphify-out/manifest.json
+A  logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.json
+A  logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt
+A  logs/SKRIPSI_FINAL_v4_text.txt
+A  logs/SKRIPSI_FINAL_v5_text.txt
+A  logs/SKRIPSI_FINAL_v6_text.txt
+A  "logs/SOP Jur TI-20260916T171732Z-1-001_members.json"
+A  logs/Salinan_dari_ML_Algoritma_Prediksi_NVDA(1)_static.json
+A  logs/Salinan_dari_ML_Algoritma_Prediksi_NVDA(1)_static.txt
+A  logs/build_graph.py
+A  logs/created_files.json
+A  logs/data_inspection.json
+A  logs/establish_foundation.py
+A  logs/facts_phase1.py
+A  logs/file_list.txt
+A  logs/git_before.json
+A  logs/git_review.txt
+A  logs/inspect_phase1.py
+A  logs/notebook_audit.json
+A  logs/notebook_facts.json
+A  logs/phase1_verification.json
+A  logs/prepare_graph.py
+AM logs/review_phase1_git.py
+A  logs/sha256_manifest.json
+A  logs/source_inventory.json
+A  logs/verify_phase1.py
+A  results/.gitkeep
+A  source/data/.gitkeep
+A  source/figures_legacy/.gitkeep
+A  source/manuscripts/.gitkeep
+A  source/notebooks/.gitkeep
+A  source/references/.gitkeep
+A  source/sop/.gitkeep
+A  working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb
+A  working/SKRIPSI_MASTER_WORKING.docx
+
+Staged diff stat
+ .gitattributes                                     |    8 +
+ .gitignore                                         |   13 +
+ .graphifyignore                                    |    4 +
+ CLAIM_EVIDENCE_MATRIX.md                           |   29 +
+ CODE_WALKTHROUGH.md                                |   29 +
+ DAFTAR_REFERENSI_LENGKAP.md                        |  266 +
+ DATA_DICTIONARY.md                                 |   49 +
+ DECISIONS.md                                       |  109 +
+ EVALUATION.md                                      |   17 +
+ EXPERIMENT_PROTOCOL.md                             |   34 +
+ FILE_PROVENANCE.md                                 |   29 +
+ LEAKAGE_CHECKLIST.md                               |   25 +
+ ML_Algoritma_Prediksi_NVDA_Fixed.ipynb             | 2967 +++++++++
+ NVidia_stock_history.csv                           | 6443 ++++++++++++++++++++
+ PAPER_WALKTHROUGH.md                               |   21 +
+ PHASES.md                                          |   11 +
+ PROJECT_STATE.md                                   |   20 +
+ Panduan_Lengkap_ML_NVDA.html                       | 2579 ++++++++
+ README.md                                          |   45 +
+ REFERENCES_AUDIT.md                                |   20 +
+ RESEARCH_CONTRACT.md                               |   31 +
+ SIDANG_QA.md                                       |   30 +
+ SKRIPSI_FINAL_v4.docx                              |  Bin 0 -> 2357842 bytes
+ SKRIPSI_FINAL_v5.docx                              |  Bin 0 -> 2195821 bytes
+ SKRIPSI_FINAL_v6.docx                              |  Bin 0 -> 1995824 bytes
+ SOP Jur TI-20260916T171732Z-1-001.zip              |  Bin 0 -> 8371565 bytes
+ Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb   | 3721 +++++++++++
+ archive/.gitkeep                                   |    0
+ figures/.gitkeep                                   |    0
+ graphify-out/.graphify_analysis.json               |  152 +
+ graphify-out/.graphify_ast.json                    |    6 +
+ graphify-out/.graphify_detect.json                 |   40 +
+ graphify-out/.graphify_labels.json                 |    1 +
+ graphify-out/.graphify_python                      |    1 +
+ graphify-out/.graphify_root                        |    1 +
+ graphify-out/.graphify_semantic_new.json           |    1 +
+ graphify-out/.graphify_uncached.txt                |    2 +
+ graphify-out/GRAPH_REPORT.md                       |   74 +
+ graphify-out/benchmark.txt                         |   10 +
+ graphify-out/cost.json                             |   14 +
+ graphify-out/graph.html                            |  360 ++
+ graphify-out/graph.json                            |  514 ++
+ graphify-out/graph_health.json                     |  105 +
+ graphify-out/manifest.json                         |   14 +
+ logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.json  |  643 ++
+ logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt   | 2118 +++++++
+ logs/SKRIPSI_FINAL_v4_text.txt                     |  748 +++
+ logs/SKRIPSI_FINAL_v5_text.txt                     |  744 +++
+ logs/SKRIPSI_FINAL_v6_text.txt                     |  744 +++
+ .../SOP Jur TI-20260916T171732Z-1-001_members.json |  154 +
+ ..._dari_ML_Algoritma_Prediksi_NVDA(1)_static.json |  791 +++
+ ...n_dari_ML_Algoritma_Prediksi_NVDA(1)_static.txt | 2180 +++++++
+ logs/build_graph.py                                |   37 +
+ logs/created_files.json                            |  106 +
+ logs/data_inspection.json                          |   85 +
+ logs/establish_foundation.py                       |  107 +
+ logs/facts_phase1.py                               |   12 +
+ logs/file_list.txt                                 |   80 +
+ logs/git_before.json                               |   17 +
+ logs/git_review.txt                                | 1382 +++++
+ logs/inspect_phase1.py                             |   62 +
+ logs/notebook_audit.json                           |   46 +
+ logs/notebook_facts.json                           |  275 +
+ logs/phase1_verification.json                      |   77 +
+ logs/prepare_graph.py                              |   18 +
+ logs/review_phase1_git.py                          |   40 +
+ logs/sha256_manifest.json                          |   63 +
+ logs/source_inventory.json                         |   66 +
+ logs/verify_phase1.py                              |   68 +
+ results/.gitkeep                                   |    0
+ source/data/.gitkeep                               |    0
+ source/figures_legacy/.gitkeep                     |    0
+ source/manuscripts/.gitkeep                        |    0
+ source/notebooks/.gitkeep                          |    0
+ source/references/.gitkeep                         |    0
+ source/sop/.gitkeep                                |    0
+ .../ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb    | 2967 +++++++++
+ working/SKRIPSI_MASTER_WORKING.docx                |  Bin 0 -> 2195821 bytes
+ 78 files changed, 31425 insertions(+)
+
+Staged diff numstat
+8	0	.gitattributes
+13	0	.gitignore
+4	0	.graphifyignore
+29	0	CLAIM_EVIDENCE_MATRIX.md
+29	0	CODE_WALKTHROUGH.md
+266	0	DAFTAR_REFERENSI_LENGKAP.md
+49	0	DATA_DICTIONARY.md
+109	0	DECISIONS.md
+17	0	EVALUATION.md
+34	0	EXPERIMENT_PROTOCOL.md
+29	0	FILE_PROVENANCE.md
+25	0	LEAKAGE_CHECKLIST.md
+2967	0	ML_Algoritma_Prediksi_NVDA_Fixed.ipynb
+6443	0	NVidia_stock_history.csv
+21	0	PAPER_WALKTHROUGH.md
+11	0	PHASES.md
+20	0	PROJECT_STATE.md
+2579	0	Panduan_Lengkap_ML_NVDA.html
+45	0	README.md
+20	0	REFERENCES_AUDIT.md
+31	0	RESEARCH_CONTRACT.md
+30	0	SIDANG_QA.md
+-	-	SKRIPSI_FINAL_v4.docx
+-	-	SKRIPSI_FINAL_v5.docx
+-	-	SKRIPSI_FINAL_v6.docx
+-	-	SOP Jur TI-20260916T171732Z-1-001.zip
+3721	0	Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb
+0	0	archive/.gitkeep
+0	0	figures/.gitkeep
+152	0	graphify-out/.graphify_analysis.json
+6	0	graphify-out/.graphify_ast.json
+40	0	graphify-out/.graphify_detect.json
+1	0	graphify-out/.graphify_labels.json
+1	0	graphify-out/.graphify_python
+1	0	graphify-out/.graphify_root
+1	0	graphify-out/.graphify_semantic_new.json
+2	0	graphify-out/.graphify_uncached.txt
+74	0	graphify-out/GRAPH_REPORT.md
+10	0	graphify-out/benchmark.txt
+14	0	graphify-out/cost.json
+360	0	graphify-out/graph.html
+514	0	graphify-out/graph.json
+105	0	graphify-out/graph_health.json
+14	0	graphify-out/manifest.json
+643	0	logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.json
+2118	0	logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt
+748	0	logs/SKRIPSI_FINAL_v4_text.txt
+744	0	logs/SKRIPSI_FINAL_v5_text.txt
+744	0	logs/SKRIPSI_FINAL_v6_text.txt
+154	0	logs/SOP Jur TI-20260916T171732Z-1-001_members.json
+791	0	logs/Salinan_dari_ML_Algoritma_Prediksi_NVDA(1)_static.json
+2180	0	logs/Salinan_dari_ML_Algoritma_Prediksi_NVDA(1)_static.txt
+37	0	logs/build_graph.py
+106	0	logs/created_files.json
+85	0	logs/data_inspection.json
+107	0	logs/establish_foundation.py
+12	0	logs/facts_phase1.py
+80	0	logs/file_list.txt
+17	0	logs/git_before.json
+1382	0	logs/git_review.txt
+62	0	logs/inspect_phase1.py
+46	0	logs/notebook_audit.json
+275	0	logs/notebook_facts.json
+77	0	logs/phase1_verification.json
+18	0	logs/prepare_graph.py
+40	0	logs/review_phase1_git.py
+63	0	logs/sha256_manifest.json
+66	0	logs/source_inventory.json
+68	0	logs/verify_phase1.py
+0	0	results/.gitkeep
+0	0	source/data/.gitkeep
+0	0	source/figures_legacy/.gitkeep
+0	0	source/manuscripts/.gitkeep
+0	0	source/notebooks/.gitkeep
+0	0	source/references/.gitkeep
+0	0	source/sop/.gitkeep
+2967	0	working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb
+-	-	working/SKRIPSI_MASTER_WORKING.docx
+
+Full staged whitespace check (originals and source-text derivatives preserved)
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:470: trailing whitespace.
++**Tentang LSTM:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:973: trailing whitespace.
++## **Tentang GRU:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:976: trailing whitespace.
++**Pentingnya untuk skripsi:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:977: trailing whitespace.
++Perbandingan LSTM vs GRU menjawab pertanyaan: *"Apakah kompleksitas arsitektur LSTM memberikan akurasi yang signifikan lebih baik dibanding GRU?"*  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:1505: trailing whitespace.
++MAE      | $16.8024 | $21.0628 | Lebih kecil  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:1519: trailing whitespace.
++**Tentang XGBoost:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:1522: trailing whitespace.
++**Perbedaan penting dengan LSTM/GRU:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:1684: trailing whitespace.
++**Tentang Random Forest:**  
+logs/ML_Algoritma_Prediksi_NVDA_Fixed_static.txt:1763: trailing whitespace.
++# ── Gambar 4.11 & 4.12: Random Forest Feature Importance & Prediksi 
+logs/SKRIPSI_FINAL_v4_text.txt:2: trailing whitespace.
++P2: 
+logs/SKRIPSI_FINAL_v4_text.txt:3: trailing whitespace.
++P3: 
+logs/SKRIPSI_FINAL_v4_text.txt:4: trailing whitespace.
++P4: Diajukan Sebagai Syarat Untuk Menyelesaikan 
+logs/SKRIPSI_FINAL_v4_text.txt:5: trailing whitespace.
++P5: Pendidikan Program Strata-1 
+logs/SKRIPSI_FINAL_v4_text.txt:7: trailing whitespace.
++P7: 
+logs/SKRIPSI_FINAL_v4_text.txt:11: trailing whitespace.
++P11: 
+logs/SKRIPSI_FINAL_v4_text.txt:12: trailing whitespace.
++P12: 
+logs/SKRIPSI_FINAL_v4_text.txt:17: trailing whitespace.
++P17: 
+logs/SKRIPSI_FINAL_v4_text.txt:20: trailing whitespace.
++P20: 
+logs/SKRIPSI_FINAL_v4_text.txt:21: trailing whitespace.
++P21: 
+logs/SKRIPSI_FINAL_v4_text.txt:22: trailing whitespace.
++P22: Disusun Oleh: 
+logs/SKRIPSI_FINAL_v4_text.txt:23: trailing whitespace.
++P23: FATHUR ACHMAD HANAFI 
+logs/SKRIPSI_FINAL_v4_text.txt:25: trailing whitespace.
++P25: 
+logs/SKRIPSI_FINAL_v4_text.txt:29: trailing whitespace.
++P29: 
+logs/SKRIPSI_FINAL_v4_text.txt:30: trailing whitespace.
++P30: 
+logs/SKRIPSI_FINAL_v4_text.txt:35: trailing whitespace.
++P35: 
+logs/SKRIPSI_FINAL_v4_text.txt:38: trailing whitespace.
++P38: 
+logs/SKRIPSI_FINAL_v4_text.txt:39: trailing whitespace.
++P39: 
+logs/SKRIPSI_FINAL_v4_text.txt:44: trailing whitespace.
++P44: 
+logs/SKRIPSI_FINAL_v4_text.txt:45: trailing whitespace.
++P45: 
+logs/SKRIPSI_FINAL_v4_text.txt:48: trailing whitespace.
++P48:              Nama :  Fathur Achmad Hanafi 
+logs/SKRIPSI_FINAL_v4_text.txt:52: trailing whitespace.
++P52: 
+logs/SKRIPSI_FINAL_v4_text.txt:54: trailing whitespace.
++P54: 
+logs/SKRIPSI_FINAL_v4_text.txt:58: trailing whitespace.
++P58: 
+logs/SKRIPSI_FINAL_v4_text.txt:59: trailing whitespace.
++P59: 
+logs/SKRIPSI_FINAL_v4_text.txt:61: trailing whitespace.
++P61: 
+logs/SKRIPSI_FINAL_v4_text.txt:62: trailing whitespace.
++P62: 
+lo
+[Whitespace report abbreviated; source/extract bytes preserved.]
+Generated-file diff check
+
+All 11 staged source/working blobs match raw SHA-256 manifest.

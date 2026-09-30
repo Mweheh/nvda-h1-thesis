@@ -1,0 +1,13 @@
+# Generated/transient only; sources, docs, working copies, manifests and final results stay tracked.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+*.tmp
+*.temp
+*~
+~$*.docx
+kt_lstm/
+kt_gru/
+.graphify_cache/
+graphify-out/cache/
