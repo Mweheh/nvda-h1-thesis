@@ -1,25 +1,26 @@
 # Leakage checklist
 
-These are static source findings. Observed code structure is not a completed executed leakage audit.
+Phase 1 source findings are retained in the immutable checkpoint and logs. This table describes the repaired working notebook and Phase 2 evidence, not a completed trained-model experiment.
 
-| Check | Status | Evidence / pending proof |
+| Vector | Phase 2 resolution / evidence | Status |
 |---|---|---|
-| Old neural temporal target | OBSERVED H+1 | Old cell 14 window excludes target row |
-| Old tree same-row target exposure | FAIL | Old cell 13 includes Close; cell 14 y=same-row Close |
-| Fixed future target | OBSERVED | Cell12 shift(-1) |
-| Outer split chronological | OBSERVED | Cell13 iloc80/20; final holdout not shuffled |
-| Outer scaler excludes final-test fitting | OBSERVED | Cell13 fit train/transform test |
-| Inner fold-local scaling | OPEN | Shared scalers fitted before CV/neural validation |
-| Final test excluded from early stopping | FAIL | Fixed cell 43 test labels in eval_set |
-| Final test excluded from hyperparameter selection | PARTIAL | Search uses train; final stopping still selects with test |
-| Label availability at cutoff | OPEN | Next-row labels can cross origin-date split boundaries |
-| Causal features/price adjustment | OPEN | Trailing/lag code present; dependencies/vendor policy unverified |
-| Identical final target dates | STRUCTURAL INTENT | Cell14 shared test rows; runtime target-date manifest absent |
-| Test-window history | OBSERVED |59 prior training rows plus progressively observed test features; rolling H+1 rather than single-origin multistep |
-| Common approved training target | BLOCKED | Neural Target_Close versus tree Target_Diff |
-| Stored outputs match current code | FAIL | Cell20 shape19 features versus code 25 |
-| Final holdout never viewed during development | NOT ESTABLISHED | Legacy outputs/test reuse must be acknowledged |
-| Persistence/common metrics executed | OPEN | Frozen requirement, no fresh run |
-| Export alignment/date preservation | OPEN | Cell62 truncates by minimum length and omits date keys |
+| Different temporal targets | Shared canonical Close_(t+1); tree fit targets are y_train_flat equal to raw y_train_seq | PASS |
+| Target inside input | Window t-59..t; Target_Close/Target_Date/Target_Diff excluded from 25 inputs; targets verified against next source row | PASS |
+| Future feature rows | Only negative shifts construct Target_Close/Target_Date; trailing indicators/positive lags retained; prefix feature-causality check passed | PASS |
+| Unequal model information | Raw sequence windows reshape exactly to tree 1500-column windows with fixed lag-position names | PASS |
+| Split before sample construction | Full canonical samples built first, then chronological 80/20 sample split | PASS |
+| Target date overlap | Explicit origin/target arrays; unique monotonic dates, train target < test target and no overlap | PASS |
+| Labels unavailable at boundary | Last training label <= first validation/test origin under after-close contract; all five CV folds checked | PASS |
+| Neural preprocessing validation leakage | Selection feature/Close scalers fit only internal training; numeric extrema checked | PASS |
+| Tree preprocessing CV leakage | Trees use raw windows; no global MinMax transform before CV | PASS |
+| Final-test tuner/validation/stopping use | Static AST checks of every search/fit exclude test names; explicit internal validation; final neural fits fixed duration | PASS STATIC; Phase 3 runtime pending |
+| XGBoost final-test eval_set | Removed eval_set/early_stopping_rounds and forced n_estimators override; CV choice retained | PASS STATIC |
+| Common evaluation dates/actuals | Shared arrays for all four models; evaluator/summary/export assert alignment and do not truncate | PASS PREPARATION; model predictions pending |
+| Duplicate or extra results | Four permitted primary names; idempotent replacement tested, baseline separate; no LR/Ridge primary entries | PASS |
+| Cached misleading results | All outputs empty, counts null; legacy Markdown score table/readiness claims removed | PASS |
+| Direction misalignment | sign(actual-Close_t) versus sign(predicted-Close_t); persistence tie behavior checked | PASS |
+| Final holdout never previously viewed | Prior sources/results already exposed historical holdout; repair cannot undo this | NOT ESTABLISHED; disclose |
+| Vendor adjustment/calendar accuracy | Source unchanged; session dates normalized and uniqueness asserted, not vendor certified | OPEN |
+| Clean model execution | No model fits/tuning or framework imports executed by validator | PENDING PHASE 3 |
 
-No check is repaired in Phase 1. See CODE_WALKTHROUGH.md and DECISIONS.md.
+See logs/phase2_validation.json for reproducible actual checks, dates, folds, shapes and immutable hashes. Phase 3 is not started. A structural pass does not establish forecasting performance, blind-test provenance or sidang readiness.

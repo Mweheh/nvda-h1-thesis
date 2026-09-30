@@ -1,5 +1,7 @@
 # Claim evidence matrix
 
+Phase 2 updates apply to the working notebook only. Original manuscript/source claims below remain historical evidence; no DOCX was edited.
+
 Cell indices are zero-based. P locators refer to logs/SKRIPSI_FINAL_v5_text.txt paragraphs, not rendered pages. Legacy numbers are source claims, not validated H+1 results.
 
 | ID | Claim | Evidence | Status |
@@ -27,3 +29,19 @@ Cell indices are zero-based. P locators refer to logs/SKRIPSI_FINAL_v5_text.txt 
 | C21 | Persistence forecasting skill established | No fresh predictions | Not evaluated |
 
 Future evidence must link claims to run IDs, hashes, dates, predictions, canonical metrics and supporting primary references. Uncertainty and negative results stay visible.
+
+## Phase 2 required evidence flags
+
+| Claim class | Required status | Reason / future evidence |
+|---|---|---|
+| Old RMSE/MAE/MAPE/R2/DA, including C10–C14 | STALE — REQUIRE PHASE 3 RE-RUN | Old tasks/representations differ; no repaired four-model run exists |
+| Old hyperparameters, including C9 | STALE — REQUIRE PHASE 3 RE-RUN | Preserve spaces, rerun selection on isolated pre-test data; no old winner approved |
+| H1 acceptance/statistical significance, C15 | UNSUPPORTED UNTIL FORMAL TEST OR WORDING REVISION | Ranking/metric differences alone do not establish significance |
+| Flattening “destructively destroys chronological structure,” C16 | OVERSTATED / REQUIRES REWRITE | Flattening removes the explicit recurrent tensor structure, but fixed lag positions remain encoded as separate tabular columns |
+| Tree-failure explanations from old negative R2, C13/C16 | STALE — REQUIRE NEW EXPERIMENT | Old task/results cannot explain repaired H+1 performance |
+| Working-copy equal target dates, C4/C18 | VERIFIED PREPARATION ONLY | Actual sample/date counts and representation equality in phase2_validation.json; model predictions pending |
+| Working-copy test isolation, C5 | REPAIRED STATICALLY; RUNTIME PENDING | Internal validation/scalers and raw CV; no test-driven search/stopping dependency |
+| Persistence reference, C21 | PHASE 2 LIGHTWEIGHT BASELINE ONLY | Same final target dates/evaluator; separate reference, not a fifth model family |
+| Defense readiness, C20 | NOT SIDANG-READY | Fresh model evidence, manuscript/reference/SOP reconciliation remain pending |
+
+No new comparative winner, improved model score, statistical acceptance or causal explanation is claimed. The observed baseline does not replace Phase 3 four-model evidence.

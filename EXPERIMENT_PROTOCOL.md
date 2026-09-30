@@ -1,34 +1,29 @@
-# Experiment protocol foundation
+# Experiment protocol
 
-This Phase 1 record adapts the Experiment Analysis template's purpose, hypothesis, design, success criteria, data quality, interpretation and decision log to chronological stock forecasting. It is not an executed experiment or authorization to train.
+Phase 1 contract is unchanged. Phase 2 implements the intended H+1 pipeline; no model experiment or Phase 3 execution occurred.
 
-## Purpose and hypothesis
+## Canonical forecasting task
 
-Compare LSTM, GRU, XGBoost and Random Forest against persistence for H+1 Close. Relative performance is unknown. No superiority, novelty or significance is established.
+After trading day t closes, predict recorded Close_(t+1), where t+1 is the next observed trading row. Inputs are the original ordered 25 FEATURE_COLS for t-59 through t inclusive. Target_Close and Target_Date are shifted future labels and never features. Close_t is legal after-close information. Target_Diff remains DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET.
 
-## Current methodology observed
+Build the entire finite canonical sample set first. Split samples chronologically using floor(0.80*n): first 1856 pre-test, last 465 final test. No shuffle of membership. Shared test target dates are 2022-10-21 through 2024-08-28. Evaluation is rolling H+1: each origin may use its already observed current and historical prices; this is not a single-origin multistep forecast.
 
-Both notebooks filter 2015 onward, split chronologically80/20 and set SEQ_LEN60. Fixed has25 features, outer-train-fitted scalers, direct Close targets for neural models and difference targets for trees.
+LSTM/GRU use the same 60x25 window as a recurrent tensor; XGBoost/RF reshape that exact raw window into 1500 lag-position columns. Scaling changes numeric representation, not information availability.
 
-LSTM/GRU: Keras RandomSearch with 8 trials each, objective val_mae, one execution/trial; 50 search epochs/up to200 final epochs, batch64, validation_split=.1. EarlyStopping monitors val_loss/patience15/restores best weights; ReduceLROnPlateau factor.5/patience7. Calls do not explicitly pass shuffle=False. This does not change the chronological outer holdout.
+## Selection and final fitting prepared for Phase 3
 
-XGBoost25/RF20 randomized candidates, TimeSeriesSplit(n_splits=5), neg_root_mean_squared_error, random_state42 and n_jobs=-1. XGBoost later overrides n_estimators500, with final test stopping/patience50. RF OOB R2 is on difference, not the chronological final price target. Search spaces remain in source, not run or changed.
+1. Inside pre-test, chronological floor(0.90*n_pretest) gives 1670 internal-fit samples and 186 validation samples. Neural selection feature/target MinMax scalers fit only internal-fit inputs/targets. Explicit validation_data, shuffle=False; no random validation membership.
+2. Retain each neural RandomSearch budget: 8 trials, val_mae, one execution/trial, 50 trial epochs, batch 64, original architecture spaces. EarlyStopping(val_loss, patience 15) and ReduceLROnPlateau(factor .5, patience 7) see only internal validation.
+3. With best hyperparameters, a fresh internal model selects duration from the minimum finite internal val_loss across at most 200 epochs. Keep this history separate from final history.
+4. Once hyperparameters/duration are fixed, fresh feature/target scalers fit all pre-test samples, a fresh seeded model fits for that fixed duration on pre-test only. Final fit has no validation, stopping or learning-rate callback driven by final test. The original selected initial learning rate is used for the fresh fixed-duration refit. Final-test features are transformed using pre-test statistics and predicted only after training.
+5. Trees use unscaled flattened pre-test windows, TimeSeriesSplit(n_splits=5), original XGBoost 25/RF 20 randomized candidates and negative RMSE scoring. Existing spaces remain unchanged. Final XGBoost retains CV-selected n_estimators; no forced 500, eval_set or early_stopping_rounds. RF final fit uses the selected parameters; OOB is a bootstrap diagnostic, not chronological selection evidence.
+6. At each split/fold, last training target must precede first validation/test target, and be no later than first validation/test origin. Equality with the origin is legal after that day has closed. Preserve default gap=0; shared historical windows alone do not require a 60-sample purge. Fold label-availability assertions are executed during lightweight verification.
+7. Predict the same final target dates for all four models and persistence. Apply the same unrounded price-unit evaluator; save origin/target dates, Close_t, actual and predicted next Close. Never truncate mismatched arrays.
 
-## Pre-execution gates for a later phase
+RUN_PHASE3=False and assertions prevent training by default. Exact Phase 3 versions will be frozen before a clean execution. SEED=42 is applied to Python, NumPy, TensorFlow/Keras, tuners, estimators and searches where supported; no cross-hardware bitwise determinism claim.
 
-1. Approve the primary training formulation; keep Target_Diff exception visible until resolved.
-2. Freeze exact origin/target dates and cutoffs. Check next-row label availability at each boundary and any necessary gap/embargo.
-3. Fit preprocessing inside internal training folds, excluding validation/test from fitted statistics.
-4. Use training-only chronological validation for tuning/stopping. Address legacy test reuse honestly.
-5. Approve environment versions, seeds, repetitions and tuning resources before results; current budgets differ.
-6. Validate source adjustment and after-close features. Assert identical prediction target dates without truncation.
-7. Evaluate persistence with the same frozen functions and retain full-precision metrics.
-8. Register any inferential method and thresholds before results; paired errors and serial dependence require justification.
+## Evidence and limits
 
-## Future evidence
+logs/phase2_validation.json records actual preprocessing/scalers/sample/split assertions and persistence only. No trained primary predictions, selected parameters, rankings or inferential results exist. Historical test exposure remains disclosed. Existing differing search budgets are retained rather than redesigned into nested CV.
 
-Each run requires source/data hashes, environment, target policy, features, date manifests/sample counts, preprocessing boundaries, hyperparameters, seeds, tuning/stopping provenance and output hashes. Save per-target-date predictions for all four models and baseline. Metrics and figures must link to them.
-
-## Results and interpretation
-
-No experiment was executed here. No baseline score, model ranking, new accuracy table or inferential result is produced. Phase 1 success is preservation and traceability with explicit blockers. Phase 2 NOT STARTED.
+Primary API reasoning is recorded in logs/phase2_api_research.md. Phase 3 must record environment/data/code hashes, run IDs, date manifests, selection histories, locked parameters/durations, final predictions and artifact hashes. Formal inferential claims need a justified method accounting for paired, serially dependent errors, or wording revision.

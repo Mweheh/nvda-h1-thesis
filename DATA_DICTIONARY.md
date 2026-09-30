@@ -10,9 +10,9 @@ Canonical NVidia_stock_history.csv:6442 rows,8 columns;1999-01-22 through2024-08
 | Dividends |Corporate-action amount; not a current input feature |
 | Stock Splits |Split ratio/event; not a current input feature |
 
-Code filters Date>=2015-01-01. Stored EDA reports2430 rows starting2015-01-02; it is historical output. Current Fixed engineered counts/test dates have not been run. Do not call6442 the filtered2015–2024 sample.
+Working code filters Date>=2015-01-01. Actual Phase 2 row stages: raw 6442; after cleaning 6442; after date filter 2430; before feature dropna 2430; after feature dropna 2380; canonical 60-day samples 2321. Counts are derived from the source, not cached EDA.
 
-## Current Fixed input features
+## Canonical 25 input features (unchanged source order)
 
 Exact cell 13 order;25 features:
 | Position | Feature | Code definition |
@@ -44,6 +44,12 @@ Exact cell 13 order;25 features:
 | 25 | `Lag_Return_2` | Daily_Return shifted2 prior rows |
 ## Targets and date keys
 
-Target_Close_t=Close_(t+1) by shift(-1); Target_Diff_t=Target_Close_t-Close_t. Difference is current tree implementation, not approved primary comparison target. Last unlabeled row and indicator warm-up NaNs are dropped; exact counts need later evidence.
+Target_Close at origin t = recorded Close_(t+1), obtained with shift(-1) before dropping unlabeled rows. Target_Date is the date of that next observed trading row. Neither belongs to FEATURE_COLS.
 
-Future evaluation records: run_id, model, origin_date, target_date, Close_t, actual_Close_t_plus_1 and predicted_Close_t_plus_1. Fixed test_df.index represents origin dates; target dates are next observed rows. Require unique sorted target dates identical for four models and baseline. Feature availability is after close at t. No data acquisition or alteration occurs here.
+Target_Diff = Target_Close-Close_t: **DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET** for any of the four models.
+
+forecast_origin_dates identifies t after its close; current_close_t is its legal observed Close. target_dates identifies t+1; target_close_t_plus_1 is the common supervised label. Every canonical input window covers exactly t-59..t inclusive. Trees flatten this same window in oldest-to-newest row order, 25-feature order within each day (1500 fixed lag-position columns).
+
+Date timestamps are converted with utc=True, made timezone-naive and normalized to session dates; duplicates are rejected. Phase 2 validates next-row dates against source data, not an external exchange calendar. Source adjustment conventions remain unverified. ta=0.11.0 was used for lightweight verification; exact Phase 3 runtime versions remain to be frozen.
+
+Pre-test targets 2015-06-10–2022-10-20; final targets 2022-10-21–2024-08-28. Prediction records retain origin_date, target_date, Close_t, actual_Close_t_plus_1 and predicted_Close_t_plus_1. Persistence uses the same dates/actuals. See logs/phase2_validation.json.

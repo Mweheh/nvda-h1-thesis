@@ -1,29 +1,40 @@
-# Static code walkthrough
+# Code walkthrough
 
-No notebook cell was executed. JSON parsing and AST literals only. Indices are zero-based. logs holds source/text-output derivatives; original notebooks retain all image outputs.
+Indices are zero-based. The repaired working notebook has 66 cells. Phase 2 executed only loading/preprocessing/feature/sample/scaler/evaluator code, not EDA plots or any model cells. All 41 code cells passed static compilation (the existing installation shell escape was statically wrapped as an IPython system call, not executed).
 
-## Old notebook
+## Frozen source versus repaired working copy
 
-Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb:68 cells. Cell13 selects19 features including Close, split80/20 and outer-train-fitted scalers. Cell14 sets SEQ_LEN60. Neural windows X=data[i-60:i], y=data[i,Close] end at t=i-1 and predict next-row Close_(t+1); target row is outside the window. Test sequences prepend60 training rows.
+The old notebook's neural windows predict a future Close while flat models regress the same row's Close already present in inputs. The original Fixed notebook defines future Close, but trees learn scaled Target_Diff from one feature row and XGBoost uses final test for early stopping. Both immutable sources remain unchanged. Historical static logs retain exact source evidence.
 
-Flat X_train=train_scaled and y_train=train_scaled[:,CLOSE_IDX], likewise test: the model sees Close_i in X_i and predicts the same Close_i. Trees use one feature row, not a flattened60-day window. Thus old LSTM/GRU and XGBoost/RF are not equivalent target tasks. Legacy LR/Ridge cells53 onward are outside the frozen four-model comparison and not an approved persistence baseline.
+Correction to the Phase 1 walkthrough: Fixed cell 46 is XGBoost feature-importance and prediction plotting, not an early four-model comparison. GRU evaluation is cell 36, not 35. The actual four-model comparison occurs after RF, in cell 58.
 
-Old trees use TimeSeriesSplit with 5 folds; XGB30/RF25 random candidates. XGB cell42 uses final test early stopping/patience50. Old cell 15 DA compares successive actual/predicted differences rather than both against origin Close_t.
+## Repaired pipeline
 
-## Fixed notebook
+- Cell 4 reads only the hash-checked frozen NVidia_stock_history.csv from project root or its working child; network/download/source-write fallbacks removed.
+- Cell 6 centralizes SEED=42, seeds Python/NumPy, sets RUN_PHASE3=False, normalizes recorded UTC-converted session dates to midnight, sorts, drops missing rows, applies the existing >=2015 filter and asserts unique increasing dates.
+- Cell 12 retains the original causal indicator/lag formulas. Target_Close=Close.shift(-1); Target_Date is the next observed date; Target_Diff=Target_Close-Close is DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET. Warm-up/unlabeled rows are dropped.
+- Cell 13 preserves ordered FEATURE_COLS exactly (25), SEQ_LEN=60, sample split .80, internal-fit fraction .90 and four primary names. FLAT_FEATURE_COLS enumerates lag -59 through 0 and each feature, 1500 labels.
+- Cell 14 builds one raw 60x25 window ending at each origin t. It explicitly retains forecast_origin_dates, target_dates, current_close_t and target_close_t_plus_1. All samples are constructed before the chronological 80/20 split. Tree inputs are reshape-only raw views; target/date arrays are equal across representations.
+- Selection scalers fit internal training only; X_fit_seq/X_val_seq and y_fit_seq/y_val_seq are transformed for neural selection. prepare_final_dl_data prepares fresh pre-test-fitted scalers and final transforms after selection. assert_cv_label_availability checks after-close labels at every tree split.
+- Cell 15 uses the shared evaluator and computes separate Persistence REFERENCE BASELINE directly from close_t_test. Primary results begin empty and are idempotently replaced by model name.
+- Cell 18 fails safely while RUN_PHASE3 is false. Cells 21–23/32–33 prepare tuner search, internal duration selection, then fresh fixed-duration pre-test refits. Explicit internal validation and shuffle=False; final fits have no test/validation/stopping callbacks.
+- Cells 25/36 inverse-transform each neural model using its own pre-test target scaler and evaluate direct prices on the common final dates.
+- Cells 42/50 retain existing raw-tree search spaces/budgets and TimeSeriesSplit(5); fit only X_train_flat/y_train_flat. Cell 43 retains selected n_estimators, without test eval_set or early stopping. Cells 45/51 predict Close_(t+1) directly.
+- Cells 27/37/46/52/58 plot target dates; importance labels match all 1500 lag-position columns. Cell 60 permits negative R2 and uses actual persistence DA as its reference.
+- Cell 54 rejects missing, extra and duplicate primary results and asserts common dates/actuals. Cell 62 exports origin dates, target dates, origin Close, actual next Close and aligned predictions; no minimum-length truncation. Baseline has a separate sheet. Cell 65 is descriptive and contains no significance/readiness assertion.
 
-ML_Algoritma_Prediksi_NVDA_Fixed.ipynb:66 cells. Cell12 defines Target_Close=Close.shift(-1), Target_Diff=Target_Close-Close, trailing indicators and six lags, then dropna. Cell13 selects25 features, SPLIT_RATIO=.80, MinMaxScaler for features/Close and StandardScaler for difference. They fit outer train only but before internal CV/validation.
+## Actual lightweight arrays
 
-Cell14 sets SEQ_LEN60: X=train_scaled[i-59:i+1], y=train_target_scaled[i]. Window ends at origin t=i; target is t+1. Test prepends59 training rows. Flat training starts at index59; all models intend the same test row set. y_test_dollars=test_df.Target_Close and close_t_test=test_df.Close. test_df.index is origin dates, not shifted target dates. Runtime date equality has not been demonstrated.
+| Array | Shape |
+|---|---|
+| X_window_raw | [2321, 60, 25] |
+| X_train_seq / X_test_seq | [1856, 60, 25] / [465, 60, 25] |
+| X_train_flat / X_test_flat | [1856, 1500] / [465, 1500] |
+| X_fit_seq / X_val_seq | [1670, 60, 25] / [186, 60, 25] |
+| y_train_seq / y_test_seq | [1856] / [465] |
 
-LSTM cells 21–23 and GRU32–33: RandomSearch with 8 trials, val_mae, one execution/trial, 50 search epochs/up to200 final, batch64, validation_split=.1. EarlyStopping(val_loss,patience15,restore_best_weights=True), ReduceLROnPlateau(factor.5,patience7). Calls omit explicit shuffle=False. Builders tune layer1 units32–256 step32, layer2 units16–128 step16, dropout.1–.5 step.1, dense16–64 step16, learning_rate1e-4–1e-2 log; loss=huber. Dependency installs are unpinned/Colab-specific; none run here.
+Raw sequence and flat targets are the same Close_(t+1), not independently constructed tasks. Neural target scaling is invertible numeric preprocessing. Final train target dates 2015-06-10–2022-10-20; test dates 2022-10-21–2024-08-28. No overlap, NaN or infinity was detected.
 
-XGB cell42 uses25 candidates; RF cell50 uses20. Both TimeSeriesSplit with 5 folds and negative RMSE on standardized Target_Diff, random_state42. Cell43 overrides n_estimators500 and uses eval_set=[(X_test_flat,y_test_flat_diff)] with early_stopping_rounds50: confirmed final-test contamination. Cell45 reconstructs Close_t+inverse-scaled predicted difference; RF cell 51 does likewise. RF OOB R2 is on difference, not final chronological prices. Target_Diff remains unapproved for primary comparison.
+Directional Accuracy = 100*mean(sign(Close_(t+1)-Close_t)==sign(Predicted_Close_(t+1)-Close_t)). Same aligned Close_t for each target; never adjacent predictions. Ties use exact sign zero.
 
-Cell15 defines common price-unit evaluation and origin-relative DA; predictions call it in cells25/35/45/51. Cell46 draws comparison before RF cell 51, so sequential execution can yield an incomplete chart. Cell62 minimum-length truncation and omitted dates cannot prove alignment. Cell65 hardcodes476 test days and leakage/readiness assertions; these are unsupported narrative, not measured proof.
-
-## Stored output freshness
-
-Fixed cell 20 stores X_train shape(1844,60,19), incompatible with cell 13's25 features. Cells12–15 have no stored outputs. Fifteen cells contain outputs; all execution_count values are null. Every nonempty text-output list matches one in the old notebook (logs/notebook_facts.json), including neural summaries and exports. This supports stale/inherited status without proving exact copying history. No stored output, including retained images, is approved as a new Fixed H+1 run.
-
-Exact engineered sample counts, runtime compatibility, date equality, performance, reproducibility and persistence remain unexecuted. Both working copies and source model logic stay unchanged.
+All outputs/counts were cleared; deterministic missing cell IDs were added for current nbformat schema validation. Legacy hardcoded scores/476 count/readiness text were replaced. Framework seed helpers and seeded search constructors implement best-effort reproducibility; Phase 3 environment/version freeze and model runtime validation remain pending.

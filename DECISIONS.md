@@ -1,5 +1,7 @@
 # Decision record
 
+D1–D6 preserve the Phase 1 historical decisions. Effective Phase 2 decisions below supersede their pending implementation status without altering the frozen contract/source files.
+
 ## D1 Primary comparison contract
 
 ### Evidence
@@ -107,3 +109,157 @@ No extra DOCX, new model run, implied Phase 2 or mandatory interview approval. I
 ### Status
 
 ACCEPTED — explicit phase scope overrides general skill workflow.
+
+## D7 Common primary target
+
+### Evidence
+
+User Phase 2 contract requires direct Close_(t+1); Fixed trees used Target_Diff.
+
+### Alternatives
+
+Keep mixed targets; approve difference for all; direct future Close for all.
+
+### Decision
+
+All four primary models learn the same canonical Target_Close. Target_Diff is diagnostic-only.
+
+### Consequences
+
+Prior rankings/hyperparameters cannot be reused; no DOCX edits.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D8 Common information and flattened tree representation
+
+### Evidence
+
+Fixed trees used only one row; user requires the same canonical 60x25 input information.
+
+### Alternatives
+
+Single row; add tree-only features; flatten the same full window.
+
+### Decision
+
+Build one sample window t-59..t, then flatten raw windows to 1500 fixed lag-position columns for XGBoost/RF.
+
+### Consequences
+
+Raw information is identical; explicit recurrent structure differs. Existing search spaces preserved; larger runtime belongs to Phase 3.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D9 Chronological sample and internal splits
+
+### Evidence
+
+Row-first splitting/warm-up can give incompatible sample cohorts; validation scalers previously saw validation statistics.
+
+### Alternatives
+
+Keep row-first splitting; purge every overlap; sample-first 80/20 and explicit chronological internal 90/10.
+
+### Decision
+
+Construct complete canonical samples before 80/20. Internal validation is last 10% of pre-test; fit selection scalers on internal train only.
+
+### Consequences
+
+Actual dates/counts asserted. Historical overlap is legal; last training target must be <= first evaluation origin after close. TimeSeriesSplit5 gap0 retained, fold boundaries checked.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D10 Remove final test from selection/stopping
+
+### Evidence
+
+Fixed XGB uses final test eval_set and forced 500 trees; DL preprocessing precedes validation.
+
+### Alternatives
+
+Test-driven stopping; complex nested CV; simple isolated selection plus fixed final refit.
+
+### Decision
+
+XGB retains CV-selected n_estimators without eval_set/early stopping. Neural HP/duration use internal validation; fresh pre-test refit uses fixed duration, no test-driven callbacks.
+
+### Consequences
+
+Final refit is prepared but unexecuted. Original spaces/budgets retained; historical test exposure remains disclosed.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D11 Persistence and directional accuracy
+
+### Evidence
+
+User requires reference p=Close_t and origin-relative sign comparison on identical final dates.
+
+### Alternatives
+
+No reference; fifth title model; separate REFERENCE BASELINE using common evaluator.
+
+### Decision
+
+Store persistence separately; DA compares sign(actual-Close_t) to sign(predicted-Close_t).
+
+### Consequences
+
+Baseline computed without training; ties count only when signs match. No assumption that persistence DA is 50%.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D12 Results, stale cache and seeds
+
+### Evidence
+
+Append-only state can duplicate GRU; source stores old feature shapes/scores and ungrounded readiness text.
+
+### Alternatives
+
+Keep cache; refactor whole notebook; idempotent model replacement and clear execution state.
+
+### Decision
+
+Exactly four permitted primary names, separate baseline, alignment assertions; clear all outputs/counts and hardcoded old score claims; central SEED42 and supported helpers.
+
+### Consequences
+
+No model evidence displayed until Phase 3; full-precision metrics retained, deterministic missing cell IDs satisfy nbformat. Best-effort reproducibility only.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D13 Validation and immutable input loading
+
+### Evidence
+
+Original fallback could download/write source CSV; source integrity and causal-feature gate required.
+
+### Alternatives
+
+Retain mutable download fallback; silently substitute data; hash-checked local-only CSV read.
+
+### Decision
+
+Frozen source read with SHA check; execute exact preprocessing/sample/scaler/evaluator cells only and static-compile the rest; prefix-causality and immutable hashes checked.
+
+### Consequences
+
+No source/DOCX changes. Temporary lightweight validation dependencies are provisional; Phase 3 must freeze framework environment.
+
+### Status
+
+IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.

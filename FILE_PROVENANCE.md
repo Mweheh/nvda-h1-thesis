@@ -1,6 +1,8 @@
 # File provenance
 
-Freeze date: 2026-10-01, Asia/Jakarta. Root E:/Thesis. Raw-byte SHA-256; no original moved or edited. Both working copies are byte-identical, not re-saved.
+Freeze date: 2026-10-01, Asia/Jakarta. Root E:/Thesis. Raw-byte SHA-256; no original moved or edited. At the Phase 1 freeze both working copies were byte-identical, not re-saved. Only the authorized working notebook was subsequently repaired in Phase 2; the manuscript remains byte-identical.
+
+## Phase 1 snapshot (historical working-copy values)
 
 | Exact relative path | Bytes | SHA-256 | Role |
 |---|---:|---|---|
@@ -27,3 +29,16 @@ SOP Jur TI-20260916T171732Z-1-001.zip is separately discovered and hashed, not s
 Notebook JSON/text extracts record source and stored text output; original images are preserved in notebook bytes. DOCX text logs index document.xml paragraphs, not rendered pages. Timestamped SOP member manifest lists38 members without altering/extracting originals. CSV inspection is parsing/statistics only. Graphify covers supported HTML/reference MD; three DOCX conversions failed, and notebooks/CSV/ZIP are outside that graph's coverage.
 
 Source directories are reserved, not copies. External skill/template assets were read only. logs contains inspection helpers and evidence, not new model results. Git source attributes disable text normalization for originals/working copies; verification compares Git blob bytes after staging.
+
+## Phase 2 working-notebook lineage
+
+| Item | SHA-256 |
+|---|---|
+| Immutable Fixed parent source | 8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57 |
+| Pre-Phase-2 working notebook | 8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57 |
+| Repaired Phase 2 working notebook | 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f |
+| Unchanged v5 source and working manuscript | 163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708 |
+
+Git lineage: Phase 1 commit c728f88b25cf2139b76dd5d2d503cf322286da01, subject Establish thesis research contract and evidence freeze; the Phase 2 repair is a single descendant commit with subject Repair H+1 forecasting pipeline and isolate final test, created only after the gates pass. Its SHA is available in Git history and the completion report; it is not embedded into its own content.
+
+logs/sha256_manifest.json remains the immutable Phase 1 snapshot, including its historical working-copy hash. Current notebook hash and all nine unchanged original hashes plus the unchanged working DOCX are in logs/phase2_validation.json. No original moved or edited; no DOCX changed. logs/phase2_preconditions.json records clean starting status, source hash and ancestry checkpoint. logs/validate_phase2.py records deterministic verification, not model training. logs/phase2_api_research.md records primary documentation used for selection/scaler/boundary choices.

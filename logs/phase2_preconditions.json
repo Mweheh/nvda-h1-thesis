@@ -1,0 +1,18 @@
+{
+  "checkpoint": "c728f88b25cf2139b76dd5d2d503cf322286da01",
+  "immutable_fixed_sha256": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+  "working_sha256_before": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+  "nbformat_validation": "PASS",
+  "cell_count": 66,
+  "git_clean_before_any_edit": true,
+  "dependency_availability": {
+    "nbformat": true,
+    "numpy": true,
+    "pandas": true,
+    "scipy": false,
+    "joblib": false,
+    "threadpoolctl": false,
+    "sklearn": false,
+    "ta": false
+  }
+}

@@ -1,17 +1,21 @@
-# Evaluation contract
+# Evaluation
 
-Use the same sorted, unique final target dates and recorded price units for every model and persistence. Let y=Close_(t+1), p=predicted Close_(t+1), c=Close_t and n=common row count.
+One evaluator in working notebook cell 15 uses the same unique sorted final target dates and recorded price units for all four primary models and the reference baseline. Let y_i=Close_(t_i+1), p_i=predicted Close_(t_i+1), c_i=Close_(t_i), and n be the common sample count.
 
-| Metric | Definition | Units |
+| Metric | Exact definition | Interpretation |
 |---|---|---|
-| RMSE | sqrt(mean((y-p)^2)) | Price units |
-| MAE | mean(abs(y-p)) | Price units |
-| MAPE | 100*mean(abs((y-p)/y)) | Percent; undefined for zero y |
-| R2 | 1-sum((y-p)^2)/sum((y-mean(y))^2) | Can be negative; undefined for constant y |
-| Directional Accuracy | 100*mean(sign(y-c)==sign(p-c)) | Secondary percent |
+| RMSE | sqrt((1/n)*sum((y_i-p_i)^2)) | Price units |
+| MAE | (1/n)*sum(abs(y_i-p_i)) | Price units |
+| MAPE | (100/n)*sum(abs((y_i-p_i)/y_i)) | Percent; require positive actual prices |
+| R2 | 1-sum((y_i-p_i)^2)/sum((y_i-mean(y))^2) | May be negative; require nonconstant actuals |
+| Directional Accuracy | (100/n)*sum(1[sign(y_i-c_i)=sign(p_i-c_i)]) | Secondary percentage, aligned to each origin |
 
-Persistence p=c. Ties have sign0; both zero counts as a correct direction. Persistence DA equals the proportion of unchanged actual closes, not assumed50%. A plotted50% reference does not validate chance calibration.
+DA compares actual and predicted changes against the SAME origin Close_t, never adjacent prediction values. sign(0)=0; a tie is correct only when both signs match. Persistence predicts p_i=c_i, so its predicted direction is zero and its DA equals the fraction of unchanged actual closes, not an assumed 50%.
 
-Fixed cell 15 defines evaluate_predictions using shared dollar targets and Close_t, adds1e-8 to MAPE denominator and rounds returned metrics (4 decimals; DA2). This is static source, not an executed verification. Reconcile exact MAPE and full-precision storage with the conceptual contract and freeze a function hash before later execution. Old cell 15 uses differences between consecutive actual/predicted series for DA; it is not interchangeable with this origin-relative H+1 definition.
+The evaluator rejects mismatched lengths, nonfinite arrays, unsupported model names, nonpositive actuals and constant actuals. It stores full-precision metrics and explicit origin/target dates/current prices/actuals/predictions. Primary names are exactly LSTM, GRU, XGBoost, Random Forest; repeated evaluation replaces that model's entry. Persistence is separately stored as REFERENCE BASELINE. Before summary/export, exactly one entry for each primary name and common dates/actual values are asserted. Presentation rounding does not modify stored metrics. Negative R2 remains visible in plots.
 
-Reject nonfinite predictions, duplicate/missing dates, mismatched lengths, actual targets or origin Close values. Do not truncate arrays or let models choose different dates. Check zero prices/constant targets explicitly and preserve unrounded metrics. Report RMSE/MAE/MAPE/R2 together, plus secondary DA and persistence. No generic R2 threshold, significant superiority or trading-profit claim is accepted without supporting evidence. No metrics are calculated in Phase 1.
+## Phase 2 reference calculation only
+
+On 465 final dates (2022-10-21 through 2024-08-28), persistence yielded RMSE 2.2456766406, MAE 1.3670465080, MAPE 2.3847026995%, R2 0.9957626556, DA 0.2150537634%. These values describe the frozen recorded-price series and this split only. They are a lightweight baseline calculation, not a Phase 3 four-model experiment or an approved manuscript replacement.
+
+No new LSTM/GRU/XGBoost/RF scores or rankings were produced. Old numbers and old hyperparameters are STALE — REQUIRE PHASE 3 RE-RUN. Significance, profitable trading and universal R2 thresholds are unsupported without specific evidence. Legacy test exposure and source adjustment uncertainty remain disclosed.
