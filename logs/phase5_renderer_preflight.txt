@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\fathu\.codex\plugins\cache\openai-primary-runtime\documents\26.904.11930\skills\documents\render_docx.py", line 546, in <module>
+    main()
+  File "C:\Users\fathu\.codex\plugins\cache\openai-primary-runtime\documents\26.904.11930\skills\documents\render_docx.py", line 538, in main
+    rasterize(render_input_path, out_dir, dpi, verbose=args.verbose, emit_pdf=args.emit_pdf)
+  File "C:\Users\fathu\.codex\plugins\cache\openai-primary-runtime\documents\26.904.11930\skills\documents\render_docx.py", line 418, in rasterize
+    pdf_path, debug = convert_to_pdf(
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\fathu\.codex\plugins\cache\openai-primary-runtime\documents\26.904.11930\skills\documents\render_docx.py", line 270, in convert_to_pdf
+    soffice = _resolve_soffice()
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fathu\.codex\plugins\cache\openai-primary-runtime\documents\26.904.11930\skills\documents\render_docx.py", line 79, in _resolve_soffice
+    raise FileNotFoundError(f"LibreOffice {executable_name} was not found on PATH")
+FileNotFoundError: LibreOffice soffice.exe was not found on PATH
+
+Native Word opened, regenerated fields, saved the authorized working manuscript and completed PDF export. The previous Close/cleanup RPC stalled; its identified hidden Word process9556 was stopped after the saved file/export were available. Layout review then found inherited table indents and abstract overflow. The final renderer disables background save, uses a fresh QA directory, and stops only its newly created hidden process after save/export, preserving other Word instances. Bundled Poppler is located in native/poppler/Library/bin (not native/poppler/bin).

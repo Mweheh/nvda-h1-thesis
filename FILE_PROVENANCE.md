@@ -82,3 +82,19 @@ Imported model evidence is preserved byte-for-byte. The failed local environment
 Local verification/report/research scripts are derivative control evidence. The local importer report's text line endings may be normalized for Git without changing its JSON values; it is not one of the 91 frozen Colab artifacts. Original sources, canonical code, selected HPs/epochs, models, predictions, metrics, freeze and executed notebook are not rewritten. Native framework reload limitations are explicit; no local training/search/prediction occurs.
 
 Completed tuner artifacts under results/model_selection/tuners/ are canonical evidence and must be tracked. The legacy Git ignore patterns were narrowed to root-level /kt_lstm/ and /kt_gru/; all 91 manifest artifacts enter the official local freeze. No artifact contents changed.
+
+## Phase 5 — v5 working manuscript scientific synchronization
+
+Phase 4 parent commit: `b5f17c74f2acccc590756f52632fae4840dbb95a` — Complete scientific audit of frozen H+1 results.
+
+Immutable source: SKRIPSI_FINAL_v5.docx SHA-256 `163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708`.
+
+Working master pre-edit SHA-256: `163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708`.
+
+Working master post-edit SHA-256: `5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e`.
+
+The working master was the byte-identical v5 copy at entry; it is the sole DOCX authorized for Phase5 edits. Earlier entries that describe its unchanged v5 hash are historical Phase1–4 records. Original v4/v5/v6 and all source/canonical notebooks, CSV, reference/SOP files, Phase3 artifacts, Phase4 figures/derivatives/control reports remain unchanged. logs/phase5_verification.json records independent hashes.
+
+Lineage: Phase1 c728f88b25cf2139b76dd5d2d503cf322286da01 → Phase2 b64add3be2551da389db623a21ed37ecd872c14b → Phase3 1d77c6fef9452340c32034a178a58eeafa2825df → Phase4 b5f17c74f2acccc590756f52632fae4840dbb95a → the single Phase5 local commit with subject **Synchronize thesis manuscript with frozen H+1 evidence**. Its resolved SHA is read from Git after the gate; no self-referential commit hash is embedded in this file.
+
+Phase5 state: **PASS**. Word regenerated fields and exported 56 pages. Bibliography, faculty hypothesis-heading format and administrative/SOP finalization remain later work. No training/search/inference or new test. Phase6 NOT STARTED; NOT sidang-ready.

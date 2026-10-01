@@ -1,0 +1,159 @@
+{
+  "phase": 5,
+  "status": "PASS",
+  "parent_commit": "b5f17c74f2acccc590756f52632fae4840dbb95a",
+  "commit_subject": "Synchronize thesis manuscript with frozen H+1 evidence",
+  "manuscript_sha256": "5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e",
+  "manuscript_checks_passed": 324,
+  "files": {
+    "CLAIM_EVIDENCE_MATRIX.md": {
+      "sha256": "0430f218c6a5629a297c14db5b7d43790205064c5a59e01aa9890154af9f862e",
+      "bytes": 9694,
+      "staged_bytes_equal_disk": true
+    },
+    "DECISIONS.md": {
+      "sha256": "012c58e69ce82cf87c6399ad3589a973e26bb4d7ea37be946fc8e39e67154106",
+      "bytes": 21532,
+      "staged_bytes_equal_disk": true
+    },
+    "FILE_PROVENANCE.md": {
+      "sha256": "cfc4a60c6670609368aec7165fccc76d26d63ed581c27cef473dcb3a10581a02",
+      "bytes": 12479,
+      "staged_bytes_equal_disk": true
+    },
+    "MANUSCRIPT_CLAIM_DIFF.md": {
+      "sha256": "9f21fb4c23a2df56d3b9b7563144b2139bc0d6863295cf268f4eaa9ccf746059",
+      "bytes": 3221,
+      "staged_bytes_equal_disk": true
+    },
+    "MANUSCRIPT_SYNC_REPORT.md": {
+      "sha256": "6e9734a6261e42a53fdbe8e6dda90e01a8b15ce786b8c6a73a7c272371bacbaa",
+      "bytes": 9157,
+      "staged_bytes_equal_disk": true
+    },
+    "PAPER_WALKTHROUGH.md": {
+      "sha256": "f59f99f376463637be321825a4b21d9a60700aa67b0adb38097ad6eaa9c75912",
+      "bytes": 3623,
+      "staged_bytes_equal_disk": true
+    },
+    "PROJECT_STATE.md": {
+      "sha256": "66c85b1456fcdba5d9b76a90069ab595bdae3567d5b33ce91dc273573aa1d7aa",
+      "bytes": 5386,
+      "staged_bytes_equal_disk": true
+    },
+    "SIDANG_QA.md": {
+      "sha256": "1fff168d83898fc8c9a25ebb8d79f8fac2cae81cbcc03079abe9ab8f9f1e7754",
+      "bytes": 2548,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_finalize.py": {
+      "sha256": "c4c012806f9d50d0864e223ae3d8809246713812963c5f0ab21bd3999c362508",
+      "bytes": 6543,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_headings.json": {
+      "sha256": "9c54a8c75ba87b6f211d7d0cff832eaba1fa03cc7931753d043b902863a7446b",
+      "bytes": 4758,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_layout_patch.py": {
+      "sha256": "9d904af6a4fb26b1c374187fb50db3ec10d521cfe531405dcdce8a2c5b26d1b1",
+      "bytes": 3225,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_manuscript_text.txt": {
+      "sha256": "a0e0dfb5bdc6432de8afcb31c7130faf3816647f5af2ae5900c75e5645d693cb",
+      "bytes": 69088,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_methodology_evidence.md": {
+      "sha256": "e780075add69a56d57f384cc5be16a598e84c63fe09f39d0f1af47f24f759ac0",
+      "bytes": 14216,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_page_diff.json": {
+      "sha256": "10c0d2f52b4966f2ad8c9165448832074b6e5bc1568fcedf0f7b951a55515177",
+      "bytes": 5132,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_pre_edit.json": {
+      "sha256": "6cf9e20f7d42db8656ca21c7dfb05334a337b0676a23aaf1e65691ba7040f66f",
+      "bytes": 1490,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_raster_record.json": {
+      "sha256": "5ebb55cd02dbd49229cc3e2655490512a4cfcc2439a69c2cd6813fcaa1ae6ee3",
+      "bytes": 300,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_render_pages.py": {
+      "sha256": "ebdd5827caa3f8a2753c7bc7344c29b93d6ca32c2703f159033e94f2a2ba37fd",
+      "bytes": 1860,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_render_word.ps1": {
+      "sha256": "06265d970966b87e941ea0f08488d3b2c8ae1e41d3d5699915bcf671de5a723d",
+      "bytes": 1897,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_rendered_text.txt": {
+      "sha256": "873880a6afb77257139e814e784bfbfef24e26032db8507133b24bc638adb2ca",
+      "bytes": 77436,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_renderer_preflight.txt": {
+      "sha256": "551e31743bb636e794e70b842f20e45586285d16ca0bdcf6e23d4fe0a083d4fd",
+      "bytes": 1739,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_stage_verify.py": {
+      "sha256": "34a59d6d14774f69f458dd802c8ca317cbcabbb9bf630444cec0488e31fa5d9e",
+      "bytes": 3524,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_sync_docs.py": {
+      "sha256": "4b3f5291b364cb67f0a0d50ed51be1abc519e472182acfbd37323e1cdfccbf11",
+      "bytes": 16667,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_sync_manuscript.py": {
+      "sha256": "e271ecd3102ab3fcbcc0d95046005ead1be8fe875c0abbb6b6a66cc9dfe36005",
+      "bytes": 45930,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_verification.json": {
+      "sha256": "0b858004f09569b0c345553c719159f7c4896641e569065098dff0e5058192aa",
+      "bytes": 56637,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_verify.py": {
+      "sha256": "d07a2d6557f5ac15f2d1a1f3158b7cb59f49b145485a742328d6e2185b15d4ed",
+      "bytes": 8825,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_visual_review.json": {
+      "sha256": "efcd88ac40c164ee5d78015acd7a921302a4581e96b3c5e7df1dccb4a65df4a7",
+      "bytes": 6509,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_visual_review_previous.json": {
+      "sha256": "df78c27ba187123e91c2c34980202e8033a42c28df624b1439f6d8514f47727d",
+      "bytes": 5164,
+      "staged_bytes_equal_disk": true
+    },
+    "logs/phase5_word_render.json": {
+      "sha256": "a22dd3aca8896d53846705e28616b1a225f9c5753563ebe0f039bdf70e32f54e",
+      "bytes": 421,
+      "staged_bytes_equal_disk": true
+    },
+    "working/SKRIPSI_MASTER_WORKING.docx": {
+      "sha256": "5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e",
+      "bytes": 1330088,
+      "staged_bytes_equal_disk": true
+    }
+  },
+  "python_static_parse": "PASS for all Phase5 Python scripts; no training executed",
+  "source_and_frozen_hashes_unchanged": true,
+  "report_self_reference": "This report is staged and byte-checked separately; its own digest is omitted to avoid a self-referential manifest.",
+  "phase6_started": false
+}

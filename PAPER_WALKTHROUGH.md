@@ -1,21 +1,22 @@
-# Manuscript walkthrough
+# Working manuscript walkthrough — Phase 5
 
-v5 is the explicitly selected working parent. v4/v6 are hashed and text-extracted, not fully reconciled. This review reads document.xml text, not rendered pages/layout. P locators map to logs/SKRIPSI_FINAL_v5_text.txt. Original and working manuscript bytes remain unchanged.
+Title remains the v5 title; only working/SKRIPSI_MASTER_WORKING.docx changes. Historical v5 paragraph locators remain in logs/SKRIPSI_FINAL_v5_text.txt. Current navigation uses headings and caption numbers.
 
-| Area | Evidence | Finding |
-|---|---|---|
-| Abstract/data scope | P92/P102/P230/P575 |6442 claimed for2015–2024; raw CSV1999–2024 |
-| Target | P231/P503 |Close named; explicit H+1 not established in inspected text |
-| Split/window | P535/P539/P244/P545 |60 days/80–20; October2022 versus mid2022 holdout wording |
-| Tree method | P567 |Flattened60-day windows claimed; source one-row features |
-| Feature count | P588/P670 |Eight versus18; old 19/Fixed 25 |
-| Neural tuning | P555/P558/P598–P602 |100/50 reported units outside written choices |
-| Execution | P609 |50 epochs/no early stopping claim unverified |
-| Results | P618–P637 |Legacy metrics/ranking, not approved H+1 evidence |
-| Discussion | P646/P657 |R2 thresholds and causal flattening explanation unverified |
-| Conclusion | P663/P672 |Significant H1 unsupported; positive-R2 contradiction |
-| Bibliography | P699–P733 |Duplicates and incomplete data provenance |
+| Location | Old claim / defect | New claim / action | Evidence |
+|---|---|---|---|
+| Abstract / ABSTRAK | Old winner, scores, counts and vague closing-price target | H+1 after-close target; exact four-model CSV scores; GRU level/R2 and RF DA; persistence context | metrics_final.csv; baseline_metrics.csv; run_manifest.json |
+| Bab I 1.1–1.3, 1.5, 1.7 | Investment utility, ambiguous scope, statistical question and H1 acceptance rule | Precisely scoped descriptive questions; counts separated; working supposition rather than inferential acceptance | run_manifest.json; STATISTICAL_CLAIMS_DECISION.md; REFERENCES_AUDIT.md |
+| Bab II 2.1.10–2.3 | Unqualified R2 comparison, literature superiority/85% claim, obsolete global-normalization flowchart | R2 mathematical comparator; cautious inherited references; canonical text workflow; valid theory retained | REFERENCES_AUDIT.md; EVALUATION.md; executed canonical notebook |
+| Bab III 3.1–3.8 | Target/feature/window/split/scaling/CV and hyperparameter descriptions contradicted repair | Shared Close_(t+1), 60×25 windows; raw 1500 tree inputs; isolated internal selection and fresh pre-test refits | run_manifest.json; hyperparameters_final.json; results/executed/* |
+| Bab IV 4.1–4.7 | Legacy scores, LSTM winner, tree failure causality and above-$800 narrative | Exact frozen scores and HPs, baseline, eight figures, bias/year diagnostics, qualified split consistency | results/metrics_final.csv; baseline_metrics.csv; hyperparameters_final.json; results/phase4/*; figures/phase4/* |
+| Bab V 5.1–5.3 | Universal winner and H1 acceptance | Descriptive metric-specific conclusions; limits and evidence-based follow-up suggestions | RESULTS_INTERPRETATION.md; ERROR_ANALYSIS.md; STATISTICAL_CLAIMS_DECISION.md |
+| Contents / lists / captions / appendix | Cached Linear Regression entry, stale caption numbers and obsolete model code | Field-derived contents, chapter caption numbering; canonical excerpt and evidence archive pointers | Current working DOCX; canonical notebook; final HP JSON |
 
-Legacy RMSE/R2 pairs: LSTM26.9047/.3998, GRU33.6128/.0632, XGB40.2063/-.3403, RF40.1306/-.3353. These are reported manuscript values only. Four numeric entries appear per model in extraction; table layout/header completeness was not visually verified.
+Read methods in order:3.1 target/origin;3.2 counts;3.3 ordered features;3.4 samples/shapes;3.5 chronological isolation;3.6 scaler and DL selection;3.7 tree CV;3.8 common evaluation/DA/baseline/seed. Results:4.1 price/split qualification;4.2 exact selected HPs;4.3 four-model scores;4.4 persistence;4.5 bias/largest errors;4.6 unequal calendar diagnostics;4.7 limits. Conclusions5.1 answer the three questions in1.2 and retain limitations5.2.
 
-A later authorized phase must align working manuscript object, target, dates/counts, features, validation, budgets, baseline, metrics, figures and limitations with valid runs. No wording, results or formatting is repaired now. Departmental SOP and visual review remain pending; no defense-readiness claim.
+- Supervisor review: whether the faculty requires an H0/H1 heading rather than descriptive working suppositions. No inferential acceptance is claimed under either format.
+- Full bibliography verification, inherited citation identities/duplicates, formatting/SOP, administrative completion and submission/defense preparation remain later work.
+- Vendor/dividend/volume/point-in-time adjustment semantics and exchange-calendar completeness remain unverified; split consistency is qualified.
+- One equity/period/H+1/seed, unequal search budgets, overlapping windows and legacy exposure limit generalization. No formal confirmatory significance test or trading-profit evaluation.
+- Page-number/TOC aesthetics remain dependent on the Word environment and faculty formatting requirements. Scientific synchronization does not establish sidang readiness.
+- Phase 6 NOT STARTED.

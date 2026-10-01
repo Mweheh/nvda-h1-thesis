@@ -443,3 +443,65 @@ Price-history and visual-nonstationarity-proof claims need revision. Vendor adju
 ### Status
 
 PHASE 4AUDITCOMPLETE; integrity/rendering/staged gate required for PASS commit. No DOCX edit; NOT sidang-ready.
+
+## Phase 5 — manuscript scientific synchronization (2026-10-02)
+
+### One v5-derived working master
+
+Evidence: User Phase5 scope; original v5 hash and clean Phase4 parent.
+
+Alternatives: preserve the obsolete master; create a new v7/v8; update only the existing v5-derived working master.
+
+Decision: Edit only working/SKRIPSI_MASTER_WORKING.docx, preserve title, valid theory, bibliography and originals.
+
+Consequences: No arbitrary version fork; historical source remains auditable.
+
+Status: Implemented; Phase5 PASS, independently verified before the single local commit.
+
+### Exact frozen numbers and target
+
+Evidence: run_manifest.json, hyperparameters_final.json, metrics_final.csv, baseline_metrics.csv.
+
+Alternatives: reuse legacy numbers; round frozen values into a separate claim; copy exact frozen metrics/configurations with evidence links.
+
+Decision: Replace methods/results/abstracts/conclusions with canonical H+1, matched60×25 and exact stored values.
+
+Consequences: No new model execution, retuning, combined score or Word-only result.
+
+Status: Implemented; Phase5 PASS, independently verified before the single local commit.
+
+### Descriptive statistical Path A
+
+Evidence: STATISTICAL_CLAIMS_DECISION.md; no prespecified formal test.
+
+Alternatives: retrospectively accept H1; add an unplanned significance test; report descriptive differences under Path A.
+
+Decision: Use descriptive working supposition and conclusions; no H1 acceptance/H0 rejection.
+
+Consequences: Faculty H0/H1 heading requirements need supervisor review, not retrospective inference.
+
+Status: Implemented; Phase5 PASS, independently verified before the single local commit.
+
+### Architecture and price caution
+
+Evidence: Phase4 range/split/diagnostics; fixed lag-position mapping.
+
+Alternatives: retain causal architecture claims; infer vendor semantics from continuity; describe observed ranges and lag representations with explicit qualifications.
+
+Decision: Remove flattening/extrapolation causal proof and above800 narrative; qualify historical adjustment.
+
+Consequences: Observations remain descriptive; vendor semantics and causal isolation unresolved.
+
+Status: Implemented; Phase5 PASS, independently verified before the single local commit.
+
+### Native Word verification fallback
+
+Evidence: Bundled render_docx.py cannot locate LibreOffice; installed Word COM opens the master.
+
+Alternatives: install a new renderer; leave fields/layout unchecked; use installed Word and temporary raster review.
+
+Decision: Use installed Word to regenerate fields, save working master only and export temporary QA PDF.
+
+Consequences: No installation or source edit; output hash recorded after Word save and every page reviewed.
+
+Status: Implemented; Phase5 PASS, independently verified before the single local commit.

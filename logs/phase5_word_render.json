@@ -1,0 +1,12 @@
+{
+  "renderer": "Microsoft Word native COM",
+  "pages": 56,
+  "tables": 15,
+  "inline_shapes": 10,
+  "contents": 1,
+  "figure_table_lists": 2,
+  "pdf": "C:\\Users\\fathu\\AppData\\Local\\Temp\\nvda-phase5-approved-render\\manuscript.pdf",
+  "opened": true,
+  "field_update": true,
+  "cleanup": "Stop only this newly created hidden Word process after synchronous save and completed export; avoids prior Close RPC stall"
+}

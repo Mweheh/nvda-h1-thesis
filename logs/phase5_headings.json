@@ -1,0 +1,238 @@
+[
+  {
+    "text": "LEMBAR PENGESAHAN",
+    "style": "Heading 2"
+  },
+  {
+    "text": "HALAMAN PERNYATAAN",
+    "style": "Heading 1"
+  },
+  {
+    "text": "             NIM\t :  09021282025069",
+    "style": "Heading 4"
+  },
+  {
+    "text": "            Program Studi\t :  Teknik Informatika",
+    "style": "Heading 4"
+  },
+  {
+    "text": "MOTTO DAN PERSEMBAHAN",
+    "style": "Heading 2"
+  },
+  {
+    "text": "Motto:",
+    "style": "Heading 3"
+  },
+  {
+    "text": "Persembahan:",
+    "style": "Heading 3"
+  },
+  {
+    "text": "KATA PENGANTAR",
+    "style": "Heading 2"
+  },
+  {
+    "text": "ABSTRAK",
+    "style": "Heading 1"
+  },
+  {
+    "text": "ABSTRACT",
+    "style": "Heading 1"
+  },
+  {
+    "text": "BAB I PENDAHULUAN",
+    "style": "Heading 1"
+  },
+  {
+    "text": "1.1 Latar Belakang Masalah",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.2 Rumusan Masalah",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.3 Tujuan Penelitian",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.4 Manfaat Penelitian",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.5 Batasan Masalah",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.6 Sistematika Penulisan",
+    "style": "Heading 2"
+  },
+  {
+    "text": "1.7 Dugaan Penelitian dan Batas Inferensi",
+    "style": "Heading 2"
+  },
+  {
+    "text": "BAB II TINJAUAN PUSTAKA",
+    "style": "Heading 1"
+  },
+  {
+    "text": "2.1 Landasan Teori",
+    "style": "Heading 2"
+  },
+  {
+    "text": "2.1.1 Pasar Modal dan Saham",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.3 Konsep Dasar Machine Learning dan Deep Learning",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.4 Algoritma Long Short-Term Memory (LSTM)",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.5 Algoritma Gated Recurrent Unit (GRU)",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.6 Konsep Ensemble Learning",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.7 Algoritma Random Forest (RF)",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.9 Optimasi Hyperparameter dengan Keras Tuner",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.10 Metrik Evaluasi Kinerja Model",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.1.11 Dasar Pemilihan Algoritma",
+    "style": "Heading 3"
+  },
+  {
+    "text": "2.2 Penelitian Terdahulu",
+    "style": "Heading 2"
+  },
+  {
+    "text": "2.3 Kerangka Pemikiran",
+    "style": "Heading 2"
+  },
+  {
+    "text": "BAB III METODOLOGI PENELITIAN",
+    "style": "Heading 1"
+  },
+  {
+    "text": "3.1 Desain, Objek, dan Kontrak Peramalan",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.2 Sumber Data dan Tahapan Pembentukan Sampel",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.3 Rekayasa Fitur dan Informasi yang Tersedia",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.4 Definisi Sampel Kanonis dan Representasi",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.5 Pembagian Kronologis dan Isolasi Final Test",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.6 Preprocessing Khusus Model dan Seleksi Jaringan",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.7 Seleksi Model Pohon",
+    "style": "Heading 2"
+  },
+  {
+    "text": "3.8 Evaluasi, Persistence, dan Reproduksibilitas",
+    "style": "Heading 2"
+  },
+  {
+    "text": "BAB IV HASIL DAN PEMBAHASAN",
+    "style": "Heading 1"
+  },
+  {
+    "text": "4.1 Audit Data, Cakupan Uji, dan Skala Harga",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.2 Konfigurasi Final yang Terpilih",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.3 Perbandingan Empat Model Utama",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.4 Persistence sebagai Reference Baseline",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.5 Bias, Distribusi, dan Galat Terbesar",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.6 Diagnostik Kalender dengan Cakupan Tidak Setara",
+    "style": "Heading 2"
+  },
+  {
+    "text": "4.7 Interpretasi dan Batas Klaim",
+    "style": "Heading 2"
+  },
+  {
+    "text": "BAB V KESIMPULAN DAN SARAN",
+    "style": "Heading 1"
+  },
+  {
+    "text": "5.1 Kesimpulan",
+    "style": "Heading 2"
+  },
+  {
+    "text": "5.2 Keterbatasan",
+    "style": "Heading 2"
+  },
+  {
+    "text": "5.3 Saran",
+    "style": "Heading 2"
+  },
+  {
+    "text": "DAFTAR PUSTAKA",
+    "style": "Heading 2"
+  },
+  {
+    "text": "LAMPIRAN",
+    "style": "Heading 2"
+  },
+  {
+    "text": "Lampiran 1. Tautan Dataset dan Kode Sumber",
+    "style": "Heading 3"
+  },
+  {
+    "text": "Lampiran 2. Arsip Seleksi Model",
+    "style": "Heading 3"
+  },
+  {
+    "text": "Lampiran 3. Cuplikan Kode Program Utama",
+    "style": "Heading 3"
+  }
+]

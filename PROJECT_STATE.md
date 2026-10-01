@@ -3,9 +3,9 @@
 **Phase 1 PASS** — c728f88b25cf2139b76dd5d2d503cf322286da01.
 **Phase 2 PASS** — b64add3be2551da389db623a21ed37ecd872c14b.
 **Phase 3 PASS** — `1d77c6fef9452340c32034a178a58eeafa2825df`;347 independent checks and clean official freeze commit.
-**Phase 4 PASS** — baseline, diagnostic, temporal/data audit, claim matrix and eight new figures complete; final independent gate in logs/phase4_verification.json. Audit commit is made only after staged checks.
-**Phase 5 NOT STARTED.** No model training/search/fresh inference or DOCX editing occurred in Phase 4.
-**Manuscript has not yet been synchronized. NOT sidang-ready.**
+**Phase 4 PASS** — committed at `b5f17c74f2acccc590756f52632fae4840dbb95a`; frozen gate and all eight figures are protected.
+**Phase 5 PASS** — authorized manuscript scientific synchronization; no training/search/inference or frozen-evidence edits. Phase 6 NOT STARTED.
+**Working manuscript scientifically synchronized; validated in logs/phase5_verification.json. NOT sidang-ready.**
 
 ## Canonical quantitative evidence
 
@@ -40,8 +40,8 @@ Local verification did not retrain, search, predict, install model frameworks or
 
 SCIENTIFIC_AUDIT.md, ERROR_ANALYSIS.md, RESULTS_INTERPRETATION.md and STATISTICAL_CLAIMS_DECISION.md are complete. Full-precision derived tables live in results/phase4/, eight new figures in figures/phase4/. Recommend descriptive Path A. All 91 Phase 3 artifacts and source/canonical/DOCX hashes remain unchanged.
 
-- Manuscript synchronization has not started. Old scores/HPs/counts, LSTM winner/only-positive-R2, H1 acceptance, flattening causality and above $800 recorded-price narrative require later revision.
+- Phase 5 has replaced stale scores/HPs/counts and unsupported winner/significance/flattening/price claims in the working DOCX; originals and Phase 3/4 evidence are unchanged.
 - Official NVIDIA 2021/2024 events match CSV. Exact vendor/dividend/volume/point-in-time adjustment semantics and exchange-calendar completeness remain unverified.
-- Formal significance is unestablished. Any new post-exposure test would be exploratory/supplementary; no test was run and hypotheses remain unchanged.
-- References, applicable SOP, rendering and defense preparation remain unresolved. Exact legacy figures ZIP and SOP Jur TI.zip were missing at Phase 1; timestamped SOP archive is separately preserved.
-- Phase 5 NOT STARTED. DOCX/title unchanged. NOT sidang-ready.
+- Formal significance is unestablished. Descriptive Path A is implemented; supervisor review of faculty hypothesis-heading requirements remains. No formal test was run.
+- References, applicable SOP and defense preparation remain unresolved. Phase 5 rendering is verified separately; final faculty/page aesthetics remain later work. Exact legacy figures ZIP and SOP Jur TI.zip were missing at Phase 1; timestamped SOP archive is separately preserved.
+- Only the authorized working DOCX changes in Phase 5; original title/source files preserved. Phase 6 NOT STARTED. NOT sidang-ready.
