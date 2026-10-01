@@ -1,0 +1,35 @@
+{
+  "phase": "3R-A",
+  "phase2_parent_commit": "b64add3be2551da389db623a21ed37ecd872c14b",
+  "failure_evidence_commit": "614bed7e661d98be06edf7d8d1286bdd64e26a3f",
+  "inputs": {
+    "ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": {
+      "source": "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "bytes": 81530,
+      "sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f"
+    },
+    "NVidia_stock_history.csv": {
+      "source": "NVidia_stock_history.csv",
+      "bytes": 776541,
+      "sha256": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+    },
+    "phase2_validation.json": {
+      "source": "logs/phase2_validation.json",
+      "bytes": 10966,
+      "sha256": "85d9e7bc149a061ebf19fb3e584bc693f7146171199fb943364913e4fcaaea0d"
+    },
+    "phase3_runtime.py": {
+      "source": "colab/phase3_runtime.py",
+      "bytes": 33094,
+      "sha256": "94f0a979079ceebb7739fad86dff777fe4986a5c8bc1467ad7cc2b87e013e360"
+    },
+    "import_phase3_colab_results.py": {
+      "source": "scripts/import_phase3_colab_results.py",
+      "bytes": 20526,
+      "sha256": "2d45f783637eba37246cbffbebbf94cbe3eaaa5aec3b2807df561f826012ce0d"
+    }
+  },
+  "manifest_self_hash": "Excluded from its own list; root copy and runner bind its SHA-256.",
+  "methodology": "Canonical statements only; AST partitioning changes scheduling, not scientific logic.",
+  "training_executed_during_packaging": false
+}

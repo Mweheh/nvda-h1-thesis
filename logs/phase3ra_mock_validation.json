@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "tests_run": 18,
+  "failures": 0,
+  "errors": 0,
+  "fixtures": "synthetic prices and artifacts; temporary directories only",
+  "training_executed": false,
+  "canonical_model_inference_executed": false
+}

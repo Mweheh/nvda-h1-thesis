@@ -2,7 +2,8 @@
 
 **Phase 1 PASS and frozen** at c728f88b25cf2139b76dd5d2d503cf322286da01.
 **Phase 2 PASS: surgical notebook repair and lightweight verification only.**
-**Phase 3 FAIL at environment preflight. Model selection/training NOT STARTED.**
+**Phase 3 FAIL at local environment preflight. Model selection/training NOT STARTED.**
+**Phase 3R-A PASS for Colab package preparation; verification is recorded in logs/phase3ra_verification.json.**
 **Canonical final metrics NOT FROZEN. Phase 4 NOT STARTED. NOT sidang-ready.**
 
 Phase 2 changed only the authorized working notebook, nine permitted documents, and verification/research evidence under logs/. No model training/tuning, DOCX edit, source edit, title change, or new model family occurred.
@@ -32,4 +33,14 @@ Hardware: AMD A4-9120e, two CPU cores, approximately 11.46 GiB RAM, AMD Radeon R
 
 Stopped at Section D as instructed. No tuner/CV search, model fit, primary prediction, canonical metric file, selection freeze, trained model, or PASS commit was produced. The mandatory validator repeated the already-exposed Phase 2 persistence reference calculation only. No post-test retuning occurred. Stale model/hyperparameter/significance placeholders remain unresolved.
 
-See results/environment.json, results/requirements_frozen.txt and logs/phase3_failure.json. The requirements file is explicitly a partial preflight inventory, not a usable or approved full training lock. Failure evidence is retained uncommitted; Phase 1/2 commits are unchanged. Resume requires a functioning compatible training environment before the frozen protocol can execute.
+See results/environment.json, results/requirements_frozen.txt and logs/phase3_failure.json. The requirements file is explicitly a partial preflight inventory, not a usable or approved full training lock. Failure evidence is preserved in commit 614bed7e661d98be06edf7d8d1286bdd64e26a3f, subject Record Phase 3 environment preflight failure. Phase 1/2 commits are unchanged. The canonical training strategy is now Google Colab; local Windows CPU/Python is not the canonical training environment.
+
+## Phase 3R-A recovery package
+
+Only operational execution/transfer code, input copies, verification evidence and the five authorized documents changed. The canonical Phase 2 notebook, all nine original sources, working manuscript, target, features, window, splits and search spaces remain unchanged. No local TensorFlow/training dependencies were installed. Colab was not opened or executed for training in this task.
+
+The runner executes exact canonical notebook statements, with selection separated from fixed final fits and final inference. It probes actual Colab Python/packages/hardware, repairs only missing or demonstrably incompatible imports, and records resolved versions. GPU model is detected, not assumed; CPU training requires explicit ACCEPT CPU. Completed, context-bound checkpoints support operational resume; partial inference prevents a new inference/selection attempt. Freeze validation precedes inference, and exposure markers forbid retuning.
+
+All 99 preparation checks and 18 synthetic package/import/guard checks passed. The latter use temporary artificial evidence, not model performance. Final package checks cover syntax, notebook schema, copies/manifests, ZIP contents, immutable hashes, scope and whitespace. Canonical Colab framework execution, full searches/refits, artifacts and four-model final evaluation remain unverified and incomplete. No primary prediction or model metric was generated. The repeated persistence calculation is disclosed as an already-exposed reference baseline.
+
+Manual next step: follow colab/README_PHASE3_COLAB.md, open the runner in Colab, upload the input ZIP and run environment/preparation cells first. Full training is a later user execution, outside Phase 3R-A. Phase 4 NOT STARTED; NOT sidang-ready.

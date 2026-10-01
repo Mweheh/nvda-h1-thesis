@@ -1,0 +1,114 @@
+{
+  "phase": "3R-A",
+  "status": "PASS",
+  "phase2_checks_passed": 99,
+  "training_executed": false,
+  "counts": {
+    "raw": 6442,
+    "after_cleaning": 6442,
+    "after_date_filter": 2430,
+    "before_feature_dropna": 2430,
+    "after_feature_dropna": 2380,
+    "canonical_samples": 2321
+  },
+  "shapes": {
+    "X_window_raw": [
+      2321,
+      60,
+      25
+    ],
+    "X_train_seq": [
+      1856,
+      60,
+      25
+    ],
+    "X_test_seq": [
+      465,
+      60,
+      25
+    ],
+    "X_train_flat": [
+      1856,
+      1500
+    ],
+    "X_test_flat": [
+      465,
+      1500
+    ],
+    "y_train_seq": [
+      1856
+    ],
+    "y_test_seq": [
+      465
+    ],
+    "X_fit_seq": [
+      1670,
+      60,
+      25
+    ],
+    "X_val_seq": [
+      186,
+      60,
+      25
+    ],
+    "y_fit_seq": [
+      1670
+    ],
+    "y_val_seq": [
+      186
+    ]
+  },
+  "dates": {
+    "train": {
+      "first": "2015-06-10",
+      "last": "2022-10-20"
+    },
+    "test": {
+      "first": "2022-10-21",
+      "last": "2024-08-28"
+    }
+  },
+  "immutable_integrity": [
+    {
+      "path": "DAFTAR_REFERENSI_LENGKAP.md",
+      "sha256": "68f6f14770fc938735f80680aac2edd9d7152a5f42aa2858687cb2254e6ad706"
+    },
+    {
+      "path": "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "sha256": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57"
+    },
+    {
+      "path": "NVidia_stock_history.csv",
+      "sha256": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+    },
+    {
+      "path": "Panduan_Lengkap_ML_NVDA.html",
+      "sha256": "dc469be05afd0d2457bb21b97e17e7f6c3a71c0692b8a0b894f6d9573c99d4ec"
+    },
+    {
+      "path": "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "sha256": "2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v4.docx",
+      "sha256": "f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v5.docx",
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v6.docx",
+      "sha256": "ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175"
+    },
+    {
+      "path": "SOP Jur TI-20260916T171732Z-1-001.zip",
+      "sha256": "2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98"
+    },
+    {
+      "path": "working/SKRIPSI_MASTER_WORKING.docx",
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    }
+  ],
+  "working_notebook_sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f"
+}

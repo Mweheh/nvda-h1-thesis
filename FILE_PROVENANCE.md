@@ -45,8 +45,28 @@ logs/sha256_manifest.json remains the immutable Phase 1 snapshot, including its 
 
 ## Phase 3 failed preflight provenance
 
-Parent Git checkpoint remains b64add3be2551da389db623a21ed37ecd872c14b. No Phase 3 commit was created. Canonical working notebook remains 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f; the original Fixed source, CSV, manuscripts, reference sources and SOP remain unchanged. The Phase 2 validator and its frozen report were not edited.
+The failed attempt began at b64add3be2551da389db623a21ed37ecd872c14b. No Phase 3 PASS commit was created; failure-only evidence was subsequently committed at 614bed7e661d98be06edf7d8d1286bdd64e26a3f. Canonical working notebook remains 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f; the original Fixed source, CSV, manuscripts, reference sources and SOP remain unchanged. The Phase 2 validator and its frozen report were not edited.
 
 New failure-only evidence: results/environment.json, results/requirements_frozen.txt, logs/phase3_preconditions.json, logs/phase3_preparation_validation.json, logs/phase3_failure.json and logs/phase3_environment_research.md. The failure report records SHA-256 values for the environment/precondition/preparation artifacts and recomputed hashes for all nine originals plus the working DOCX. No trained-model/result/run-manifest artifacts exist.
 
-Only PROJECT_STATE.md, DECISIONS.md, EXPERIMENT_PROTOCOL.md and this provenance document receive failed-preflight status updates. Claim placeholders are not replaced; no new primary scientific evidence exists. All failure evidence remains uncommitted under the user’s PASS-only commit gate.
+Only PROJECT_STATE.md, DECISIONS.md, EXPERIMENT_PROTOCOL.md and this provenance document receive failed-preflight status updates. Claim placeholders are not replaced; no new primary scientific evidence exists. The later Phase 3R-A instruction explicitly authorized preserving this failure-only evidence; commit 614bed7e661d98be06edf7d8d1286bdd64e26a3f contains it without claiming experiment PASS.
+
+## Phase 3R-A package provenance
+
+Lineage: Phase 1 c728f88b25cf2139b76dd5d2d503cf322286da01 -> Phase 2 b64add3be2551da389db623a21ed37ecd872c14b -> failure-evidence commit 614bed7e661d98be06edf7d8d1286bdd64e26a3f (Record Phase 3 environment preflight failure) -> one recovery-package commit, subject Prepare canonical Colab execution for Phase 3. The final recovery SHA is obtained from Git; it cannot be embedded into its own contents.
+
+Canonical notebook before/after recovery: 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f. Original Fixed/CSV and all source/manuscript hashes above remain unchanged. No canonical notebook, Phase 2 validator/report, original or DOCX edit occurred. logs/phase3ra_preflight.json records the 99-check revalidation and immutable source hashes; logs/phase3ra_verification.json records the final package gate.
+
+Input copies are listed in colab/input_manifest.json and its identical colab/input/input_manifest.json. Helpers are necessary for orchestration/export/import validation; no manuscript/reference/SOP is bundled. Every input is a byte copy of the listed repository source. Manifest SHA-256: 384746a1bb11ad4a7d405ae1375396952cd7506fd8e6ccc344b9c5b75ececf20. Deterministic upload ZIP colab/phase3_input_bundle.zip SHA-256: a4ec7ca4e4436ed2159773d44b9a180dc343b6df50e4bd6bfde6d14d47370ab3.
+
+| Input copy under colab/input/ | SHA-256 |
+|---|---|
+| ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb | 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f |
+| NVidia_stock_history.csv | ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac |
+| phase2_validation.json | 85d9e7bc149a061ebf19fb3e584bc693f7146171199fb943364913e4fcaaea0d |
+| phase3_runtime.py | 94f0a979079ceebb7739fad86dff777fe4986a5c8bc1467ad7cc2b87e013e360 |
+| import_phase3_colab_results.py | 2d45f783637eba37246cbffbebbf94cbe3eaaa5aec3b2807df561f826012ce0d |
+
+The generated runner binds both manifest and archive hashes. The input ZIP contains phase3_input/ with these five files plus the manifest; originals were copied, never moved. The executed notebook/model outputs will exist only after later manual Colab execution. No actual output bundle was fabricated.
+
+logs/test_phase3ra_package.py creates explicitly synthetic temporary fixtures; logs/phase3ra_mock_validation.json records 18 passing tests. Tests do not train, invoke canonical inference or import fabricated results into this repository. logs/phase3ra_runtime_research.md cites official package/platform documentation. Bootstrap mocks do not install any package locally. No memory or source/reference file was edited.

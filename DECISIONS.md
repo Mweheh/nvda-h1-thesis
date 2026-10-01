@@ -280,8 +280,76 @@ Follow the explicit Section D stop rule: PHASE 3 FAIL. Do not install/upgrade/do
 
 ### Consequences
 
-All canonical model selection, model fits, final predictions, model metrics and freeze artifacts remain absent. Existing source/canonical notebook/Phase 2 evidence are preserved. Environment and failure evidence remain uncommitted. A functioning compatible runtime is required to resume the same frozen protocol.
+All canonical model selection, model fits, final predictions, model metrics and freeze artifacts remain absent. Existing source/canonical notebook/Phase 2 evidence are preserved. Environment and failure evidence were subsequently preserved in recovery commit 614bed7e661d98be06edf7d8d1286bdd64e26a3f. A functioning compatible runtime is required to resume the same frozen protocol.
 
 ### Status
 
 FAIL — dependency readiness. Phase 4 NOT STARTED. No scientific performance conclusion.
+
+## Phase 3R-A decisions
+
+### D15 Canonical runtime recovery
+
+#### Evidence
+
+The local Phase 3 dependency gate failed before training; methodology and 99 preparation checks passed. User explicitly chooses Colab. CPU-only hardware itself is not a scientific invalidity.
+
+#### Alternatives
+
+Build Windows CUDA/install system packages; run partial algorithms locally; prepare a Colab execution package.
+
+#### Decision
+
+Use Colab for canonical training, detect actual accelerator/environment, require intentional CPU acceptance for expensive execution. Bootstrap tests actual imports, installs missing prerequisites, rechecks dependents, and repairs only imports still incompatible. Do not guess version pins; record exact resolved versions. Resume requests only previously recorded versions if needed.
+
+#### Consequences
+
+Local Windows is not canonical. Actual Colab compatibility, availability and performance are not established by this task. Installation may require a session restart before preparation/training.
+
+#### Status
+
+IMPLEMENTED; bootstrap behavior checked with mocks. No actual Colab installation or training.
+
+### D16 Preserve scientific source through thin orchestration
+
+#### Evidence
+
+Frozen canonical code already contains separate selection and final-refit statements. Its mixed cells require selection to finish before the four-model freeze.
+
+#### Alternatives
+
+Rewrite scientific functions; edit canonical notebook; execute exact canonical AST statement partitions with an operational wrapper.
+
+#### Decision
+
+Keep the canonical notebook byte-identical. Execute original statements; partition only the existing DL selection/refit seam and RF fit/predict seam. Save an executed canonical copy plus fragment-source hashes. Keep target, 25 features, 60-day windows, dates, search spaces/budgets, epochs policy and evaluators unchanged.
+
+#### Consequences
+
+The helper is execution/artifact orchestration, not a replacement forecasting implementation. Exact statement partition coverage is tested. Plotting/legacy Excel cells are not needed for this evidence package; required evidence is exported from canonical arrays/results.
+
+#### Status
+
+IMPLEMENTED AND STATICALLY VERIFIED; canonical model cells not executed in Phase 3R-A.
+
+### D17 Freeze, exposure and operational checkpoints
+
+#### Evidence
+
+User requires the four-model selection freeze before final metrics and safe recovery from interrupted Colab sessions. Final-test exposure cannot be undone; legacy persistence/test exposure remains disclosed.
+
+#### Alternatives
+
+Restart searches freely; resume partial tuner/inference state; accept only completed checkpoints bound to immutable inputs, environment and configuration.
+
+#### Decision
+
+Save completed searches, histories, selected parameters and final models immediately. Hash the full selection freeze before fitting/evaluation; verify it before inference. Write INFERENCE_STARTED before prediction and FINAL_TEST_EXPOSED after prediction export. Block selection/refitting after either marker. Completed exposed runs support verification/export only; interrupted inference stops for review. No automatic retuning.
+
+#### Consequences
+
+Checkpoint resume preserves scientific configuration and requires the same recorded context. A partial search without a completed checkpoint is not silently reused. Archive checks, exact inventory hashing and independent metric recomputation gate local import. Existing local failure-only environment files are archived before valid replacement; immutable sources cannot be import destinations.
+
+#### Status
+
+IMPLEMENTED; deterministic synthetic rejection/round-trip checks passed. No real trained checkpoint or test prediction exists.
