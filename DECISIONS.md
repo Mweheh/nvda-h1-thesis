@@ -263,3 +263,25 @@ No source/DOCX changes. Temporary lightweight validation dependencies are provis
 ### Status
 
 IMPLEMENTED AND VERIFIED FOR PHASE 2; expensive model execution PENDING PHASE 3.
+
+## D14 Stop Phase 3 at missing dependency gate
+
+### Evidence
+
+Clean Phase 2 checkpoint, expected hashes and 99-check revalidation passed. Default Python 3.14.7 lacks TensorFlow, Keras, KerasTuner, XGBoost and other notebook dependencies. No complete training environment was found among registered interpreter/tool locations inspected. Exact import failures and available versions are in results/environment.json.
+
+### Alternatives
+
+Install guessed replacement versions; reinterpret the training environment; perform partial model runs; stop and preserve exact preflight evidence.
+
+### Decision
+
+Follow the explicit Section D stop rule: PHASE 3 FAIL. Do not install/upgrade/downgrade, select guessed versions, change research code, train partial models or create a claimed PASS commit.
+
+### Consequences
+
+All canonical model selection, model fits, final predictions, model metrics and freeze artifacts remain absent. Existing source/canonical notebook/Phase 2 evidence are preserved. Environment and failure evidence remain uncommitted. A functioning compatible runtime is required to resume the same frozen protocol.
+
+### Status
+
+FAIL — dependency readiness. Phase 4 NOT STARTED. No scientific performance conclusion.

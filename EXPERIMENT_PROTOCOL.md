@@ -27,3 +27,11 @@ RUN_PHASE3=False and assertions prevent training by default. Exact Phase 3 versi
 logs/phase2_validation.json records actual preprocessing/scalers/sample/split assertions and persistence only. No trained primary predictions, selected parameters, rankings or inferential results exist. Historical test exposure remains disclosed. Existing differing search budgets are retained rather than redesigned into nested CV.
 
 Primary API reasoning is recorded in logs/phase2_api_research.md. Phase 3 must record environment/data/code hashes, run IDs, date manifests, selection histories, locked parameters/durations, final predictions and artifact hashes. Formal inferential claims need a justified method accounting for paired, serially dependent errors, or wording revision.
+
+## Phase 3 preflight attempt
+
+Preconditions and independent count/date/shape revalidation passed. Execution stopped at the required-library gate: no complete functioning model environment was found. Selection/training and canonical final-test evaluation did not begin. No architecture, feature, target, hyperparameter, epoch, search-space or evaluator change occurred.
+
+The unchanged Phase 2 validator was executed in memory with its report destination redirected to temporary storage, preserving logs/phase2_validation.json byte-for-byte. Its already-exposed persistence calculation was repeated solely because revalidation was explicitly required. logs/phase3_preparation_validation.json labels this separately from canonical experiment evidence.
+
+results/requirements_frozen.txt is a failed-preflight inventory of actual existing versions, not a selected replacement environment or full training lock. No model-selection freeze or canonical results were fabricated. Failure evidence is in logs/phase3_failure.json; Phase 4 is not started.

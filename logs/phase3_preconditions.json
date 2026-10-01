@@ -1,0 +1,24 @@
+{
+  "initial_git_status_short": "",
+  "initial_git_status_returncode": 0,
+  "head": "b64add3be2551da389db623a21ed37ecd872c14b",
+  "phase2_ancestor": true,
+  "hashes": {
+    "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+    "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+    "NVidia_stock_history.csv": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+  },
+  "expected_hashes": {
+    "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+    "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+    "NVidia_stock_history.csv": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+  },
+  "notebook_parse": "PASS",
+  "seed": 42,
+  "phase2_lightweight_validation": "PASS",
+  "status": "PASS",
+  "phase2_checks_passed": 99,
+  "canonical_counts_recomputed_match": true,
+  "phase2_report_preserved": true,
+  "baseline_note": "Phase 2 validator repeats its already-exposed persistence calculation only; no primary model prediction or metric was produced."
+}

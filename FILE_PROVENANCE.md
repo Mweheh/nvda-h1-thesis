@@ -42,3 +42,11 @@ Source directories are reserved, not copies. External skill/template assets were
 Git lineage: Phase 1 commit c728f88b25cf2139b76dd5d2d503cf322286da01, subject Establish thesis research contract and evidence freeze; the Phase 2 repair is a single descendant commit with subject Repair H+1 forecasting pipeline and isolate final test, created only after the gates pass. Its SHA is available in Git history and the completion report; it is not embedded into its own content.
 
 logs/sha256_manifest.json remains the immutable Phase 1 snapshot, including its historical working-copy hash. Current notebook hash and all nine unchanged original hashes plus the unchanged working DOCX are in logs/phase2_validation.json. No original moved or edited; no DOCX changed. logs/phase2_preconditions.json records clean starting status, source hash and ancestry checkpoint. logs/validate_phase2.py records deterministic verification, not model training. logs/phase2_api_research.md records primary documentation used for selection/scaler/boundary choices.
+
+## Phase 3 failed preflight provenance
+
+Parent Git checkpoint remains b64add3be2551da389db623a21ed37ecd872c14b. No Phase 3 commit was created. Canonical working notebook remains 931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f; the original Fixed source, CSV, manuscripts, reference sources and SOP remain unchanged. The Phase 2 validator and its frozen report were not edited.
+
+New failure-only evidence: results/environment.json, results/requirements_frozen.txt, logs/phase3_preconditions.json, logs/phase3_preparation_validation.json, logs/phase3_failure.json and logs/phase3_environment_research.md. The failure report records SHA-256 values for the environment/precondition/preparation artifacts and recomputed hashes for all nine originals plus the working DOCX. No trained-model/result/run-manifest artifacts exist.
+
+Only PROJECT_STATE.md, DECISIONS.md, EXPERIMENT_PROTOCOL.md and this provenance document receive failed-preflight status updates. Claim placeholders are not replaced; no new primary scientific evidence exists. All failure evidence remains uncommitted under the user’s PASS-only commit gate.

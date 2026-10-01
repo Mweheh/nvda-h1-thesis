@@ -1,0 +1,132 @@
+{
+  "phase": "3",
+  "status": "FAIL",
+  "gate": "D. ENVIRONMENT PREFLIGHT",
+  "parent_commit": "b64add3be2551da389db623a21ed37ecd872c14b",
+  "preconditions": "PASS",
+  "counts_dates_shapes_recomputed_match": true,
+  "reason": "No functioning project training environment found; required model libraries are absent. User requires stopping rather than guessing replacement versions.",
+  "default_missing_required_libraries": [
+    "tensorflow",
+    "keras",
+    "keras-tuner",
+    "scikit-learn",
+    "xgboost",
+    "scipy",
+    "ta",
+    "joblib",
+    "matplotlib",
+    "seaborn",
+    "google-colab"
+  ],
+  "exact_import_errors": {
+    "tensorflow": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'tensorflow'"
+    },
+    "keras": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'keras'"
+    },
+    "keras_tuner": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'keras_tuner'"
+    },
+    "xgboost": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'xgboost'"
+    },
+    "matplotlib": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'matplotlib'"
+    },
+    "seaborn": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'seaborn'"
+    },
+    "google.colab": {
+      "returncode": 1,
+      "last_error_line": "ModuleNotFoundError: No module named 'google.colab'"
+    }
+  },
+  "phase2_preparation_checks_passed": 99,
+  "model_selection_started": false,
+  "selected_hyperparameters": null,
+  "selected_epochs": null,
+  "tree_cv_executed": false,
+  "model_selection_freeze_created": false,
+  "final_model_fits_executed": false,
+  "final_primary_predictions_created": false,
+  "canonical_final_metrics_frozen": false,
+  "post_test_retuning": false,
+  "existing_baseline_recomputed_by_mandatory_phase2_validator": true,
+  "working_notebook_sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+  "immutable_integrity": [
+    {
+      "path": "DAFTAR_REFERENSI_LENGKAP.md",
+      "sha256": "68f6f14770fc938735f80680aac2edd9d7152a5f42aa2858687cb2254e6ad706"
+    },
+    {
+      "path": "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "sha256": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57"
+    },
+    {
+      "path": "NVidia_stock_history.csv",
+      "sha256": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+    },
+    {
+      "path": "Panduan_Lengkap_ML_NVDA.html",
+      "sha256": "dc469be05afd0d2457bb21b97e17e7f6c3a71c0692b8a0b894f6d9573c99d4ec"
+    },
+    {
+      "path": "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "sha256": "2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v4.docx",
+      "sha256": "f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v5.docx",
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v6.docx",
+      "sha256": "ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175"
+    },
+    {
+      "path": "SOP Jur TI-20260916T171732Z-1-001.zip",
+      "sha256": "2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98"
+    },
+    {
+      "path": "working/SKRIPSI_MASTER_WORKING.docx",
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    }
+  ],
+  "artifacts": {
+    "results/environment.json": "331bd659a5888047e24c03252326f64d09b13527fc2c58e1c642c89ce0f38125",
+    "results/requirements_frozen.txt": "ddc9a168441031361402a195e0933f1ec759396b64020dec3ed2440061c076e0",
+    "logs/phase3_preconditions.json": "0dca2d12432d9bb8c67813f5d324d6922e149b40081fffdac4fd8f100f206afb",
+    "logs/phase3_preparation_validation.json": "de6c7bae79c5da357506f986edb99981a281553069c68cc77090e5de5aab9cb5",
+    "logs/phase3_environment_research.md": "1e94a25def154fcdec68afe0c290968cc1f02c3ba3bea78c266cc98827b18cde"
+  },
+  "commit_created": false,
+  "phase4_started": false,
+  "not_created": [
+    "logs/phase3_model_selection_freeze.json",
+    "results/metrics_final.csv",
+    "results/baseline_metrics.csv",
+    "results/predictions_final.csv",
+    "results/hyperparameters_final.json",
+    "results/run_manifest.json",
+    "results/models/",
+    "results/executed/"
+  ],
+  "remaining_scientific_manuscript_blockers": [
+    "Fresh four-model evidence",
+    "H1/significance unsupported pending formal justified test or wording revision",
+    "Historical test exposure disclosure",
+    "Vendor adjustment/calendar verification",
+    "Manuscript/reference/SOP audit; no DOCX revised"
+  ]
+}
