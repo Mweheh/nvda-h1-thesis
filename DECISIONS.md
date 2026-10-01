@@ -353,3 +353,27 @@ Checkpoint resume preserves scientific configuration and requires the same recor
 #### Status
 
 IMPLEMENTED; deterministic synthetic rejection/round-trip checks passed. No real trained checkpoint or test prediction exists.
+
+## D18 Accept and freeze the completed canonical Colab evidence
+
+### Evidence
+
+Independent local verification passes 347 checks: all input/original hashes, returned archive 60631f76fdccac6322d2d327c1bcdd4364ba4925dd730ed6a6e47ba56b07b8e4, 91 artifact hashes, 465 aligned targets, independently recomputed metrics, selected HP/epochs against trials/CV/history, exact canonical source/fragment trace and strict freeze/inference/exposure chronology. Bootstrap restart provenance resolves before successful model execution. Colab recorded native model loading; local framework versions are unavailable.
+
+### Alternatives
+
+Reject solely because historical bootstrap logs contain FAIL; retune poor results; accept metadata without independent checks; freeze the verified evidence with explicit limits.
+
+### Decision
+
+Freeze the actual results, including poor primary-model performance and strong persistence level accuracy. Create one official Phase 3 PASS commit, then begin the explicitly authorized Phase 4 analysis. No training, search, prediction alteration, dependency installation or DOCX edit.
+
+### Consequences
+
+Old results and HPs lose canonical status. Native local loading is not claimed; independent verification covers hashes/container/config/evidence consistency. No post-test retuning is found in records; legacy holdout exposure remains disclosed. Phase 4 may interpret fixed results but cannot change the experiment. Statistical H1 acceptance remains unsupported.
+
+### Status
+
+PHASE 3 VERIFIED PASS; commit gated by staged-byte/whitespace/source verification. Phase 4 follows that commit without another approval.
+
+The Phase 3 commit gate found that legacy kt_lstm/ and kt_gru/ ignore patterns also hid completed tuner evidence under results/. Their scope is narrowed to /kt_lstm/ and /kt_gru/ at repository root only, preserving transient exclusion while tracking every frozen trial artifact. This is a two-line control fix, not a scientific change.

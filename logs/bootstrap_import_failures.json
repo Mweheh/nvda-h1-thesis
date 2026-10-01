@@ -1,0 +1,58 @@
+{
+  "numpy": {
+    "returncode": 0,
+    "error": ""
+  },
+  "pandas": {
+    "returncode": 0,
+    "error": ""
+  },
+  "scikit-learn": {
+    "returncode": 0,
+    "error": ""
+  },
+  "tensorflow": {
+    "returncode": 0,
+    "error": ""
+  },
+  "keras": {
+    "returncode": 0,
+    "error": ""
+  },
+  "keras-tuner": {
+    "returncode": 1,
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import keras_tuner\nModuleNotFoundError: No module named 'keras_tuner'\n"
+  },
+  "xgboost": {
+    "returncode": 0,
+    "error": ""
+  },
+  "scipy": {
+    "returncode": 0,
+    "error": ""
+  },
+  "ta": {
+    "returncode": 1,
+    "error": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import ta\nModuleNotFoundError: No module named 'ta'\n"
+  },
+  "matplotlib": {
+    "returncode": 0,
+    "error": ""
+  },
+  "seaborn": {
+    "returncode": 0,
+    "error": ""
+  },
+  "joblib": {
+    "returncode": 0,
+    "error": ""
+  },
+  "openpyxl": {
+    "returncode": 0,
+    "error": ""
+  },
+  "nbformat": {
+    "returncode": 0,
+    "error": ""
+  }
+}

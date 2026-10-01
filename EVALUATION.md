@@ -14,8 +14,27 @@ DA compares actual and predicted changes against the SAME origin Close_t, never 
 
 The evaluator rejects mismatched lengths, nonfinite arrays, unsupported model names, nonpositive actuals and constant actuals. It stores full-precision metrics and explicit origin/target dates/current prices/actuals/predictions. Primary names are exactly LSTM, GRU, XGBoost, Random Forest; repeated evaluation replaces that model's entry. Persistence is separately stored as REFERENCE BASELINE. Before summary/export, exactly one entry for each primary name and common dates/actual values are asserted. Presentation rounding does not modify stored metrics. Negative R2 remains visible in plots.
 
-## Phase 2 reference calculation only
+## Phase 2 reference calculation only (historical)
 
 On 465 final dates (2022-10-21 through 2024-08-28), persistence yielded RMSE 2.2456766406, MAE 1.3670465080, MAPE 2.3847026995%, R2 0.9957626556, DA 0.2150537634%. These values describe the frozen recorded-price series and this split only. They are a lightweight baseline calculation, not a Phase 3 four-model experiment or an approved manuscript replacement.
 
-No new LSTM/GRU/XGBoost/RF scores or rankings were produced. Old numbers and old hyperparameters are STALE — REQUIRE PHASE 3 RE-RUN. Significance, profitable trading and universal R2 thresholds are unsupported without specific evidence. Legacy test exposure and source adjustment uncertainty remain disclosed.
+At Phase 2, no new LSTM/GRU/XGBoost/RF scores or rankings were produced. Those placeholders are now superseded by the canonical Phase 3 section below; old manuscript numbers and hyperparameters remain stale. Significance, profitable trading and universal R2 thresholds are unsupported without specific evidence. Legacy test exposure and source adjustment uncertainty remain disclosed.
+
+## Canonical Phase 3 evaluation supersedes old placeholders
+
+The earlier Phase 2 section is historical. Fresh canonical four-model and persistence evidence now exists in results/metrics_final.csv, baseline_metrics.csv and predictions_final.csv. Their exact formulas above are unchanged. Independent stdlib recomputation is recorded in logs/phase3_local_final_verification.json (relative tolerance 1e-9, absolute tolerance 1e-10). DA uses each row's Close_t; no adjacent-prediction calculation.
+
+| Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
+|---|---:|---:|---:|---:|---:|
+| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096039 | -0.13485835530015611 | 43.87096774193548 |
+| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587658 | 0.086700172003245202 | 44.731182795698928 |
+| XGBoost | 43.169711987919094 | 29.175598331164288 | 36.76924854190554 | -0.56587692317170823 | 44.516129032258064 |
+| Random Forest | 43.109409457460195 | 29.027957930513608 | 36.460080514308494 | -0.56150532161182487 | 45.376344086021504 |
+
+Persistence REFERENCE BASELINE:
+
+| Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
+|---|---:|---:|---:|---:|---:|
+| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850258 | 0.99576265559352262 | 0.21505376344086022 |
+
+Old manuscript numbers and configurations are stale. New scores are descriptive evidence on this historically exposed holdout; they do not establish formal significance, profitable trading or universal superiority. Presentation rounding does not change the frozen CSVs. Phase 4 adds diagnostics without redefining primary metrics.

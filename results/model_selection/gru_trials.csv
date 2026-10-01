@@ -1,0 +1,9 @@
+trial_id,status,score,best_step,hyperparameters
+0,COMPLETED,0.06437626481056213,28,"{""dense_units"": 32, ""dropout"": 0.1, ""learning_rate"": 0.005977728042983696, ""units_1"": 192, ""units_2"": 64}"
+1,COMPLETED,0.037927549332380295,5,"{""dense_units"": 32, ""dropout"": 0.30000000000000004, ""learning_rate"": 0.0003069273045576997, ""units_1"": 96, ""units_2"": 16}"
+2,COMPLETED,0.12681591510772705,1,"{""dense_units"": 16, ""dropout"": 0.4, ""learning_rate"": 0.008547485565344062, ""units_1"": 256, ""units_2"": 128}"
+3,COMPLETED,0.04084332659840584,13,"{""dense_units"": 32, ""dropout"": 0.30000000000000004, ""learning_rate"": 0.0009749332269823054, ""units_1"": 32, ""units_2"": 32}"
+4,COMPLETED,0.03964289650321007,4,"{""dense_units"": 32, ""dropout"": 0.30000000000000004, ""learning_rate"": 0.0001385536126653817, ""units_1"": 256, ""units_2"": 64}"
+5,COMPLETED,0.05420943349599838,5,"{""dense_units"": 64, ""dropout"": 0.4, ""learning_rate"": 0.00044412650444693207, ""units_1"": 32, ""units_2"": 96}"
+6,COMPLETED,0.03424987569451332,13,"{""dense_units"": 32, ""dropout"": 0.2, ""learning_rate"": 0.0005509513888645584, ""units_1"": 32, ""units_2"": 112}"
+7,COMPLETED,0.0450507327914238,0,"{""dense_units"": 32, ""dropout"": 0.5, ""learning_rate"": 0.0010277342442932575, ""units_1"": 224, ""units_2"": 32}"

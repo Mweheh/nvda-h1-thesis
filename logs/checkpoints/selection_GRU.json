@@ -1,0 +1,117 @@
+{
+  "created_at": "2026-10-01T13:23:48.927587+00:00",
+  "context_sha256": "01aeb5117f9b216a251d6db7f09b21e1c2ba9de81ad4f059595e7c47dcd1469d",
+  "payload": {
+    "parameters": {
+      "units_1": 32,
+      "dropout": 0.2,
+      "units_2": 112,
+      "dense_units": 32,
+      "learning_rate": 0.0005509513888645584
+    },
+    "hp_config": {
+      "space": [
+        {
+          "class_name": "Int",
+          "config": {
+            "name": "units_1",
+            "default": null,
+            "conditions": [],
+            "min_value": 32,
+            "max_value": 256,
+            "step": 32,
+            "sampling": "linear"
+          }
+        },
+        {
+          "class_name": "Float",
+          "config": {
+            "name": "dropout",
+            "default": 0.1,
+            "conditions": [],
+            "min_value": 0.1,
+            "max_value": 0.5,
+            "step": 0.1,
+            "sampling": "linear"
+          }
+        },
+        {
+          "class_name": "Int",
+          "config": {
+            "name": "units_2",
+            "default": null,
+            "conditions": [],
+            "min_value": 16,
+            "max_value": 128,
+            "step": 16,
+            "sampling": "linear"
+          }
+        },
+        {
+          "class_name": "Int",
+          "config": {
+            "name": "dense_units",
+            "default": null,
+            "conditions": [],
+            "min_value": 16,
+            "max_value": 64,
+            "step": 16,
+            "sampling": "linear"
+          }
+        },
+        {
+          "class_name": "Float",
+          "config": {
+            "name": "learning_rate",
+            "default": 0.0001,
+            "conditions": [],
+            "min_value": 0.0001,
+            "max_value": 0.01,
+            "step": null,
+            "sampling": "log"
+          }
+        }
+      ],
+      "values": {
+        "units_1": 32,
+        "dropout": 0.2,
+        "units_2": 112,
+        "dense_units": 32,
+        "learning_rate": 0.0005509513888645584
+      }
+    },
+    "selected_epoch": 5,
+    "search_seed": 42,
+    "trials": 8
+  },
+  "artifacts": {
+    "results/model_selection/gru_trials.csv": "8eecd8cf7cb6563d223b35c22313a831c9e3b6a92ded017300b2e6745e8330a2",
+    "results/model_selection/gru_history.csv": "cc15aa91ec526f05430486c5dce9c71eb34acfadae7ae90ad39874d5384f7ef6",
+    "results/model_selection/tuners/kt_gru/gru_nvda/oracle.json": "6c4d66bc8d6a16b0d229f795bfa25e9fe10536a24dada3b4d6b2411cda7091ed",
+    "results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5": "32040d4485717292da6f42aea4d8b61a43d960a1f3df398f75ed04103e4304d8",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json": "6405938053713e7f04c6ebe99e4930c76b799efe27d40767323b06b4d32b5a87",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5": "71c2c926c103202bebafd4e3c76d322b8e3b0ec3a4fc0bf3f6cbe65e4fa2621b",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json": "382d110b892894e183cf813dc24a7bfd6d324af7a0cca83696a05da099778c00",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5": "fbc25dfd0b9e74dac2370e2e09e9456bc10cf7276773b89a31be2977a0d5463d",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json": "8d2e8e3dc3d7c48bbed79f8ebd0b04712a2465a94e279e5d75dfe4e3f0906d48",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5": "2034bbe3b066c0c6a016995ce0ea412fd8e700625a02ef4e652db534230b501f",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json": "8f6477a82cb0dfda9226a0b50184e56d69dbee1f3d2c8c73a02ad11d0b663740",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5": "d9ac335b99c034d81ded979ba96c36025d341690bdea12bf4a7dc5408111de9e",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json": "59b8cb66764aa9bcb609bd18e5e080ba187988c93302de38d05bd558911445aa",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5": "22e9d62ff0043f9dcfa699ab1552f6ccce03c7e5b54b20297e7d6f4c448baaec",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json": "167b6e51a148bfaf3115f0b22f1e0c99a00c7bb0c8a8551bf3f09f54520ec0f6",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5": "731681f8a610776fe7e2c2798b4ea06d7fd0d5ddc76994f51a2c448e8a50340d",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json": "88d574e7670f4367b4a0a4dc5ca142b7f9537bfd7e23ea4e4036ae1d3d2ac86c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5": "5647c5c09b1928818254948d4941fabc05350d64a5f0ea14adcbbf537e626ce2",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json": "ca61d2593767178c43735f97ca7966dc6fdac4732045a7d24e666811eb1bf711",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c"
+  }
+}

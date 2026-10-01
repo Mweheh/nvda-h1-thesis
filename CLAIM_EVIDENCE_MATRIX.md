@@ -1,47 +1,31 @@
 # Claim evidence matrix
 
-Phase 2 updates apply to the working notebook only. Original manuscript/source claims below remain historical evidence; no DOCX was edited.
+Canonical quantitative evidence is the completed Phase 3 experiment. Original manuscript/source claims remain unchanged historical text. P locators refer to logs/SKRIPSI_FINAL_v5_text.txt, not rendered pages. The old numerical placeholders below are superseded by actual artifact references; this is not a DOCX revision.
 
-Cell indices are zero-based. P locators refer to logs/SKRIPSI_FINAL_v5_text.txt paragraphs, not rendered pages. Legacy numbers are source claims, not validated H+1 results.
-
-| ID | Claim | Evidence | Status |
+| ID | Major claim / current finding | Frozen evidence and manuscript locator | Status |
 |---|---|---|---|
-| C1 | Old models share one forecasting target | Old13–14 | Contradicted: neural next-row target versus exposed flat same-row target |
-| C2 | Fixed defines future Close and difference | Fixed12 | Confirmed static |
-| C3 | Fixed uses19 features | Fixed13 versus20 output | Code25; stored19 is stale |
-| C4 | Fixed dates are perfectly aligned | Fixed14 | Structural intent; runtime date proof absent |
-| C5 | Fixed is leakage-free | Fixed43/13 | Contradicted test stopping; inner scaling unresolved |
-| C6 |6442 observations cover2015–2024 experiment | v5 P92/P102/P230/P575; CSV; HTML425–429 | Raw1999–2024 count6442; filtered EDA reports2430 |
-| C7 | v5 features are consistent | P588/P670 |8 versus18; old code 19; Fixed 25 |
-| C8 | Trees use flattened60-day windows | P567; old14 | Contradicted single-row tabular source |
-| C9 | Tuner winners match manuscript search space | P555/P558 versus P598–P602 |100/50 units outside stated candidates |
-| C10 | LSTM wins independent H+1 test | P618–P637/P645 | Legacy ranking only; no approved comparative evidence |
-| C11 | LSTM RMSE26.9047/R2.3998 | P618–P637 | Reported legacy values; not reproduced |
-| C12 | GRU RMSE33.6128/R2.0632 | P618–P637 | Reported legacy values; not reproduced |
-| C13 | XGB40.2063/-.3403, RF40.1306/-.3353 (RMSE/R2) | P618–P637 | Reported legacy values; not primary forecast evidence |
-| C14 | Only LSTM has positive R2 | P672 and GRU.0632 | Internally contradicted |
-| C15 | H1 is significantly accepted | P663/P672 | No inspected paired inferential-test support |
-| C16 | Flattening caused poor tree performance | P657 | Causal attribution unproven |
-| C17 | Literature supports universal R2.5/.3 thresholds | P646 | Primary-source support unverified |
-| C18 | Exactly476 valid test dates | Fixed65 hardcoded narrative | No date-manifest proof |
-| C19 | DA implies useful profitable buy/sell signals | Fixed65; HTML2380 onward | No evaluated strategy/cost/risk evidence |
-| C20 | Project is ready for defense | Fixed65 | Rejected; blockers open |
-| C21 | Persistence forecasting skill established | No fresh predictions | Not evaluated |
+| C1 | Old notebook families shared one target | Original notebooks, Phase 1 logs; repaired source now distinct from originals | STALE / contradicted historical implementation |
+| C2 | Current forecast is after-close H+1 Close_(t+1) | phase3_model_selection_freeze.json; run_manifest.json; executed cell12 | SUPPORTED |
+| C3 | Current ordered feature count is 25 | freeze feature_columns; executed cells13/14; v5 P588/P670 old8/18 | SUPPORTED; old counts REQUIRES REWRITE |
+| C4 | Four models share 465 target dates, 2022-10-21..2024-08-28 | predictions_final.csv; phase3_local_final_verification.json | SUPPORTED |
+| C5 | Final test absent from model selection/stopping | Exact canonical fit/search calls, executed events/checkpoints, freeze before inference; legacy exposure disclosed | SUPPORTED WITH QUALIFICATION |
+| C6 | 6442 rows all belong to 2015..2024 research period | v5 P92/P102/P230/P575; run counts: raw6442(1999..2024), filtered2430, engineered2380, samples2321 | REQUIRES REWRITE |
+| C7 | Model families share the same information | Executed cells13/14; 60x25 canonical windows, raw flattened1500 trees; XGB model num_feature | SUPPORTED WITH QUALIFICATION: representation/scaling and search budgets differ |
+| C8 | Old tree code used full flattened windows | v5 P567 versus old source; current source does, old source did not | STALE; describe current experiment |
+| C9 | Old HPs are the canonical selected values | v5 P555/P558/P598..602 versus hyperparameters_final.json/checkpoints/trials/CV | STALE; actual frozen HP evidence replaces placeholders |
+| C10 | LSTM is best under this contract | v5 P618..637/P645/P672 versus metrics_final.csv: GRU best primary error/R2, RF best primary DA | REQUIRES REWRITE |
+| C11 | LSTM RMSE26.9047, R2.3998 | Old v5 values versus actual Phase3 RMSE36.751169942166783, R2-0.13485835530015611 | STALE; metrics_final.csv canonical |
+| C12 | GRU RMSE33.6128, R2.0632 | Old v5 versus actual RMSE32.969095097845752, R2.086700172003245202 | STALE; metrics_final.csv canonical |
+| C13 | Old tree negative-R2 values/explanation | Old v5 P618..637/P656 versus actual XGB RMSE43.169711987919094/R2-0.56587692317170823; RF43.109409457460195/-0.56150532161182487 | STALE numerical evidence; old cause UNSUPPORTED |
+| C14 | Only LSTM has positive R2 | v5 P672 versus actual GRU positive, LSTM/XGB/RF negative | REQUIRES REWRITE |
+| C15 | H1/statistical superiority accepted | v5 P244..246/P672; no prespecified formal test in frozen protocol | UNSUPPORTED; differences alone are not significance |
+| C16 | Flattening destructively destroys chronology and causes failure | v5 P657; fixed lag identity persists in1500 columns, recurrent dimension differs | REQUIRES REWRITE; causation UNSUPPORTED |
+| C17 | Universal R2 thresholds justify success | v5 P646; no inspected primary support | REQUIRES EXTERNAL SOURCE; avoid arbitrary thresholds |
+| C18 | Exactly476 final samples | Historical narrative versus actual465 aligned rows | STALE; REQUIRES REWRITE |
+| C19 | DA/highR2 proves profitable investment signals | v5/guide claims; no strategy/cost/risk evidence in frozen artifacts | UNSUPPORTED |
+| C20 | Defense ready/manuscript synchronized | DOCX unchanged; audit/manuscript/reference/SOP work remains | UNSUPPORTED; NOT sidang-ready |
+| C21 | Persistence reference context | baseline_metrics.csv/predictions_final.csv: RMSE2.2456766405558195, R2.99576265559352262, DA.21505376344086022 | SUPPORTED WITH QUALIFICATION; reference-only, not fifth title model |
+| C22 | Current price history exceeds800 per share | v5 P576; CSV representation audit required | REQUIRES REWRITE / DATA AUDIT PENDING |
+| C23 | Deep Learning universally/significantly beats ensembles | v5 P92/P672; lower primary error in this cohort is observable, universal/significant conclusion unsupported | SUPPORTED WITH QUALIFICATION only for descriptive heldout error ordering |
 
-Future evidence must link claims to run IDs, hashes, dates, predictions, canonical metrics and supporting primary references. Uncertainty and negative results stay visible.
-
-## Phase 2 required evidence flags
-
-| Claim class | Required status | Reason / future evidence |
-|---|---|---|
-| Old RMSE/MAE/MAPE/R2/DA, including C10–C14 | STALE — REQUIRE PHASE 3 RE-RUN | Old tasks/representations differ; no repaired four-model run exists |
-| Old hyperparameters, including C9 | STALE — REQUIRE PHASE 3 RE-RUN | Preserve spaces, rerun selection on isolated pre-test data; no old winner approved |
-| H1 acceptance/statistical significance, C15 | UNSUPPORTED UNTIL FORMAL TEST OR WORDING REVISION | Ranking/metric differences alone do not establish significance |
-| Flattening “destructively destroys chronological structure,” C16 | OVERSTATED / REQUIRES REWRITE | Flattening removes the explicit recurrent tensor structure, but fixed lag positions remain encoded as separate tabular columns |
-| Tree-failure explanations from old negative R2, C13/C16 | STALE — REQUIRE NEW EXPERIMENT | Old task/results cannot explain repaired H+1 performance |
-| Working-copy equal target dates, C4/C18 | VERIFIED PREPARATION ONLY | Actual sample/date counts and representation equality in phase2_validation.json; model predictions pending |
-| Working-copy test isolation, C5 | REPAIRED STATICALLY; RUNTIME PENDING | Internal validation/scalers and raw CV; no test-driven search/stopping dependency |
-| Persistence reference, C21 | PHASE 2 LIGHTWEIGHT BASELINE ONLY | Same final target dates/evaluator; separate reference, not a fifth model family |
-| Defense readiness, C20 | NOT SIDANG-READY | Fresh model evidence, manuscript/reference/SOP reconciliation remain pending |
-
-No new comparative winner, improved model score, statistical acceptance or causal explanation is claimed. The observed baseline does not replace Phase 3 four-model evidence.
+Full primary metric and selected-HP tables are in PROJECT_STATE.md/EVALUATION.md and frozen CSV/JSON files. Every quantitative claim uses Phase 3 artifacts, not legacy cached scores. Phase 4 will complete the scientific interpretation and classification, without changing predictions, hypothesis wording or DOCX.

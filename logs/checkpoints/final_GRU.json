@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-10-01T15:02:54.960645+00:00",
+  "context_sha256": "01aeb5117f9b216a251d6db7f09b21e1c2ba9de81ad4f059595e7c47dcd1469d",
+  "payload": {
+    "freeze_sha256": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f"
+  },
+  "artifacts": {
+    "results/models/gru.keras": "6154d6080a4438a3c6d659dece396ed34133fa366ac0bbd72648a285a4c3ac72",
+    "results/models/gru_scalers.joblib": "6fa6d7bc49ab8dc8cd2ab7dde04b8a17af8bab14fcbbba1e2e9cd2cc505c2bf3",
+    "results/model_selection/gru_final_history.csv": "9b72cf185a5acccfe73b94a9efa650be42023dba593f6572e88a1eef0ebef947"
+  }
+}

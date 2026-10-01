@@ -1,0 +1,17 @@
+# Phase 3 environment preflight FAILED. No model-training environment was frozen.
+# No packages were installed, upgraded, downgraded, or assigned guessed versions.
+# Existing validation-sidecar versions actually used for mandatory preparation rerun:
+nbformat==5.11.1
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+ta==0.11.0
+
+# Default runtime package versions available at preflight:
+# Available default runtime metadata (not validation-used): nbformat==5.11.1
+# Available default runtime metadata (not validation-used): numpy==2.5.3
+# Available default runtime metadata (not validation-used): pandas==3.0.5
+
+# Missing in default runtime: tensorflow, keras, keras-tuner, scikit-learn, xgboost, scipy, ta, joblib, matplotlib, seaborn, google-colab
+# This diagnostic inventory is not an install recipe or complete training lock.

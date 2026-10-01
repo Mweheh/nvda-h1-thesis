@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-10-01T13:54:27.960353+00:00",
+  "context_sha256": "01aeb5117f9b216a251d6db7f09b21e1c2ba9de81ad4f059595e7c47dcd1469d",
+  "payload": {
+    "parameters": {
+      "subsample": 0.8,
+      "n_estimators": 100,
+      "min_child_weight": 1,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "gamma": 0,
+      "colsample_bytree": 0.6
+    },
+    "best_cv_score": -3.0553075836800874,
+    "search_seed": 42,
+    "candidates": 25,
+    "cv_splits": 5
+  },
+  "artifacts": {
+    "results/model_selection/xgboost_cv_results.csv": "86f0b38825e9518b7ba11107e993373c2c1cf9f9e29f372970130002c64390dd"
+  }
+}

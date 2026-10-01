@@ -1,6 +1,6 @@
 # Experiment protocol
 
-Phase 1 contract is unchanged. Phase 2 implements the intended H+1 pipeline; no model experiment or Phase 3 execution occurred.
+Phase 1 contract is unchanged. Phase 2 implements the H+1 pipeline; completed Phase 3 execution and acceptance are documented below. Earlier preflight/package sections are historical.
 
 ## Canonical forecasting task
 
@@ -49,3 +49,16 @@ Refit the four frozen configurations using canonical pre-test code, persist nati
 Write persistent evidence under /content/phase3_output/. A complete bundle requires exactly four primary metric rows and a separate Persistence REFERENCE BASELINE, 465 predictions, selection evidence, model/scaler artifacts, environment/version inventory, executed canonical notebook and hash manifest. The exporter independently verifies evidence before printing PASS and the ZIP hash. INCOMPLETE/FAIL checkpoint packages cannot be imported as final evidence.
 
 Manually download /content/phase3_output_bundle.zip to E:/Thesis/phase3_output_bundle.zip, then run the stdlib-only importer described in the Colab README. It validates the ZIP, frozen inputs, manifest, chronological freeze/exposure, exact dates/actual prices, required evidence and independently recomputed primary/persistence metrics before importing into results/logs. It does not load pickle/model artifacts or create a Phase 3 PASS commit. Valid imported evidence still requires the separately authorized full experiment gate.
+
+## Completed Phase 3 execution and local acceptance
+
+The manual Colab execution completed the existing scientific protocol. Frozen selected configuration:
+
+- LSTM: {"dense_units": 32, "dropout": 0.30000000000000004, "learning_rate": 0.0003069273045576997, "units_1": 96, "units_2": 16}; selected epoch 33
+- GRU: {"dense_units": 32, "dropout": 0.2, "learning_rate": 0.0005509513888645584, "units_1": 32, "units_2": 112}; selected epoch 5
+- XGBoost: {"colsample_bytree": 0.6, "gamma": 0, "learning_rate": 0.1, "max_depth": 4, "min_child_weight": 1, "n_estimators": 100, "subsample": 0.8}
+- Random Forest: {"max_depth": 20, "max_features": 0.7, "min_samples_leaf": 1, "min_samples_split": 2, "n_estimators": 300}
+
+The actual selection freeze at 2026-10-01T15:02:35.652333+00:00 precedes inference at 2026-10-01T15:09:51.645688+00:00 and exposure at 2026-10-01T15:09:52.645701+00:00. Selection checkpoint payloads equal frozen parameters; final histories contain exactly 33 LSTM and 5 GRU epochs. Final-model checkpoint hashes bind the same freeze, and all scientific execution events finish before exposure. No scientific retuning was found after exposure; only verification/package work follows.
+
+All four models use the same 465 actuals/dates; persistence remains reference-only. Independently recomputed primary/baseline metrics agree with stored full-precision CSV values. Results are accepted without optimizing poor scores. Local finalization performs no model inference or training and leaves the frozen protocol unchanged. Phase 4 begins after the official PASS commit as analysis only; DOCX revision and Phase 5 are outside this task.

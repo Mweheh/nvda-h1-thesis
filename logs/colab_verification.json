@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED",
+  "final_rows": 465,
+  "four_models": [
+    "LSTM",
+    "GRU",
+    "XGBoost",
+    "Random Forest"
+  ],
+  "reference": "Persistence",
+  "freeze_sha256": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+  "artifact_count": 90,
+  "metrics_recomputed": true,
+  "immutable_inputs_match": true,
+  "commit_created": false
+}

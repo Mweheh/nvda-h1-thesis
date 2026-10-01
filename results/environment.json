@@ -1,170 +1,56 @@
 {
-  "status": "FAIL",
-  "gate": "required_training_dependencies",
-  "training_environment_frozen": false,
-  "python_executable": "C:\\Python314\\python.exe",
-  "python_version": "3.14.7",
-  "python_full": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
-  "operating_system": "Windows-10-10.0.19045-SP0",
-  "hardware": {
-    "os": {
-      "Caption": "Microsoft Windows 10 Home Single Language",
-      "Version": "10.0.19045",
-      "OSArchitecture": "64-bit"
-    },
-    "cpu": {
-      "Name": "AMD A4-9120e RADEON R3, 4 COMPUTE CORES 2C+2G  ",
-      "NumberOfCores": 2,
-      "NumberOfLogicalProcessors": 2
-    },
-    "ram": {
-      "TotalPhysicalMemory": 12304375808
-    },
-    "gpu": {
-      "Name": "AMD Radeon(TM) R3 Graphics",
-      "DriverVersion": "27.20.20913.2000",
-      "AdapterRAM": 536870912
-    },
-    "nvidia_smi_path": null
-  },
-  "cpu_threads": 2,
-  "ram_gib": 11.459342956542969,
-  "seed": 42,
-  "libraries": {
-    "tensorflow": {
-      "module": "tensorflow",
-      "available": false,
-      "version": null
-    },
-    "keras": {
-      "module": "keras",
-      "available": false,
-      "version": null
-    },
-    "keras-tuner": {
-      "module": "keras_tuner",
-      "available": false,
-      "version": null
-    },
-    "numpy": {
-      "module": "numpy",
-      "available": true,
-      "version": "2.5.3"
-    },
-    "pandas": {
-      "module": "pandas",
-      "available": true,
-      "version": "3.0.5"
-    },
-    "scikit-learn": {
-      "module": "sklearn",
-      "available": false,
-      "version": null
-    },
-    "xgboost": {
-      "module": "xgboost",
-      "available": false,
-      "version": null
-    },
-    "scipy": {
-      "module": "scipy",
-      "available": false,
-      "version": null
-    },
-    "ta": {
-      "module": "ta",
-      "available": false,
-      "version": null
-    },
-    "joblib": {
-      "module": "joblib",
-      "available": false,
-      "version": null
-    },
-    "matplotlib": {
-      "module": "matplotlib",
-      "available": false,
-      "version": null
-    },
-    "seaborn": {
-      "module": "seaborn",
-      "available": false,
-      "version": null
-    },
-    "nbformat": {
-      "module": "nbformat",
-      "available": true,
-      "version": "5.11.1"
-    },
-    "google-colab": {
-      "module": "google.colab",
-      "available": false,
-      "version": null
+  "status": "IMPORTS PASS",
+  "created_at": "2026-10-01T13:16:59.363336+00:00",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "python_executable": "/usr/bin/python3",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_count": 2,
+  "ram_bytes": 13605830656,
+  "gpu": [
+    {
+      "name": "/physical_device:GPU:0",
+      "details": {
+        "compute_capability": [
+          7,
+          5
+        ],
+        "device_name": "Tesla T4"
+      }
     }
-  },
-  "missing_required_libraries": [
-    "tensorflow",
-    "keras",
-    "keras-tuner",
-    "scikit-learn",
-    "xgboost",
-    "scipy",
-    "ta",
-    "joblib",
-    "matplotlib",
-    "seaborn",
-    "google-colab"
   ],
-  "import_errors": {
-    "tensorflow": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'tensorflow'"
-    },
-    "keras": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'keras'"
-    },
-    "keras_tuner": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'keras_tuner'"
-    },
-    "xgboost": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'xgboost'"
-    },
-    "matplotlib": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'matplotlib'"
-    },
-    "seaborn": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'seaborn'"
-    },
-    "google.colab": {
-      "returncode": 1,
-      "last_error_line": "ModuleNotFoundError: No module named 'google.colab'"
-    }
+  "tensorflow_build_info": {
+    "cpu_compiler": "clang 18",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.5.1",
+    "cudnn_version": "9",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": false
   },
-  "cuda_cudnn_visibility": {
-    "tensorflow_import_available": false,
-    "nvidia_smi_available": false,
-    "runtime_query": "NOT AVAILABLE: TensorFlow missing; no NVIDIA driver utility detected"
+  "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "tensorflow": "2.20.0",
+    "keras": "3.13.2",
+    "keras-tuner": "1.4.8",
+    "xgboost": "3.4.1",
+    "scipy": "1.16.3",
+    "ta": "0.11.0",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "nbformat": "5.11.1"
   },
-  "validation_environment": {
-    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
-    "libraries": {
-      "nbformat": "5.11.1",
-      "numpy": "2.5.3",
-      "pandas": "3.0.6",
-      "scikit-learn": "1.9.1",
-      "ta": "0.11.0",
-      "scipy": "1.18.1"
-    }
-  },
-  "validation_sidecar_path": "C:\\Users\\fathu\\AppData\\Local\\Temp\\nvda-phase2-validation-deps",
-  "validation_sidecar_role": "existing Phase 2 preprocessing dependencies only; not a functioning model-training environment",
-  "no_packages_installed_upgraded_or_downgraded": true,
-  "model_training_or_tuning_executed": false,
-  "final_primary_predictions_produced": false,
-  "requirements_note": "requirements_frozen.txt records installed preflight/validation versions, not a complete or approved training-environment lock."
+  "seed": 42,
+  "reproducibility": "best-effort; no cross-hardware bitwise guarantee",
+  "cpu_training_intentionally_accepted": false
 }

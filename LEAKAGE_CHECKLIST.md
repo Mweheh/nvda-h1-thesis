@@ -23,4 +23,10 @@ Phase 1 source findings are retained in the immutable checkpoint and logs. This 
 | Vendor adjustment/calendar accuracy | Source unchanged; session dates normalized and uniqueness asserted, not vendor certified | OPEN |
 | Clean model execution | No model fits/tuning or framework imports executed by validator | PENDING PHASE 3 |
 
-See logs/phase2_validation.json for reproducible actual checks, dates, folds, shapes and immutable hashes. Phase 3 is not started. A structural pass does not establish forecasting performance, blind-test provenance or sidang readiness.
+See logs/phase2_validation.json for reproducible actual checks, dates, folds, shapes and immutable hashes. At the historical Phase 2 gate, Phase 3 had not started. That structural pass alone did not establish forecasting performance, blind-test provenance or sidang readiness. Completed Phase 3 evidence is recorded below.
+
+## Phase 3 executed evidence gate
+
+The Phase 2 table is a historical repair/preparation record; model execution is now complete. Canonical source is byte-identical in the executed notebook. Every executed fragment hash matches canonical statements; selection events/checkpoints precede freeze, fixed final fits precede inference and exposure. Fit/search calls exclude final test and Target_Diff; XGBoost has no final eval_set or test-driven stopping. Selected HP/durations equal trial/CV/history evidence and all final fits use frozen settings. All four prediction columns share the same 465 sorted unique dates/actuals. DA and persistence are independently recomputed. No LR/Ridge or duplicate primary result contaminates output.
+
+PASS for executed isolation/alignment within recorded evidence; no post-test retuning was found. This does not reverse historical holdout exposure or certify every unrecorded activity. Vendor/calendar/adjustment matters remain audit items. See logs/phase3_local_final_verification.json for 347 actual checks and explicit native-load limits. No source, DOCX, prediction or metric was edited during local verification.

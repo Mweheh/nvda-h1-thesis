@@ -70,3 +70,15 @@ Input copies are listed in colab/input_manifest.json and its identical colab/inp
 The generated runner binds both manifest and archive hashes. The input ZIP contains phase3_input/ with these five files plus the manifest; originals were copied, never moved. The executed notebook/model outputs will exist only after later manual Colab execution. No actual output bundle was fabricated.
 
 logs/test_phase3ra_package.py creates explicitly synthetic temporary fixtures; logs/phase3ra_mock_validation.json records 18 passing tests. Tests do not train, invoke canonical inference or import fabricated results into this repository. logs/phase3ra_runtime_research.md cites official package/platform documentation. Bootstrap mocks do not install any package locally. No memory or source/reference file was edited.
+
+## Canonical Phase 3 local freeze
+
+Observed HEAD before finalization: 766a71c4cee9f196f72e42dc22d242835e03884d, subject Prepare canonical Colab execution for Phase 3. Actual recovery ancestor is 614bed7e661d98be06edf7d8d1286bdd64e26a3f, Record Phase 3 environment preflight failure. Git history was read, not assumed. One subsequent official commit is authorized: Freeze clean H+1 experiment results; its actual SHA is obtained after commit.
+
+Returned archive SHA-256: 60631f76fdccac6322d2d327c1bcdd4364ba4925dd730ed6a6e47ba56b07b8e4. Model-selection freeze SHA-256: bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f. Prediction SHA-256: 5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a. Metric SHA-256: 55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c. All 91 archive/local artifact hashes, every original/DOCX hash, environment/run/executed-notebook/model/scaler hashes and chronology are recorded in logs/phase3_local_final_verification.json.
+
+Imported model evidence is preserved byte-for-byte. The failed local environment and requirement inventories were copied by the importer into archive/phase3_local_preflight/ and match the prior Git blobs. Successful Colab inventories now occupy results/. Historical bootstrap failure/import/resolution records are retained; the failure is an undated restart exception, interpreted from its exact text and successful chronology, not deleted or treated as a new terminal failure. Colab verification counted 90 artifacts before writing itself; final manifest includes that report and lists 91.
+
+Local verification/report/research scripts are derivative control evidence. The local importer report's text line endings may be normalized for Git without changing its JSON values; it is not one of the 91 frozen Colab artifacts. Original sources, canonical code, selected HPs/epochs, models, predictions, metrics, freeze and executed notebook are not rewritten. Native framework reload limitations are explicit; no local training/search/prediction occurs.
+
+Completed tuner artifacts under results/model_selection/tuners/ are canonical evidence and must be tracked. The legacy Git ignore patterns were narrowed to root-level /kt_lstm/ and /kt_gru/; all 91 manifest artifacts enter the official local freeze. No artifact contents changed.

@@ -1,0 +1,200 @@
+{
+  "created_at": "2026-10-01T13:18:08.563792+00:00",
+  "counts": {
+    "raw": 6442,
+    "filtered": 2430,
+    "engineered": 2380,
+    "canonical": 2321,
+    "pretest": 1856,
+    "test": 465,
+    "internal_train": 1670,
+    "internal_validation": 186
+  },
+  "dates": {
+    "train_first": "2015-06-10",
+    "train_last": "2022-10-20",
+    "test_first": "2022-10-21",
+    "test_last": "2024-08-28"
+  },
+  "context_sha256": "01aeb5117f9b216a251d6db7f09b21e1c2ba9de81ad4f059595e7c47dcd1469d",
+  "static_isolation": {
+    "fits_no_final_test": true,
+    "primary_target_not_diff": true,
+    "negative_shifts_only_targets": true,
+    "feature_columns": [
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume",
+      "MA7",
+      "MA20",
+      "MA50",
+      "RSI",
+      "MACD",
+      "MACD_signal",
+      "MACD_diff",
+      "BB_upper",
+      "BB_lower",
+      "BB_width",
+      "Volume_MA10",
+      "Daily_Return",
+      "Volatility_10d",
+      "HL_range",
+      "Lag_Close_1",
+      "Lag_Close_2",
+      "Lag_Close_3",
+      "Lag_Close_5",
+      "Lag_Return_1",
+      "Lag_Return_2"
+    ],
+    "calls": [
+      {
+        "cell": 14,
+        "method": "fit",
+        "names": [
+          "FEATURE_COLS",
+          "X_train_seq",
+          "internal_split_idx",
+          "len",
+          "selection_feature_scaler"
+        ]
+      },
+      {
+        "cell": 14,
+        "method": "fit",
+        "names": [
+          "internal_split_idx",
+          "selection_close_scaler",
+          "y_train_seq"
+        ]
+      },
+      {
+        "cell": 14,
+        "method": "fit",
+        "names": [
+          "FEATURE_COLS",
+          "X_train_seq",
+          "feature_scaler",
+          "len"
+        ]
+      },
+      {
+        "cell": 14,
+        "method": "fit",
+        "names": [
+          "close_scaler",
+          "y_train_seq"
+        ]
+      },
+      {
+        "cell": 22,
+        "method": "search",
+        "names": [
+          "X_fit_seq",
+          "X_val_seq",
+          "callbacks",
+          "tuner_lstm",
+          "y_fit_seq",
+          "y_val_seq"
+        ]
+      },
+      {
+        "cell": 23,
+        "method": "fit",
+        "names": [
+          "EarlyStopping",
+          "ReduceLROnPlateau",
+          "X_fit_seq",
+          "X_val_seq",
+          "selection_lstm",
+          "y_fit_seq",
+          "y_val_seq"
+        ]
+      },
+      {
+        "cell": 23,
+        "method": "fit",
+        "names": [
+          "X_train_lstm",
+          "best_lstm",
+          "lstm_epochs",
+          "y_train_lstm"
+        ]
+      },
+      {
+        "cell": 32,
+        "method": "search",
+        "names": [
+          "X_fit_seq",
+          "X_val_seq",
+          "callbacks",
+          "tuner_gru",
+          "y_fit_seq",
+          "y_val_seq"
+        ]
+      },
+      {
+        "cell": 33,
+        "method": "fit",
+        "names": [
+          "EarlyStopping",
+          "ReduceLROnPlateau",
+          "X_fit_seq",
+          "X_val_seq",
+          "selection_gru",
+          "y_fit_seq",
+          "y_val_seq"
+        ]
+      },
+      {
+        "cell": 33,
+        "method": "fit",
+        "names": [
+          "X_train_gru",
+          "best_gru",
+          "gru_epochs",
+          "y_train_gru"
+        ]
+      },
+      {
+        "cell": 42,
+        "method": "fit",
+        "names": [
+          "X_train_flat",
+          "rs_xgb",
+          "y_train_flat"
+        ]
+      },
+      {
+        "cell": 43,
+        "method": "fit",
+        "names": [
+          "X_train_flat",
+          "xgb_model",
+          "y_train_flat"
+        ]
+      },
+      {
+        "cell": 50,
+        "method": "fit",
+        "names": [
+          "X_train_flat",
+          "rs_rf",
+          "y_train_flat"
+        ]
+      },
+      {
+        "cell": 51,
+        "method": "fit",
+        "names": [
+          "X_train_flat",
+          "rf_model",
+          "y_train_flat"
+        ]
+      }
+    ]
+  },
+  "baseline_previously_exposed": true,
+  "primary_predictions_produced": false
+}
