@@ -1,0 +1,882 @@
+{
+  "phase": 4,
+  "analysis_status": "COMPUTED",
+  "phase3_commit": "1d77c6fef9452340c32034a178a58eeafa2825df",
+  "predictions_sha256": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+  "metrics_sha256": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+  "metrics": {
+    "LSTM": {
+      "RMSE": 36.75116994216678,
+      "MAE": 25.119533428069083,
+      "MAPE": 34.49362011609604,
+      "R2": -0.1348583553001561,
+      "Directional_Accuracy": 43.87096774193548
+    },
+    "GRU": {
+      "RMSE": 32.96909509784575,
+      "MAE": 22.117786850467805,
+      "MAPE": 28.824069710587658,
+      "R2": 0.0867001720032452,
+      "Directional_Accuracy": 44.73118279569893
+    },
+    "XGBoost": {
+      "RMSE": 43.169711987919094,
+      "MAE": 29.175598331164288,
+      "MAPE": 36.76924854190554,
+      "R2": -0.5658769231717082,
+      "Directional_Accuracy": 44.516129032258064
+    },
+    "Random Forest": {
+      "RMSE": 43.109409457460195,
+      "MAE": 29.027957930513608,
+      "MAPE": 36.460080514308494,
+      "R2": -0.5615053216118249,
+      "Directional_Accuracy": 45.376344086021504
+    },
+    "Persistence": {
+      "RMSE": 2.2456766405558195,
+      "MAE": 1.3670465079686975,
+      "MAPE": 2.384702699485026,
+      "R2": 0.9957626555935226,
+      "Directional_Accuracy": 0.21505376344086022
+    }
+  },
+  "baseline_comparisons": [
+    {
+      "Model": "LSTM",
+      "RMSE_model_minus_persistence": 34.50549330161096,
+      "RMSE_absolute_difference": 34.50549330161096,
+      "RMSE_percentage_difference": 1536.5299116737765,
+      "MAE_model_minus_persistence": 23.752486920100385,
+      "MAE_absolute_difference": 23.752486920100385,
+      "MAE_percentage_difference": 1737.503938720735,
+      "MAPE_model_minus_persistence": 32.108917416611014,
+      "MAPE_absolute_difference": 32.108917416611014,
+      "MAPE_percentage_difference": 1346.4536868073703,
+      "R2_difference": -1.1306210108936787,
+      "Directional_Accuracy_difference_pp": 43.65591397849462
+    },
+    {
+      "Model": "GRU",
+      "RMSE_model_minus_persistence": 30.72341845728993,
+      "RMSE_absolute_difference": 30.72341845728993,
+      "RMSE_percentage_difference": 1368.114086526976,
+      "MAE_model_minus_persistence": 20.750740342499107,
+      "MAE_absolute_difference": 20.750740342499107,
+      "MAE_percentage_difference": 1517.9249734036302,
+      "MAPE_model_minus_persistence": 26.439367011102632,
+      "MAPE_absolute_difference": 26.439367011102632,
+      "MAPE_percentage_difference": 1108.7070525316294,
+      "R2_difference": -0.9090624835902774,
+      "Directional_Accuracy_difference_pp": 44.516129032258064
+    },
+    {
+      "Model": "XGBoost",
+      "RMSE_model_minus_persistence": 40.92403534736327,
+      "RMSE_absolute_difference": 40.92403534736327,
+      "RMSE_percentage_difference": 1822.3476438368398,
+      "MAE_model_minus_persistence": 27.80855182319559,
+      "MAE_absolute_difference": 27.80855182319559,
+      "MAE_percentage_difference": 2034.2067121415262,
+      "MAPE_model_minus_persistence": 34.384545842420515,
+      "MAPE_absolute_difference": 34.384545842420515,
+      "MAPE_percentage_difference": 1441.8797718409858,
+      "R2_difference": -1.5616395787652309,
+      "Directional_Accuracy_difference_pp": 44.3010752688172
+    },
+    {
+      "Model": "Random Forest",
+      "RMSE_model_minus_persistence": 40.863732816904374,
+      "RMSE_absolute_difference": 40.863732816904374,
+      "RMSE_percentage_difference": 1819.6623716400388,
+      "MAE_model_minus_persistence": 27.66091142254491,
+      "MAE_absolute_difference": 27.66091142254491,
+      "MAE_percentage_difference": 2023.4067576564328,
+      "MAPE_model_minus_persistence": 34.07537781482347,
+      "MAPE_absolute_difference": 34.07537781482347,
+      "MAPE_percentage_difference": 1428.9151357182602,
+      "R2_difference": -1.5572679772053475,
+      "Directional_Accuracy_difference_pp": 45.16129032258064
+    }
+  ],
+  "diagnostics": [
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "N": 465,
+      "mean_error_bias": -25.114885863437447,
+      "median_error": -12.408946990966797,
+      "median_absolute_error": 12.408946990966797,
+      "p90_absolute_error": 75.09279022216798,
+      "p95_absolute_error": 83.82057113647461,
+      "maximum_absolute_error": 94.1371841430664,
+      "maximum_error_target_date": "2024-07-10"
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "N": 465,
+      "mean_error_bias": -22.04321822299752,
+      "median_error": -11.324043273925781,
+      "median_absolute_error": 11.324043273925781,
+      "p90_absolute_error": 68.18362426757812,
+      "p95_absolute_error": 76.25144348144532,
+      "maximum_absolute_error": 86.19338607788086,
+      "maximum_error_target_date": "2024-06-18"
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "N": 465,
+      "mean_error_bias": -29.053942914162914,
+      "median_error": -17.0928955078125,
+      "median_absolute_error": 17.0928955078125,
+      "p90_absolute_error": 86.76083755493167,
+      "p95_absolute_error": 96.62789611816406,
+      "maximum_absolute_error": 105.8577995300293,
+      "maximum_error_target_date": "2024-07-10"
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "N": 465,
+      "mean_error_bias": -28.836539416152515,
+      "median_error": -16.656152540842694,
+      "median_absolute_error": 16.656152540842694,
+      "p90_absolute_error": 87.21574403508508,
+      "p95_absolute_error": 96.54811125818887,
+      "maximum_absolute_error": 106.40775369008382,
+      "maximum_error_target_date": "2024-07-10"
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "N": 465,
+      "mean_error_bias": -0.24299161357264362,
+      "median_error": -0.15593910217285156,
+      "median_absolute_error": 0.7367820739746094,
+      "p90_absolute_error": 3.169590759277344,
+      "p95_absolute_error": 5.300111389160144,
+      "maximum_absolute_error": 13.289993286132812,
+      "maximum_error_target_date": "2024-07-31"
+    }
+  ],
+  "yearly_metrics": [
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Year": 2022,
+      "Period_label": "partial period",
+      "First_target_date": "2022-10-21",
+      "Last_target_date": "2022-12-30",
+      "N": 49,
+      "RMSE": 2.9445435060378045,
+      "MAE": 2.720671828912229,
+      "MAPE": 17.61616986308426,
+      "R2": -2.999853929112011,
+      "Directional_Accuracy": 51.02040816326531
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Year": 2022,
+      "Period_label": "partial period",
+      "First_target_date": "2022-10-21",
+      "Last_target_date": "2022-12-30",
+      "N": 49,
+      "RMSE": 1.2897852850053253,
+      "MAE": 1.0826787559353575,
+      "MAPE": 7.118791726049761,
+      "R2": 0.2325625007154548,
+      "Directional_Accuracy": 53.06122448979592
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Year": 2022,
+      "Period_label": "partial period",
+      "First_target_date": "2022-10-21",
+      "Last_target_date": "2022-12-30",
+      "N": 49,
+      "RMSE": 0.6961211711508838,
+      "MAE": 0.5413809211886659,
+      "MAPE": 3.48839323752678,
+      "R2": 0.7764483575511046,
+      "Directional_Accuracy": 42.857142857142854
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Year": 2022,
+      "Period_label": "partial period",
+      "First_target_date": "2022-10-21",
+      "Last_target_date": "2022-12-30",
+      "N": 49,
+      "RMSE": 0.6447211501283814,
+      "MAE": 0.5286531517132612,
+      "MAPE": 3.429220601521149,
+      "R2": 0.8082426516024199,
+      "Directional_Accuracy": 36.734693877551024
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Year": 2022,
+      "Period_label": "partial period",
+      "First_target_date": "2022-10-21",
+      "Last_target_date": "2022-12-30",
+      "N": 49,
+      "RMSE": 0.58582062764847,
+      "MAE": 0.45245565686907085,
+      "MAPE": 2.9358121664723953,
+      "R2": 0.8416793733256769,
+      "Directional_Accuracy": 0.0
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Year": 2023,
+      "Period_label": "full calendar year within test coverage",
+      "First_target_date": "2023-01-03",
+      "Last_target_date": "2023-12-29",
+      "N": 250,
+      "RMSE": 9.902692019760137,
+      "MAE": 8.966345237731934,
+      "MAPE": 23.264826306491283,
+      "R2": 0.149058476036543,
+      "Directional_Accuracy": 42.8
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Year": 2023,
+      "Period_label": "full calendar year within test coverage",
+      "First_target_date": "2023-01-03",
+      "Last_target_date": "2023-12-29",
+      "N": 250,
+      "RMSE": 8.794346238814907,
+      "MAE": 7.575029094696045,
+      "MAPE": 18.69810986630545,
+      "R2": 0.3288798290355841,
+      "Directional_Accuracy": 44.0
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Year": 2023,
+      "Period_label": "full calendar year within test coverage",
+      "First_target_date": "2023-01-03",
+      "Last_target_date": "2023-12-29",
+      "N": 250,
+      "RMSE": 12.877590683675116,
+      "MAE": 10.088068069458007,
+      "MAPE": 22.917113854102574,
+      "R2": -0.4390053401600955,
+      "Directional_Accuracy": 45.6
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Year": 2023,
+      "Period_label": "full calendar year within test coverage",
+      "First_target_date": "2023-01-03",
+      "Last_target_date": "2023-12-29",
+      "N": 250,
+      "RMSE": 12.546304792625524,
+      "MAE": 9.86025786113739,
+      "MAPE": 22.445055091529746,
+      "R2": -0.36591866481365987,
+      "Directional_Accuracy": 48.4
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Year": 2023,
+      "Period_label": "full calendar year within test coverage",
+      "First_target_date": "2023-01-03",
+      "Last_target_date": "2023-12-29",
+      "N": 250,
+      "RMSE": 1.0225151452875592,
+      "MAE": 0.7304569892883299,
+      "MAPE": 2.096027109360548,
+      "R2": 0.9909273810536079,
+      "Directional_Accuracy": 0.4
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Year": 2024,
+      "Period_label": "partial period",
+      "First_target_date": "2024-01-02",
+      "Last_target_date": "2024-08-28",
+      "N": 166,
+      "RMSE": 60.27601548213545,
+      "MAE": 56.05833623495447,
+      "MAPE": 56.3863521329561,
+      "R2": -5.440058724060478,
+      "Directional_Accuracy": 43.373493975903614
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Year": 2024,
+      "Period_label": "partial period",
+      "First_target_date": "2024-01-02",
+      "Last_target_date": "2024-08-28",
+      "N": 166,
+      "RMSE": 54.109456641835244,
+      "MAE": 50.22868887200413,
+      "MAPE": 50.48098888114734,
+      "R2": -4.189757936066519,
+      "Directional_Accuracy": 43.373493975903614
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Year": 2024,
+      "Period_label": "partial period",
+      "First_target_date": "2024-01-02",
+      "Last_target_date": "2024-08-28",
+      "N": 166,
+      "RMSE": 70.50178777948194,
+      "MAE": 66.37414784029306,
+      "MAPE": 67.45476409531096,
+      "R2": -7.810509339248782,
+      "Directional_Accuracy": 43.373493975903614
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Year": 2024,
+      "Period_label": "partial period",
+      "First_target_date": "2024-01-02",
+      "Last_target_date": "2024-08-28",
+      "N": 166,
+      "RMSE": 70.48852943784377,
+      "MAE": 66.30742149379837,
+      "MAPE": 67.31711961925588,
+      "R2": -7.807195898191791,
+      "Directional_Accuracy": 43.373493975903614
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Year": 2024,
+      "Period_label": "partial period",
+      "First_target_date": "2024-01-02",
+      "Last_target_date": "2024-08-28",
+      "N": 166,
+      "RMSE": 3.528561732759436,
+      "MAE": 2.595735251185406,
+      "MAPE": 2.6567782033930882,
+      "R2": 0.9779303118875274,
+      "Directional_Accuracy": 0.0
+    }
+  ],
+  "largest_errors": [
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 1,
+      "target_date": "2024-07-10",
+      "forecast_origin_date": "2024-07-09",
+      "actual": 134.91000366210938,
+      "prediction": 40.77281951904297,
+      "error": -94.1371841430664,
+      "absolute_error": 94.1371841430664,
+      "absolute_percentage_error": 69.77776412995951
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 2,
+      "target_date": "2024-06-18",
+      "forecast_origin_date": "2024-06-17",
+      "actual": 135.5800018310547,
+      "prediction": 42.62873840332031,
+      "error": -92.95126342773438,
+      "absolute_error": 92.95126342773438,
+      "absolute_percentage_error": 68.55824028056904
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 3,
+      "target_date": "2024-08-19",
+      "forecast_origin_date": "2024-08-16",
+      "actual": 130.0,
+      "prediction": 39.095741271972656,
+      "error": -90.90425872802734,
+      "absolute_error": 90.90425872802734,
+      "absolute_percentage_error": 69.92635286771335
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 4,
+      "target_date": "2024-07-09",
+      "forecast_origin_date": "2024-07-08",
+      "actual": 131.3800048828125,
+      "prediction": 40.942848205566406,
+      "error": -90.4371566772461,
+      "absolute_error": 90.4371566772461,
+      "absolute_percentage_error": 68.83631703158609
+    },
+    {
+      "Model": "LSTM",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 5,
+      "target_date": "2024-08-23",
+      "forecast_origin_date": "2024-08-22",
+      "actual": 129.3699951171875,
+      "prediction": 39.55076217651367,
+      "error": -89.81923294067383,
+      "absolute_error": 89.81923294067383,
+      "absolute_percentage_error": 69.428179895433
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 1,
+      "target_date": "2024-06-18",
+      "forecast_origin_date": "2024-06-17",
+      "actual": 135.5800018310547,
+      "prediction": 49.38661575317383,
+      "error": -86.19338607788086,
+      "absolute_error": 86.19338607788086,
+      "absolute_percentage_error": 63.57381982136705
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 2,
+      "target_date": "2024-07-10",
+      "forecast_origin_date": "2024-07-09",
+      "actual": 134.91000366210938,
+      "prediction": 49.288429260253906,
+      "error": -85.62157440185547,
+      "absolute_error": 85.62157440185547,
+      "absolute_percentage_error": 63.46569718899431
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 3,
+      "target_date": "2024-08-19",
+      "forecast_origin_date": "2024-08-16",
+      "actual": 130.0,
+      "prediction": 46.9448356628418,
+      "error": -83.0551643371582,
+      "absolute_error": 83.0551643371582,
+      "absolute_percentage_error": 63.888587951660156
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 4,
+      "target_date": "2024-06-14",
+      "forecast_origin_date": "2024-06-13",
+      "actual": 131.8800048828125,
+      "prediction": 49.12250518798828,
+      "error": -82.75749969482422,
+      "absolute_error": 82.75749969482422,
+      "absolute_percentage_error": 62.7521205874703
+    },
+    {
+      "Model": "GRU",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 5,
+      "target_date": "2024-07-09",
+      "forecast_origin_date": "2024-07-08",
+      "actual": 131.3800048828125,
+      "prediction": 49.24427032470703,
+      "error": -82.13573455810547,
+      "absolute_error": 82.13573455810547,
+      "absolute_percentage_error": 62.51768268038076
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 1,
+      "target_date": "2024-07-10",
+      "forecast_origin_date": "2024-07-09",
+      "actual": 134.91000366210938,
+      "prediction": 29.052204132080078,
+      "error": -105.8577995300293,
+      "absolute_error": 105.8577995300293,
+      "absolute_percentage_error": 78.46549303723751
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 2,
+      "target_date": "2024-06-18",
+      "forecast_origin_date": "2024-06-17",
+      "actual": 135.5800018310547,
+      "prediction": 29.761564254760742,
+      "error": -105.81843757629395,
+      "absolute_error": 105.81843757629395,
+      "absolute_percentage_error": 78.04870640741957
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 3,
+      "target_date": "2024-07-09",
+      "forecast_origin_date": "2024-07-08",
+      "actual": 131.3800048828125,
+      "prediction": 28.916479110717773,
+      "error": -102.46352577209473,
+      "absolute_error": 102.46352577209473,
+      "absolute_percentage_error": 77.99019787180667
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 4,
+      "target_date": "2024-06-14",
+      "forecast_origin_date": "2024-06-13",
+      "actual": 131.8800048828125,
+      "prediction": 29.834806442260742,
+      "error": -102.04519844055176,
+      "absolute_error": 102.04519844055176,
+      "absolute_percentage_error": 77.377308661179
+    },
+    {
+      "Model": "XGBoost",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 5,
+      "target_date": "2024-08-19",
+      "forecast_origin_date": "2024-08-16",
+      "actual": 130.0,
+      "prediction": 28.125503540039062,
+      "error": -101.87449645996094,
+      "absolute_error": 101.87449645996094,
+      "absolute_percentage_error": 78.36499727689304
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 1,
+      "target_date": "2024-07-10",
+      "forecast_origin_date": "2024-07-09",
+      "actual": 134.91000366210938,
+      "prediction": 28.502249972025552,
+      "error": -106.40775369008382,
+      "absolute_error": 106.40775369008382,
+      "absolute_percentage_error": 78.8731382415412
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 2,
+      "target_date": "2024-06-18",
+      "forecast_origin_date": "2024-06-17",
+      "actual": 135.5800018310547,
+      "prediction": 29.29666981379191,
+      "error": -106.28333201726278,
+      "absolute_error": 106.28333201726278,
+      "absolute_percentage_error": 78.39159948507871
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 3,
+      "target_date": "2024-07-09",
+      "forecast_origin_date": "2024-07-08",
+      "actual": 131.3800048828125,
+      "prediction": 28.539433714548746,
+      "error": -102.84057116826375,
+      "absolute_error": 102.84057116826375,
+      "absolute_percentage_error": 78.27718628873154
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 4,
+      "target_date": "2024-06-14",
+      "forecast_origin_date": "2024-06-13",
+      "actual": 131.8800048828125,
+      "prediction": 29.24992952346802,
+      "error": -102.63007535934449,
+      "absolute_error": 102.63007535934449,
+      "absolute_percentage_error": 77.82080039391926
+    },
+    {
+      "Model": "Random Forest",
+      "Role": "PRIMARY MODEL",
+      "Rank_by_absolute_error": 5,
+      "target_date": "2024-06-17",
+      "forecast_origin_date": "2024-06-14",
+      "actual": 130.97999572753906,
+      "prediction": 29.1870005607605,
+      "error": -101.79299516677857,
+      "absolute_error": 101.79299516677857,
+      "absolute_percentage_error": 77.71644410381988
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Rank_by_absolute_error": 1,
+      "target_date": "2024-07-31",
+      "forecast_origin_date": "2024-07-30",
+      "actual": 117.0199966430664,
+      "prediction": 103.7300033569336,
+      "error": -13.289993286132812,
+      "absolute_error": 13.289993286132812,
+      "absolute_percentage_error": 11.357027574244306
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Rank_by_absolute_error": 2,
+      "target_date": "2024-02-22",
+      "forecast_origin_date": "2024-02-21",
+      "actual": 78.52787017822266,
+      "prediction": 67.46329498291016,
+      "error": -11.0645751953125,
+      "absolute_error": 11.0645751953125,
+      "absolute_percentage_error": 14.089997818864731
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Rank_by_absolute_error": 3,
+      "target_date": "2024-05-23",
+      "forecast_origin_date": "2024-05-22",
+      "actual": 103.7904815673828,
+      "prediction": 94.94219970703124,
+      "error": -8.848281860351562,
+      "absolute_error": 8.848281860351562,
+      "absolute_percentage_error": 8.525138073096892
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Rank_by_absolute_error": 4,
+      "target_date": "2024-04-19",
+      "forecast_origin_date": "2024-04-18",
+      "actual": 76.19374084472656,
+      "prediction": 84.6640396118164,
+      "error": 8.470298767089844,
+      "absolute_error": 8.470298767089844,
+      "absolute_percentage_error": 11.116790793027562
+    },
+    {
+      "Model": "Persistence",
+      "Role": "REFERENCE BASELINE",
+      "Rank_by_absolute_error": 5,
+      "target_date": "2024-06-24",
+      "forecast_origin_date": "2024-06-21",
+      "actual": 118.11000061035156,
+      "prediction": 126.56999969482422,
+      "error": 8.459999084472656,
+      "absolute_error": 8.459999084472656,
+      "absolute_percentage_error": 7.162813513465678
+    }
+  ],
+  "ranking_by_metric": {
+    "RMSE": [
+      "Persistence",
+      "GRU",
+      "LSTM",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "MAE": [
+      "Persistence",
+      "GRU",
+      "LSTM",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "MAPE": [
+      "Persistence",
+      "GRU",
+      "LSTM",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "R2": [
+      "Persistence",
+      "GRU",
+      "LSTM",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "Directional_Accuracy": [
+      "Random Forest",
+      "GRU",
+      "XGBoost",
+      "LSTM",
+      "Persistence"
+    ]
+  },
+  "data_audit": {
+    "raw_rows": 6442,
+    "research_rows": 2430,
+    "research_period": [
+      "2015-01-02",
+      "2024-08-28"
+    ],
+    "research_close_range": {
+      "min": 0.4594532549381256,
+      "min_date": "2015-01-07",
+      "max": 135.5800018310547,
+      "max_date": "2024-06-18"
+    },
+    "research_ohlc_ranges": {
+      "Open": {
+        "min": 0.46377416893479784,
+        "min_date": "2015-01-29",
+        "max": 139.8000030517578,
+        "max_date": "2024-06-20"
+      },
+      "High": {
+        "min": 0.46809501199948617,
+        "min_date": "2015-01-07",
+        "max": 140.75999450683594,
+        "max_date": "2024-06-20"
+      },
+      "Low": {
+        "min": 0.4546523327317833,
+        "min_date": "2015-02-02",
+        "max": 132.4199981689453,
+        "max_date": "2024-07-10"
+      },
+      "Close": {
+        "min": 0.4594532549381256,
+        "min_date": "2015-01-07",
+        "max": 135.5800018310547,
+        "max_date": "2024-06-18"
+      }
+    },
+    "split_events": [
+      {
+        "date": "2000-06-27",
+        "split_multiple": 2.0,
+        "research_period": false,
+        "previous_close": 0.31708797812461853,
+        "event_close": 0.27230167388916016,
+        "next_close": 0.2617921829223633,
+        "event_to_previous_close_ratio": 0.8587574827013563,
+        "unadjusted_mechanical_ratio_without_market_move": 0.5
+      },
+      {
+        "date": "2001-09-10",
+        "split_multiple": 2.0,
+        "research_period": false,
+        "previous_close": 0.29817482829093933,
+        "event_close": 0.28953829407691956,
+        "next_close": 0.25980454683303833,
+        "event_to_previous_close_ratio": 0.9710353343254287,
+        "unadjusted_mechanical_ratio_without_market_move": 0.5
+      },
+      {
+        "date": "2006-04-07",
+        "split_multiple": 2.0,
+        "research_period": false,
+        "previous_close": 0.4679388701915741,
+        "event_close": 0.46671533584594727,
+        "next_close": 0.4586133658885956,
+        "event_to_previous_close_ratio": 0.9973852688383722,
+        "unadjusted_mechanical_ratio_without_market_move": 0.5
+      },
+      {
+        "date": "2007-09-11",
+        "split_multiple": 1.5,
+        "research_period": false,
+        "previous_close": 0.776432454586029,
+        "event_close": 0.7929424047470093,
+        "next_close": 0.7617570161819458,
+        "event_to_previous_close_ratio": 1.0212638589016514,
+        "unadjusted_mechanical_ratio_without_market_move": 0.6666666666666666
+      },
+      {
+        "date": "2021-07-20",
+        "split_multiple": 4.0,
+        "research_period": true,
+        "previous_close": 18.745868682861328,
+        "event_close": 18.578413009643555,
+        "next_close": 19.37497329711914,
+        "event_to_previous_close_ratio": 0.9910670625058378,
+        "unadjusted_mechanical_ratio_without_market_move": 0.25
+      },
+      {
+        "date": "2024-06-10",
+        "split_multiple": 10.0,
+        "research_period": true,
+        "previous_close": 120.8780746459961,
+        "event_close": 121.77999877929688,
+        "next_close": 120.91000366210938,
+        "event_to_previous_close_ratio": 1.007461436955727,
+        "unadjusted_mechanical_ratio_without_market_move": 0.1
+      }
+    ],
+    "pretest_target_close_range": {
+      "min": 0.4674728512763977,
+      "min_date": "2015-07-27",
+      "max": 33.32164764404297,
+      "max_date": "2021-11-29"
+    },
+    "test_actual_close_range": {
+      "min": 12.45567798614502,
+      "max": 135.5800018310547
+    },
+    "test_targets_above_pretest_target_max": 317,
+    "prediction_ranges": {
+      "LSTM": {
+        "min": 10.384400367736816,
+        "max": 42.82941436767578
+      },
+      "GRU": {
+        "min": 11.90708065032959,
+        "max": 50.020145416259766
+      },
+      "XGBoost": {
+        "min": 12.22939395904541,
+        "max": 30.595848083496094
+      },
+      "Random Forest": {
+        "min": 12.297149715423584,
+        "max": 29.95431334177653
+      },
+      "Persistence": {
+        "min": 12.183902740478516,
+        "max": 135.5800018310547
+      }
+    },
+    "internal_adjustment_inference": "Consistent with historical split-adjustment: research-period split boundaries do not show the mechanical 1/4 or 1/10 price collapse. This does not independently certify vendor, dividend adjustment or all raw-price conventions.",
+    "manuscript_800_narrative_supported_by_csv": false
+  },
+  "actual_direction_counts": {
+    "up": 260,
+    "down": 204,
+    "unchanged": 1
+  },
+  "definitions": {
+    "error": "prediction - actual",
+    "absolute_percentage_error": "100 * abs(prediction-actual)/actual",
+    "percentile": "linear interpolation at (n-1)*p, matching inclusive/linear quantiles",
+    "baseline_difference": "model minus Persistence; positive error difference is worse, positive R2/DA difference is better; MAPE/DA absolute differences are percentage points",
+    "R2_period": "null if fewer than two observations or zero actual variance; otherwise within-period mean denominator"
+  },
+  "figures": {
+    "actual_vs_predictions_all_models.png": "77a93bad04689bb0a68f3e0d2a6bf81d1f032de0d692e4600c66bc6288a9e97d",
+    "absolute_error_distribution.png": "d92167ad0bfd22c711048ac388d9b102889391b15bc176b7aa6ee98bbe293376",
+    "rmse_mae_comparison.png": "114fcf5bf702aae99a22eb0bc5acb1b94a1314f7997a9308eeeca0057e0cc05d",
+    "mape_comparison.png": "f7d168057ac61c3558def8f9f87ccedd6f92f3ab50c71d9b9fceffd36aaf39bb",
+    "r2_comparison.png": "0c9cc3ae39aeca62c59c3fe0c18e285c4a1d0b0fb00a56bc0bd7f2521f8afd61",
+    "directional_accuracy_comparison.png": "cad95eb9c1a869f7f55b9f1f2f73fca0a43d8675720447b2054b82b1bdd478bd",
+    "error_over_time.png": "361edba8dfdfca36874b29117ca30bbe3d5f4156b5b6d0749a2ba1719c935bb6",
+    "yearly_error_summary.png": "e2993c7edd6f8e26ffdaf8de2005c405cc63a6bf39e4b59faff0fd7298b1ec1e"
+  },
+  "analysis_runtime": {
+    "python": "3.14.7",
+    "matplotlib": "3.11.2"
+  },
+  "training_or_search": false,
+  "model_inference": false,
+  "hypothesis_test_run": false,
+  "docx_edit": false
+}

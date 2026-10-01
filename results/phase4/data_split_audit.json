@@ -1,0 +1,137 @@
+{
+  "raw_rows": 6442,
+  "research_rows": 2430,
+  "research_period": [
+    "2015-01-02",
+    "2024-08-28"
+  ],
+  "research_close_range": {
+    "min": 0.4594532549381256,
+    "min_date": "2015-01-07",
+    "max": 135.5800018310547,
+    "max_date": "2024-06-18"
+  },
+  "research_ohlc_ranges": {
+    "Open": {
+      "min": 0.46377416893479784,
+      "min_date": "2015-01-29",
+      "max": 139.8000030517578,
+      "max_date": "2024-06-20"
+    },
+    "High": {
+      "min": 0.46809501199948617,
+      "min_date": "2015-01-07",
+      "max": 140.75999450683594,
+      "max_date": "2024-06-20"
+    },
+    "Low": {
+      "min": 0.4546523327317833,
+      "min_date": "2015-02-02",
+      "max": 132.4199981689453,
+      "max_date": "2024-07-10"
+    },
+    "Close": {
+      "min": 0.4594532549381256,
+      "min_date": "2015-01-07",
+      "max": 135.5800018310547,
+      "max_date": "2024-06-18"
+    }
+  },
+  "split_events": [
+    {
+      "date": "2000-06-27",
+      "split_multiple": 2.0,
+      "research_period": false,
+      "previous_close": 0.31708797812461853,
+      "event_close": 0.27230167388916016,
+      "next_close": 0.2617921829223633,
+      "event_to_previous_close_ratio": 0.8587574827013563,
+      "unadjusted_mechanical_ratio_without_market_move": 0.5
+    },
+    {
+      "date": "2001-09-10",
+      "split_multiple": 2.0,
+      "research_period": false,
+      "previous_close": 0.29817482829093933,
+      "event_close": 0.28953829407691956,
+      "next_close": 0.25980454683303833,
+      "event_to_previous_close_ratio": 0.9710353343254287,
+      "unadjusted_mechanical_ratio_without_market_move": 0.5
+    },
+    {
+      "date": "2006-04-07",
+      "split_multiple": 2.0,
+      "research_period": false,
+      "previous_close": 0.4679388701915741,
+      "event_close": 0.46671533584594727,
+      "next_close": 0.4586133658885956,
+      "event_to_previous_close_ratio": 0.9973852688383722,
+      "unadjusted_mechanical_ratio_without_market_move": 0.5
+    },
+    {
+      "date": "2007-09-11",
+      "split_multiple": 1.5,
+      "research_period": false,
+      "previous_close": 0.776432454586029,
+      "event_close": 0.7929424047470093,
+      "next_close": 0.7617570161819458,
+      "event_to_previous_close_ratio": 1.0212638589016514,
+      "unadjusted_mechanical_ratio_without_market_move": 0.6666666666666666
+    },
+    {
+      "date": "2021-07-20",
+      "split_multiple": 4.0,
+      "research_period": true,
+      "previous_close": 18.745868682861328,
+      "event_close": 18.578413009643555,
+      "next_close": 19.37497329711914,
+      "event_to_previous_close_ratio": 0.9910670625058378,
+      "unadjusted_mechanical_ratio_without_market_move": 0.25
+    },
+    {
+      "date": "2024-06-10",
+      "split_multiple": 10.0,
+      "research_period": true,
+      "previous_close": 120.8780746459961,
+      "event_close": 121.77999877929688,
+      "next_close": 120.91000366210938,
+      "event_to_previous_close_ratio": 1.007461436955727,
+      "unadjusted_mechanical_ratio_without_market_move": 0.1
+    }
+  ],
+  "pretest_target_close_range": {
+    "min": 0.4674728512763977,
+    "min_date": "2015-07-27",
+    "max": 33.32164764404297,
+    "max_date": "2021-11-29"
+  },
+  "test_actual_close_range": {
+    "min": 12.45567798614502,
+    "max": 135.5800018310547
+  },
+  "test_targets_above_pretest_target_max": 317,
+  "prediction_ranges": {
+    "LSTM": {
+      "min": 10.384400367736816,
+      "max": 42.82941436767578
+    },
+    "GRU": {
+      "min": 11.90708065032959,
+      "max": 50.020145416259766
+    },
+    "XGBoost": {
+      "min": 12.22939395904541,
+      "max": 30.595848083496094
+    },
+    "Random Forest": {
+      "min": 12.297149715423584,
+      "max": 29.95431334177653
+    },
+    "Persistence": {
+      "min": 12.183902740478516,
+      "max": 135.5800018310547
+    }
+  },
+  "internal_adjustment_inference": "Consistent with historical split-adjustment: research-period split boundaries do not show the mechanical 1/4 or 1/10 price collapse. This does not independently certify vendor, dividend adjustment or all raw-price conventions.",
+  "manuscript_800_narrative_supported_by_csv": false
+}

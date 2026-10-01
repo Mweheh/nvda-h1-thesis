@@ -22,19 +22,27 @@ At Phase 2, no new LSTM/GRU/XGBoost/RF scores or rankings were produced. Those p
 
 ## Canonical Phase 3 evaluation supersedes old placeholders
 
-The earlier Phase 2 section is historical. Fresh canonical four-model and persistence evidence now exists in results/metrics_final.csv, baseline_metrics.csv and predictions_final.csv. Their exact formulas above are unchanged. Independent stdlib recomputation is recorded in logs/phase3_local_final_verification.json (relative tolerance 1e-9, absolute tolerance 1e-10). DA uses each row's Close_t; no adjacent-prediction calculation.
+Phase 2 reference calculation above is historical. Tables below use exact stored strings from results/metrics_final.csv and baseline_metrics.csv; independent Phase 3 recomputation agrees within relative tolerance 1e-9, absolute tolerance 1e-10. Frozen definitions/CSV values are unchanged.
 
 | Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
-|---|---:|---:|---:|---:|---:|
-| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096039 | -0.13485835530015611 | 43.87096774193548 |
-| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587658 | 0.086700172003245202 | 44.731182795698928 |
+|---|---|---|---|---|---|
+| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096047 | -0.13485835530015611 | 43.870967741935488 |
+| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587651 | 0.086700172003245202 | 44.731182795698928 |
 | XGBoost | 43.169711987919094 | 29.175598331164288 | 36.76924854190554 | -0.56587692317170823 | 44.516129032258064 |
-| Random Forest | 43.109409457460195 | 29.027957930513608 | 36.460080514308494 | -0.56150532161182487 | 45.376344086021504 |
+| Random Forest | 43.109409457460195 | 29.027957930513612 | 36.460080514308487 | -0.56150532161182487 | 45.376344086021504 |
 
-Persistence REFERENCE BASELINE:
+Persistence is REFERENCE BASELINE:
 
 | Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
-|---|---:|---:|---:|---:|---:|
-| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850258 | 0.99576265559352262 | 0.21505376344086022 |
+|---|---|---|---|---|---|
+| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850262 | 0.99576265559352262 | 0.21505376344086022 |
 
-Old manuscript numbers and configurations are stale. New scores are descriptive evidence on this historically exposed holdout; they do not establish formal significance, profitable trading or universal superiority. Presentation rounding does not change the frozen CSVs. Phase 4 adds diagnostics without redefining primary metrics.
+## Phase 4 diagnostics and comparisons
+
+Diagnostic error e_i=p_i-y_i; absolute error abs(e_i); squared error e_i**2; APE_i=100*abs(e_i)/y_i. Bias, median error/AE, P90/P95 AE and maximum AE describe the sample only. Quantile interpolation uses zero-based(n-1)*p; these are not confidence intervals. Full-precision derivatives live under results/phase4/; ERROR_ANALYSIS.md documents all definitions/periods. Diagnostics do not redefine thesis metrics.
+
+Baseline signed delta=M_model-M_persistence; absolute delta=abs(signed delta); relative error delta=100*signed delta/M_persistence. Lower RMSE/MAE/MAPE is better, higher R2/DA better. MAPE absolute deltas and DA deltas are percentage points. No combined ranking is used. Yearly R2 uses the within-period actual mean; undefined values are omitted for n<2 or zero variance. Unequal partial/full periods are labelled.
+
+Persistence predicts zero change; actual signs are 260 up/204 down/1 unchanged, so DA=100/465. No 50% chance benchmark, trading utility or significance follows. Negative R2 means greater squared error than a constant at actual TEST mean. That mean is an evaluation denominator, not an available forecast baseline or historical training mean.
+
+Results are descriptive for frozen configurations on a historically exposed holdout. Recommend Path A in STATISTICAL_CLAIMS_DECISION.md. No formal test/hypothesis revision occurred. DOCX unchanged; Phase 5 not started.

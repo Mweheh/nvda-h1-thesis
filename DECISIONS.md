@@ -377,3 +377,69 @@ Old results and HPs lose canonical status. Native local loading is not claimed; 
 PHASE 3 VERIFIED PASS; commit gated by staged-byte/whitespace/source verification. Phase 4 follows that commit without another approval.
 
 The Phase 3 commit gate found that legacy kt_lstm/ and kt_gru/ ignore patterns also hid completed tuner evidence under results/. Their scope is narrowed to /kt_lstm/ and /kt_gru/ at repository root only, preserving transient exclusion while tracking every frozen trial artifact. This is a two-line control fix, not a scientific change.
+
+## D19 Preserve metric-specific descriptive outcomes
+
+### Evidence
+
+Frozen 465 dates: GRU leads primary errors/R2,RF leads primary DA,Persistence leads level metrics. Trees lead short 2022 segment; all primary biases negative. Evidence:results/metrics_final.csv,baseline_metrics.csv,predictions_final.csv; derivatives results/phase4/.
+
+### Alternatives
+
+Hide baseline/poor results; create arbitrary combined score; infer universal family superiority; report separate rankings and unequal-period diagnostics.
+
+### Decision
+
+Use separate metric rankings, signed/absolute/relative baseline differences and explicit diagnostics. Label mechanisms PLAUSIBLE INTERPRETATION. Keep scientific inputs/configurations/artifacts unchanged.
+
+### Consequences
+
+Old LSTM-winner, only-positive-R2 and causal flattening narratives cannot stand. No optimization/fresh model inference follows. Derived tables/figures are not replacement predictions.
+
+### Status
+
+PHASE 4ANALYSISCOMPLETE; final independent/staged gate required for commit. DOCX unchanged; Phase 5 NOT STARTED.
+
+## D20 Recommend descriptive Path A
+
+### Evidence
+
+v5 P244..246/P672 asserts significance/H1 acceptance without prespecified formal paired design. Final test exposed. Primary sources/access limits:logs/phase4_primary_sources.md.
+
+### Alternatives
+
+Accept H1 from substantial difference; choose favourable post-hoc tests as confirmation; use Path A and document prospective Path B without execution.
+
+### Decision
+
+Recommend Path A. No H0 rejection/H1 acceptance. Describe paired loss/expected-loss null/dependence/multiplicity requirements. Future tests on exposed results must be exploratory/supplementary; exact implementation needs external verification.
+
+### Consequences
+
+Significance is UNSUPPORTED; later wording revision required. No DOCX/hypothesis edit, formal test, p-value or confidence interval.
+
+### Status
+
+DOCUMENTED in STATISTICAL_CLAIMS_DECISION.md; original hypotheses preserved.
+
+## D21 Audit recorded units and generate new figures
+
+### Evidence
+
+Research Close max 135.5800018310547 conflicts with v5 P576 above $800. Split ratios/dates 2021/2024 match NVIDIA FAQs; exact vendor semantics unknown. Local runtimes lacked matplotlib/Pillow.
+
+### Alternatives
+
+Repeat raw-price/legacy figure claims; alter data; certify adjustment from FAQ alone; document limits and generate frozen-result figures.
+
+### Decision
+
+Record all split rows/OHLC ranges/boundary ratios; describe adjustment consistency as inference. Generate eight figures from frozen predictions/metrics using packages in an isolated temporary folder, recording analysis versions separately. Frozen Colab requirements remain unchanged.
+
+### Consequences
+
+Price-history and visual-nonstationarity-proof claims need revision. Vendor adjustment remains unresolved; events do not explain error causally. No legacy figures reused; new PNGs embed source hashes.
+
+### Status
+
+PHASE 4AUDITCOMPLETE; integrity/rendering/staged gate required for PASS commit. No DOCX edit; NOT sidang-ready.

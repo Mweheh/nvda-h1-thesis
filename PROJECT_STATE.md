@@ -2,8 +2,9 @@
 
 **Phase 1 PASS** — c728f88b25cf2139b76dd5d2d503cf322286da01.
 **Phase 2 PASS** — b64add3be2551da389db623a21ed37ecd872c14b.
-**Phase 3 PASS** — independent local verification passed 347 checks; official freeze commit is created only after staged-integrity verification.
-**Phase 4 begins immediately after the Phase 3 PASS commit.** At this checkpoint its analysis has not started.
+**Phase 3 PASS** — `1d77c6fef9452340c32034a178a58eeafa2825df`;347 independent checks and clean official freeze commit.
+**Phase 4 PASS** — baseline, diagnostic, temporal/data audit, claim matrix and eight new figures complete; final independent gate in logs/phase4_verification.json. Audit commit is made only after staged checks.
+**Phase 5 NOT STARTED.** No model training/search/fresh inference or DOCX editing occurred in Phase 4.
 **Manuscript has not yet been synchronized. NOT sidang-ready.**
 
 ## Canonical quantitative evidence
@@ -11,19 +12,19 @@
 The imported Colab experiment is now the quantitative evidence: results/predictions_final.csv, metrics_final.csv, baseline_metrics.csv, hyperparameters_final.json, environment.json, run_manifest.json, models/ and executed/. Four primary models share 465 targets from 2022-10-21 through 2024-08-28. Target Close_(t+1), H+1 after-close origin, ordered 25 features, SEQ_LEN60, 60x25 windows and raw flattened 1500-column tree representations remain frozen. No original, canonical notebook, DOCX, source CSV, prediction or selected configuration was edited during local finalization.
 
 | Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
-|---|---:|---:|---:|---:|---:|
-| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096039 | -0.13485835530015611 | 43.87096774193548 |
-| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587658 | 0.086700172003245202 | 44.731182795698928 |
+|---|---|---|---|---|---|
+| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096047 | -0.13485835530015611 | 43.870967741935488 |
+| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587651 | 0.086700172003245202 | 44.731182795698928 |
 | XGBoost | 43.169711987919094 | 29.175598331164288 | 36.76924854190554 | -0.56587692317170823 | 44.516129032258064 |
-| Random Forest | 43.109409457460195 | 29.027957930513608 | 36.460080514308494 | -0.56150532161182487 | 45.376344086021504 |
+| Random Forest | 43.109409457460195 | 29.027957930513612 | 36.460080514308487 | -0.56150532161182487 | 45.376344086021504 |
 
-Persistence is REFERENCE BASELINE, outside the four-model thesis title:
+Persistence is REFERENCE BASELINE:
 
 | Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
-|---|---:|---:|---:|---:|---:|
-| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850258 | 0.99576265559352262 | 0.21505376344086022 |
+|---|---|---|---|---|---|
+| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850262 | 0.99576265559352262 | 0.21505376344086022 |
 
-These are full-precision independently recomputed values; stored CSVs agree within floating-point tolerance. GRU has the lowest primary-model RMSE/MAE/MAPE and highest primary-model R2; RF has the highest primary-model DA. Persistence has lower level-price errors and higher R2 than all four. Metric ranking is descriptive, not significance or investment usefulness.
+These are exact stored CSV strings; independent recomputation agrees within tolerance. GRU leads primary errors/R2; RF leads primary DA; Persistence leads level accuracy. No significance, causality or investment-usefulness conclusion follows. See RESULTS_INTERPRETATION.md and ERROR_ANALYSIS.md.
 
 ## Execution and provenance
 
@@ -35,10 +36,12 @@ Archive SHA 60631f76fdccac6322d2d327c1bcdd4364ba4925dd730ed6a6e47ba56b07b8e4; fr
 
 Local verification did not retrain, search, predict, install model frameworks or edit evidence. Native Keras ZIP/config and XGBoost JSON were inspected; RF/scalers were hash-verified. Recorded Colab model-load checks are distinct from independent local framework loading, which was unavailable. See logs/phase3_local_final_verification.json and phase3_final_api_research.md.
 
-## Remaining blockers
+## Phase 4 completion and remaining blockers
 
-- Phase 4 scientific audit, descriptive error/temporal analysis, figures and significance-wording decision follow the PASS commit. No new optimization is authorized.
-- Old manuscript results, HPs, LSTM-winner/only-positive-R2 assertions, significance and flattening causality must be reconciled from frozen evidence in a later authorized manuscript phase. DOCX and title remain unchanged.
-- Dataset vendor/adjustment and stock-split narrative require audit; historical calendar/source limitations remain disclosed.
-- References, SOP compliance and manuscript rendering remain unresolved. Exact legacy figures ZIP and SOP Jur TI.zip were missing; timestamped SOP archive is separately preserved.
-- Phase 5 is not started. No defense-readiness claim.
+SCIENTIFIC_AUDIT.md, ERROR_ANALYSIS.md, RESULTS_INTERPRETATION.md and STATISTICAL_CLAIMS_DECISION.md are complete. Full-precision derived tables live in results/phase4/, eight new figures in figures/phase4/. Recommend descriptive Path A. All 91 Phase 3 artifacts and source/canonical/DOCX hashes remain unchanged.
+
+- Manuscript synchronization has not started. Old scores/HPs/counts, LSTM winner/only-positive-R2, H1 acceptance, flattening causality and above $800 recorded-price narrative require later revision.
+- Official NVIDIA 2021/2024 events match CSV. Exact vendor/dividend/volume/point-in-time adjustment semantics and exchange-calendar completeness remain unverified.
+- Formal significance is unestablished. Any new post-exposure test would be exploratory/supplementary; no test was run and hypotheses remain unchanged.
+- References, applicable SOP, rendering and defense preparation remain unresolved. Exact legacy figures ZIP and SOP Jur TI.zip were missing at Phase 1; timestamped SOP archive is separately preserved.
+- Phase 5 NOT STARTED. DOCX/title unchanged. NOT sidang-ready.
