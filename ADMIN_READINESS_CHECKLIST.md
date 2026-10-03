@@ -92,3 +92,21 @@ None.
 - **Forms**: 2023 Forms 1/2/2-1 differ from 2021 numbering. Select the newer forms. The legacy SK-extension recommendation form exists but completion is unproven; the 2017 three-semester new-title rule is not silently applied to current frozen research.
 
 The user/admin must supply completed evidence for this checklist to become a verified readiness claim. No generic eligibility rule, source count, IPK threshold, or SULIET waiver has been invented.
+
+
+## Phase 7A — konfirmasi pribadi mahasiswa, tetap terpisah
+
+Tidak ada bukti administratif baru. **0 VERIFIED COMPLETE / 11 UNKNOWN / 29 USER ACTION / 9 CONDITIONAL**, total49, tetap sesuai results/phase6/sop_requirements.csv. Technical release dan defense pack tidak membuktikan sidang-ready.
+
+Mahasiswa harus memverifikasi sendiri bersama pembimbing/fakultas:
+
+- Persetujuan naskah dan judul terdaftar; nama pembimbing/SK, tanggal, tanda tangan, serta format pengesahan/pernyataan yang benar.
+- Persetujuan struktur lima BAB, inherited1.5spacing/heading design, penafsiran lampiran (klausa umumP399 versus khususP500/contoh), dan apakah notebook memenuhi syarat produk perangkat lunak. Persetujuan tidak diasumsikan.
+- KRS/KSM semester berjalan,UKT,DKN,PDDIKTI,SK pembimbing dan konsultasi minimal10 yang benar-benar ditandatangani; gunakan ID checklist untuk masing-masing bukti.
+- Hasil resmi SULIET dari lembaga UNSRI minimal500 atau izin pengecualian tertulis; template komitmen bukan waiver yang disetujui.
+- Surat bebas plagiarisme asli dan kebijakan threshold terkini; ketentuan20% dari panduan lama harus dikonfirmasi, bukan angka similarity naskah yang diasumsikan.
+- Bebas pustaka/laboratorium/keuangan,Form4/5/6 yang selesai, jumlah/cara serah naskah,deadline,folder dan jadwal/kehadiran ujian yang dikonfirmasi admin.
+- Applicability persyaratan kondisional, termasuk perubahan judul/pembimbing,PDDIKTI correction,perpanjangan/re-enrollment; tidak diasumsikan aktif atau terpenuhi.
+- Setelah hasil sidang terkonfirmasi: trigger revisi,deadline,Form7,artikelSJIA,balasan submission,penjilidan dan upload finalsignedPDF. Tidak ada pengiriman/upload administratif pada Phase7A.
+
+Minta bukti resmi bertanggal, bukan hanya template ada. Sumber lokal/locators tetap pada checklist di atas dan FACULTY_SOP_AUDIT.md; ini tidak mengklaim peraturan fakultas terbaru sudah diverifikasi ulang.

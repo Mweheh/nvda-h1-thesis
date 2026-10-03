@@ -1,0 +1,430 @@
+{
+  "phase": "7A",
+  "status": "PASS",
+  "parent_commit": "21dc29fa8e7128ccfeb062bc39b0ba2ce7f3f5d6",
+  "checks": {
+    "exact_release_parent_HEAD": true,
+    "raw_rows_count": true,
+    "research_rows_count": true,
+    "preparation_counts_match": true,
+    "sample_split_arithmetic": true,
+    "canonical_features_sequence": true,
+    "hyperparameter_environment_identity": true,
+    "465_unique_monotone_common_dates": true,
+    "true_future_origin": true,
+    "exact_four_primary_names": true,
+    "persistence_exact_origin": true,
+    "recomputed_metrics_LSTM": true,
+    "range_LSTM": true,
+    "recomputed_metrics_GRU": true,
+    "range_GRU": true,
+    "recomputed_metrics_XGBoost": true,
+    "range_XGBoost": true,
+    "recomputed_metrics_Random Forest": true,
+    "range_Random Forest": true,
+    "recomputed_metrics_Persistence": true,
+    "range_Persistence": true,
+    "direction_signs": true,
+    "year_group_counts": true,
+    "317_above_pretest_max": true,
+    "independent_source_price_extrema": true,
+    "exact_title_in_source_sheet": true,
+    "release_exact_metric_strings": true,
+    "release_binding_canonical_source": true,
+    "release_binding_manual_PDF_source": true,
+    "release_binding_preserved_alternative": true,
+    "release_binding_release_DOCX": true,
+    "release_binding_release_PDF": true,
+    "release_binding_frozen_predictions": true,
+    "release_binding_frozen_metrics": true,
+    "release_binding_diagram_audit": true,
+    "release_binding_reference_audit": true,
+    "release_binding_visual_QA": true,
+    "release_binding_final_QA_report": true,
+    "release_binding_integrity_audit": true,
+    "all_non_authorized_tracked_bytes_unchanged": true,
+    "old_material_preserved_SIDANG_QA.md": true,
+    "old_material_preserved_CODE_WALKTHROUGH.md": true,
+    "old_material_preserved_PAPER_WALKTHROUGH.md": true,
+    "old_material_preserved_PROJECT_STATE.md": true,
+    "old_admin_preserved": true,
+    "admin_49_rows": true,
+    "35_answers_complete": true,
+    "16_code_sections_complete": true,
+    "five_chapter_walkthrough": true,
+    "20_source_sections": true,
+    "exact_all_metric_strings_DEFENSE_SOURCE_OF_TRUTH.md": true,
+    "exact_selected_parameters_DEFENSE_SOURCE_OF_TRUTH.md": true,
+    "rounded_row_DEFENSE_SOURCE_OF_TRUTH.md_LSTM": true,
+    "rounded_row_DEFENSE_SOURCE_OF_TRUTH.md_GRU": true,
+    "rounded_row_DEFENSE_SOURCE_OF_TRUTH.md_XGBoost": true,
+    "rounded_row_DEFENSE_SOURCE_OF_TRUTH.md_Random Forest": true,
+    "rounded_row_DEFENSE_SOURCE_OF_TRUTH.md_Persistence": true,
+    "exact_all_metric_strings_DEFENSE_NUMBER_SHEET.md": true,
+    "exact_selected_parameters_DEFENSE_NUMBER_SHEET.md": true,
+    "rounded_row_DEFENSE_NUMBER_SHEET.md_LSTM": true,
+    "rounded_row_DEFENSE_NUMBER_SHEET.md_GRU": true,
+    "rounded_row_DEFENSE_NUMBER_SHEET.md_XGBoost": true,
+    "rounded_row_DEFENSE_NUMBER_SHEET.md_Random Forest": true,
+    "rounded_row_DEFENSE_NUMBER_SHEET.md_Persistence": true,
+    "rounding_preserves_each_ranking": true,
+    "numeric_token_ledger_no_unknown": true,
+    "no_cached_numeric_results_in_new_material": true,
+    "admin_0_11_29_9_evidence_partition": true,
+    "independent_added_material_review_PASS": true,
+    "stale_claim_context_review_PASS": true,
+    "new_local_evidence_links_resolve": true,
+    "new_document_high_confidence_secret_scan": true,
+    "documentation_whitespace_PASS": true
+  },
+  "failed": [],
+  "details": {
+    "protected_tracked_files_checked": 823,
+    "admin_counts": {
+      "verified_complete": 0,
+      "unknown": 11,
+      "user_action_required": 29,
+      "conditional": 9
+    },
+    "numeric_unknown": [],
+    "stale_claim_scan_candidates": [
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 108,
+        "patterns": [
+          "blind"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "Target di luar window; fitur hanya informasi saat origin/masa lalu. Split kronologis; final test tidak masuk KerasTuner, validation loss, EarlyStopping, ReduceLROnPlateau, pemilihan epoch/arsitektur atau CV. XGB tidak memakai final-test eval_set. Scaling seleksi fit hanya internal training; scaling refit fit seluruh pre-test setelah keputusan seleksi; validation/test hanya transform, tanpa clipping. Pohon mentah tanpa MinMax. Label training tersedia pada origin validasi/test; overlap riwayat bukan otomatis leakage. Namun output legacy dan persistence pernah terlihat; **bukan benchmark baru yang sepenuhnya blind**. Semantik vendor/point-in-time belum tersertifikasi. Bukti: naskah §3.3–3.7/5.2; freeze, jejak eksekusi dan [verifikasi final](logs/phase3_local_final_verification.json)."
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 116,
+        "patterns": [
+          "signifikan",
+          "menerima H1",
+          "menolak H0"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**DESCRIPTIVE PATH A.** Tidak ada uji konfirmatori yang dipraspesifikasi. Tidak mengklaim signifikansi statistik, menerima H1, atau menolak H0; tidak adanya uji juga tidak membuktikan H0 benar. DM tidak dijalankan: pasangan/loss, dependensi serial, banyak perbandingan dan aturan uji belum ditetapkan. Uji setelah hasil terlihat akan bersifat exploratory/supplementary, bukan pembenaran retroaktif. Naskah §1.7/4.7/5.2–5.3; [keputusan statistik](STATISTICAL_CLAIMS_DECISION.md)."
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 120,
+        "patterns": [
+          "\\$800"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "Close periode penelitian **0.4594532549381256–135.5800018310547** (≈0.45945–135.58), bukan narasi harga >$800. Perdagangan setelah split **4:1 mulai 2021-07-20**, **10:1 mulai 2024-06-10**. Perilaku seri konsisten dengan harga historis disesuaikan stock split; **semantik penyesuaian vendor lengkap tidak diverifikasi independen**, termasuk dividend, volume dan point-in-time. Berkas tidak diubah atau disesuaikan ulang. Naskah §4.1/5.2; audit split; sumber NVIDIA yang sudah diaudit dalam bibliography/SCIENTIFIC_AUDIT.md."
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 134,
+        "patterns": [
+          "universally the best"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “GRU is universally the best algorithm.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 135,
+        "patterns": [
+          "proven superior"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “Deep learning is proven superior to ensemble learning.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 136,
+        "patterns": [
+          "profitable trades",
+          "profit"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “The model can make profitable trades.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 137,
+        "patterns": [
+          "R2 proves"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “R2 proves the model predicts the market well.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 138,
+        "patterns": [
+          "destroys chronological"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “Flattening destroys chronological information.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 139,
+        "patterns": [
+          "completely unseen"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “The test set was completely unseen in every historical sense.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 140,
+        "patterns": [
+          "statistically significant"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “The differences are statistically significant.”"
+      },
+      {
+        "file": "DEFENSE_SOURCE_OF_TRUTH.md",
+        "line": 141,
+        "patterns": [
+          "\\$800"
+        ],
+        "classification": "EXPLICIT FORBIDDEN-CLAIM EXAMPLE",
+        "context": "- “NVDA went above $800 in this evaluated source series.”"
+      },
+      {
+        "file": "SIDANG_QA.md",
+        "line": 75,
+        "patterns": [
+          "flattening.*(rusak|sebab|hancur)"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Batas:** Pohon tidak memproses recurrence seperti LSTM/GRU; hasil ini tidak membuktikan flattening sebagai sebab galat."
+      },
+      {
+        "file": "SIDANG_QA.md",
+        "line": 147,
+        "patterns": [
+          "signifikan"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Batas:** Penyebab tunggal tidak diuji. Aktual 260 naik/204 turun/1 tetap, jadi 50% bukan benchmark chance yang terjustifikasi; tidak menyimpulkan signifikan lebih buruk dari acak."
+      },
+      {
+        "file": "SIDANG_QA.md",
+        "line": 157,
+        "patterns": [
+          "statistically significant"
+        ],
+        "classification": "EXAMINER QUESTION / PITFALL",
+        "context": "## 20. Apakah hasilnya statistically significant?"
+      },
+      {
+        "file": "SIDANG_QA.md",
+        "line": 159,
+        "patterns": [
+          "signifikan"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Jawaban:** Tidak ada bukti signifikansi inferensial; hasil dilaporkan sebagai DESCRIPTIVE PATH A."
+      },
+      {
+        "file": "SIDANG_QA.md",
+        "line": 163,
+        "patterns": [
+          "menerima H1",
+          "menolak H0"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Batas:** Tidak menerima H1, menolak H0, ataupun menyimpulkan H0 benar dari ketiadaan uji."
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 11,
+        "patterns": [
+          "menerima H1"
+        ],
+        "classification": "EXAMINER QUESTION / PITFALL",
+        "context": "**Likely examiner challenge:** Apa gap/novelty, dan mengapa tidak menerima H1?"
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 15,
+        "patterns": [
+          "profit"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Do not overclaim:** Tidak mengklaim algoritma baru, first-ever, profit, hipotesis statistik diterima atau representasi seluruh pasar."
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 23,
+        "patterns": [
+          "flattening.*(rusak|sebab|hancur)"
+        ],
+        "classification": "EXAMINER QUESTION / PITFALL",
+        "context": "**Likely examiner challenge:** Apakah teori/literatur menjamin neural menang atau flattening merusak waktu?"
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 39,
+        "patterns": [
+          "blind"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Do not overclaim:** Tidak menyebut holdout blind dalam semua sejarah, overlap independen, window60/fitur25 optimal, scaler certifying vendor semantics, atau budget setara."
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 51,
+        "patterns": [
+          "\\$800",
+          "flattening.*(rusak|sebab|hancur)"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Do not overclaim:** Tidak mengklaim market efficiency, statistik below-chance50%, extrapolation/flattening sebagai sebab tunggal, year groups sebagai replika setara, atau >$800 pada skala sumber."
+      },
+      {
+        "file": "PAPER_WALKTHROUGH.md",
+        "line": 63,
+        "patterns": [
+          "signifikan"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**Do not overclaim:** Tidak universal winner, superiority keluarga, signifikansi/H1/H0, atau retuning atas test saat ini. Administrasi/five-chapter approval belum terbukti."
+      },
+      {
+        "file": "logs/phase7a_evidence_review.md",
+        "line": 52,
+        "patterns": [
+          "blind"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "4. **Isolation vs blindness:** P432 and P510 disclose earlier result/baseline exposure. Current final test is excluded from tuning, validation callbacks and epoch selection; calling it newly blind is unsupported."
+      },
+      {
+        "file": "logs/phase7a_evidence_review.md",
+        "line": 57,
+        "patterns": [
+          "profit"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "9. **Statistical/trading claims:** [statistical decision](../STATISTICAL_CLAIMS_DECISION.md) supports descriptive PathA. No formal significance, H1 acceptance, H0 rejection, profitable strategy, transaction-cost benefit or investment utility was established. Future tests on exposed forecasts would need explicit exploratory/supplementary labelling."
+      },
+      {
+        "file": "logs/phase7a_evidence_review.md",
+        "line": 70,
+        "patterns": [
+          "blind"
+        ],
+        "classification": "NEGATED OR QUALIFIED BOUNDARY",
+        "context": "**One wording clarification requested:** CODE_WALKTHROUGH.md current section10 WHY states selection happened before the final holdout was seen on the canonical run. Because mandatory preparation repeated the already exposed persistence baseline, this can imply unwarranted fresh blindness. Recommended wording: selection precedes final four-model result exposure; final test is excluded from selection, while earlier baseline/legacy exposure remains acknowledged. This is a defense-document wording issue, not a critical factual inconsistency in the protected released manuscript. Parent was notified for the surgical edit. All other inspected current claims pass the evidence cross-check; no new scientific blocker found."
+      }
+    ],
+    "metrics_recomputed": {
+      "LSTM": {
+        "RMSE": 36.75116994216678,
+        "MAE": 25.119533428069083,
+        "MAPE": 34.49362011609604,
+        "R2": -0.1348583553001561,
+        "Directional_Accuracy": 43.87096774193548
+      },
+      "GRU": {
+        "RMSE": 32.96909509784575,
+        "MAE": 22.117786850467805,
+        "MAPE": 28.824069710587658,
+        "R2": 0.0867001720032452,
+        "Directional_Accuracy": 44.73118279569893
+      },
+      "XGBoost": {
+        "RMSE": 43.169711987919094,
+        "MAE": 29.175598331164288,
+        "MAPE": 36.76924854190554,
+        "R2": -0.5658769231717082,
+        "Directional_Accuracy": 44.516129032258064
+      },
+      "Random Forest": {
+        "RMSE": 43.109409457460195,
+        "MAE": 29.027957930513608,
+        "MAPE": 36.460080514308494,
+        "R2": -0.5615053216118249,
+        "Directional_Accuracy": 45.376344086021504
+      },
+      "Persistence": {
+        "RMSE": 2.2456766405558195,
+        "MAE": 1.3670465079686975,
+        "MAPE": 2.384702699485026,
+        "R2": 0.9957626555935226,
+        "Directional_Accuracy": 0.21505376344086022
+      }
+    },
+    "direction_hits": {
+      "LSTM": 204,
+      "GRU": 208,
+      "XGBoost": 207,
+      "Random Forest": 211,
+      "Persistence": 1
+    },
+    "prediction_ranges": {
+      "LSTM": {
+        "min": 10.384400367736816,
+        "max": 42.82941436767578
+      },
+      "GRU": {
+        "min": 11.90708065032959,
+        "max": 50.020145416259766
+      },
+      "XGBoost": {
+        "min": 12.22939395904541,
+        "max": 30.595848083496094
+      },
+      "Random Forest": {
+        "min": 12.297149715423584,
+        "max": 29.95431334177653
+      },
+      "Persistence": {
+        "min": 12.183902740478516,
+        "max": 135.5800018310547
+      }
+    },
+    "year_counts": {
+      "2022": 49,
+      "2023": 250,
+      "2024": 166
+    },
+    "numeric_ledger_basis": "Frozen artifacts and static notebook + release page map/admin clauses; formulas and rounding metadata separately identified.",
+    "stale_claim_scan_result": {
+      "status": "PASS",
+      "unqualified_findings": 0,
+      "candidate_count": 25,
+      "scope": "Phase7A added defense material and independent review; historical records preserved and excluded from current-claim acceptance. Forbidden examples/negations/questions intentionally retained."
+    },
+    "secret_scan": "No high-confidence credential/key/token/password signature in additions; complete committed-history audit already passed at exact Phase6R parent. No history rewrite.",
+    "frozen_key_hashes": {
+      "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+      "SKRIPSI_FINAL_v5.docx": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708",
+      "NVidia_stock_history.csv": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac",
+      "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+      "working/SKRIPSI_MASTER_NUMBERED_WORKING.docx": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+      "working/SKRIPSI_MASTER_WORKING.docx": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b",
+      "release/SKRIPSI_SIDANG_CANDIDATE.docx": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+      "release/SKRIPSI_SIDANG_CANDIDATE.pdf": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+      "release/RELEASE_MANIFEST.json": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+      "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+      "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+      "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+      "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+      "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+      "results/environment.json": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538"
+    },
+    "graphify": "Read-only existing19-node BFS query used exact vocabulary nvda/target/sequence/features/chronological/leakage/metric/claims. Graph corpus covers legacy guide/reference catalogue, not final DOCX; final facts checked directly. No graph rebuild/write.",
+    "skill_application": "Karpathy minimal changes and explicit gates; research background independent primary-artifact review; graphify existing navigation only; grill-me examiner stress-test within explicit settled Phase7A scope, no unnecessary approval interview."
+  },
+  "execution": "Read-only arithmetic audit of frozen CSVs; no training/tuning/model loading/inference/prediction regeneration; scripts outside repository.",
+  "commit_plan": {
+    "subject": "Prepare thesis defense evidence pack",
+    "parent": "21dc29fa8e7128ccfeb062bc39b0ba2ce7f3f5d6",
+    "branch": "main",
+    "remote": "https://github.com/Mweheh/nvda-h1-thesis.git",
+    "push": "ordinary origin/main; identity verified after commit outside this report",
+    "phase7b_started": false
+  }
+}

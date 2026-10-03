@@ -1,3 +1,75 @@
+# Phase 7A — alur pembelaan naskah rilis
+
+Acuan: [DEFENSE_SOURCE_OF_TRUTH.md](DEFENSE_SOURCE_OF_TRUTH.md) dan [DEFENSE_NUMBER_SHEET.md](DEFENSE_NUMBER_SHEET.md). Naskah otoritatif adalah release/SKRIPSI_SIDANG_CANDIDATE.docx/PDF, checkpoint Phase 6R `21dc29fa8e7128ccfeb062bc39b0ba2ce7f3f5d6`, 62 halaman fisik. Peta ini menyiapkan alur argumentasi, bukan membuat slide atau memulai Phase 7B. Urutan: masalah → metode yang dibandingkan → kontrak/isolasi → hasil/baseline → kesimpulan terbatas.
+
+## BAB I — Pertanyaan dan ruang lingkup
+
+**Main point:** Menetapkan studi kasus NVDA dan perbandingan deskriptif H+1, bukan sistem investasi.
+
+**Evidence:** §1.1–1.5/1.7 (PDF fisik 14–18); target/origin/counts pada run_manifest.json.
+
+**Likely examiner challenge:** Apa gap/novelty, dan mengapa tidak menerima H1?
+
+**Safest answer:** Kontribusi saya perbandingan empat implementasi dengan target/informasi dan holdout yang sama. Tidak ada tinjauan sistematis yang membuktikan ini studi pertama atau uji konfirmatori prespecified.
+
+**Do not overclaim:** Tidak mengklaim algoritma baru, first-ever, profit, hipotesis statistik diterima atau representasi seluruh pasar.
+
+## BAB II — Mekanisme dan alasan representasi
+
+**Main point:** Jelaskan recurrent gates, bagging/random features dan boosting sebagai mekanisme, lalu bedakan level error dan tanda arah.
+
+**Evidence:** §2.1.4–2.1.11/2.2–2.3 (PDF 19–34); empat diagram metodologi tervalidasi ada di keseluruhan naskah; teori bukan hasil NVDA.
+
+**Likely examiner challenge:** Apakah teori/literatur menjamin neural menang atau flattening merusak waktu?
+
+**Safest answer:** Tidak. LSTM/GRU memakai dimensi recurrent eksplisit; pohon memiliki lag-position columns. Literatur memberi konteks, tidak memindahkan angka kinerja atau menjamin hasil studi ini.
+
+**Do not overclaim:** Tidak mengklaim gate membuktikan sebab ranking, semua ensemble mengurangi semua jenis galat, atau angka studi lain sebagai pembanding eksperimen NVDA yang setara.
+
+## BAB III — Pipeline dan isolasi
+
+**Main point:** Uraikan load/filter→25 fitur→label berikutnya→60×25 samples→chronological splits→isolated selection→fresh pre-test fit→common evaluator/baseline.
+
+**Evidence:** §3.1–3.8, Tabel 3.1–3.6, Gambar 3.1–3.2 (PDF 35–44); run_manifest/hyperparameters_final dan canonical source/trace.
+
+**Likely examiner challenge:** Close_t legal? Window overlap leakage? Budget adil? Test dipakai stopping?
+
+**Safest answer:** Origin setelah t tutup membuat Close_t sah; target di luar window. Label train tersedia pada evaluation origin; scaler train-only dan test tidak masuk selection/stopping/eval_set. Informasi sama, budget dan bias induktif berbeda; legacy exposure tetap diakui.
+
+**Do not overclaim:** Tidak menyebut holdout blind dalam semua sejarah, overlap independen, window60/fitur25 optimal, scaler certifying vendor semantics, atau budget setara.
+
+## BAB IV — Tampilkan hasil yang tidak nyaman secara utuh
+
+**Main point:** Pisahkan ranking level (GRU antar-primary), ranking DA (RF antar-primary), dan persistence yang jauh lebih kuat di level; lalu diagnostics tanpa sebab tunggal.
+
+**Evidence:** §4.1–4.7, Tabel 4.1–4.6/Gambar 4.1–4.8 (PDF 45–54); frozen metrics/baseline/predictions dan phase4 audit.
+
+**Likely examiner challenge:** Mengapa kompleks kalah persistence, R² negatif, DA<50%, dan underprediction?
+
+**Safest answer:** Level H+1 dapat dekat dengan Close_t. R² negatif berarti SSE di atas SST terhadap mean aktual periode evaluasi. DA menggunakan sign terhadap Close_t, bukan jarak level.317 targets melampaui pre-test max; prediksi lebih rendah konsisten dengan difficulty tracking higher levels, bukan causal proof.
+
+**Do not overclaim:** Tidak mengklaim market efficiency, statistik below-chance50%, extrapolation/flattening sebagai sebab tunggal, year groups sebagai replika setara, atau >$800 pada skala sumber.
+
+## BAB V — Jawaban, batas dan penelitian berikutnya
+
+**Main point:** Jawab rumusan masalah dengan klaim deskriptif terikat periode, jelaskan kontribusi penelitian versus engineering dan saran prospektif.
+
+**Evidence:** §5.1–5.3 (PDF 55–56;bibliografi fisik 57–59); SOURCE_OF_TRUTH dan keputusan statistik.
+
+**Likely examiner challenge:** Jika hasil rendah, apa kontribusi dan perbaikan berikutnya?
+
+**Safest answer:** Hasil menunjukkan implementasi kompleks belum mengalahkan reference pada level; transparansi perbandingan bernilai, tanpa algoritma baru. Studi baru dapat memverifikasi vendor, menetapkan holdout/budget/seeds/ablation sebelum hasil terlihat.
+
+**Do not overclaim:** Tidak universal winner, superiority keluarga, signifikansi/H1/H0, atau retuning atas test saat ini. Administrasi/five-chapter approval belum terbukti.
+
+Lembar pengesahan/pernyataan dan appendix bukan bukti eligibility. Bibliografi 28 entries dan QA 62 pages adalah checkpoint teknis historis, bukan verifikasi 49 administrative requirements. Supervisor tetap perlu mengonfirmasi five-chapter structure, inherited headings/1.5spacing, appendix guidance dan product/signatory applicability. Lihat ADMIN_READINESS_CHECKLIST.md.
+
+---
+
+# Arsip pemetaan naskah checkpoint terdahulu
+
+Materi lama dipertahankan utuh. Pernyataan Phase6FAIL/belum ada rilis/Phase7belum dimulai di bawah adalah historis dan tidak menggantikan checkpoint rilis serta persiapan Phase7A di atas.
+
 <!-- PHASE6R CURRENT -->
 # Phase 6R current manuscript checkpoint — technical PASS
 

@@ -1,3 +1,207 @@
+# Phase 7A — alur kode untuk sidang
+
+Baca [DEFENSE_SOURCE_OF_TRUTH.md](DEFENSE_SOURCE_OF_TRUTH.md) untuk angka/interpretasi dan [DEFENSE_NUMBER_SHEET.md](DEFENSE_NUMBER_SHEET.md) untuk konfigurasi. Indeks sel **zero-based** pada working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb; kode hanya dibaca, tidak diubah/dijalankan pada Phase 7A. Otoritas eksekusi: results/executed/ dan frozen trace, bukan output legacy. Otoritas naskah: release/SKRIPSI_SIDANG_CANDIDATE.docx/PDF. Kontrak → preparation → selection → freeze → fresh pre-test fit → common test prediction → evaluation → descriptive explanation.
+
+## 1. Data loading — sel 4
+
+**WHAT THE CODE DOES:** Membaca CSV lokal setelah pemeriksaan hash; tidak mendownload atau mengganti sumber.
+
+**WHY IT EXISTS:** Mengikat hasil ke sumber yang dibekukan.
+
+**COMMON EXAMINER QUESTION:** Dari mana datanya?
+
+**SHORT ANSWER:** Sumber operasional NVidia_stock_history.csv; keterangan Kaggle pada naskah tidak menyertifikasi semantik vendor.
+
+Bukti: naskah §3.2; manifest input hashes.
+
+## 2. Date sorting/filtering — sel 6
+
+**WHAT THE CODE DOES:** Tanggal dikonversi UTC lalu dinormalisasi, diurutkan, missing rows dibuang, periode >=2015 disaring; tanggal unik meningkat ditegaskan.
+
+**WHY IT EXISTS:** Mempertahankan urutan observasi perdagangan.
+
+**COMMON EXAMINER QUESTION:** Mengapa 6442 bukan jumlah periode penelitian?
+
+**SHORT ANSWER:** 6442 raw 1999–2024; filter memberi 2430 baris 2015-01-02–2024-08-28. Tidak mengisi hari libur.
+
+Bukti: naskah §3.2/Tabel 3.1; run_manifest.
+
+## 3. Feature engineering — sel 12–13
+
+**WHAT THE CODE DOES:** Menghitung MA7/20/50, RSI, MACD, Bollinger, volume/return/volatilitas/range dan lag; memakai FEATURE_COLS berurutan 25.
+
+**WHY IT EXISTS:** Memberi informasi harga/teknikal bersama tanpa fitur masa depan.
+
+**COMMON EXAMINER QUESTION:** Apakah semua informasi hanya 60 hari mentah?
+
+**SHORT ANSWER:** Tidak: 60 baris fitur; rolling indikator di baris awal dapat memakai raw history lebih tua. Target/dates bukan fitur.
+
+Bukti: naskah §3.3/Tabel 3.2; fitur di source sheet.
+
+## 4. Target_Close shift(-1) — sel 12
+
+**WHAT THE CODE DOES:** Pada origin t mengambil Close dan Date baris berikutnya sebagai Target_Close/Target_Date.
+
+**WHY IT EXISTS:** Mendefinisikan label H+1 yang sejajar di luar input window.
+
+**COMMON EXAMINER QUESTION:** Apakah negative shift selalu leakage?
+
+**SHORT ANSWER:** Negative shift sah untuk label masa depan yang dipisah dari fitur; tidak sah jika fitur memakai masa depan.
+
+Bukti: naskah §3.1/3.3; negative-shift audit.
+
+## 5. Target_Diff diagnostic — sel 12
+
+**WHAT THE CODE DOES:** Menghitung Target_Close − Close tetapi tidak memasukkannya ke FEATURE_COLS atau primary supervised target.
+
+**WHY IT EXISTS:** Menyimpan diagnostik tanpa mengubah kontrak target langsung.
+
+**COMMON EXAMINER QUESTION:** Model memprediksi selisih harga?
+
+**SHORT ANSWER:** Tidak, keempat primary model memprediksi Close_(t+1).
+
+Bukti: naskah §3.1; static isolation freeze.
+
+## 6. Canonical 60×25 windows — sel 14
+
+**WHAT THE CODE DOES:** Membangun satu X_window_raw dengan baris t-59..t dan array origin/target dates, current_close_t, target_close_t_plus_1 sejajar.
+
+**WHY IT EXISTS:** Menjamin sampel sama bagi semua model.
+
+**COMMON EXAMINER QUESTION:** Bagaimana memastikan label tidak masuk input?
+
+**SHORT ANSWER:** Window berakhir t; target date > origin, nilai target dari row berikutnya; assertions memeriksa alignment/finite/shape.
+
+Bukti: naskah §3.4/Tabel 3.3; preparation validation.
+
+## 7. Chronological split — sel 13–14
+
+**WHAT THE CODE DOES:** Membentuk semua 2321 samples lebih dulu; pertama 1856 pre-test dan terakhir 465 test; internal 1670/186.
+
+**WHY IT EXISTS:** Mengisolasi selection dari periode lebih akhir.
+
+**COMMON EXAMINER QUESTION:** Window overlap berarti leakage?
+
+**SHORT ANSWER:** Riwayat yang tersedia boleh overlap; label train harus tersedia pada origin evaluasi. Dependensi tetap ada; gap0 tidak membuktikan independensi.
+
+Bukti: naskah §3.5/Tabel 3.4; CV label-availability checks.
+
+## 8. DL scaling — sel 14;23;33
+
+**WHAT THE CODE DOES:** Fit MinMax fitur pada baris window internal train dan target pada internal y; refit scaler baru semua pre-test setelah seleksi.
+
+**WHY IT EXISTS:** Menghindari validation/test ikut menentukan parameter preprocessing.
+
+**COMMON EXAMINER QUESTION:** Mengapa test bisa di luar [0,1]?
+
+**SHORT ANSWER:** Scaler train-only tidak di-clip; level di luar training range sah menghasilkan nilai transformasi di luar rentang. Inverse target memakai scaler model yang benar.
+
+Bukti: naskah §3.6; prepare_final_dl_data.
+
+## 9. Tree flattening — sel 13–14
+
+**WHAT THE CODE DOES:** Reshape window mentah ke (n,1500), urutan lag tertua sampai t lalu urutan 25 fitur tetap.
+
+**WHY IT EXISTS:** Memenuhi antarmuka 2D pohon dengan informasi yang sama.
+
+**COMMON EXAMINER QUESTION:** Apakah chronology hancur?
+
+**SHORT ANSWER:** Dimensi recurrent hilang, posisi lag tetap menjadi kolom; tanpa MinMax untuk trees.
+
+Bukti: naskah §3.4/3.6; FLAT_FEATURE_COLS.
+
+## 10. KerasTuner / epoch selection — sel 21–23;32–33
+
+**WHAT THE CODE DOES:** RandomSearch 8 trial/model memilih val_mae; model internal baru menentukan minimum val_loss, dengan callback internal saja.
+
+**WHY IT EXISTS:** Memilih hyperparameter/durasi sebelum hasil final empat model diekspos; final test tidak ikut seleksi, sedangkan paparan baseline/legacy tetap diakui.
+
+**COMMON EXAMINER QUESTION:** Mengapa 33/5 bukan 48/20 epoch?
+
+**SHORT ANSWER:** 48/20 panjang selection history;33/5 epoch terpilih untuk fresh final refit. HP objective val_mae berbeda dari duration val_loss.
+
+Bukti: naskah §3.6; hyperparameters_final.json; selection histories.
+
+## 11. TimeSeriesSplit — sel 42;50
+
+**WHAT THE CODE DOES:** 5 expanding chronological folds, gap0, raw pre-test only;25 XGB/20 RF candidates, neg_root_mean_squared_error.
+
+**WHY IT EXISTS:** Menjaga validasi pohon kronologis tanpa global scaler.
+
+**COMMON EXAMINER QUESTION:** Apakah OOB sama dengan CV kronologis?
+
+**SHORT ANSWER:** Tidak; OOB bootstrap diagnostic saja. CV memilih parameter di pre-test; budget beda membatasi family claims.
+
+Bukti: naskah §3.7; CV CSVs; frozen search protocol.
+
+## 12. Final fitting — sel 23;33;43;51
+
+**WHAT THE CODE DOES:** Fresh DL fit semua pre-test 33/5 epoch;trees fit parameter terpilih termasuk XGB 100 estimators, RF 300.
+
+**WHY IT EXISTS:** Memanfaatkan pre-test setelah keputusan selection terkunci.
+
+**COMMON EXAMINER QUESTION:** Final test dipakai stopping/eval_set?
+
+**SHORT ANSWER:** Tidak; DL final tanpa validation/stopping callbacks;XGB tanpa eval_set/early stopping. Seed42 best-effort.
+
+Bukti: naskah §3.6–3.8; freeze before final-fit trace.
+
+## 13. Prediction — sel 25;36;45;51
+
+**WHAT THE CODE DOES:** Prediksi keempat model pada 465 window test; neural inverse target scaling;tree langsung unitClose; simpan perdate.
+
+**WHY IT EXISTS:** Menghasilkan seri aligned yang menjadi evidence final.
+
+**COMMON EXAMINER QUESTION:** Apakah ini forecast465langkah sekaligus?
+
+**SHORT ANSWER:** Tidak: rolling H+1 pada origin setelah setiap hari ditutup. Phase7A hanya membaca CSV beku, tidak memanggil predict lagi.
+
+Bukti: naskah §3.5/3.8; predictions_final.csv.
+
+## 14. Metrics / result collection — sel 15;54;62
+
+**WHAT THE CODE DOES:** Evaluator bersama menghitungRMSE/MAE/MAPE/R²/DA; tepat satu primary row/model dan dates/actual identik; baseline terpisah.
+
+**WHY IT EXISTS:** Menghindari duplicate GRU/mismatched targets serta mempertahankan full precision.
+
+**COMMON EXAMINER QUESTION:** Arah dihitung dari prediksi sebelumnya?
+
+**SHORT ANSWER:** Tidak. DA=100×mean(sign(actual−Close_t)==sign(predicted−Close_t)),Close_t yang sejajar;tie sign(0) eksplisit. R² negatif tetap dilaporkan.
+
+Bukti: naskah §3.8/4.3; EVALUATION.md; frozen metrics.
+
+## 15. Persistence baseline — sel 15
+
+**WHAT THE CODE DOES:** Menggunakan p_i=Close_t pada final dates yang sama dan evaluator sama tanpa training.
+
+**WHY IT EXISTS:** Menguji nilai tambah model kompleks terhadap reference sederhana.
+
+**COMMON EXAMINER QUESTION:** Mengapa level akurat tetapi DAhampirnol?
+
+**SHORT ANSWER:** Perubahan prediksi selalu0; hanya 1 aktual tetap / 465. Itu REFERENCE BASELINE, bukan model kelima pada judul.
+
+Bukti: naskah §3.8/4.4; baseline_metrics.csv.
+
+## 16. Reproduction / evidence export — sel 6;18;54;62;Colab wrapper
+
+**WHAT THE CODE DOES:** Seed 42/hashes/environment/config/history/freeze/exposure direkam; wrapper mengeksekusi scientific statements kanonis dan mengekspor bukti.
+
+**WHY IT EXISTS:** Membuat hasil dapat dilacak tanpa memalsukan eksekusi lokal.
+
+**COMMON EXAMINER QUESTION:** Apakah dapat dijamin bitwise pada komputer lain?
+
+**SHORT ANSWER:** Tidak, best-effort. Colab recorded execution Tesla T4;localverification hashes/trace/metrics berbeda dari ulang native model loading.
+
+Bukti: naskah §3.8/5.2; environment/run manifests; local final verification.
+
+Formula bersama: RMSE=√mean((p−y)²); MAE=mean(|p−y|); MAPE=100×mean(|p−y|/y); R²=1−Σ(p−y)²/Σ(y−mean(y))²; DA=100×mean(sign(y−c)==sign(p−c)); y=Close_(t+1),c=Close_t,sign0=0. Final actuals positif; target/date/currentClose aligned. Final test tidak ikut seleksi; paparan legacy dan vendor semantics tetap dibatasi. Tidak ada model execution di fase ini.
+
+---
+
+# Arsip walkthrough teknis checkpoint terdahulu
+
+Seluruh materi lama berikut dipertahankan. Status belum dieksekusi/belum dimulai adalah historis sesuai fasenya, bukan status run atau Phase 7A saat ini.
+
 # Code walkthrough
 
 Indices are zero-based. The repaired working notebook has 66 cells. Phase 2 executed only loading/preprocessing/feature/sample/scaler/evaluator code, not EDA plots or any model cells. All 41 code cells passed static compilation (the existing installation shell escape was statically wrapped as an IPython system call, not executed).
