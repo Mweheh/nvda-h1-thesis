@@ -6,3 +6,10 @@
 Panduan_Lengkap_ML_NVDA.html -text
 DAFTAR_REFERENSI_LENGKAP.md -text
 working/** -text
+# Preserve raw bytes of SHA-bound recovery/release evidence across Git checkouts.
+release/** -text
+logs/phase6r_* -text
+archive/phase6_failed_layout/** -text
+figures/methodology/** -text
+FINAL_MANUSCRIPT_QA_RECOVERY.md -text
+REFERENCES_AUDIT.md -text

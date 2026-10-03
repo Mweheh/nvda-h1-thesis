@@ -1,0 +1,63 @@
+{
+  "before_sha256": "5e3b01ec9748c5d3a071ec26b796d87ab9fec8c557344f5a63c5dfd446b961c9",
+  "after_sha256": "a24af99cb9b5882f0e9c6eb10eba7a414a722f86e237d4b14d9115c26fbe59ea",
+  "inserted": [
+    {
+      "name": "lstm_cell_verified",
+      "caption": "Gambar 2.1 Arsitektur Blok Sel Memori LSTM",
+      "source": "Sumber: ilustrasi penulis berdasarkan konsep LSTM Hochreiter dan Schmidhuber (1997), forget gate Gers et al. (2000), serta implementasi Keras 3.13.2 (Keras, t.t.).",
+      "replaces": "Gambar 2.1 Arsitektur Blok Sel Memori LSTM",
+      "width_inches": 4.75
+    },
+    {
+      "name": "random_forest_verified",
+      "caption": "Gambar 2.2 Mekanisme Random Forest untuk Regresi",
+      "source": "Sumber: ilustrasi penulis berdasarkan konsep Random Forest Breiman (2001) dan dokumentasi scikit-learn 1.6.1 (Scikit-learn, t.t.).",
+      "replaces": "Gambar 2.2 Proses Bagging pada Random Forest",
+      "width_inches": 5.1
+    },
+    {
+      "name": "research_workflow_h1",
+      "caption": "Gambar 3.1 Alur Penelitian H+1 dengan Isolasi Final Test",
+      "source": "Sumber: ilustrasi penulis berdasarkan sampel, protokol, dan manifest eksperimen H+1 yang dibekukan.",
+      "before": "3.2 Sumber Data dan Tahapan Pembentukan Sampel",
+      "width_inches": 5.0
+    },
+    {
+      "name": "sliding_window_h1",
+      "caption": "Gambar 3.2 Jendela 60 Baris Perdagangan untuk Target Close_(t+1)",
+      "source": "Sumber: ilustrasi penulis berdasarkan pembentukan sampel kanonis; setiap input telah teramati pada forecast origin setelah perdagangan hari t ditutup.",
+      "before": "Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik",
+      "width_inches": 5.0
+    }
+  ],
+  "new_reference_entries": [
+    "Keras, t.t. LSTMCell: implementasi Keras versi 3.13.2. https://github.com/keras-team/keras/blob/v3.13.2/keras/src/layers/rnn/lstm.py. [Diakses 3 Oktober 2026].",
+    "Scikit-learn, t.t. RandomForestRegressor: dokumentasi versi 1.6.1. https://scikit-learn.org/1.6/modules/generated/sklearn.ensemble.RandomForestRegressor.html. [Diakses 3 Oktober 2026]."
+  ],
+  "appendix_repair": {
+    "old_style": "Heading3",
+    "new_style_id": "Phase6RAppendixEntry",
+    "new_style_name": "Phase6R Appendix Entry",
+    "source_headings": [
+      "Lampiran 1. Tautan Dataset dan Kode Sumber",
+      "Lampiran 2. Arsip Seleksi Model",
+      "Lampiran 3. Cuplikan Kode Program Utama"
+    ],
+    "old_TC_fields_removed": 3,
+    "new_field_code": " TOC \\t \"Phase6R Appendix Entry,1\" \\h \\z ",
+    "status": "STRUCTURE REPAIRED; NATIVE WORD POPULATION PENDING"
+  },
+  "changed_original_parts": [
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/styles.xml"
+  ],
+  "added_parts": [
+    "word/media/methodology_lstm_cell_verified.png",
+    "word/media/methodology_random_forest_verified.png",
+    "word/media/methodology_research_workflow_h1.png",
+    "word/media/methodology_sliding_window_h1.png"
+  ],
+  "all_old_media_byte_preserved": true
+}

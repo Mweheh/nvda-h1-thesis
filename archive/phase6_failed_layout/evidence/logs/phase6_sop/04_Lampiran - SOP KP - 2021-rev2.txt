@@ -1,0 +1,227 @@
+P1: Form 1
+P2: FORMULIR KESEDIAAN DOSEN PEMBIMBING KP
+P3: 
+P4: Yang bertanda tangan di bawah ini :
+P5: 
+P6: Nama	: .............................................................................................
+P7: NIP	: ..................................... .......................................................
+P8: Jabatan	: .............................................................................................
+P9: 
+P10: Dengan ini menyatakan bersedia untuk membimbing Kerja Praktik mahasiswa berikut :
+P11: 
+P12: Nama	: .............................................................................................
+P13: NIM	: .............................................................................................
+P14: Program Studi	: .............................................................................................
+P15: 
+P16: Demikianlah pernyataan ini dibuat agar dimaklumi.
+P17: 
+P18: 
+P19: 
+P20: Inderalaya, (tgl – bulan – tahun)
+P21: 
+P22: 	Dosen Pembimbing,
+P23: 
+P24: 
+P25: 
+P26: 
+P27: 
+P28: 	Nama Dosen
+P29: 	NIP
+P30: 
+P31: Form 2
+P32: PERMOHONAN KERJA PRAKTIK
+P33: 
+P34: Saya yang bertanda tangan di bawah ini:
+P35: 
+P36: Nama Mahasiswa	: 
+P37: NIM	    
+P38: Program Studi	: 
+P39: Semester	: 
+P40: Tahun Akademik	
+P41: 
+P42: Memohon untuk melakukan Kerja Praktik pada:
+P43: Nama Perusahaan	: 
+P44: Alamat Perusahaan	: 
+P45: Jenis Usaha / Jasa	: 
+P46: 
+P47: 
+P48: Dengan perincian sebagai berikut:
+P49: Lama Kerja Praktik	: 
+P50: Mulai Tanggal	: 
+P51: Selesai Tanggal	: 
+P52: 
+P53: Dan menyatakan bersedia:
+P54: Menaati semua peraturan Kerja Praktik yang telah ditetapkan oleh Program dan Perusahaan untuk pelaksanaan Kerja Praktik.
+P55: Tidak akan melakukan hal-hal yang dapat merugikan pihak lain serta mencemarkan nama baik diri sendiri, keluarga, pihak Program serta Perusahaan tempat melaksanakan Kerja Praktik.
+P56: Tidak akan menuntut atau meminta ganti rugi kepada pihak Program dan Perusahaan apabila terjadi hal-hal yang tidak diinginkan saat Kerja Praktik yang disebabkan oleh kecerobohan saya sendiri.
+P57: 
+P58: Inderalaya, (tgl – bulan – tahun)
+P59: Mengetahui	Pemohon,
+P60: Dosen Pembimbing Kerja Praktik,
+P61: 
+P62: 
+P63: 
+P64: 
+P65: Nama Dosen	Nama Mahasiswa
+P66: NIP	NIM
+P67: 
+P68: Form 3
+P69: Palembang, ......................
+P70: 
+P71: Hal	: Program Kerja Praktik (KP) Lampiran	: 1 buah proposal
+P72: 
+P73: 
+P74: Kepada Yth. 
+P75: Ketua Jurusan Teknik Informatika 
+P76: Universitas Sriwijaya 
+P77: di
+P78: Palembang
+P79: 
+P80: Dengan Hormat,
+P81: Dalam rangka Program Kerja Praktik (KP) di instansi/lembaga di luar lingkungan Universitas Sriwijaya, maka dengan ini kami mohon untuk dibuatkan surat kepada instansi/lembaga yang dituju, yaitu <<Nama Perusahaan/Instansi>>. Adapun nama mahasiswa yang akan melaksanakan Kerja Praktek pada instansi/lembaga tersebut adalah:
+P82: .........................................
+P83: .........................................
+P84: .........................................
+P85: Adapun kegiatan yang akan kami laksanakan tersebut terlampir pada proposal yang telah kami buat.
+P86: Demikian atas bantuan dan kebijakan yang ibu berikan, atas perhatiannya kami ucapkan terima kasih.
+P87: 
+P88: 
+P89: Hormat Saya, 
+P90: Ketua Kelompok
+P91: 
+P92: 
+P93: 
+P94: 
+P95: 										Nama Mahasiswa
+P96: NIM
+P97: Form 4
+P98: KEGIATAN HARIAN KERJA PRAKTIK
+P99: 
+P100: Nama Mahasiswa		: ……………………………………………….
+P101: NIM				: ……………………………………………….
+P102: Program Studi			: ……………………………………………….
+P103: Nama Perusahaan		: ……………………………………………….
+P104: Unit/Bagian			: ……………………………………………….
+P105: Tanggal Pelaksanaan KP	: ……………………………………………….
+P106: 
+P107: 
+P108: 
+P109: 
+P110: Form 5
+P111: FORMULIR PENILAIAN KERJA PRAKTIK
+P112: 
+P113: Nama Mahasiswa		: ……………………………………………….
+P114: NIM				: ……………………………………………….
+P115: Program Studi			: ……………………………………………….
+P116: Nama Perusahaan		: ……………………………………………….
+P117: Unit/Bagian			: ……………………………………………….
+P118: Tanggal Pelaksanaan KP	: ……………………………………………….
+P119: 
+P120: 
+P121: 
+P122: 
+P123: Palembang, (tanggal-bulan-tahun)
+P124: Pembimbing Lapangan,
+P125: 
+P126: 
+P127: 
+P128: Nama Pembimbing
+P129: NIP
+P130: Form 6
+P131: FORMULIR PEMBUATAN SK PEMBIMBING KP PRAKTIK
+P132: 
+P133: Nama Mahasiswa		: ……………………………………………….
+P134: NIM				: ……………………………………………….
+P135: 
+P136: Nama Perusahaan		: ……………………………………………….
+P137: Unit/Bagian			: ……………………………………………….
+P138: Judul Laporan KP		: ……………………………………………….
+P139: Tanggal Pelaksaaan KP	: ……………………………………………….
+P140: 
+P141: Nama Dosen Pembimbing	: ……………………………………………….
+P142: NIP Dosen Pembimbing	: ……………………………………………….
+P143: 
+P144: 
+P145: 
+P146: Inderalaya, (tgl – bulan – tahun)
+P147: Mengetahui	Pemohon,
+P148: Dosen Pembimbing Kerja Praktik,
+P149: 
+P150: 
+P151: 
+P152: 
+P153: Nama Dosen	Nama Mahasiswa
+P154: NIP	NIM
+P155: 
+P156: 
+P157: 
+P158: Form 7
+P159: FORMULIR PENERIMAAN LAPORAN KP
+P160: 
+P161: 	Nama Mahasiswa		: ...............................................................
+P162: NIM				: ...............................................................
+P163: Tempat Pelaksanaan KP	: ...............................................................
+P164: Waktu Pelaksanaan KP	: ...............................................................
+P165: Judul Laporan KP		: ...............................................................
+P166: 
+P167: 
+P168: 
+P169: Inderalaya, (tgl – bulan – tahun)
+P170: Mengetahui	Mahasiswa,
+P171: Ketua Jurusan Teknik Informatika,
+P172: 
+P173: 
+P174: 
+P175: 
+P176: Nama Ketua Jurusan	Nama Mahasiswa
+P177: NIP	NIM
+P178: 
+P179: 
+P180: 
+P181: *Dalam bentuk file pdf yang diupload ke : https://forms.gle/vCJKv7huaE5NHm8c9 
+T1R1: Hari, Tanggal | Uraian Kegiatan Harian | Absen | Paraf Pembimbing
+T1R2:   |   |   |  
+T1R3:   |   |   |  
+T1R4:   |   |   |  
+T1R5:   |   |   |  
+T1R6:   |   |   |  
+T1R7:   |   |   |  
+T1R8:   |   |   |  
+T1R9:  |  |  | 
+T1R10:  |  |  | 
+T1R11:  |  |  | 
+T1R12:  |  |  | 
+T1R13:   |   |   |  
+T2R1:  | 
+Palembang, (tanggal-bulan-tahun)
+Mengetahui,
+Pembimbing Lapangan,
+
+
+
+Nama Pembimbing
+NIP
+
+T3R1: No. | Penilaian | Bobot (B) | Nilai (N) | BxN
+T3R2: 1. | Kehadiran | 20 % |  | 
+T3R3: 2. | Kerjasama | 20 % |  | 
+T3R4: 3. | Komunikasi | 10 % |  | 
+T3R5: 4. | Sikap, Etika dan Tingkah laku | 20 % |  | 
+T3R6: 5. | Prestasi Kerja | 20 % |  | 
+T3R7: 6. | Kreatifitas | 10 % |  | 
+T3R8: Rata-rata | Rata-rata |  |  | 
+T4R1: Nama Penerima Laporan | Instansi / Jabatan | Tanggal Penyerahan | Tanda Tangan | Keterangan
+T4R2: 
+
+ | 
+Pembimbing Lapangan |  |  | 
+T4R3: 
+ | 
+Dosen Pembimbing KP
+ |  |  | 
+T4R4:  | 
+Perpustakaan Fasilkom
+ |  |  | 
+T4R5:  | 
+Admin Jurusan*
+ |  |  | 

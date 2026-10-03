@@ -1,0 +1,6 @@
+{
+  "parent": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "failed_document_sha256": "2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2",
+  "restored_baseline_sha256": "5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e",
+  "protected_sources_unchanged": 125
+}

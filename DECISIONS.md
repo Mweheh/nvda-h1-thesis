@@ -1,3 +1,35 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R decisions at stop boundary
+
+## Preserve exact approved layout and validated bibliography
+Evidence: Phase5 approved hash; failed Phase6 archived document/diff; independent primary-source review and current static checks.
+Alternatives: replay damaged layout; discard audits; restore exact baseline with anchored content changes.
+Decision: exact baseline restore, validated26-entry bibliography/qualified claims, local abstract exceptions and required appendix list only.
+Consequences: all125 original/scientific artifacts, media, global styles and scientific values remain protected; prior failed work preserved.
+Status: APPLIED; release not certified.
+
+## Separate graphic presence, provenance and mathematical correctness
+Evidence: user identifies Antigravity creation; bagging exact byte match; independent pixel inspection and frozen-version Keras/scikit-learn primary sources identify LSTM topology defects and workflow scaling conflicts.
+Alternatives: accept attractive diagrams; infer accuracy from file identity; validate every arrow and the executed data flow.
+Decision: preserved originals; classify LSTM incorrect, bagging correct for narrow caption, supplied workflows incompatible with frozen study, sliding-window concept valid with qualification. No image replacement or unrequested regeneration.
+Consequences: LSTM correctness is a release blocker even though image preservation passes. Provenance does not certify scientific content. Full chat unnecessary for these findings.
+Status: VALIDATED FAIL for LSTM; correction not performed in this validation request.
+
+## Keep Word/page review gate explicit
+Evidence: fields refreshed and document saved; native export did not return, no PDF appeared, verified process inventory showed no WINWORD process. Task-owned helper only was stopped.
+Alternatives: reuse a stale PDF; infer pages from DOCX metadata; report the gate incomplete.
+Decision: PHASE6R FAIL, no release copies or final PASS commit. User native export is required before all-page review can proceed; correct LSTM content separately before final release.
+Consequences: no fabricated page count/visual review; five-chapter supervisor approval and other administrative requirements remain unresolved. Phase7 prohibited.
+Status: BLOCKED at native export/visual gate.
+
+## Preserve semantic formulas and repair one serialization space
+Evidence: Word removed only lastRenderedPageBreak from one OMML element; all91 formula texts/structure excluding the cached page marker agree. Word also joined Conference/on at a text-node boundary.
+Alternatives: treat cached pagination as scientific change; accept malformed reference title; restore only one lost boundary space.
+Decision: comparison ignores the native cached page-break marker; restore audited Conference on with xml:space=preserve in the affected text node.
+Consequences: no formula, font, paragraph/run property or scientific table changed; local repair requires new native export before final QA.
+Status: APPLIED AND STATICALLY VERIFIED; visual gate remains incomplete.
+<!-- END PHASE6R CURRENT -->
+
 # Decision record
 
 D1–D6 preserve the Phase 1 historical decisions. Effective Phase 2 decisions below supersede their pending implementation status without altering the frozen contract/source files.
@@ -505,3 +537,180 @@ Decision: Use installed Word to regenerate fields, save working master only and 
 Consequences: No installation or source edit; output hash recorded after Word save and every page reviewed.
 
 Status: Implemented; Phase5 PASS, independently verified before the single local commit.
+
+## Phase 6 decisions — reference and release QA
+
+### Retain only supported literature claims
+
+Evidence: Primary-source audit identifieswrongvenues/authors andunsupportedguarantees.
+
+Alternatives: Keep oldclaims;guesssources;verifyidentityandqualifywording.
+
+Decision: Correctidentifiablemetadata,removeunsupportedwording andunusedunidentifiedentries afteraudit.
+
+Consequences: No guessedDOI,substitutedpaperortransferofexternalmetrics;44original recordsretained.
+
+Status: IMPLEMENTED;referencegatequalifiedPASS.
+
+### Use local bibliography author order
+
+Evidence: GuideP424/P433/P438requiresusedsources,allnames,first surname/initials then coauthor initials/surname.
+
+Alternatives: GenericAPA;allnamesinverted;localauthororder.
+
+Decision: Preserve localauthor–yearstyle,correctallcoauthororder,remove3duplicates and17unusedentries.
+
+Consequences: 26finalentries;twoNVIDIAFAQsaddnecessarysupport;KerasTunersoftwarecitationnotretainedwithunspecifiedauthors.
+
+Status: IMPLEMENTED;wrappingpendingrender.
+
+### Descriptive hypotheses and unapproved chapter structure
+
+Evidence: NoformalH0/H1headingmandatefound;P406–417internallyinconsistent;userexplicitlykeepsapprovalunresolved.
+
+Alternatives: Inventapproval/6chapterrewrite;inferH1;retain5chapterdescriptive Path Aandreviewflags.
+
+Decision: Noformalacceptance/rejectionornewtest;retaincurrentstructure andUNKNOWNsupervisorapproval.
+
+Consequences: Genericmethodology/software productacceptance remainsreviewitem.
+
+Status: NARROWHYPOTHESISFORMATRESOLVED;STRUCTUREAPPROVALUNKNOWN.
+
+### Preserve frozen science while formatting
+
+Evidence: Metrics/configuration/source hashes frozen;guideP121/P131/P134/P151–154/P193–206/P707–723.
+
+Alternatives: Rerun/round/alterplots;leaveknownformaterrors;locale/font/spacing/sectionrepair.
+
+Decision: Exactprecision retainedwithcomma display;25features/60windows/splits/configurations/resultsunchanged;8PNGbytespreserved.
+
+Consequences: Immutableplotsretainoriginaldotlabels,exactindentinterpretationandpageflowneedreview.
+
+Status: XML/NUMERICALPASS;VISUALGATEBLOCKED.
+
+### Remove unattributed illustrative figures
+
+Evidence: Two legacytheoryimages lackestablishedorigin;guideP205requiressecondaryimagesource.
+
+Alternatives: Inventorigin;leaveunattributedpictures;removetwounverifiedillustrationsonly.
+
+Decision: Remove workingillustrations/captions;retainvalidtheory/equations and all originals.
+
+Consequences: No new illustrationorfigureclaim;8canonicalresultfiguresretainedbyte-for-byte.
+
+Status: IMPLEMENTED;original sourcesunchanged.
+
+### Do not release without full-page proof
+
+Evidence: Wordautomationfailedbookmarkrecordthenstartup/ROT/moniker access;currentPDF/pagecount unavailable.
+
+Alternatives: ReusePhase 5PDF;claimvisualpassfromJSON;blockreleaseuntilreliablecurrentrender.
+
+Decision: PHASE 6FAIL,no candidate/manifest/PASS commit;requestnormalWord-openstatus andcompleteindependentaudits.
+
+Consequences: 0 current pagesvisuallyinspected;current layoutnotcertified;noadministrative readinessclaim.
+
+Status: BLOCKEDATRENDERGATE;PHASE7NOTSTARTED.
+
+## Phase 6R continuation: canonical methodology diagrams and appendix membership
+
+Evidence
+- Original Antigravity LSTM/workflow arrows contradicted standard Keras or the canonical split/scaler flow. Bagging alone omitted RF random features at each split. The appendix list contained an empty cached result despite three valid TC entries.
+
+Alternatives
+- Retain incorrect pictures; remove theory figures; redraw controlled diagrams. For the appendix list, recreate TC markers through Word or collect exactly three existing headings via an isolated style.
+
+Decision
+- Insert the four independently verified deterministic SVG/300dpi PNG diagrams; replace LSTM/RF figures2.1/2.2 and add workflow/sliding figures3.1/3.2. Preserve all originals and eight frozen result plots. Credit author illustrations using audited historical papers and two version-specific primary software sources (undated with access date). Clone Heading3 effective formatting to a new style applied only to three appendix headings and point only the appendix TOC to its display name. Preserve original26 references; add only two sources required by the new credits.
+
+Consequences
+- Four standalone diagrams PASS; native field population and every-page PDF QA still determine release. No global style changes, model execution, result changes, or fabricated list-page numbers. Old field syntax is not declared malformed.
+
+Status
+- Implemented and static preservation PASS. Release gate pending native Word/PDF and independent post-insertion review.
+
+## Phase6R observed PDF defects: focused local repair
+
+Evidence: Every page of user-native59page PDF inspected; absent PAGE fields, blank58, short tables3.3/4.5/4.6 split, shared appendix starts and two word boundaries. Local SOP chapter/appendix clauses independently reviewed.
+
+Alternatives: Retain observed defects; repeat failed global formatting; repair only specific pagination/numbering/table and word-boundary causes.
+
+Decision: Prepared seven local sections/native PAGE fields, bounded short-table keep chains, two spaces and specific bibliography/appendix starts. Keep all pre-existing styles/font/1.5-line baseline and scientific evidence unchanged. Test numbering recognition only on disposable copies until it passes and is within scope.
+
+Consequences: Current native62pages; first59page PDF no longer validates repaired DOCX. Five native chapter-prefix checks fail; no release/commit. New PDF and every-page review required after resolution.
+
+Status: CONDITIONAL / NOT RELEASE PASS.
+
+## Phase6R native Heading1 numbering association — PROPOSED ONLY
+
+Evidence: One-sided numbering association and custom outline0 style both fail native chapter PAGE/PAGEREF recognition. Native two-way built-inHeading1 link yields correct I-1..V-1 TOC/LOF/LOT references; candidate217/217 content/scope checks PASS. Existing Heading1 differs only by numPr31. Three front-matter headings explicitly cancel numbering; no current paragraph uses inherited TOCHeading.
+
+Alternatives: Keep unresolved chapter prefixes; override global font/spacing; use the smallest native built-in-heading numbering association. Custom isolated style was tested and rejected because its link survives but page prefixes remain absent.
+
+Decision: Prepare candidate only; request explicit exception to user's no-global-style-change rule before applying Heading1 numbering metadata to working DOCX. Keep all original font/spacing/alignment and scientific evidence. Do not fabricate field caches or approve printed PAGE labels without render evidence.
+
+Consequences: Candidate is reviewable,62 native pages; working remainsSHA23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b. Printed numbering and full newPDF visual review pending. Unused TOCHeading inherits numbering under proposed change; unused-style effective numbering is not claimed unchanged.
+
+Status: PROPOSED / USER CLARIFICATION ANSWERED / EXPLICIT APPROVAL PENDING / NOT APPLIED.
+
+## Phase6R two manuscript versions — authorization supersedes prior pending exception
+
+Evidence: User explicitly requested two versions, one numbered and one keeping the current manuscript. Native candidate has correct chapter references and217/217 scope checks.
+
+Alternatives: Overwrite current manuscript; leave candidate only under logs; preserve current path and create a clearly named separate numbered working copy.
+
+Decision: Preserve working/SKRIPSI_MASTER_WORKING.docx byte-for-byte. Add working/SKRIPSI_MASTER_NUMBERED_WORKING.docx from the validated native candidate. Scope Heading1 numbering exception only to the new copy.
+
+Consequences: Both versions retained; source/scientific hashes unchanged. No overwrite, release or commit. Use numbered copy for next manual Word PDF export and every-page review. Existing59pagePDF is historical QA; native62page count provisional pending export. No unused-style numbering or final printed PAGE claim beyond evidence.
+
+Status: APPLIED TO SEPARATE WORKING VARIANT / ORIGINAL CURRENT WORKING COPY PRESERVED / FINAL_PDF_PENDING.
+
+
+## Phase6R v2 all-page gate and numbering decision —2026-10-03
+
+Evidence
+- Word62/PDF62match; EVERY62pages reviewed. Formal local P150–154 requires chapter prefixes and actual v2 labels comply.21preservation/pagination checks pass;125protected +7added source inputs unchanged.
+- Remaining defects: missing Table3.5/3.6 continuation captions, two missing word boundaries on30, new two-line44 and minor TOC title/locator contact. Appendix logical6/7/8 and inherited spacing/headings require institutional interpretation. No supervisor five-chapter approval established.
+
+Alternatives
+- Alternative A: preserve non-numbered/plain working version as final. Fails explicit chapter-prefix rule.
+- Alternative B: select chapter-prefixed working version immediately because numbering/counts work. Would bypass remaining visual/institutional gates.
+- Prefer B for numbering, retain both working variants and withhold final promotion/release until defects and interpretations resolve.
+
+Decision
+- Prefer B for numbering only; PHASE6RFAIL. Do not overwrite/move manuscripts, create release/manifest, stage/final-commit/push, or beginPhase7.
+
+Reason
+- Local rule establishes numbering choice; all-page QA establishes remaining blockers. Count agreement and preserved styles do not prove institutional compliance.
+
+Consequences
+- No competing final canonical version created. Historical original59-page snapshot distinguished from current preserved62-page intermediate. Explained +3growth does not excuse the local two-line tail. Administrative/supervisor approvals remain unresolved.
+
+Status
+- VALIDATION COMPLETE62/62 / RELEASE BLOCKED / PHASE6RFAIL / PHASE7NOTSTARTED.
+
+
+## Phase6R six local repairs and no-page appendix locators —2026-10-03
+
+Evidence
+- Explicit user limits authorize only six local defects; specificlocalP500andexample omit printed appendix page numbers. Word verifies whole3.5/3.6tables42/43,13lines on44,62total, allnativefields refreshed/saved.18/18scope/native checks pass; no global style/scientific change. PDFexportblocked.
+
+Alternatives
+- Invent appendix digits/change page design; manually rebuild lists; native scoped fields omit only appendix page values. Split tables with continuing captions; keep each caption/table whole. Force global page compression; allow coupled local table reflow to remove two-line tail.
+
+Decision
+- Use no printed appendix page-value columns with exactnative-linked titles; mainTOCscoped into contiguous main/appendixfields to preserve allotherlocators. Directtabproperties only onTOC2.1.2; localrowkeepchains3.5/3.6; three confirmedspacingfixes. Apply verified candidate only to NUMBEREDworkingpath. No extra boundary/global formatting edit. Follow user-required one-manual-export fallback because nativefields worked but PDFexporthung.
+
+Consequences
+- Both working paths preserved; numberedactiveedited pre/posthashesrecorded. Admin/style/structure approvals remain separate, not guessed. No finalcanonical/release/manifest/commit/push untilnewPDFallpageQApasses. No Phase7.
+
+Status
+- IMPLEMENTED / NATIVE_SCOPEPASS18/18 / PHASE6RFAIL_PENDINGPDFV3VISUALQA.
+
+## Phase6R final canonical manuscript / release decision (2026-10-04)
+
+Evidence: PDFv3 and Word62pages;62/62visualcoverage; six localizeddefects resolved; native field semantics/132protectedhashes/styles/formulas/images unchanged.
+Alternatives: retain numbered as pending; select preserved non-numbered alternative; promote the verified numbered version.
+Decision: promote working/SKRIPSI_MASTER_NUMBERED_WORKING.docx as canonical; retain working/SKRIPSI_MASTER_WORKING.docx unchanged and clearly labelled as the preserved alternative. Make byte-exact releaseDOCX/PDF copies and a hash-boundmanifest.
+Consequences: one canonical release avoids ambiguity while preserving rollback/review evidence. Administrative approvals remain unresolved; technicalPASS does not certifysidang eligibility. Only generatedDriveuploadcache is ignored; no Drive file removed. Complete-history/added-file audit gates standardprivateGitHubpush; nohistoryrewrite.
+Status: ACCEPTED / PHASE6R TECHNICAL PASS; finalGitcheckpoint followspackaging. Phase7notstarted.

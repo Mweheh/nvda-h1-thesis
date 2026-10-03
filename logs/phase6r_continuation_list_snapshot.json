@@ -1,0 +1,126 @@
+{
+  "sha256": "ae8d4e52a66b20d446ef741ce026d96914e77d40e4b672fff4a8941cadef2604",
+  "lists": [
+    {
+      "code": [
+        " TOC \\o \"1-3\" \\h \\z \\u ",
+        " PAGEREF _Toc241942622 \\h "
+      ],
+      "cached_paragraphs": 58,
+      "cached_text": [
+        "LEMBAR PENGESAHAN2",
+        "HALAMAN PERNYATAAN3",
+        "MOTTO DAN PERSEMBAHAN4",
+        "Motto:4",
+        "Persembahan:4",
+        "KATA PENGANTAR4",
+        "ABSTRACT6",
+        "ABSTRAK7",
+        "BAB I PENDAHULUAN14",
+        "1.1 Latar Belakang Masalah14",
+        "1.2 Rumusan Masalah15",
+        "1.3 Tujuan Penelitian15",
+        "1.4 Manfaat Penelitian15",
+        "1.5 Batasan Masalah16",
+        "1.6 Sistematika Penulisan16",
+        "1.7 Dugaan Penelitian dan Batas Inferensi17",
+        "BAB II TINJAUAN PUSTAKA19",
+        "2.1 Landasan Teori19",
+        "2.1.1 Pasar Modal dan Saham19",
+        "2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)19",
+        "2.1.3 Konsep Dasar Machine Learning dan Deep Learning22",
+        "2.1.4 Algoritma Long Short-Term Memory (LSTM)23",
+        "2.1.5 Algoritma Gated Recurrent Unit (GRU)26",
+        "2.1.6 Konsep Ensemble Learning27",
+        "2.1.7 Algoritma Random Forest (RF)28",
+        "2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)29",
+        "2.1.9 Optimasi Hyperparameter dengan Keras Tuner30",
+        "2.1.10 Metrik Evaluasi Kinerja Model30",
+        "2.1.11 Dasar Pemilihan Algoritma32",
+        "2.2 Penelitian Terdahulu33",
+        "2.3 Kerangka Pemikiran34",
+        "BAB III METODOLOGI PENELITIAN35",
+        "3.1 Desain, Objek, dan Kontrak Peramalan35",
+        "3.2 Sumber Data dan Tahapan Pembentukan Sampel37",
+        "3.3 Rekayasa Fitur dan Informasi yang Tersedia37",
+        "3.4 Definisi Sampel Kanonis dan Representasi39",
+        "3.5 Pembagian Kronologis dan Isolasi Final Test40",
+        "3.6 Preprocessing Khusus Model dan Seleksi Jaringan41",
+        "3.7 Seleksi Model Pohon42",
+        "3.8 Evaluasi, Persistence, dan Reproduksibilitas43",
+        "BAB IV HASIL DAN PEMBAHASAN44",
+        "4.1 Audit Data, Cakupan Uji, dan Skala Harga44",
+        "4.2 Konfigurasi Final yang Terpilih44",
+        "4.3 Perbandingan Empat Model Utama45",
+        "4.4 Persistence sebagai Reference Baseline49",
+        "4.5 Bias, Distribusi, dan Galat Terbesar50",
+        "4.6 Diagnostik Kalender dengan Cakupan Tidak Setara51",
+        "4.7 Interpretasi dan Batas Klaim53",
+        "BAB V KESIMPULAN DAN SARAN54",
+        "5.1 Kesimpulan54",
+        "5.2 Keterbatasan54",
+        "5.3 Saran55",
+        "DAFTAR PUSTAKA55",
+        "LAMPIRAN59",
+        "Lampiran 1. Tautan Dataset dan Kode Sumber59",
+        "Lampiran 2. Arsip Seleksi Model59",
+        "Lampiran 3. Cuplikan Kode Program Utama59",
+        ""
+      ]
+    },
+    {
+      "code": [
+        " TOC \\h \\z \\c \"Gambar\" ",
+        " PAGEREF _Toc241942679 \\h "
+      ],
+      "cached_paragraphs": 13,
+      "cached_text": [
+        "Gambar 2.1 Arsitektur Blok Sel Memori LSTM24",
+        "Gambar 2.2 Mekanisme Random Forest untuk Regresi28",
+        "Gambar 3.1 Alur Penelitian H+1 dengan Isolasi Final Test36",
+        "Gambar 3.2 Jendela 60 Baris Perdagangan untuk Target Close_(t+1)39",
+        "Gambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai REFERENCE BASELINE47",
+        "Gambar 4.2 Perbandingan RMSE dan MAE; Persistence sebagai REFERENCE BASELINE47",
+        "Gambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE48",
+        "Gambar 4.4 Perbandingan R2; Persistence sebagai REFERENCE BASELINE48",
+        "Gambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE BASELINE49",
+        "Gambar 4.6 Distribusi galat absolut; Persistence sebagai REFERENCE BASELINE50",
+        "Gambar 4.7 Galat sepanjang waktu; Persistence sebagai REFERENCE BASELINE51",
+        "Gambar 4.8 Ringkasan galat tahunan dengan 49/250/166 tanggal; Persistence sebagai REFERENCE BASELINE52",
+        ""
+      ]
+    },
+    {
+      "code": [
+        " TOC \\h \\z \\c \"Tabel\" ",
+        " PAGEREF _Toc241942691 \\h "
+      ],
+      "cached_paragraphs": 14,
+      "cached_text": [
+        "Tabel 2.1 Matriks Penelitian Terdahulu34",
+        "Tabel 3.1 Jumlah baris dan sampel pada pipeline kanonis37",
+        "Tabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS38",
+        "Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik39",
+        "Tabel 3.4 Tanggal target pembagian sampel40",
+        "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final41",
+        "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final42",
+        "Tabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih45",
+        "Tabel 4.2 Hiperparameter final XGBoost dan Random Forest45",
+        "Tabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama46",
+        "Tabel 4.4 Metrik Persistence — REFERENCE BASELINE49",
+        "Tabel 4.5 Galat absolut terbesar dari analisis prediksi beku50",
+        "Tabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial)51",
+        ""
+      ]
+    },
+    {
+      "code": [
+        " TOC \\t \"Phase6R Appendix Entry,1\" \\h \\z "
+      ],
+      "cached_paragraphs": 1,
+      "cached_text": [
+        "No table of contents entries found."
+      ]
+    }
+  ]
+}

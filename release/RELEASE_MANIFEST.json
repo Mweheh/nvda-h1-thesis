@@ -1,0 +1,100 @@
+{
+  "phase": "6R",
+  "status": "PASS_TECHNICAL_MANUSCRIPT_QA",
+  "created_date": "2026-10-04",
+  "phase5_parent_commit": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "checkpoint_subject": "Finalize recovered thesis references and sidang manuscript candidate",
+  "canonical_source": {
+    "path": "working/SKRIPSI_MASTER_NUMBERED_WORKING.docx",
+    "sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+    "bytes": 2471363
+  },
+  "manual_PDF_source": {
+    "path": "logs/phase6r_manual_word_export_v3.pdf",
+    "sha256": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+    "bytes": 1617672
+  },
+  "preserved_alternative": {
+    "path": "working/SKRIPSI_MASTER_WORKING.docx",
+    "sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b",
+    "bytes": 2471100
+  },
+  "release_DOCX": {
+    "path": "release/SKRIPSI_SIDANG_CANDIDATE.docx",
+    "sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+    "bytes": 2471363
+  },
+  "release_PDF": {
+    "path": "release/SKRIPSI_SIDANG_CANDIDATE.pdf",
+    "sha256": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+    "bytes": 1617672
+  },
+  "numbered_pre_repair_sha256": "cbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2",
+  "native_repaired_pre_manual_save_sha256": "6e6fd48b8fa65f285ecd2ea340dff012fe5516b1f9dec1eb14483bd003cc3ac8",
+  "Word_pages": 62,
+  "PDF_pages": 62,
+  "visual_QA_pages": 62,
+  "visual_direct_pages": 47,
+  "visual_exact_pixel_reuse_pages": 15,
+  "frozen_predictions": {
+    "path": "results/predictions_final.csv",
+    "sha256": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+    "bytes": 71554
+  },
+  "frozen_metrics": {
+    "path": "results/metrics_final.csv",
+    "sha256": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+    "bytes": 462
+  },
+  "diagram_audit": {
+    "path": "logs/phase6r_diagram_validation.json",
+    "sha256": "600c1d56664f498f283c61b924d74f88df3857c23a1a40cb22f12245fcdc06e2",
+    "bytes": 10431
+  },
+  "reference_audit": {
+    "path": "REFERENCES_AUDIT.md",
+    "sha256": "a9db47c454feaff390ae2b467011b37184b28551d1df3ef612aa204c58c7ea60",
+    "bytes": 3649
+  },
+  "visual_QA": {
+    "path": "logs/phase6r_v3_pdf_qa.json",
+    "sha256": "aa041493db9f667c2263d7781e3256d7b9b0a59a069e613488f00bff1c65fa64",
+    "bytes": 43265
+  },
+  "final_QA_report": {
+    "path": "FINAL_MANUSCRIPT_QA_RECOVERY.md",
+    "sha256": "b43927b716172c6ffc68fcfc5dac881486b8bd475add731c9063b2d6d8029a12",
+    "bytes": 6489
+  },
+  "integrity_audit": {
+    "path": "logs/phase6r_v3_manual_save_integrity.json",
+    "sha256": "7c0945253e3d068c6125622d055debc2f0462804dc9d066959c70202dea5fbe3",
+    "bytes": 35332
+  },
+  "protected_artifacts_count": 132,
+  "methodology_diagrams": "4/4 PASS",
+  "frozen_result_figures": "8/8 PASS",
+  "numbering_decision": "Canonical NUMBERED; chapter-prefixed I-x through V-x, appendix pages unprinted and native appendix list title-only",
+  "institutional_confirmation_required": [
+    "Inherited1.5spacing",
+    "Oldheadingdesign",
+    "Fivechapterstructureapproval",
+    "GeneralP399vspecificP500appendixinterpretation"
+  ],
+  "administrative_readiness": {
+    "verified_complete": 0,
+    "unknown": 11,
+    "user_action_required": 29,
+    "provisional_conditional": 9,
+    "sidang_ready": false
+  },
+  "backup": {
+    "origin": "https://github.com/Mweheh/nvda-h1-thesis.git",
+    "private": true,
+    "Drive": "Fullprojectbackupretained",
+    "GitHub": "Version-controlledhistory; standardmainpushafteronePASScommit; liveHEAD/mainidentityverifiedafterpush",
+    "history_rewrite": false
+  },
+  "phase7_started": false,
+  "bibliography_entries": 28
+}

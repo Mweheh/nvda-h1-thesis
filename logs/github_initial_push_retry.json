@@ -1,0 +1,9 @@
+{
+  "audited_head": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "push_exit": 0,
+  "remote_main": "fb972a16de9e606f6fceae062527b62a5d56460c\trefs/heads/main",
+  "command": "git -c http.version=HTTP/1.1 -c http.postBuffer=157286400 push -u origin HEAD:main",
+  "scope": "per-command HTTP transport settings; no persisted config or history rewrite",
+  "uncommitted_phase6r_excluded": true,
+  "verified": true
+}

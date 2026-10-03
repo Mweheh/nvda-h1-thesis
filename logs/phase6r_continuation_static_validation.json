@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_original_media_bytes_preserved": true,
+    "formula_91_semantically_unchanged": true,
+    "all_tables_unchanged": true,
+    "all_existing_styles_unchanged": true,
+    "only_one_isolated_new_style": true,
+    "125_protected_source_science_hashes": true,
+    "four_validated_pngs_visible": true,
+    "embedded_diagram_hashes_match": true,
+    "eight_result_plot_drawings_unchanged": true,
+    "appendix_exactly_three_styled_headings": true,
+    "four_final_diagrams_PASS": true
+  },
+  "working_sha256": "a24af99cb9b5882f0e9c6eb10eba7a414a722f86e237d4b14d9115c26fbe59ea",
+  "protected_source_count": 125,
+  "note": "Native list population and every-page PDF QA remain separate pending gates."
+}

@@ -1,0 +1,642 @@
+{
+  "status": "FAIL_VISUAL_GATES",
+  "pdf_path": "E:\\Thesis\\logs\\phase6r_manual_word_export.pdf",
+  "pdf_pages": 59,
+  "word_saved_property_pages": "1",
+  "word_live_page_count": 59,
+  "pdf_metadata": {
+    "/Author": "Fathur Achmad Hanafi",
+    "/Creator": "Microsoft® Word LTSC",
+    "/CreationDate": "D:20261003181930+07'00'",
+    "/ModDate": "D:20261003181930+07'00'",
+    "/Producer": "Microsoft® Word LTSC"
+  },
+  "pdf_sha256": "151903eb6ff8f1f6dd196647f816a38e037038567c488e4fdbb8ca9891a7c9a2",
+  "working_sha256": "9ceb2b7f136fecdf0b38eb6f4e92268e4399c41f809ee5cfc8cd1a5fc1dd8425",
+  "qa_directory": "C:\\Users\\fathu\\AppData\\Local\\Temp\\nvda-phase6r-manual-qa",
+  "dpi": 110,
+  "pages": [
+    {
+      "page": 1,
+      "text_start": "PERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF LSTM, \nGRU, XGBOOST, DAN RANDOM FOREST \n \n \nDiajukan sebagai Syarat untuk M",
+      "text_chars": 419,
+      "visually_reviewed": true,
+      "issues": [],
+      "status": "PASS"
+    },
+    {
+      "page": 2,
+      "text_start": "LEMBAR PENGESAHAN \nPERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF LSTM, \nGRU, XGBOOST, DAN RANDOM FOREST \n \n \nDisusun Oleh",
+      "text_chars": 690,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 3,
+      "text_start": "HALAMAN PERNYATAAN \nYang bertanda tangan di bawah ini: \n             Nama  :  Fathur Achmad Hanafi  \n             NIM  :  09021282025069 \n            Program Studi  :  Teknik Informatika  \n   Judul  :",
+      "text_chars": 869,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 4,
+      "text_start": "MOTTO DAN PERSEMBAHAN \nMotto: \n“The best time to plant a tree was 20 years ago. The second best time is \nnow.” \nPersembahan: \nDengan mengucap syukur kepada Allah SWT, skripsi ini penulis persembahkan ",
+      "text_chars": 887,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 5,
+      "text_start": "Random Forest” ini dapat diselesaikan. Skripsi ini disusun sebagai syarat dalam \nmemperoleh gelar Sarjana Komputer (S.Kom) pada Program Studi Teknik \nInformatika, Fakultas Ilmu Komputer, Universitas S",
+      "text_chars": 1284,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 6,
+      "text_start": "ABSTRACT \nThis study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA \n(NVDA) closing-price forecasting one trading day ahead, Close_(t+1), after day t closes. \nAll models use identical 60 -t",
+      "text_chars": 1585,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 7,
+      "text_start": "ABSTRAK \nPenelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk \nperamalan harga penutupan NVIDIA (NVDA) satu hari perdagangan ke depan, \nClose_(t+1), setelah hari t ditutup. Semua m",
+      "text_chars": 1621,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 8,
+      "text_start": "DAFTAR ISI \nLEMBAR PENGESAHAN ......................................................................... 2 \nHALAMAN PERNYATAAN ..................................................................... 3 \nM",
+      "text_chars": 2320,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 9,
+      "text_start": "2.1.7 Algoritma Random Forest (RF) ............................................... 28 \n2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost) .................. 29 \n2.1.9 Optimasi Hyperparameter dengan K",
+      "text_chars": 2260,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 10,
+      "text_start": "5.1 Kesimpulan .......................................................................................... 54 \n5.2 Keterbatasan .........................................................................",
+      "text_chars": 791,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 11,
+      "text_start": "DAFTAR GAMBAR \nGambar 2.1 Arsitektur Blok Sel Memori LSTM ...................................... 24 \nGambar 2.2 Mekanisme Random Forest untuk Regresi ........................... 28 \nGambar 3.1 Alur Pe",
+      "text_chars": 1747,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 12,
+      "text_start": "DAFTAR TABEL \nTabel 2.1 Matriks Penelitian Terdahulu .................................................... 34 \nTabel 3.1 Jumlah baris dan sampel pada pipeline kanonis ....................... 37 \nTabel ",
+      "text_chars": 1312,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 13,
+      "text_start": "DAFTAR LAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber ........................................ 59 \nLampiran 2. Arsip Seleksi Model ............................................................. 5",
+      "text_chars": 290,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 14,
+      "text_start": "BAB I PENDAHULUAN \n1.1 Latar Belakang Masalah \nHarga saham berubah dari waktu ke waktu sehingga evaluasi prediksi perlu \nmempertahankan urutan perdagangan. NVDA digunakan sebagai objek studi kasus \nhi",
+      "text_chars": 1814,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 15,
+      "text_start": "1.2 Rumusan Masalah \nBerdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian \nini adalah sebagai berikut: \n1. Bagaimana menerapkan LSTM, GRU, XGBoost, dan Random Forest untuk \nmemp",
+      "text_chars": 1396,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 16,
+      "text_start": "• Bagi Akademisi:  Menjadi referensi tambahan mengenai perbandingan \nperforma antara kelompok algoritma Deep Learning  dan Ensemble \nLearning pada sektor finansial, khususnya untuk data saham ber vola",
+      "text_chars": 1643,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 17,
+      "text_start": "• BAB I PENDAHULUAN  Bab ini menguraikan latar belakang masalah, \nrumusan masalah, tujuan penelitian, manfaat penelitia n, batasan masalah, \ndan sistematika penulisan. \n• BAB II TINJAUAN PUSTAKA  Bab ",
+      "text_chars": 1581,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 18,
+      "text_start": "penerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji \nkonfirmatori formal yang ditetapkan sebelumnya. \nDugaan penelitian digunakan secara deskriptif. Kesimpulan tidak menyatakan \np",
+      "text_chars": 274,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 19,
+      "text_start": "BAB II TINJAUAN PUSTAKA \n2.1 Landasan Teori \n2.1.1 Pasar Modal dan Saham \nBerdasarkan definisi Hartono ( 2017), pasar modal merupakan sarana \nbertemunya pihak yang memiliki kelebihan dana (surplus fun",
+      "text_chars": 1956,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 20,
+      "text_start": "teknikal melalui rekayasa fitur ( feature engineering ). Pilihan representasi ini \nmerupakan bagian dari desain penelitian, bukan jaminan sinyal prediktif atau \nkeuntungan investasi. \n1. Simple Moving",
+      "text_chars": 1171,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 21,
+      "text_start": "𝑃𝑡  : harga penutupan pada hari ke-𝑡  \n𝐸𝑀𝐴𝑡−1  : nilai EMA pada hari sebelumnya  \n𝑛  : panjang periode EMA \n3. Relative Strength Index (RSI) \nRSI adalah osilator momentum yang mengukur kecepatan dan b",
+      "text_chars": 1159,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 22,
+      "text_start": "(2.5) \n𝑀𝐴𝐶𝐷 = 𝐸𝑀𝐴12 − 𝐸𝑀𝐴26 \nKeterangan:  \n𝐸𝑀𝐴12  : nilai Exponential Moving Average periode 12 hari  \n𝐸𝑀𝐴26  : nilai Exponential Moving Average periode 26 hari \n5. Bollinger Bands \nBollinger Bands te",
+      "text_chars": 1226,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 23,
+      "text_start": "lapisan tersembunyi ( hidden layers ) yang memungkinkannya mengekstraksi \nrepresentasi fitur secara hierarkis dari data berdimensi tinggi (Goodfellow, Bengio \ndan Courville, 2016). \n2.1.4 Algoritma Lo",
+      "text_chars": 676,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 24,
+      "text_start": " \nGambar 2.1 Arsitektur Blok Sel Memori LSTM \nSumber: ilustrasi penulis berdasarkan konsep LSTM Hochreiter dan Schmidhuber (1997), \nforget gate Gers et al. (2000), serta implementasi Keras 3.13.2 (Ker",
+      "text_chars": 471,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 25,
+      "text_start": "Keterangan:  \n𝑓𝑡  : keluaran forget gate pada waktu 𝑡  \n𝜎  : fungsi aktivasi sigmoid  \n𝑊𝑓  : matriks bobot forget gate  \nℎ𝑡−1  : hidden state dari langkah waktu sebelumnya  \n𝑥𝑡  : data input pada lang",
+      "text_chars": 826,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 26,
+      "text_start": "Output Gate secara matematis dirumuskan sebagai: \n(2.12) \n𝑜𝑡 = 𝜎(𝑊𝑜 ⋅ [ℎ𝑡−1, 𝑥𝑡] + 𝑏𝑜) \n(2.13) \nℎ𝑡 = 𝑜𝑡 ⋅ tanh(𝐶𝑡) \nKeterangan:  \n𝑜𝑡  : keluaran output gate pada waktu 𝑡  \nℎ𝑡  : hidden state baru yang",
+      "text_chars": 1140,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 27,
+      "text_start": "Final Hidden State secara matematis dirumuskan sebagai: Tahap akhir \nini menghitung interpolasi linear antara memori lama dan kandidat memori baru \nberdasarkan koefisien yang dihasilkan oleh update ga",
+      "text_chars": 1409,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 28,
+      "text_start": "2.1.7 Algoritma Random Forest (RF) \nRandom Forest  merupakan algoritma berbasis metode Bagging yang \nmembangun sejumlah besar pohon keputusan secara paralel pada subset data yang \ndiambil secara acak ",
+      "text_chars": 569,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 29,
+      "text_start": "(2.18) \n𝑦̂ = 1\n𝐵 ∑ 𝑇𝑏\n𝐵\n𝑏=1\n(𝑥) \nKeterangan:  \n𝑦̂  : nilai prediksi akhir Random Forest  \n𝐵  : jumlah total pohon keputusan (estimators) dalam hutan  \n𝑇𝑏(𝑥)  : prediksi dari pohon keputusan ke-𝑏 untuk",
+      "text_chars": 971,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 30,
+      "text_start": "𝑇  : jumlah daun dalam pohon  \n𝜆  : parameter regularisasi L2  \n∥ 𝑤 ∥2  : norma L2 dari bobot daun pohon \n2.1.9 Optimasi Hyperparameter dengan Keras Tuner \nPenelitian ini meng gunakan KerasTuner untuk",
+      "text_chars": 1313,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Missing word-boundary spaces: (RMSE)mengukur and (MAE)menghitung"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 31,
+      "text_start": "RMSE. MAE tetap dipengaruhi galat besar dan tidak kebal terhadap outlier \n(Willmott dan Matsuura, 2005). \n(2.22) \n𝑀𝐴𝐸 = 1\n𝑛 ∑ |\n𝑛\n𝑖=1\n𝑦𝑖 − 𝑦̂𝑖| \nKeterangan:  \nvariabel mengikuti definisi pada persamaa",
+      "text_chars": 985,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 32,
+      "text_start": "- Nilai 𝑅2  mendekati 1.0 menunjukkan model mampu \nmenjelaskan hampir seluruh variabilitas data  \nR2 negatif menunjukkan jumlah kuadrat galat lebih besar \ndaripada pembanding konstan rata-rata nilai a",
+      "text_chars": 1601,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 33,
+      "text_start": "Secara keseluruhan, kombinasi keempat algoritma ini dirancang untuk \nmerepresentasikan dua paradigma utama yang paling relevan dalam prediksi deret \nwaktu fina nsial: sequential deep learning  (LSTM/G",
+      "text_chars": 1568,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 34,
+      "text_start": "Tabel 2.1 Matriks Penelitian Terdahulu \nNo Peneliti (Tahun) Judul Penelitian Metode / \nAlgoritma \nPerbedaan dengan Penelitian \nIni \n1 Oktaviani et al. \n(2025) \nForecasting NVIDIA \nStock Prices Using \n",
+      "text_chars": 1764,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 35,
+      "text_start": "BAB III METODOLOGI PENELITIAN \n3.1 Desain, Objek, dan Kontrak Peramalan \nPenelitian merupakan studi komparatif deskriptif pada data harian NVIDIA \nCorporation (NVDA). Origin p rakiraan adalah setelah ",
+      "text_chars": 884,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 36,
+      "text_start": " \nGambar 3.1 Alur Penelitian H+1 dengan Isolasi Final Test \nSumber: ilustrasi penulis berdasarkan sampel, protokol, dan manifest eksperimen H+1 \nyang dibekukan. \n",
+      "text_chars": 158,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 37,
+      "text_start": "3.2 Sumber Data dan Tahapan Pembentukan Sampel \nSumber operasional adalah berkas lokal NVidia_stock_history.csv yang \ndiarsipkan bersama hash SHA-256. Tautan Kaggle yang dicantumkan pada sumber \nnaska",
+      "text_chars": 1735,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 38,
+      "text_start": "mentah indikator dibatasi tepat 60 hari. Keempat model tetap memperoleh \ninformasi kanonis yang sama. \nTabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS \nNo. Fitur Makna \n1 Open Harga pembu",
+      "text_chars": 1253,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 39,
+      "text_start": "Target_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan \ntambahan kolom masukan. Tanggal target dibentuk dari tanggal baris perdagangan \nberikutnya, bukan dari penambahan satu hari ka",
+      "text_chars": 1201,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Short table3.3/4.5/4.6 splits across page; repeated header present but no continuation caption"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 40,
+      "text_start": "Wilayah LSTM / GRU (sekuens) XGBoost / RF (flat) \nValidasi internal DL (186, 60, 25) Tidak digunakan untuk CV \npohon \nLSTM dan GRU menerima tensor tiga dimensi. XGBoost dan Random \nForest menerima X_w",
+      "text_chars": 1923,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Short table3.3/4.5/4.6 splits across page; repeated header present but no continuation caption"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 41,
+      "text_start": "bukan prakiraan 465 langkah sekaligus dari satu origin. TimeSeriesSplit memakai \ngap=0; pemisahan kronologis tidak dimaksudkan sebagai klaim bahwa sampel time \nseries saling independen. \n3.6 Preproces",
+      "text_chars": 1792,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 42,
+      "text_start": "hiperparameter. Fit akhir memakai jaringan baru dengan durasi tetap tersebut pada \nseluruh pre-test, tanpa validasi final test dan tanpa callback penghentian dini final \ntest. \n3.7 Seleksi Model Pohon",
+      "text_chars": 1558,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 43,
+      "text_start": "3.8 Evaluasi, Persistence, dan Reproduksibilitas \nDengan y_i = Close_(t+1), p_i = Predicted_Close_(t+1), c_i = Close_t, dan \nn = 465: RMSE = sqrt((1/n) Σ(p_i − y_i)^2); MAE = (1/n) Σ|p_i − y_i|; MAPE ",
+      "text_chars": 1647,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 44,
+      "text_start": "BAB IV HASIL DAN PEMBAHASAN \n4.1 Audit Data, Cakupan Uji, dan Skala Harga \nFinal t est berisi 465 target dari 2022 -10-21 sampai 2024 -08-28. Jumlah, \ntarget, dan tanggal identik untuk LSTM, GRU, XGBo",
+      "text_chars": 1689,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 45,
+      "text_start": "Tabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih \nParameter LSTM GRU \nunits_1 96 32 \nunits_2 16 112 \ndropout 0.30000000000000004 0.2 \ndense_units 32 32 \nlearning_rate 0.000306927304557",
+      "text_chars": 1182,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 46,
+      "text_start": "definisinya. Tidak dibuat skor gabungan atau peringkat tunggal yang menyatukan \nmetrik berbeda. \nTabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama \nMetrik LSTM GRU XGBoost Rand",
+      "text_chars": 1382,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 47,
+      "text_start": " \nGambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai \nREFERENCE BASELINE \nGambar 4.1 memperlihatkan nilai prediksi pada tanggal target yang sama. \nRentang prediksi empat model l",
+      "text_chars": 562,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 48,
+      "text_start": " \nGambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE \nGambar 4.3 menyajikan galat persentase pada aktual yang sama. Perbedaan \ndengan RMSE dapat terjadi karena normalisasi oleh level",
+      "text_chars": 438,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 49,
+      "text_start": " \nGambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE \nBASELINE \nGambar 4.5 menampilkan metrik arah dengan origin Close_t yang sejajar. \nDA persistence rendah karena prakir",
+      "text_chars": 1013,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 50,
+      "text_start": "satu tidak berubah. Persistence selalu memprediksi perubahan nol sehingga hanya \ncocok dengan satu tanggal tidak berubah: DA = 100/465 = \n0.21505376344086022%. Ini bukan kontradiksi antara level harga",
+      "text_chars": 1092,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Short table3.3/4.5/4.6 splits across page; repeated header present but no continuation caption"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 51,
+      "text_start": "Model Tanggal target Galat absolut maksimum \nGRU 2024-06-18 86.19338607788086 \nXGBoost 2024-07-10 105.8577995300293 \nRandom Forest 2024-07-10 106.40775369008382 \nPersistence (reference) 2024-07-31 13.",
+      "text_chars": 1111,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Short table3.3/4.5/4.6 splits across page; repeated header present but no continuation caption"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 52,
+      "text_start": "Keterangan / model Jumlah / RMSE \n2024 (parsial) 166 tanggal \n2024 LSTM 60.27601548213545 \n2024 GRU 54.109456641835244 \n2024 XGBoost 70.50178777948194 \n2024 Random Forest 70.48852943784377 \n2024 Persi",
+      "text_chars": 982,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX",
+        "Short table3.3/4.5/4.6 splits across page; repeated header present but no continuation caption"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 53,
+      "text_start": "4.7 Interpretasi dan Batas Klaim \nTarget pre -test maksimum adalah 33.32164764404297, sedangkan \nmaksimum aktual final test adalah 135.5800018310547; 317 target test berada di \natas maksimum pre -test",
+      "text_chars": 984,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 54,
+      "text_start": "BAB V KESIMPULAN DAN SARAN \n5.1 Kesimpulan \nPertama, empat algoritma berhasil dibandingkan untuk prakiraan  harian \nNVDA H+1, Close_(t+1), setelah penutupan hari t, dengan jendela fitur identik \n60×25",
+      "text_chars": 1731,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 55,
+      "text_start": "model tidak setara. Jendela time series bertumpang tindih dan kelompok tahun tidak \nmemiliki cakupan sama. Paparan hasil analisis sebelumnya dan persistence \nmenghalangi klaim evaluasi ya ng sepenuhny",
+      "text_chars": 1988,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 56,
+      "text_start": "Cho, K., B. van Merriënboer, C. Gulcehre, D. Bahdanau, F. Bougares, H. Schwenk \ndan Y. Bengio, 2014. Learning Phrase Representations using RNN \nEncoder–Decoder for Statistical Machine Translation. Dal",
+      "text_chars": 2562,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 57,
+      "text_start": "Liu, Y.-H., S.-Y. He dan C.-J. Chen, 2024. POY Price Prediction Model based on \nXGBoost Algorithm. Dalam: Proceedings of the 2024 15th International \nConference on E -business, Management and Economic",
+      "text_chars": 2453,
+      "visually_reviewed": true,
+      "issues": [
+        "No visible page number; no PAGE/header/footer fields in DOCX"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 58,
+      "text_start": " \n  ",
+      "text_chars": 0,
+      "visually_reviewed": true,
+      "issues": [
+        "Completely blank page between references and appendices"
+      ],
+      "status": "FAIL"
+    },
+    {
+      "page": 59,
+      "text_start": "LAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber \nSumber operasional: NVidia_stock_history.csv. Arsip reproduksi: \nworking/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb, \nresults/run_manifest.json, ",
+      "text_chars": 1280,
+      "visually_reviewed": true,
+      "issues": [
+        "Three appendix starts share one page; guide requests each start on newpage; code comment wraps"
+      ],
+      "status": "FAIL"
+    }
+  ],
+  "render_complete": true,
+  "word_count_basis": "User explicit confirmation 2026-10-03",
+  "pages_all_visually_inspected": 59,
+  "all_page_review_complete": true,
+  "working_sha256_at_review": "9ceb2b7f136fecdf0b38eb6f4e92268e4399c41f809ee5cfc8cd1a5fc1dd8425",
+  "review_method": "Every page viewed at110dpi in full-resolution paired PNGs; pages1..59 inspected, not text-only or sampled. Blank58 confirmed visually.",
+  "diagrams_in_PDF": {
+    "LSTM": 24,
+    "RandomForest": 28,
+    "workflow": 36,
+    "sliding": 39
+  },
+  "eight_result_figures_in_PDF": [
+    47,
+    47,
+    48,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "lists_in_PDF": {
+    "TOC": "PASS57entriespages8–10",
+    "figures": "PASS12entriespage11",
+    "tables": "PASS13entriespage12",
+    "appendices": "PASS3entriespage13"
+  }
+}

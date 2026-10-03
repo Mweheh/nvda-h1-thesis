@@ -1,0 +1,1447 @@
+{
+  "parent": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "failed_document_sha256": "2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2",
+  "inventory": [
+    {
+      "path": "ADMIN_READINESS_CHECKLIST.md",
+      "bytes": 9069,
+      "sha256": "68e7bf26450bca7752ac00a2843f2d6a3ce9c8b96bf540f29b3edb727a987a97",
+      "archived_copy": true
+    },
+    {
+      "path": "FACULTY_SOP_AUDIT.md",
+      "bytes": 18385,
+      "sha256": "b42a89c3e38da6c29c4c83f990b94e488cc254964d8d06566cd48d18eea29b6f",
+      "archived_copy": true
+    },
+    {
+      "path": "FINAL_MANUSCRIPT_QA.md",
+      "bytes": 11241,
+      "sha256": "5e7e54f8ad90babec164720ec3baa8b5cc8ee887843f62612ce2e99468b8586d",
+      "archived_copy": true
+    },
+    {
+      "path": "FORMAT_AUDIT.md",
+      "bytes": 6115,
+      "sha256": "d505aabb57a8ab93d8cf99545f9fdf1e84c33c9b8997992f597ffb8310cede72",
+      "archived_copy": true
+    },
+    {
+      "path": "REFERENCE_CLAIM_AUDIT.md",
+      "bytes": 19264,
+      "sha256": "db7169dee28c75d693bbea7dd8d43e8fabc09b6a64f465a65496d329066fd2c5",
+      "archived_copy": true
+    },
+    {
+      "path": "REFERENCE_VERIFICATION_REPORT.md",
+      "bytes": 21781,
+      "sha256": "9f019c774e3e4f4c714d79bfef1adafe61d5a905a735529ee134dfe07fed7813",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_before_blocks.json",
+      "bytes": 104665,
+      "sha256": "d4bf0df57e56e922ddc2019ead1d631e25aaccbcd2ac373b29e730aef95bc4f4",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_before_text.txt",
+      "bytes": 72173,
+      "sha256": "b2bf993e44a823e9498798e0b8099312e131c073d8e7f4e144cfd60e2734524a",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_clean_reports.py",
+      "bytes": 8138,
+      "sha256": "0d452d154a25b25c3dbdbf6eae0177828b5c280bf87250f48ab303de13f516a5",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_close_audit.py",
+      "bytes": 22307,
+      "sha256": "85d433480769f60499e783549c3348b4d80acb7210e49dc93e2ea386e460a92c",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_files_changed.json",
+      "bytes": 18020,
+      "sha256": "9b034de4e3a8132778fec5e0bb28f8955c6a32585ebf0a928a5a708865f8f472",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_final_status.py",
+      "bytes": 3261,
+      "sha256": "df306eee01333abfd38811bfaedf9045995a773531581d23eb8d246a4294b611",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_git_status_short.txt",
+      "bytes": 1338,
+      "sha256": "81ab5aed9fc17545f62f7c1fa32a4d9d9d0b57a4a8d8080bbfb00b0eaacad828",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_inventory.py",
+      "bytes": 3672,
+      "sha256": "b5a808492da1a156d0577dc344fd5b2f02c277d82fe05afbc062a6013d9e081c",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_manuscript_changes.json",
+      "bytes": 38319,
+      "sha256": "bf514d0596ece5ac21c803877a98ae3eaa7e53b82992172bee6c9fb5d8bf4810",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_manuscript_text.txt",
+      "bytes": 63951,
+      "sha256": "25e0260c4ac0dc4bffa052e47592d9eb98fde18bc4206a16d0e732430355c6aa",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_preconditions.json",
+      "bytes": 15911,
+      "sha256": "502ac4b0f5b093d3b65dd60b040311012eec239410a01159b829e4e080a46e1a",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reference_entries.json",
+      "bytes": 9374,
+      "sha256": "d16eb9228b71b782ed4dccb65253b451a1068adb7b38c901138837115503fd25",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reference_repair_review.md",
+      "bytes": 11171,
+      "sha256": "571fc5600dd9266ecc3b4a1db2c1708d2bf0bd52ba672354d7410bbda1a2ffef",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reference_research_a.md",
+      "bytes": 43024,
+      "sha256": "2e90cb68f580d1d96cb991bd1dd491de34f9e30dc20529ec0b83883461a1312d",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reference_research_b.md",
+      "bytes": 45246,
+      "sha256": "3cc21d9bef5dccda76c9505c232f87a0fb5b8ee2257d19d1ce6478124085d7c1",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reference_summary.json",
+      "bytes": 683,
+      "sha256": "214c45e79363dc3133f0ecd71e108e4395a45b1175f9ac7bce49c88ddcdc4b68",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_release_gate.json",
+      "bytes": 760,
+      "sha256": "235be44027806ca0e930c28c006a30de4ddbac177e243138953e3ee56e1066ca",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_render_progress.txt",
+      "bytes": 25,
+      "sha256": "326b7dda9fa99507ccb044888332215fcb2fcd53572bb83e15752e99141c22cb",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_render_word.ps1",
+      "bytes": 3651,
+      "sha256": "30bed85f6402d554d2ee9fa1dd774df3c99b37f9cebb28cb297c92491e139057",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_repair_followup.py",
+      "bytes": 4167,
+      "sha256": "9758e74dc0705daf1466ae6dfa2d36f4d6711aabddb399f8f0b33bcc85db7884",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_repair_inline.py",
+      "bytes": 812,
+      "sha256": "0f79d9a9f90fa742ecc5aa58bc2190539a3748f23a5f83916a6e7ecf0ba6cbf3",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_repair_manuscript.py",
+      "bytes": 29743,
+      "sha256": "54d53d494972e976620c71e19f64a4aa332e344c188eae7e1455c9a3ec687cea",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_repair_recovery.json",
+      "bytes": 633,
+      "sha256": "bfddac2ca6c862fbef7e7f3a1e9357062a561d44b9ccc5a8eeaefcd1a0f6e9e6",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_reports.py",
+      "bytes": 11309,
+      "sha256": "7de3d2a501667ec955474f5f9b0db41d5fa57e92112acb0870d9982248904eaf",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt",
+      "bytes": 2218,
+      "sha256": "b54e2fb47ff92a95be7bd70346e207e70451c2cd29d8a7d707e3b3fd758f641a",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/01_Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).txt",
+      "bytes": 1090,
+      "sha256": "4285f5f6eeb4034e8ed6346bfe5fbe78171ee95ea795265a0f484bb4205a2c9d",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/03_Diagram - SOP Proposal dan Skripsi - rev4.txt",
+      "bytes": 2828,
+      "sha256": "0d9cb712a6559358363a956bd4055646f3777326a2b0971591a10aa0fe218616",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/04_Lampiran - SOP KP - 2021-rev2.txt",
+      "bytes": 7520,
+      "sha256": "1c926a432b9edd7f3ecc8c46c9847757ecb8e8d2e99b5ea9280348d1de66ca13",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt",
+      "bytes": 134,
+      "sha256": "0169c7628aaffb4a3ca400484a80014f75b2cddbe158c9316b49f804cc30efc0",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/07_Surat Permohonan Penurunan UKT.txt",
+      "bytes": 812,
+      "sha256": "fd1567806a0658bebf2b494f52d4b0da0f5973cbd2f8998f8fc5f45cee041f8e",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/08_Topik Penelitian Dosen Teknik Informatika.txt",
+      "bytes": 21134,
+      "sha256": "6283b867b43023e1ea44c4dc1bdfb136866083970ed3cdd427c8ff8f8480224f",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/09_Lampiran - SOP Proposal dan Skripsi - rev4.txt",
+      "bytes": 9696,
+      "sha256": "ee1d7d134a61cfa96bf41996759399c6a3da1a4dc897fff3aca76f4978b5bcef",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/10_FORM PENGUNDURAN DIRI MAHASISWA.txt",
+      "bytes": 1464,
+      "sha256": "63e4a95b4ee4aaf2459225312f50175886e49de3bf21ef1e13715690cf222576",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/11_Surat Permohonan (2).txt",
+      "bytes": 1737,
+      "sha256": "d28e60df420441c1d42e07fec4f710f8aed1b20767e6bb335a06e773d6205cf7",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/13_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt",
+      "bytes": 1048,
+      "sha256": "e697b3049db8c8c007fef3ed13a020a8cf966342ee797b2d7f82ab25e68a5f03",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt",
+      "bytes": 2684,
+      "sha256": "2f9d49641a27b8065596870abac598b70ca60d8740372a254dc66693c41b517e",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/15_Diagram - SOP MBKM - 2021.txt",
+      "bytes": 873,
+      "sha256": "52c952a45a1cefee593c9161613a2e5393b58f4b265884ef02f0624bc9674cb9",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt",
+      "bytes": 38,
+      "sha256": "912b2803dabec3c788cd966bb4ba6b14b8ac76e04af5748a8cc6626e2a172235",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/17_PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt",
+      "bytes": 1163,
+      "sha256": "8e9ebbc8681c73f40ae33da4b51baaa6b576bd3da64945d4a032df02ab259c20",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/19_SOP MBKM - 2021.txt",
+      "bytes": 3776,
+      "sha256": "1a7ac5b6808a3d3530802030a84077414261863311b7038fbe7500e276b911b9",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/20_Panduan Skripsi 2017-rev2.txt",
+      "bytes": 88681,
+      "sha256": "a648c3b4998e8d329f892b989733fbd9c1a413284ff21c6b583394d49d7e8967",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/21_SOP Proposal dan Skripsi - 2021-rev2.txt",
+      "bytes": 21062,
+      "sha256": "ab6571b8da77c85e27b27f0b1da1bbc15c628670dd68e00656106c1e70fa2e12",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/22_Diagram - SOP Proposal dan Skripsi - 2021-rev1.txt",
+      "bytes": 2963,
+      "sha256": "d72667968e2c3183dce5477ee7e968b824ca5be2bc7f41a73e882b6028d9cfd4",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/23_Syarat Perubahan Data Pokok Mahasiswa di SIMAK.txt",
+      "bytes": 2277,
+      "sha256": "cda17b88406ac8e090db18adf8ac5c5b0a24aeb9f4f54151b9dc5ee2f35c9aa8",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/24_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt",
+      "bytes": 18,
+      "sha256": "cb9381eb095ced3ad6c5639ad60dc8430cef1f3ae8ff09c57aa32bc2f146ba76",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/25_Diagram - SOP KP - 2021.txt",
+      "bytes": 1260,
+      "sha256": "26dd5fef14d73c925feb9f47eded15240d5746f02d6fc75e9a12a12176f348f4",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/26_SURAT PERNYATAAN Telat Pembayaran UKT.txt",
+      "bytes": 954,
+      "sha256": "9cf196d83cb82c309336e831bcd35dd3496540565a16b5807eb087dba56a0d62",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/27_Panduan Skripsi 2017-rev2.txt",
+      "bytes": 85209,
+      "sha256": "f96b84d71b6bf8204bb06cc8181d11bb476679ef1aaf64cfea8bcd2888b1cbf9",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/28_FORMAT Permohonan pindah kampus dari indralaya ke palembang.txt",
+      "bytes": 2418,
+      "sha256": "f27fbc445336da045826f9f2006e0046e345838b8de44496a3d1dfeddd1eeda3",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/29_PENURUNAN UKT..txt",
+      "bytes": 4,
+      "sha256": "c8d6263c507d91239d635f773baffcffc635e2493835852a9dc254090f0d29b9",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/30_Pernyataan komitmen lulus SULIET.txt",
+      "bytes": 1298,
+      "sha256": "4db94cd6d79ae72abad5186a54a0e14ec27f935d8d1962dc2c651a9d9529726b",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/31_PINDAH UNIVERSITAS.txt",
+      "bytes": 1396,
+      "sha256": "83a76675b8d932305e734287fe5334da1b19de58ef9e638eb060f9db7c7831cc",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt",
+      "bytes": 21646,
+      "sha256": "7df51fdbfd7b063dee299d441aab0ff05846686ba064ef2e045275f41f9ffc91",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/33_SOP KP - 2021-rev2.txt",
+      "bytes": 11963,
+      "sha256": "61d321a31255bc7aa02d2dcaa9008fa3e547e13bb87088d249b6168e75142638",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/36_SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt",
+      "bytes": 781,
+      "sha256": "8cb44235f5fb11c246e3d1fe714dd5ecb9c495ac92e29b11278576a29fc8a19c",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt",
+      "bytes": 1460,
+      "sha256": "0942445b30d764a3f9b9fa6e4f3cf2a04287ab7831386793daf9cce286e32acf",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt",
+      "bytes": 2917,
+      "sha256": "b135f1f8b3111b086f1973b750d6cbdbf1de0ff981bc41987f3336ecee442820",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt",
+      "bytes": 82,
+      "sha256": "c2a113b3824cbfd3184dffe09b8e7b00a738a54f20113067d0b8711757e1b969",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_ansi_derivative.txt",
+      "bytes": 7375,
+      "sha256": "6880f7c7f3efa32b0173987106fbb6d51f8089c6a7c7805921bb5036669be7fd",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_utf16_derivative.txt",
+      "bytes": 175,
+      "sha256": "b5afc64cfba9f6dca3925a2ef55013abe667f980d86ff0929a81199bfeab9238",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/archive_manifest.json",
+      "bytes": 5149,
+      "sha256": "068ba49228e68d9a6371049296903980e52a8c94e1ddb4c26d0cb96d678425b0",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/audit_integrity.json",
+      "bytes": 722,
+      "sha256": "424aeb69c187e65e9fc8bbfd24c63e4de54ae0edd2785ef6c5f0254d14423b35",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/extract.py",
+      "bytes": 3257,
+      "sha256": "a57e1c44593828b86dca57f1b1fbfdfe65ae383e27adb852e18da9d39362f6ef",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/extract_original_logo.py",
+      "bytes": 1595,
+      "sha256": "7a583cbabfca28d973779de12cd219e348428ca0762b89b5a2e7c77f24826689",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/ALUR PINDAH KELAS.jpeg",
+      "bytes": 176380,
+      "sha256": "6f2617820215ef387b81b2015a59ac3f772cd6e3e4eb54799546d3504889180c",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/FORM KONVERSI MATA KULIAH.doc",
+      "bytes": 163419,
+      "sha256": "c6583f1f4715e1c12e69b35d474da660cf01f13ad7bf44a59b1e0d280ea3f330",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/FORM PENGUNDURAN DIRI MAHASISWA.pdf",
+      "bytes": 479745,
+      "sha256": "1b7f73a5b7e986678e42a1ece33f78bc23aa59246ad7a5bb66a055dc4b4d4a46",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/FORMAT Permohonan pindah kampus dari indralaya ke palembang.docx",
+      "bytes": 10986,
+      "sha256": "9b2fcec80721988ff40306197ef99d20116ff10cf96b024b249509090f027333",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/Form Mahasiswa STOP OUT.docx",
+      "bytes": 114444,
+      "sha256": "d48a5304dea307c314c8ac36c69e944ef21ca1bec68312d423fafd3fe638d18c",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.pdf",
+      "bytes": 530779,
+      "sha256": "8bf43ad69a809c7c3c4bdf2638fcab4869b97d4575a4c443fda6b1cc0fbc1151",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PENURUNAN UKT..docx",
+      "bytes": 150046,
+      "sha256": "4679af4c97042bbd717b67fd60580cdaaba490a7c86c350b4a50da86ef44e7be",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PERMOHONAN PINDAH KAMPUS.pdf",
+      "bytes": 372133,
+      "sha256": "b0f24735d5937b8fec15bc3a43afa3530146f70b5edbb21ca0ab0cd458e24406",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.docx",
+      "bytes": 2639982,
+      "sha256": "357c83d0266b221fe2d58c2d2b7fdef25edeb52d8d5fa46e89829596fa571c97",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PINDAH UNIVERSITAS.pdf",
+      "bytes": 480082,
+      "sha256": "bd67f8488ce58fdf2d5d636ec25134e5436320162be752b08f6e350dffae9d3e",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/Pernyataan komitmen lulus SULIET.docx",
+      "bytes": 18421,
+      "sha256": "b8b43ffc04e4c57458e3bafaba215919a3eb3fc612490a297c21e82375059c77",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Diagram - SOP KP - 2021.pdf",
+      "bytes": 84133,
+      "sha256": "9998f0eda12bed43bc173c932e4c6ee7d0c240e2814d4f3256d55271cdf02cb1",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/FORM NILAI KERJA PRAKTIK.docx",
+      "bytes": 26705,
+      "sha256": "8529f8501893a2cb3de1c9771efbf3a11c74a55a4befc03797686b664142bac8",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Lampiran - SOP KP - 2021-rev2.docx",
+      "bytes": 93652,
+      "sha256": "5aaf34041f55f82508ef7a03425cd4e789a31277bb55b76a137356501fcf4bc5",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/SOP KP - 2021-rev2.pdf",
+      "bytes": 333247,
+      "sha256": "2adb725fd924988c36f1edb178dd1104d7b4e326eec0567bf937c3a7de347592",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Diagram - SOP MBKM - 2021.pdf",
+      "bytes": 75169,
+      "sha256": "686482161aea75398f32d8928f170340cd3ddb65f6774365982ac128f6ba7c8f",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Lampiran - SOP MBKM - 2021.doc",
+      "bytes": 60416,
+      "sha256": "9c8684d6ed24aa867545e53f01a66f5acabfe3dc6cd1b4f0bcbfc506193fadea",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/SOP MBKM - 2021.pdf",
+      "bytes": 162444,
+      "sha256": "b2c328a520b224918c75c7a788b0fe38fb41789130725eaac50053104234cef3",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/BERKAS PENURUNAN UKT..docx",
+      "bytes": 121613,
+      "sha256": "af199b23dd0a6a31f3914205bd1db4565f6e73dff8d012ce5841c7a55ab6b80b",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).docx",
+      "bytes": 10914,
+      "sha256": "95d097c1b89e7267d1a8302bba56146c6044258ed4bf3d6d721b40c588ee78c9",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Surat Permohonan (2).docx",
+      "bytes": 11757,
+      "sha256": "c3414dd6c4900499afef8c78624e53654df8ad50a278acc94dd08b21f444834e",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Diagram - SOP Proposal dan Skripsi - rev4.pdf",
+      "bytes": 244710,
+      "sha256": "3bf355d3d1f7b3936ffa538011929c1933d63b14883c95a566292871828f79cb",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI.doc",
+      "bytes": 64512,
+      "sha256": "570629d81edd5a3f10311cc8ff7ae25f31900412c831705eccde1287e472737b",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Lampiran - SOP Proposal dan Skripsi - rev4.docx",
+      "bytes": 95010,
+      "sha256": "99df3c7236e7a1d6e1bfe998124f97b262546263dea98260ddf8d29e018f0389",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/SOP Proposal dan Skripsi - rev4.pdf",
+      "bytes": 373047,
+      "sha256": "6fac26f4ae9003c129b008893232f192f2d4ad4a969ff6cef244c8f82e861c80",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Topik Penelitian Dosen Teknik Informatika.pdf",
+      "bytes": 153738,
+      "sha256": "7f9cd267df0b8d6f506b3e94946f637bdd655cc5746b30a00d7fb5ae5d46da74",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Diagram - SOP Proposal dan Skripsi - 2021-rev1.pdf",
+      "bytes": 104037,
+      "sha256": "3e992050b9998c727386907572c2c25067d90a95d3fa95f0361b3f81c98c88e7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Lampiran - SOP Proposal dan Skripsi - 2021-rev2.doc",
+      "bytes": 104960,
+      "sha256": "5bac9f436634450ed271a88fc60275264dfbfde1b5df29394b60a95332375ecc",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.docx",
+      "bytes": 618063,
+      "sha256": "008e0184e32e84f8f345ad304881eaf4e46a7d499dc15fbc33f84a2a9ede0652",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.pdf",
+      "bytes": 590210,
+      "sha256": "05f535309e9d2b6bfae85c8395e2f99c9d03282960aaa1ce9ce4b00bcb7e7d92",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/SOP Proposal dan Skripsi - 2021-rev2.pdf",
+      "bytes": 359119,
+      "sha256": "367e4074fc52c11d5633bff849a5c41c5d1fc45bd27057b7290c95121cf3e936",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENGUNDURAN DIRI.doc",
+      "bytes": 28160,
+      "sha256": "6a4c1bd5f169a614955e70e11c05e27cf5831213fd74bdfe01089b37cdf3bb3c",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.docx",
+      "bytes": 9901,
+      "sha256": "7a69d4ddedb2565670eda1d7fd5cb51ed1cd100686bcd35a27dd1bcdfdb115d9",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERMOHONAN Pembukaan Pembayaran UKT.docx",
+      "bytes": 16389,
+      "sha256": "f13fefa36a24cc7f401364aab2a258514b4e1ad6052706d062b2c3da0f90876f",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN PINDAH KAMPUS 2024.pdf",
+      "bytes": 67990,
+      "sha256": "087eaa761d3ca7e23904c41c0119e38e9ecef8420dc0ccc83d7bc436c7b5b4d3",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN Telat Pembayaran UKT.docx",
+      "bytes": 9198,
+      "sha256": "e66fc68d142f9d858e445135e63e630a80c40fcd99584dc5855f590fb487454d",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/Surat Permohonan Penurunan UKT.docx",
+      "bytes": 14266,
+      "sha256": "5dc37128a8de6c2f6e8ec3a7e17b8ead6b005427f26ca8426d01dc0d3819060b",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/Syarat Perubahan Data Pokok Mahasiswa di SIMAK.pdf",
+      "bytes": 55392,
+      "sha256": "df7a36d783ac7d7e57ae5998e2dee1d7e333fc429c354637d4ab9e466ad67ca0",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/finalize_audit.py",
+      "bytes": 27858,
+      "sha256": "6cf6fc5fe3d827c75c7538246ea9480eafcd2dbd73e69deaad057dee81d04b0f",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/guide_media/contact.png",
+      "bytes": 5177,
+      "sha256": "6dfcc10f0c60f1f55449f687964fc1d5497c7ea51ffe5b2fc3ac5d3cef228cae",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/guide_media/image28.png",
+      "bytes": 70,
+      "sha256": "18d840af2c50eff9a5241d4b50833a596e6b71af0cee87cf2b3435345f2f7aba",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/guide_media/image55.png",
+      "bytes": 2685,
+      "sha256": "8c2254c066f8620c4a9ccb5453f3d007750866bcc99159147de415b6c31613e2",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/inspect_details.py",
+      "bytes": 2127,
+      "sha256": "6c4ce9e03bd071067aa68e7d490ce5230a02ac8cc1d64c36dee94b631a8f60a5",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/legacy_extract.py",
+      "bytes": 826,
+      "sha256": "0ae30a5ef89503a0b82e7912b6564f541f89295c3c3d1630f959776a8ea942c4",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/legacy_extract_ansi.py",
+      "bytes": 599,
+      "sha256": "7d392a654a607d88012a6968ed119c2d78cf2702d7be332c3d1f3b808c097883",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/0_Form Mahasiswa STOP OUT_image2.png",
+      "bytes": 70,
+      "sha256": "18d840af2c50eff9a5241d4b50833a596e6b71af0cee87cf2b3435345f2f7aba",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/10_Lampiran - SOP Proposal dan Skripsi - rev4_image2.png",
+      "bytes": 71953,
+      "sha256": "73405571efc6fcb74f151dc5e71844fd4587fce00ebf441e0a642adbdb148e37",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/11_Lampiran - SOP Proposal dan Skripsi - rev4_image1.png",
+      "bytes": 126,
+      "sha256": "0b02673e3d25b0212ec068f183e6612d5bd6d5a691b5624678bd9e95fa794c2d",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/12_Lampiran - SOP Proposal dan Skripsi - rev4_image4.png",
+      "bytes": 70,
+      "sha256": "18d840af2c50eff9a5241d4b50833a596e6b71af0cee87cf2b3435345f2f7aba",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/13_Panduan Skripsi 2017-rev2_p1_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/14_Panduan Skripsi 2017-rev2_p2_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/15_Panduan Skripsi 2017-rev2_p3_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/16_Panduan Skripsi 2017-rev2_p4_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/17_Panduan Skripsi 2017-rev2_p5_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/18_Panduan Skripsi 2017-rev2_p6_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/19_Panduan Skripsi 2017-rev2_p7_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/1_Form Mahasiswa STOP OUT_image3.png",
+      "bytes": 70,
+      "sha256": "509bbfda2ee250eddb52cf4a1454971db51c6b451e8f8c8654caa4e502c38589",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/20_Panduan Skripsi 2017-rev2_p8_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/21_Panduan Skripsi 2017-rev2_p9_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/22_Panduan Skripsi 2017-rev2_p10_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/23_Panduan Skripsi 2017-rev2_p11_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/24_Panduan Skripsi 2017-rev2_p12_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/25_Panduan Skripsi 2017-rev2_p13_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/26_Panduan Skripsi 2017-rev2_p14_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/27_Panduan Skripsi 2017-rev2_p15_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/28_Panduan Skripsi 2017-rev2_p16_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/29_Panduan Skripsi 2017-rev2_p17_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/2_Form Mahasiswa STOP OUT_image1.png",
+      "bytes": 118092,
+      "sha256": "62e42e0496cc61816d436039485c458dac11dd5c9eeab85bd7ce86048bd43ae0",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/30_Panduan Skripsi 2017-rev2_p18_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/31_Panduan Skripsi 2017-rev2_p19_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/32_Panduan Skripsi 2017-rev2_p19_Im2.jpg",
+      "bytes": 39034,
+      "sha256": "2d5cc5d3450474906b6acf7fa857d8a899e49808b70007a3f58f9afb094996bc",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/33_Panduan Skripsi 2017-rev2_p20_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/34_Panduan Skripsi 2017-rev2_p21_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/35_Panduan Skripsi 2017-rev2_p22_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/36_Panduan Skripsi 2017-rev2_p23_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/37_Panduan Skripsi 2017-rev2_p24_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/38_Panduan Skripsi 2017-rev2_p25_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/39_Panduan Skripsi 2017-rev2_p26_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/3_PENURUNAN UKT._image1.png",
+      "bytes": 138144,
+      "sha256": "2478c9c1e7ca4ef10f71e64b7f5bc37ae4e0d45f12ed2706f415ac85d5e288c7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/40_Panduan Skripsi 2017-rev2_p27_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/41_Panduan Skripsi 2017-rev2_p28_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/42_Panduan Skripsi 2017-rev2_p29_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/43_Panduan Skripsi 2017-rev2_p30_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/44_Panduan Skripsi 2017-rev2_p31_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/45_Panduan Skripsi 2017-rev2_p32_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/46_Panduan Skripsi 2017-rev2_p33_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/47_Panduan Skripsi 2017-rev2_p34_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/48_Panduan Skripsi 2017-rev2_p35_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/49_Panduan Skripsi 2017-rev2_p36_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/4_FORM NILAI KERJA PRAKTIK_image1.jpg",
+      "bytes": 11773,
+      "sha256": "cc7d03c2106a681c7334e4784ebc5dcb21311f8f56da304fdfa0a8b06ffc5835",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/50_Panduan Skripsi 2017-rev2_p37_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/51_Panduan Skripsi 2017-rev2_p38_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/52_Panduan Skripsi 2017-rev2_p39_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/53_Panduan Skripsi 2017-rev2_p40_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/54_Panduan Skripsi 2017-rev2_p41_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/55_Panduan Skripsi 2017-rev2_p42_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/56_Panduan Skripsi 2017-rev2_p43_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/57_Panduan Skripsi 2017-rev2_p44_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/58_Panduan Skripsi 2017-rev2_p45_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/59_Panduan Skripsi 2017-rev2_p46_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/5_Lampiran - SOP KP - 2021-rev2_image2.png",
+      "bytes": 71953,
+      "sha256": "73405571efc6fcb74f151dc5e71844fd4587fce00ebf441e0a642adbdb148e37",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/60_Panduan Skripsi 2017-rev2_p47_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/61_Panduan Skripsi 2017-rev2_p47_Im2.jpg",
+      "bytes": 39034,
+      "sha256": "2d5cc5d3450474906b6acf7fa857d8a899e49808b70007a3f58f9afb094996bc",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/62_Panduan Skripsi 2017-rev2_p48_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/63_Panduan Skripsi 2017-rev2_p49_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/64_Panduan Skripsi 2017-rev2_p50_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/65_Panduan Skripsi 2017-rev2_p51_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/66_Panduan Skripsi 2017-rev2_p52_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/67_Panduan Skripsi 2017-rev2_p53_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/68_Panduan Skripsi 2017-rev2_p54_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/69_Panduan Skripsi 2017-rev2_p55_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/6_Lampiran - SOP KP - 2021-rev2_image1.png",
+      "bytes": 126,
+      "sha256": "0b02673e3d25b0212ec068f183e6612d5bd6d5a691b5624678bd9e95fa794c2d",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/70_Panduan Skripsi 2017-rev2_p56_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/71_Panduan Skripsi 2017-rev2_p57_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/72_Panduan Skripsi 2017-rev2_p58_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/73_Panduan Skripsi 2017-rev2_p59_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/74_Panduan Skripsi 2017-rev2_p60_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/75_Panduan Skripsi 2017-rev2_p61_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/76_Panduan Skripsi 2017-rev2_p62_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/77_Panduan Skripsi 2017-rev2_p63_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/78_Panduan Skripsi 2017-rev2_p64_Im1.png",
+      "bytes": 28224,
+      "sha256": "e01afb9d635572bfc9c0d20d6ab6f5d0a3ccb1ca333e06036dc4ed63f5c0dc38",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/79_SOP Proposal dan Skripsi - rev4_p1_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/7_BERKAS PENURUNAN UKT._image1.png",
+      "bytes": 123599,
+      "sha256": "d8498a8246fbf518b3693e777fc0f3ba11ec663f11723593b7f4362879b26f57",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/80_SOP Proposal dan Skripsi - rev4_p2_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/81_SOP Proposal dan Skripsi - rev4_p3_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/82_SOP Proposal dan Skripsi - rev4_p4_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/83_SOP Proposal dan Skripsi - rev4_p5_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/84_SOP Proposal dan Skripsi - rev4_p6_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/85_SOP Proposal dan Skripsi - rev4_p7_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/86_SOP Proposal dan Skripsi - rev4_p8_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/87_SOP Proposal dan Skripsi - rev4_p9_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/88_SOP Proposal dan Skripsi - rev4_p10_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/89_SOP Proposal dan Skripsi - rev4_p11_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/8_Panduan Skripsi 2017-rev2_image55.png",
+      "bytes": 2685,
+      "sha256": "8c2254c066f8620c4a9ccb5453f3d007750866bcc99159147de415b6c31613e2",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/90_SOP Proposal dan Skripsi - rev4_p12_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/91_SOP Proposal dan Skripsi - rev4_p13_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/92_SOP Proposal dan Skripsi - rev4_p14_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/93_SOP Proposal dan Skripsi - rev4_p15_Im1.png",
+      "bytes": 51423,
+      "sha256": "b16f82f4231160c4c54dc95dbafd126aa54a760ab46979c5fd7477408040aec7",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/9_Panduan Skripsi 2017-rev2_image28.png",
+      "bytes": 70,
+      "sha256": "18d840af2c50eff9a5241d4b50833a596e6b71af0cee87cf2b3435345f2f7aba",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/UNSRI_cover_Panduan2017_page47_Im2_original.jpg",
+      "bytes": 39269,
+      "sha256": "3d60ca6133bdbe03cfb16dcb7d4ba8d7d48bf84c120206882155d48e89afdf52",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/inventory.json",
+      "bytes": 29153,
+      "sha256": "4c387b30d234c57c7c823c2151137dd506c864bab7a9f33caf8b15cfa63b1a5a",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_candidates/selected_logo_provenance.json",
+      "bytes": 1028,
+      "sha256": "2e759d0447b2b1a137a34d59d99bb9ff52d1c3e4ebcab03e05f4a17201ae18fa",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/logo_inventory.py",
+      "bytes": 1466,
+      "sha256": "cc44296b95ff970787e8d0fd54e89811c110fc6eebb192f2d272ef82856946f6",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/manuscript_text.txt",
+      "bytes": 74105,
+      "sha256": "8d3e0945742ae5cf1b177fe14c8e3eb440093cebd0cf31e9cc403b0986f8ac3b",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/manuscript_word_document.xml",
+      "bytes": 570891,
+      "sha256": "4815daf773f4e58f37e13affbe775e2cc5d48c9ec2dffea40ffc8eeacf52c136",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/manuscript_word_settings.xml",
+      "bytes": 5700,
+      "sha256": "844d21626623a01394a512616909764043adc5d511f2e1ea93499bdb9fb35c29",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/manuscript_word_styles.xml",
+      "bytes": 352224,
+      "sha256": "08e2c6f67d8ac8aacaf758de73d6a5d9acfa39235cbaa92ddb4ac9468235cf4d",
+      "archived_copy": false
+    },
+    {
+      "path": "logs/phase6_sop/manuscript_xml_summary.json",
+      "bytes": 15705,
+      "sha256": "fcb9ff511ced1c6efcf959ea3299d682638631d92057cb375c2eae2bb964980a",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/polish_report.py",
+      "bytes": 660,
+      "sha256": "998c5421833ac7447a83bf4003ae23a2ab099fd9fd810a4469fa7049659d1384",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/requirements_counts.json",
+      "bytes": 629,
+      "sha256": "1392d1c060f92b1100b27e0101177675c76d01fc69f72461f72f9b85e5b4a790",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/verify_audit.py",
+      "bytes": 2112,
+      "sha256": "1582fd8a48dd5cbd2ab26bde5ab1922fb0bfd3c689a6758f58fee1f5addfcac1",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/verify_logo.py",
+      "bytes": 2941,
+      "sha256": "c39d542f889db6459ff88648e252ed6ecfb32b064adb1bc9302ee593fb273cc4",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop/write_audit.py",
+      "bytes": 29102,
+      "sha256": "2a89ea824326197164a42a336c3547a3875b7a31516329892951600481a7b576",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_sop_research.md",
+      "bytes": 4182,
+      "sha256": "58cbb2719559e8a323084049bf3a355d5654ec17b7e6001818f609554b8b6e20",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_verification.json",
+      "bytes": 79981,
+      "sha256": "655d6142992eb8c7f2aba8f4f20b291730042a7fd60f6d1ea1f91f9d453bf8b7",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_verify.py",
+      "bytes": 9312,
+      "sha256": "6102d62e97d722e64200ff17fcf7a79aa0bdfa77baf38d521f7e4f6f2da2d320",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6_word_owned_pid.txt",
+      "bytes": 6,
+      "sha256": "e8a99c11de1cafe4ed17e157bfa4b51eb9b23987240d797d39ee47ab9182edeb",
+      "archived_copy": true
+    },
+    {
+      "path": "logs/phase6r_preserve_restore.py",
+      "bytes": 3148,
+      "sha256": "a497365c0da7e8abae0b8493246f5ebd4ec6b2cbb31923843e2e921fd83a52a8",
+      "archived_copy": true
+    },
+    {
+      "path": "results/phase6/reference_inventory.csv",
+      "bytes": 51413,
+      "sha256": "4434e99344a7146184ee09b7b4530f890f19e7056131ad3732b5fdd8e1e383e9",
+      "archived_copy": true
+    },
+    {
+      "path": "results/phase6/reference_verified_a.json",
+      "bytes": 61342,
+      "sha256": "5ca8a6fe2eef1bec4f8c0dfdd7c6293f249f81d06f51905857310999d9f5c42a",
+      "archived_copy": true
+    },
+    {
+      "path": "results/phase6/reference_verified_b.json",
+      "bytes": 58372,
+      "sha256": "b6a033772a6bc0d3804ccb0a38b888217bad838711c556068b55502d4af66096",
+      "archived_copy": true
+    },
+    {
+      "path": "results/phase6/sop_requirements.csv",
+      "bytes": 62060,
+      "sha256": "a4dd442b93452e33602e33f773c6ca1fe6770a42878276d798769c25bc662c07",
+      "archived_copy": true
+    },
+    {
+      "path": "CLAIM_EVIDENCE_MATRIX.md",
+      "bytes": 11150,
+      "sha256": "0a62bbc6f2a172b53c3ae4c06b3cd1960fa826e05c287e8d9ed0efa7dbd76d32",
+      "archived_copy": true
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 24583,
+      "sha256": "a7c992d442adf21739cdd194340ede7d409757e2bddd9f5640e3f34ca61109d9",
+      "archived_copy": true
+    },
+    {
+      "path": "FILE_PROVENANCE.md",
+      "bytes": 14213,
+      "sha256": "2e42861060576c89bd2c1a7099cb7e05fc39670aca5d14ac727f8e5066994a39",
+      "archived_copy": true
+    },
+    {
+      "path": "PAPER_WALKTHROUGH.md",
+      "bytes": 4440,
+      "sha256": "cbbafbf7f3103d01300ada634c55f6e424b597c5354c5374bcccf12b42bfe623",
+      "archived_copy": true
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 6494,
+      "sha256": "3188197b6157bb25fd6921e35ee6245e539ad2f4ee3ab5aad541d6ac379efba2",
+      "archived_copy": true
+    },
+    {
+      "path": "REFERENCES_AUDIT.md",
+      "bytes": 2605,
+      "sha256": "78330736841cae9b37d8a27cf02d923b146aac2e11c1d8897cbd71fcf87f05c9",
+      "archived_copy": true
+    },
+    {
+      "path": "SIDANG_QA.md",
+      "bytes": 4039,
+      "sha256": "2f99691c9c4e69822e07627f956382965a7697a8512f8a77706864b8ee119512",
+      "archived_copy": true
+    },
+    {
+      "path": "working/SKRIPSI_MASTER_WORKING.docx",
+      "bytes": 1254322,
+      "sha256": "2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2",
+      "archived_copy": false
+    }
+  ],
+  "exclusions": "Raster/logo candidates and extracted source binaries inventoried rather than redundantly copied. Originals remain present; SOP ZIP frozen. No evidence deleted."
+}

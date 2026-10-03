@@ -1,0 +1,79 @@
+P1: Perihal : Permohonan pindah dari Kampus Indralaya ke		 Palembang,             2026
+P2: 	  Kampus Palembang
+P3: 
+P4: 
+P5: Kepada Yth.
+P6: Dekan Fakultas Ilmu Komputer
+P7: Universitas Sriwijaya
+P8: di Indralaya
+P9: 
+P10: 
+P11: Dengan hormat,
+P12: Saya yang bertanda tangan dibawah ini:
+P13: 
+Nama	:  
+P14: NIM	:  
+P15: Alamat	:  
+P16: Nomor Hp	:  
+P17: Fakultas	:  
+P18: Jurusan	:  
+P19: Program Studi	:  
+P20: Tahun Akademik	:  
+P21: Semester	:  
+P22: 
+P23: Dengan ini menyatakan mengajukan permohonan Kepada Bapak untuk pindah lokasi kuliah dari Kampus Indralaya ke Kampus Palembang
+P24: 
+P25: Dengan Alasan	:   
+P26: 
+P27: Sebagai bahan pertimbangan Bapak, bersama ini saya lampirkan:
+P28: Fotokopi formulir Verifikasi UKT Mahasiswa Baru Unsri;
+P29: Fotokopi bukti pembayaran UKT;
+P30: Fotokopi KRS;
+P31: Fotokopi KPM;
+P32: Surat pernyataan kesanggupan membayar UKT.
+P33: 
+P34: Demikianlah surat permohonan ini saya lampirkan, kiranya Bapak dapat mengabulkan permohonan saya. Atas bantuan Bapak saya ucapkan terima kasih.
+P35: 
+P36: 
+P37:  Mengetahui,
+P38:  Orang Tua/ Wali							            Mahasiswa
+P39: 
+P40: 
+P41: 							Materai 10000
+P42: 
+P43:   Nama lengkap						        		 nama lengkap
+P44: 
+P45: SURAT PERNYATAN
+P46: KESANGGUPAN MEMBAYAR UANG KULIAH TUNGGAL (UKT)
+P47: 
+P48: 
+P49: 
+P50: Saya yang bertanda tangan dibawah ini:
+P51: Nama	:  
+P52: NIM	:
+P53: Fakultas	:
+P54: Prodi	:
+P55: Nama orang tua 
+P56: 1. Ayah	:
+P57: 2. Ibu	:
+P58: Pekerjaan 
+P59: 1. Ayah	:
+P60: 2. Ibu	:
+P61: Alamat Rumah	:
+P62: No Hp	:
+P63: No Hp orang tua	:
+P64: 
+P65: Dengan ini menyatakan apabila permohonan perpindahan kampus saya diterima di kampus Universitas Sriwijaya Palembang, saya akan membayar UKT (Uang Kuliah Tunggal) sesuai dengan ketentuan oleh pihak Kampus Universitas Sriwijaya dan tidak akan meminta keringanan biaya UKT (Uang Kuliah Tunggal) dikemudian hari sampai masa studi perkuliahan di Universitas Sriwijaya berakhir.
+P66: 
+P67: Demikianlah surat pernyataan ini saya buat dengan sebenarnya tanpa ada paksaan dari pihak manapun, dan saya akan bertanggung jawab terhadap pernyataan tersebut.
+P68: 
+P69: 				  		             Indralaya,                 2024
+P70: 
+P71: Mengetahui,
+P72: Orang Tua/ Wali							            Mahasiswa
+P73: 
+P74: 
+P75: 							Materai 10000
+P76: 
+P77:   Nama lengkap Orangtua 						 Nama lengkap mhs
+P78: 

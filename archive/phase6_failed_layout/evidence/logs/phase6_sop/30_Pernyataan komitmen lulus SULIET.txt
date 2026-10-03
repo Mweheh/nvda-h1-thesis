@@ -1,0 +1,29 @@
+P1: Surat Pernyataan Komitmen Lulus SULIET
+P2: 
+P3: 
+P4: Saya yang bertanda tangan di bawah ini, 
+P5: Nama Mahasiswa	: ……………………………………………………………………………………………
+P6: NIM 			: ……………………………………………………………………………………………
+P7: Kelas			: BIL/REG*
+P8: Judul Skripsi		: ……………………………………………………………………………………………
+P9: Dosen Pembimbing Akademik	: …………………………………..………………………..…….. 
+P10: Dosen Pembimbing Skripsi		: ………………………………………………….…………………
+P11: 
+P12: Dengan ini menyatakan komitmen untuk mengusahakan lulus SULIET dalam waktu kurang dari 3 bulan sejak surat pernyataan ini dibuat. Apabila saya tidak dapat memberikan bukti lulus SULIET dalam waktu kurang dari 3 bulan, maka saya bersedia menerima sanksi, yaitu pembatalan hasil Sidang Komprehensif Skripsi saya. 
+P13: 
+P14: 
+P15: 									Palembang, <<tanggal>>
+P16: 									Mahasiswa
+P17: 		
+P18: 
+P19: 
+P20: 
+P21: 
+P22: 
+P23: 									<<Nama Mahasiswa>>
+P24: 									<<NIM>>
+P25: 
+P26: 
+P27: Keterangan
+P28: *Coret yang tidak perlu
+P29: 

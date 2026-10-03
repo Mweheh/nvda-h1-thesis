@@ -1,0 +1,26 @@
+P1: SURAT PERNYATAAN
+P2: 
+P3: Yang bertandatangan dibawah ini:
+P4: 
+P5: Nama		:
+P6: N I M		:
+P7: Program Studi	:
+P8: Fakultas	:
+P9: 
+P10: Dengan ini menyataan bahwa saya mengajukan permohonan pindah kuliah/mengundurkan diri sebagai mahasiswa Universitas Sriwijaya, dan apabila Surat Keputusan Rektor Universitas Sriwijaya sudah di terbitkan maka saya tidak akan mengajukan pindah kembali/mendaftar kembali sebagai mahasiswa Universitas Sriwijaya.
+P11: 
+P12: Demikian surat pernyataan ini saya buat dengan sebenar-benarnya dan tidak ada unsur paksaan dari siapapun.
+P13: 
+P14: 							Indralaya, ………….2026
+P15: Mengetahui, 		Yang Menyatakan,
+P16: 
+P17: 
+P18: 
+P19: Orang Tua Mahasiswa		Mahasiswa
+P20: 
+P21: 
+P22: 	
+P23: 
+T1R1: .
+Materai 
+Rp. 10.000,-

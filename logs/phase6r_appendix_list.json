@@ -1,0 +1,13 @@
+{
+  "reason": "Guide P398–400 requires appendix list with matching titles and page locators; baseline had no list",
+  "original": "No appendix list; existing TOC/figure/table caches populated",
+  "replacement": "One new appendix-list heading/TOC field and three hidden TC entries; existing lists untouched",
+  "style_impact": "No global styles changed; new heading alone uses 12pt/center per P400; existing appendix properties unchanged",
+  "status": "Added, native Word refresh pending",
+  "entries": [
+    "Lampiran 1. Tautan Dataset dan Kode Sumber",
+    "Lampiran 2. Arsip Seleksi Model",
+    "Lampiran 3. Cuplikan Kode Program Utama"
+  ],
+  "sha256": "a0f0a4425ce4ece068b979cdf9ebeb1a2e763b5e59e2100e2afcdd68c74163e6"
+}

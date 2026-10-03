@@ -1,0 +1,1107 @@
+{
+  "status": "PASS_SCOPE_AND_NATIVE_TOC; NOT_FINAL_PDF_PASS",
+  "candidate": "E:\\Thesis\\logs\\phase6r_heading1_numbering_candidate.docx",
+  "candidate_sha256": "79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23",
+  "working_sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b",
+  "passed": 217,
+  "total": 217,
+  "checks": [
+    {
+      "name": "style_unchanged:Normal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Heading1_only_numPr_added",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Heading1_font_spacing_outline_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DefaultParagraphFont",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TableNormal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:NoList",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Header",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:HeaderChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Footer",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:FooterChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:NoSpacing",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading1Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading2Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading3Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TitleChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Subtitle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SubtitleChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListParagraph",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyText",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyTextChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyText2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyText2Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyText3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BodyText3Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:List",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:List2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:List3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListBullet",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListBullet2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListBullet3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListNumber",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListNumber2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListNumber3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListContinue",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListContinue2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ListContinue3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MacroText",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MacroTextChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Quote",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:QuoteChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading4Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading5Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading6Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading7Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading8Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Heading9Char",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Caption",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Strong",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Emphasis",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:IntenseQuote",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:IntenseQuoteChar",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SubtleEmphasis",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:IntenseEmphasis",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SubtleReference",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:IntenseReference",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BookTitle",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TOCHeading",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TableGrid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightShading-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightList-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:LightGrid-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading1-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumShading2-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList1-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumList2-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid1-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid2-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:MediumGrid3-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DarkList-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulShading-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulList-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ColorfulGrid-Accent6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:FirstParagraph",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BlockText1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SourceCode",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:KeywordTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DataTypeTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DecValTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BaseNTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:FloatTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ConstantTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:CharTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SpecialCharTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:StringTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:VerbatimStringTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:SpecialStringTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ImportTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:CommentTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:DocumentationTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:AnnotationTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:CommentVarTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:OtherTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:FunctionTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:VariableTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ControlFlowTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:OperatorTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:BuiltInTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ExtensionTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:PreprocessorTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:AttributeTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:RegionMarkerTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:InformationTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:WarningTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:AlertTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:ErrorTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:NormalTok",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TOC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TOC2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TOC3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Hyperlink",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:TableofFigures",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "style_unchanged:Phase6RAppendixEntry",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "only_one_style_metadata_change",
+      "pass": true,
+      "detail": [
+        "Heading1"
+      ]
+    },
+    {
+      "name": "three_frontmatter_numbering_cancelled",
+      "pass": true,
+      "detail": [
+        "HALAMAN PERNYATAAN",
+        "ABSTRACT",
+        "ABSTRAK"
+      ]
+    },
+    {
+      "name": "all_table_text",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "91_formulas_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_media_bytes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "native_chapter_TOC:I",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "native_chapter_TOC:II",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "native_chapter_TOC:III",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "native_chapter_TOC:IV",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "native_chapter_TOC:V",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no_unused_TOCHeading_paragraph",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "working_not_overwritten",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "native_Word_pages": 62,
+  "permission_boundary": "Candidate adds numbering metadata to existing Heading1. User explicitly forbids global style alterations. Do not apply to working without clarification/exception. Font/spacing untouched; three front headings direct numId0. Unused TOCHeading basedOnHeading1 would inherit numbering; no paragraph uses it.",
+  "pending": [
+    "Any applied working version must rerun source/scientific preservation validation",
+    "Native printed PAGE prefixes and every page of new final PDF still need visual verification"
+  ]
+}

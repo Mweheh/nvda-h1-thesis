@@ -1,0 +1,27 @@
+{
+  "phase6r": "FAIL",
+  "manuscript_sha256": "5e3b01ec9748c5d3a071ec26b796d87ab9fec8c557344f5a63c5dfd446b961c9",
+  "protected_sources_checked": 125,
+  "added_sources_checked": 7,
+  "original_integrity": "PASS",
+  "global_style_integrity": "PASS",
+  "static_checks_passed": 235,
+  "static_checks_total": 239,
+  "word_pages": null,
+  "pdf_pages": null,
+  "pages_visually_reviewed": 0,
+  "release_created": false,
+  "new_commit": null,
+  "phase7_started": false,
+  "blockers": [
+    "LSTM scientific schematic topology incorrect",
+    "Native Word PDF export incomplete; verified page count and every-page review unavailable",
+    "Appendix list native field failed to collect three TC entries"
+  ],
+  "list_cached_paragraph_counts": {
+    "DAFTAR ISI": 57,
+    "DAFTAR GAMBAR": 10,
+    "DAFTAR TABEL": 13,
+    "DAFTAR LAMPIRAN": 0
+  }
+}

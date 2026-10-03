@@ -1,3 +1,14 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R current state — technical PASS (2026-10-04)
+
+Canonical manuscript: working/SKRIPSI_MASTER_NUMBERED_WORKING.docx, SHA a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4. Corresponding PDF v3 SHA f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205. Word/PDF: 62/62 pages; complete visual QA: 62/62 (47 direct reviews plus 15 exact-pixel v2 reuses). All six known defects RESOLVED. Four methodology diagrams and eight frozen result figures PASS. All 91 formulas and 132 protected artifacts unchanged; no global style drift. The preserved alternative remains SHA 23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b. Exact release copies and manifest are under release/; details in FINAL_MANUSCRIPT_QA_RECOVERY.md.
+
+NOT administratively sidang-ready: 0 verified complete, 11 unknown, 29 user actions, 9 provisional conditional requirements. Inherited 1.5 spacing, old headings, five-chapter approval and appendix-guidance interpretation require SUPERVISOR / INSTITUTIONAL CONFIRMATION. No scientific-result change, training, renewed reference research or Phase 7.
+
+GitHub backup at packaging: existing private origin Mweheh/nvda-h1-thesis; Phase 5 parent fb972a16de9e606f6fceae062527b62a5d56460c already synced. This PASS release is prepared for exactly one recovery commit and standard main push after the complete-history/addition audit. Resolve the checkpoint by subject Finalize recovered thesis references and sidang manuscript candidate. Backup completion requires local HEAD to equal live origin/main; the final execution report gives those identities after push. Google Drive retains the full-file backup; only its generated upload cache is excluded. GitHub sync does not validate science.
+<!-- END PHASE6R CURRENT -->
+
+
 # File provenance
 
 Freeze date: 2026-10-01, Asia/Jakarta. Root E:/Thesis. Raw-byte SHA-256; no original moved or edited. At the Phase 1 freeze both working copies were byte-identical, not re-saved. Only the authorized working notebook was subsequently repaired in Phase 2; the manuscript remains byte-identical.
@@ -98,3 +109,38 @@ The working master was the byte-identical v5 copy at entry; it is the sole DOCX 
 Lineage: Phase1 c728f88b25cf2139b76dd5d2d503cf322286da01 → Phase2 b64add3be2551da389db623a21ed37ecd872c14b → Phase3 1d77c6fef9452340c32034a178a58eeafa2825df → Phase4 b5f17c74f2acccc590756f52632fae4840dbb95a → the single Phase5 local commit with subject **Synchronize thesis manuscript with frozen H+1 evidence**. Its resolved SHA is read from Git after the gate; no self-referential commit hash is embedded in this file.
 
 Phase5 state: **PASS**. Word regenerated fields and exported 56 pages. Bibliography, faculty hypothesis-heading format and administrative/SOP finalization remain later work. No training/search/inference or new test. Phase6 NOT STARTED; NOT sidang-ready.
+
+## Historical Phase 6 working-only repair (release was blocked)
+
+Parent `fb972a16de9e606f6fceae062527b62a5d56460c` — Synchronize thesis manuscript with frozen H+1 evidence. Pre-working SHA `5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e`; current working SHA `2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2`. Original v5 remains `163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708`; Fixedsource remains `8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57`. Predictions remain `5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a`; primary metrics remain `55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c`. Allprotected hashes verified inlogs/phase6_verification.json; authorized sevencontrol-docupdates areexcludedfromimmutablegate, notoriginal sources.
+
+Source SOP archive SHA `2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98`; exactcoveremblem JPEGstream fromguidePDFp47 SHA `3d60ca6133bdbe03cfb16dcb7d4ba8d7d48bf84c120206882155d48e89afdf52`. ExtractedSOP/metadata/logs are new auditderivatives, notoriginaledits. TransientfailedinlineeditwasrecoveredfromverifiedGitparent; all final math/scientifictables and8embeddedfigures pass.
+
+Reference inventory SHA `4434e99344a7146184ee09b7b4530f890f19e7056131ad3732b5fdd8e1e383e9`. Newreports:REFERENCE_VERIFICATION_REPORT.md,REFERENCE_CLAIM_AUDIT.md,FACULTY_SOP_AUDIT.md,FORMAT_AUDIT.md,FINAL_MANUSCRIPT_QA.md,ADMIN_READINESS_CHECKLIST.md. PHASE 6FAIL atcurrentrender/listrefresh/all-page visualgate; no currentpagecount, releaseDOCX/PDF/manifest orPhase 6commit. CanonicalworkingDOCX remainseditable; noindependentreleaseedit. No training, tuning, or inference orPhase 7.
+
+
+## V2 audit identities —2026-10-03
+
+- numbered_docx: `cbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2`.
+- preserved_working_docx: `23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b`.
+- original_59_page_docx: `9ceb2b7f136fecdf0b38eb6f4e92268e4399c41f809ee5cfc8cd1a5fc1dd8425`.
+- pdf_v2: `e14addda8183920d995245c7846e6ccba37de0f9e983ca08fb39aa3491eca4a9`.
+- pdf_v1: `151903eb6ff8f1f6dd196647f816a38e037038567c488e4fdbb8ca9891a7c9a2`.
+- validated_candidate: `79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23`.
+
+Current numbered byte-hash change is the user manual Word save; semantic table/text/math/style/image checks all pass against the previously validated candidate. No manuscript edited in this continuation. Phase5parent remains fb972a16de9e606f6fceae062527b62a5d56460c; no Phase6Rcommit/release. Frozen predictions5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a and metrics55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c unchanged. Exact full source hashes in logs/phase6r_v2_validation.json.
+
+
+## Final Git checkpoint observation —2026-10-03
+
+Final live GitHub check PASS: remote main, cached origin/main and local HEAD all equal fb972a16de9e606f6fceae062527b62a5d56460c (Phase5). No new push. Git diff whitespace check exits0. Working tree remains nonempty uncommitted recovery work; exact git status --short in logs/phase6r_git_status_v2_final.txt. No Phase6Rfinal commit.
+
+
+## Historical v3 repair state before manual export
+
+Phase5parentfb972a16de9e606f6fceae062527b62a5d56460c unchanged. NumberedpreSHAcbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2 → native-refreshedactiveSHA6e6fd48b8fa65f285ecd2ea340dff012fe5516b1f9dec1eb14483bd003cc3ac8. Pre-editcopy logs/phase6r_v3_before_local_repairs.docx. Intermediate1d565c55...afterinitialnativefields → a56dfa7b...afteradditionalForgetgate space → final6e6fd48b...afterfinalnativefields/save. No originalsource/DOCX, preservedalternative, diagrams, results, predictions or metrics changed. NativeWord62;PDFv3unavailable. No finalcanonicalpromotion/release/commit/push.
+
+## Final v3 manual-save and release lineage
+
+Pre-local repair cbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2 → native repaired 6e6fd48b8fa65f285ecd2ea340dff012fe5516b1f9dec1eb14483bd003cc3ac8 → user manual Word save a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4. Native SEQ field semantics survived complex-to-simple XML normalization; text, tables, formulas, styles, images and geometry are identical. Manual PDF v3 f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205 corresponds to this save, 62 pages. Release copies are byte-identical; manifest identity is in logs/phase6r_release_hashes.json. diagram.zip remains 67716bb63dbfac4bf6854b254250037bd0677b3f51ae3f5f67d7c87373b2fe77. Original and scientific hashes remain in the final integrity evidence.
+Live GitHub metadata checked2026-10-04: Mweheh/nvda-h1-thesis remains PRIVATE, default branch main, push permission available, not archived. Evidence: logs/phase6r_github_live_metadata.json. This is backup authorization/state evidence, not scientific validation.

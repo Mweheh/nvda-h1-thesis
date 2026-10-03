@@ -1,0 +1,28 @@
+{
+  "requirements": 93,
+  "abstract_original_counts": {
+    "Indonesian": 253,
+    "English": 267
+  },
+  "administrative_states": {
+    "VERIFIED COMPLETE": 0,
+    "DOCUMENT EXISTS BUT STATUS UNKNOWN": 11,
+    "USER ACTION REQUIRED": 29,
+    "NOT YET APPLICABLE": 9
+  },
+  "categories": {
+    "formatting": 35,
+    "manuscript structure": 4,
+    "bibliography": 5,
+    "forms": 8,
+    "exam eligibility": 15,
+    "consultation": 2,
+    "finance": 3,
+    "submission": 6,
+    "language test": 2,
+    "library clearance": 1,
+    "plagiarism": 2,
+    "PDDIKTI": 2,
+    "post-defense requirements": 8
+  }
+}

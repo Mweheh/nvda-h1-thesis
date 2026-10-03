@@ -1,0 +1,60 @@
+# Current state — Phase 6 FAIL / rendering blocked
+
+Phases 1–5 PASS. Phase 5 parent: `fb972a16de9e606f6fceae062527b62a5d56460c`.
+
+Phase 6 reference, SOP, source-integrity, and numerical audits are complete; all 390 static checks pass. Working-manuscript repairs are saved. Word rendering, list refresh, the current page count, and all-page visual inspection are unverified. There is no release candidate, PDF, manifest, or Phase 6 PASS commit. Phase 7 has not started. **NOT sidang-ready.**
+
+Remaining blockers: native Word access and final page-flow, table-continuation, and field verification. Exact indentation and frozen-plot decimal presentation need interpretation. Supervisor approval of five chapters, the software product, and signatory layout remains UNKNOWN. Vendor semantics and primary-text access limits remain documented. No administrative requirement is proven complete: 11 unknown template statuses, 29 user actions, and 9 provisionally deferred requirements.
+
+A normal Word-open diagnostic is pending. See FINAL_MANUSCRIPT_QA.md and FORMAT_AUDIT.md.
+
+## Historical checkpoint records
+
+
+# Project state
+
+**Phase 1 PASS** — c728f88b25cf2139b76dd5d2d503cf322286da01.
+**Phase 2 PASS** — b64add3be2551da389db623a21ed37ecd872c14b.
+**Phase 3 PASS** — `1d77c6fef9452340c32034a178a58eeafa2825df`;347 independent checks and clean official freeze commit.
+**Phase 4 PASS** — committed at `b5f17c74f2acccc590756f52632fae4840dbb95a`; frozen gate and all eight figures are protected.
+**Phase 5 PASS** — authorized manuscript scientific synchronization; no training/search/inference or frozen-evidence edits. Phase 6 NOT STARTED.
+**Working manuscript scientifically synchronized; validated in logs/phase5_verification.json. NOT sidang-ready.**
+
+## Canonical quantitative evidence
+
+The imported Colab experiment is now the quantitative evidence: results/predictions_final.csv, metrics_final.csv, baseline_metrics.csv, hyperparameters_final.json, environment.json, run_manifest.json, models/ and executed/. Four primary models share 465 targets from 2022-10-21 through 2024-08-28. Target Close_(t+1), H+1 after-close origin, ordered 25 features, SEQ_LEN60, 60x25 windows and raw flattened 1500-column tree representations remain frozen. No original, canonical notebook, DOCX, source CSV, prediction or selected configuration was edited during local finalization.
+
+| Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
+|---|---|---|---|---|---|
+| LSTM | 36.751169942166783 | 25.119533428069083 | 34.493620116096047 | -0.13485835530015611 | 43.870967741935488 |
+| GRU | 32.969095097845752 | 22.117786850467805 | 28.824069710587651 | 0.086700172003245202 | 44.731182795698928 |
+| XGBoost | 43.169711987919094 | 29.175598331164288 | 36.76924854190554 | -0.56587692317170823 | 44.516129032258064 |
+| Random Forest | 43.109409457460195 | 29.027957930513612 | 36.460080514308487 | -0.56150532161182487 | 45.376344086021504 |
+
+Persistence is REFERENCE BASELINE:
+
+| Model | RMSE | MAE | MAPE (%) | R2 | DA (%) |
+|---|---|---|---|---|---|
+| Persistence | 2.2456766405558195 | 1.3670465079686975 | 2.3847026994850262 | 0.99576265559352262 | 0.21505376344086022 |
+
+These are exact stored CSV strings; independent recomputation agrees within tolerance. GRU leads primary errors/R2; RF leads primary DA; Persistence leads level accuracy. No significance, causality or investment-usefulness conclusion follows. See RESULTS_INTERPRETATION.md and ERROR_ANALYSIS.md.
+
+## Execution and provenance
+
+Actual Colab runtime: 3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]; Linux-6.6.122+-x86_64-with-glibc2.39; Tesla T4, Intel Xeon two CPU cores, 13605830656 bytes RAM. Exact versions are in results/environment.json and requirements_frozen.txt. SEED42 is best-effort, not cross-hardware bitwise determinism.
+
+The earlier local environment failure is preserved at 614bed7e661d98be06edf7d8d1286bdd64e26a3f; Colab package preparation at 766a71c4cee9f196f72e42dc22d242835e03884d. Imported bootstrap_failure.json is a historical restart request after missing-package installation. Resolution at 12:55:21 UTC precedes successful imports at 13:16:59, selection freeze at 15:02:35, inference at 15:09:51 and exposure at 15:09:52 on 2026-10-01. It is not a terminal experiment failure. Historical failure evidence remains intact.
+
+Archive SHA 60631f76fdccac6322d2d327c1bcdd4364ba4925dd730ed6a6e47ba56b07b8e4; freeze SHA bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f. All 91 imported artifacts match the archive/manifest. The Colab verifier counted 90 before adding its own report; final inventory is 91. Final-test model selection is absent from canonical calls/trace. No post-test retuning was found in hashed records. Legacy holdout and previously evaluated persistence exposure remain disclosed; this is not a newly blind holdout.
+
+Local verification did not retrain, search, predict, install model frameworks or edit evidence. Native Keras ZIP/config and XGBoost JSON were inspected; RF/scalers were hash-verified. Recorded Colab model-load checks are distinct from independent local framework loading, which was unavailable. See logs/phase3_local_final_verification.json and phase3_final_api_research.md.
+
+## Phase 4 completion and remaining blockers
+
+SCIENTIFIC_AUDIT.md, ERROR_ANALYSIS.md, RESULTS_INTERPRETATION.md and STATISTICAL_CLAIMS_DECISION.md are complete. Full-precision derived tables live in results/phase4/, eight new figures in figures/phase4/. Recommend descriptive Path A. All 91 Phase 3 artifacts and source/canonical/DOCX hashes remain unchanged.
+
+- Phase 5 has replaced stale scores/HPs/counts and unsupported winner/significance/flattening/price claims in the working DOCX; originals and Phase 3/4 evidence are unchanged.
+- Official NVIDIA 2021/2024 events match CSV. Exact vendor/dividend/volume/point-in-time adjustment semantics and exchange-calendar completeness remain unverified.
+- Formal significance is unestablished. Descriptive Path A is implemented; supervisor review of faculty hypothesis-heading requirements remains. No formal test was run.
+- References, applicable SOP and defense preparation remain unresolved. Phase 5 rendering is verified separately; final faculty/page aesthetics remain later work. Exact legacy figures ZIP and SOP Jur TI.zip were missing at Phase 1; timestamped SOP archive is separately preserved.
+- Only the authorized working DOCX changes in Phase 5; original title/source files preserved. Phase 6 NOT STARTED. NOT sidang-ready.

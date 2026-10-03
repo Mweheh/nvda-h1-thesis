@@ -1,0 +1,2 @@
+# Drive transient cache exclusion
+.tmp.driveupload contains automatically numbered, zlib-compressed upload-cache chunks (344 files at inspection, varying sizes). Only the exact root cache directory is now ignored. No cache or project file was deleted, moved, or removed from Drive. Canonical sources, working manuscripts, documentation, scientific results and manifests remain tracked/trackable. Google Drive remains the full-file backup; GitHub is version-controlled project history.

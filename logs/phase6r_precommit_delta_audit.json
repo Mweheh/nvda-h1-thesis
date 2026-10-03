@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "base_audit_path": "logs/phase6r_github_precommit_audit.json",
+  "base_audit_sha256": "5fb208e046e6664e495b2969844d88aabddf1acfad8eb6e3e756eeda617e5ba3",
+  "added_or_changed_since_audit": [
+    {
+      "path": "logs/phase6r_historical_whitespace_preservation.json",
+      "sha256": "78ecf841c170d2814d5cbc32648c3628b40c2b89fe436b816fb90447edb25c89",
+      "bytes": 2486
+    },
+    {
+      "path": "logs/phase6r_preserve_historical_eof_evidence.py",
+      "sha256": "a0b5b8ef2eb57c7a0e789a5a8d96cf069e4c86b04b8e7185dbfd972ba2a8d374",
+      "bytes": 2035
+    },
+    {
+      "path": "logs/phase6r_staged_whitespace_applicable.txt",
+      "sha256": "3a5d737ec840f42b0d347282b5770304ade8e666244145cddb83d6d7f4dfd6ba",
+      "bytes": 548
+    },
+    {
+      "path": "logs/phase6r_staged_whitespace_full.txt",
+      "sha256": "d079c82d442b93f156e8e42c9af2b1bf4f55cd7b70115c0077cb10453c9207e7",
+      "bytes": 1609134
+    },
+    {
+      "path": "logs/phase6r_staged_whitespace_initial_historical_eof.txt",
+      "sha256": "3a5d737ec840f42b0d347282b5770304ade8e666244145cddb83d6d7f4dfd6ba",
+      "bytes": 548
+    },
+    {
+      "path": "logs/phase6r_gate_and_stage.py",
+      "sha256": "d114704132cdff1fb0e9768884229fc0e8ab189803a38ddb341ade2fb7a66fdc",
+      "bytes": 6690
+    },
+    {
+      "path": "logs/phase6r_git_byte_preservation.md",
+      "sha256": "b33d864c5611974fa472c9ee750e59ad492131bbe4a9b3fa76ecc3d99f7a4735",
+      "bytes": 715
+    },
+    {
+      "path": "logs/phase6r_github_precommit_audit.json",
+      "sha256": "5fb208e046e6664e495b2969844d88aabddf1acfad8eb6e3e756eeda617e5ba3",
+      "bytes": 14076
+    },
+    {
+      "path": "logs/phase6r_github_precommit_audit.md",
+      "sha256": "0ddba1203ffa383e6ff83d28136be9402bf1872dbb72c7842ca218dd74563dec",
+      "bytes": 5095
+    },
+    {
+      "path": "logs/phase6r_precommit_delta_audit.json",
+      "sha256": "ee44f780ffbbdfe3f8fa9ccb7e1c6fc6688b596c4b74333476a40856b93f709a",
+      "bytes": 1488
+    },
+    {
+      "path": "logs/phase6r_preserve_hash_bound_git_bytes.py",
+      "sha256": "cd6ae988e55e1bbe30ef6962fd1a461274ff654c89b8b9fab621a3c2462974f0",
+      "bytes": 2455
+    },
+    {
+      "path": "logs/phase6r_proposed_files.json",
+      "sha256": "55ef66ad6e3b52ad268a7d522738f4e86c18f03c39ddb8882637ea889d198706",
+      "bytes": 147112
+    }
+  ],
+  "secret_findings": [],
+  "unreadable": [],
+  "release_manifest_sha256": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+  "private_remote": true,
+  "no_commit_yet": true
+}

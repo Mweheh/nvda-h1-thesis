@@ -1,0 +1,54 @@
+[
+  {
+    "operation": "delete",
+    "before": [
+      " ",
+      "SEQ Gambar \\r 1 \\* ARABIC ",
+      " SEQ Gambar \\r 2 \\* ARABIC ",
+      " SEQ Gambar \\r 1 \\* ARABIC "
+    ],
+    "after": [],
+    "before_indices": [
+      83,
+      87
+    ],
+    "after_indices": [
+      83,
+      83
+    ]
+  },
+  {
+    "operation": "delete",
+    "before": [
+      " SEQ Tabel \\r 2 \\* ARABIC ",
+      " SEQ Gambar \\r 2 \\* ARABIC ",
+      " SEQ Tabel \\r 3 \\* ARABIC ",
+      " SEQ Tabel \\r 4 \\* ARABIC ",
+      " SEQ Tabel \\r 5 \\* ARABIC ",
+      " SEQ Tabel \\r 6 \\* ARABIC ",
+      " SEQ Tabel \\r 1 \\* ARABIC ",
+      " SEQ Tabel \\r 2 \\* ARABIC ",
+      " SEQ Tabel \\r 3 \\* ARABIC ",
+      " SEQ Gambar \\r 1 \\* ARABIC ",
+      " SEQ Gambar \\r 2 \\* ARABIC ",
+      " SEQ Gambar \\r 3 \\* ARABIC ",
+      " SEQ Gambar \\r 4 \\* ARABIC ",
+      " SEQ Gambar \\r 5 \\* ARABIC ",
+      " SEQ Tabel \\r 4 \\* ARABIC ",
+      " SEQ Gambar \\r 6 \\* ARABIC ",
+      " SEQ Tabel \\r 5 \\* ARABIC ",
+      " SEQ Gambar \\r 7 \\* ARABIC ",
+      " SEQ Tabel \\r 6 \\* ARABIC ",
+      " SEQ Gambar \\r 8 \\* ARABIC "
+    ],
+    "after": [],
+    "before_indices": [
+      88,
+      108
+    ],
+    "after_indices": [
+      84,
+      84
+    ]
+  }
+]

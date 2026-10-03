@@ -1,0 +1,1348 @@
+{
+  "phase": "6R",
+  "post_word_status": "FAIL",
+  "sha256": "5e3b01ec9748c5d3a071ec26b796d87ab9fec8c557344f5a63c5dfd446b961c9",
+  "checks_passed": 235,
+  "checks_total": 239,
+  "checks": [
+    {
+      "name": "protected:results/predictions_final.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/metrics_final.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:DAFTAR_REFERENSI_LENGKAP.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:NVidia_stock_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:Panduan_Lengkap_ML_NVDA.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v4.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v5.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v6.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:SOP Jur TI-20260916T171732Z-1-001.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/FINAL_TEST_EXPOSED.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/INFERENCE_STARTED.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/bootstrap_failure.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/bootstrap_import_failures.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/bootstrap_resolution.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/final_GRU.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/final_LSTM.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/final_Random_Forest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/final_XGBoost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_GRU.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_LSTM.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_Random_Forest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_XGBoost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/colab_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/phase3_model_selection_freeze.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/phase3_model_selection_freeze.sha256",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/preparation.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/baseline_metrics.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/environment.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/hyperparameters_final.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/gru_final_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/gru_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/gru_trials.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/lstm_final_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/lstm_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/lstm_trials.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/random_forest_cv_results.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/oracle.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/oracle.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/tuner0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/model_selection/xgboost_cv_results.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/gru.keras",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/gru_scalers.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/lstm.keras",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/lstm_scalers.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/random_forest.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/models/xgboost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/requirements_frozen.txt",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/run_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/phase3_local_final_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/sha256_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/phase2_validation.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:ERROR_ANALYSIS.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:STATISTICAL_CLAIMS_DECISION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:SCIENTIFIC_AUDIT.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:EVALUATION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:RESULTS_INTERPRETATION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:logs/phase4_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/data_split_audit.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/baseline_comparison.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/largest_errors.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/metrics_by_year.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/analysis_summary.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/diagnostic_summary.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:results/phase4/per_date_errors.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/absolute_error_distribution.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/actual_vs_predictions_all_models.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/directional_accuracy_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/error_over_time.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/mape_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/r2_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/rmse_mae_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "protected:figures/phase4/yearly_error_summary.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Normal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Body Text",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:First Paragraph",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Heading 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Heading 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Heading 3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Heading 4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "guarded style:Caption",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All pre-existing global styles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image1.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image2.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image3.jpeg",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image4.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image5.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image6.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image7.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image8.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image9.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image10.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media:word/media/image11.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "All image embeds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Section properties",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "OMML formulas",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Scientific table values",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:LSTM:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:LSTM:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:LSTM:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:LSTM:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:LSTM:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:GRU:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:GRU:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:GRU:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:GRU:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:GRU:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:XGBoost:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:XGBoost:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:XGBoost:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:XGBoost:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:XGBoost:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:Random Forest:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:Random Forest:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:Random Forest:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:Random Forest:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact metric:Random Forest:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:LSTM:units_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:LSTM:dropout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:LSTM:units_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:LSTM:dense_units",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:LSTM:learning_rate",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:GRU:units_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:GRU:dropout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:GRU:units_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:GRU:dense_units",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:GRU:learning_rate",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:subsample",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:n_estimators",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:min_child_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:max_depth",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:learning_rate",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:gamma",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:XGBoost:colsample_bytree",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:Random Forest:max_depth",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:Random Forest:max_features",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:Random Forest:min_samples_leaf",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:Random Forest:min_samples_split",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "configuration:Random Forest:n_estimators",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Open",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:High",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Low",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Close",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Volume",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MA7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MA20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MA50",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:RSI",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MACD",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MACD_signal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:MACD_diff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:BB_upper",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:BB_lower",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:BB_width",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Volume_MA10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Daily_Return",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Volatility_10d",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:HL_range",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Close_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Close_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Close_3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Close_5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Return_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feature:Lag_Return_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:6442",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:2430",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:2380",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:2321",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:1856",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:465",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:1670",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "count:186",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "No internal phase/repair language",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "No field errors",
+      "pass": false,
+      "detail": null
+    },
+    {
+      "name": "Audited bibliography selection",
+      "pass": true,
+      "detail": 26
+    },
+    {
+      "name": "Populated DAFTAR ISI",
+      "pass": true,
+      "detail": [
+        "LEMBAR PENGESAHAN2",
+        "HALAMAN PERNYATAAN3",
+        "MOTTO DAN PERSEMBAHAN4",
+        "Motto:4",
+        "Persembahan:4",
+        "KATA PENGANTAR4",
+        "ABSTRACT6",
+        "ABSTRAK7",
+        "BAB I PENDAHULUAN14",
+        "1.1 Latar Belakang Masalah14",
+        "1.2 Rumusan Masalah15",
+        "1.3 Tujuan Penelitian15",
+        "1.4 Manfaat Penelitian15",
+        "1.5 Batasan Masalah16",
+        "1.6 Sistematika Penulisan16",
+        "1.7 Dugaan Penelitian dan Batas Inferensi17",
+        "BAB II TINJAUAN PUSTAKA19",
+        "2.1 Landasan Teori19",
+        "2.1.1 Pasar Modal dan Saham19",
+        "2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)19",
+        "2.1.3 Konsep Dasar Machine Learning dan Deep Learning22",
+        "2.1.4 Algoritma Long Short-Term Memory (LSTM)23",
+        "2.1.5 Algoritma Gated Recurrent Unit (GRU)25",
+        "2.1.6 Konsep Ensemble Learning27",
+        "2.1.7 Algoritma Random Forest (RF)27",
+        "2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)29",
+        "2.1.9 Optimasi Hyperparameter dengan Keras Tuner29",
+        "2.1.10 Metrik Evaluasi Kinerja Model30",
+        "2.1.11 Dasar Pemilihan Algoritma32",
+        "2.2 Penelitian Terdahulu32",
+        "2.3 Kerangka Pemikiran34",
+        "BAB III METODOLOGI PENELITIAN35",
+        "3.1 Desain, Objek, dan Kontrak Peramalan35",
+        "3.2 Sumber Data dan Tahapan Pembentukan Sampel35",
+        "3.3 Rekayasa Fitur dan Informasi yang Tersedia36",
+        "3.4 Definisi Sampel Kanonis dan Representasi37",
+        "3.5 Pembagian Kronologis dan Isolasi Final Test38",
+        "3.6 Preprocessing Khusus Model dan Seleksi Jaringan39",
+        "3.7 Seleksi Model Pohon40",
+        "3.8 Evaluasi, Persistence, dan Reproduksibilitas41",
+        "BAB IV HASIL DAN PEMBAHASAN42",
+        "4.1 Audit Data, Cakupan Uji, dan Skala Harga42",
+        "4.2 Konfigurasi Final yang Terpilih42",
+        "4.3 Perbandingan Empat Model Utama43",
+        "4.4 Persistence sebagai Reference Baseline47",
+        "4.5 Bias, Distribusi, dan Galat Terbesar48",
+        "4.6 Diagnostik Kalender dengan Cakupan Tidak Setara49",
+        "4.7 Interpretasi dan Batas Klaim51",
+        "BAB V KESIMPULAN DAN SARAN52",
+        "5.1 Kesimpulan52",
+        "5.2 Keterbatasan52",
+        "5.3 Saran53",
+        "DAFTAR PUSTAKA53",
+        "LAMPIRAN56",
+        "Lampiran 1. Tautan Dataset dan Kode Sumber56",
+        "Lampiran 2. Arsip Seleksi Model56",
+        "Lampiran 3. Cuplikan Kode Program Utama56"
+      ]
+    },
+    {
+      "name": "Populated DAFTAR GAMBAR",
+      "pass": true,
+      "detail": [
+        "Gambar 2.1 Arsitektur Blok Sel Memori LSTM23",
+        "Gambar 2.2 Proses Bagging pada Random Forest28",
+        "Gambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai REFERENCE BASELINE45",
+        "Gambar 4.2 Perbandingan RMSE dan MAE; Persistence sebagai REFERENCE BASELINE45",
+        "Gambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE46",
+        "Gambar 4.4 Perbandingan R2; Persistence sebagai REFERENCE BASELINE46",
+        "Gambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE BASELINE47",
+        "Gambar 4.6 Distribusi galat absolut; Persistence sebagai REFERENCE BASELINE48",
+        "Gambar 4.7 Galat sepanjang waktu; Persistence sebagai REFERENCE BASELINE49",
+        "Gambar 4.8 Ringkasan galat tahunan dengan 49/250/166 tanggal; Persistence sebagai REFERENCE BASELINE50"
+      ]
+    },
+    {
+      "name": "Populated DAFTAR TABEL",
+      "pass": true,
+      "detail": [
+        "Tabel 2.1 Matriks Penelitian Terdahulu33",
+        "Tabel 3.1 Jumlah baris dan sampel pada pipeline kanonis35",
+        "Tabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS36",
+        "Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik37",
+        "Tabel 3.4 Tanggal target pembagian sampel38",
+        "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final39",
+        "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final40",
+        "Tabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih43",
+        "Tabel 4.2 Hiperparameter final XGBoost dan Random Forest43",
+        "Tabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama44",
+        "Tabel 4.4 Metrik Persistence — REFERENCE BASELINE47",
+        "Tabel 4.5 Galat absolut terbesar dari analisis prediksi beku48",
+        "Tabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial)49"
+      ]
+    },
+    {
+      "name": "Populated DAFTAR LAMPIRAN",
+      "pass": false,
+      "detail": [
+        "No table of contents entries found."
+      ]
+    },
+    {
+      "name": "One cover",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Native PDF and verified Word page count",
+      "pass": false,
+      "detail": "BLOCKED: export did not complete; no render record or PDF."
+    },
+    {
+      "name": "Word closed cleanly by helper",
+      "pass": false,
+      "detail": "Not certified; native Word process exited before export returned."
+    }
+  ],
+  "styles": [
+    {
+      "style": "Normal",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:default=\"1\" w:styleId=\"Normal\"><w:name w:val=\"Normal\"/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:spacing w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/><w:ind w:firstLine=\"709\"/><w:jc w:val=\"both\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/><w:sz w:val=\"24\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:default=\"1\" w:styleId=\"Normal\"><w:name w:val=\"Normal\"/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:spacing w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/><w:ind w:firstLine=\"709\"/><w:jc w:val=\"both\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/><w:sz w:val=\"24\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Body Text",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"BodyText\"><w:name w:val=\"Body Text\"/><w:basedOn w:val=\"Normal\"/><w:link w:val=\"BodyTextChar\"/><w:uiPriority w:val=\"99\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00AA1D8D\"/></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"BodyText\"><w:name w:val=\"Body Text\"/><w:basedOn w:val=\"Normal\"/><w:link w:val=\"BodyTextChar\"/><w:uiPriority w:val=\"99\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00AA1D8D\"/></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "First Paragraph",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"FirstParagraph\"><w:name w:val=\"First Paragraph\"/><w:pPr><w:spacing w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/><w:jc w:val=\"both\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/><w:sz w:val=\"24\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:customStyle=\"1\" w:styleId=\"FirstParagraph\"><w:name w:val=\"First Paragraph\"/><w:pPr><w:spacing w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/><w:jc w:val=\"both\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/><w:sz w:val=\"24\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Heading 1",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading1\"><w:name w:val=\"heading 1\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading1Char\"/><w:uiPriority w:val=\"9\"/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:after=\"240\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"center\"/><w:outlineLvl w:val=\"0\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"365F91\" w:themeColor=\"accent1\" w:themeShade=\"BF\"/><w:sz w:val=\"28\"/><w:szCs w:val=\"28\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading1\"><w:name w:val=\"heading 1\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading1Char\"/><w:uiPriority w:val=\"9\"/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:after=\"240\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"center\"/><w:outlineLvl w:val=\"0\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"365F91\" w:themeColor=\"accent1\" w:themeShade=\"BF\"/><w:sz w:val=\"28\"/><w:szCs w:val=\"28\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Heading 2",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading2\"><w:name w:val=\"heading 2\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading2Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"240\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"1\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/><w:szCs w:val=\"26\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading2\"><w:name w:val=\"heading 2\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading2Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"240\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"1\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/><w:szCs w:val=\"26\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Heading 3",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading3\"><w:name w:val=\"heading 3\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading3Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"120\" w:after=\"60\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"2\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading3\"><w:name w:val=\"heading 3\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading3Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"120\" w:after=\"60\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"2\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:b/><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Heading 4",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading4\"><w:name w:val=\"heading 4\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading4Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"60\" w:after=\"60\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"3\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:bCs/><w:i/><w:iCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading4\"><w:name w:val=\"heading 4\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:link w:val=\"Heading4Char\"/><w:uiPriority w:val=\"9\"/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before=\"60\" w:after=\"60\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"left\"/><w:outlineLvl w:val=\"3\"/></w:pPr><w:rPr><w:rFonts w:asciiTheme=\"majorHAnsi\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsiTheme=\"majorHAnsi\" w:cstheme=\"majorBidi\"/><w:bCs/><w:i/><w:iCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/></w:rPr></w:style>",
+      "unchanged": true
+    },
+    {
+      "style": "Caption",
+      "phase5": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Caption\"><w:name w:val=\"caption\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:uiPriority w:val=\"35\"/><w:semiHidden/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:spacing w:before=\"60\" w:after=\"240\" w:line=\"240\" w:lineRule=\"auto\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"center\"/></w:pPr><w:rPr><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/><w:sz w:val=\"22\"/><w:szCs w:val=\"18\"/></w:rPr></w:style>",
+      "recovered": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Caption\"><w:name w:val=\"caption\"/><w:basedOn w:val=\"Normal\"/><w:next w:val=\"Normal\"/><w:uiPriority w:val=\"35\"/><w:semiHidden/><w:unhideWhenUsed/><w:qFormat/><w:rsid w:val=\"00FC693F\"/><w:pPr><w:spacing w:before=\"60\" w:after=\"240\" w:line=\"240\" w:lineRule=\"auto\"/><w:ind w:firstLine=\"0\"/><w:jc w:val=\"center\"/></w:pPr><w:rPr><w:bCs/><w:color w:val=\"4F81BD\" w:themeColor=\"accent1\"/><w:sz w:val=\"22\"/><w:szCs w:val=\"18\"/></w:rPr></w:style>",
+      "unchanged": true
+    }
+  ],
+  "byte_changed_package_parts": [
+    "word/document.xml",
+    "word/footnotes.xml",
+    "word/endnotes.xml",
+    "word/settings.xml",
+    "docProps/core.xml",
+    "docProps/app.xml"
+  ],
+  "visual_gate": "PENDING"
+}

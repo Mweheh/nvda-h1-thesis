@@ -1,0 +1,22 @@
+{
+  "phase": 6,
+  "status": "FAIL",
+  "parent": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "working_sha256": "2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2",
+  "static_checks": "390/390 PASS",
+  "source_integrity": "PASS",
+  "reference_inventory_entries": 46,
+  "final_bibliography_entries": 26,
+  "current_page_count": null,
+  "current_pages_visually_inspected": [],
+  "word_rendering": "BLOCKED",
+  "release_created": false,
+  "manifest_created": false,
+  "commit_created": false,
+  "administrative_complete": 0,
+  "administrative_unknown": 11,
+  "administrative_user_action": 29,
+  "administrative_provisionally_deferred": 9,
+  "pending_user_input": "Normal Word opening/startup/recovery/protection state",
+  "phase7_started": false
+}

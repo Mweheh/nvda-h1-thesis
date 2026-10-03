@@ -1,3 +1,27 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R current state — technical PASS (2026-10-04)
+
+Canonical manuscript: working/SKRIPSI_MASTER_NUMBERED_WORKING.docx, SHA a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4. Corresponding PDF v3 SHA f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205. Word/PDF: 62/62 pages; complete visual QA: 62/62 (47 direct reviews plus 15 exact-pixel v2 reuses). All six known defects RESOLVED. Four methodology diagrams and eight frozen result figures PASS. All 91 formulas and 132 protected artifacts unchanged; no global style drift. The preserved alternative remains SHA 23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b. Exact release copies and manifest are under release/; details in FINAL_MANUSCRIPT_QA_RECOVERY.md.
+
+NOT administratively sidang-ready: 0 verified complete, 11 unknown, 29 user actions, 9 provisional conditional requirements. Inherited 1.5 spacing, old headings, five-chapter approval and appendix-guidance interpretation require SUPERVISOR / INSTITUTIONAL CONFIRMATION. No scientific-result change, training, renewed reference research or Phase 7.
+
+GitHub backup at packaging: existing private origin Mweheh/nvda-h1-thesis; Phase 5 parent fb972a16de9e606f6fceae062527b62a5d56460c already synced. This PASS release is prepared for exactly one recovery commit and standard main push after the complete-history/addition audit. Resolve the checkpoint by subject Finalize recovered thesis references and sidang manuscript candidate. Backup completion requires local HEAD to equal live origin/main; the final execution report gives those identities after push. Google Drive retains the full-file backup; only its generated upload cache is excluded. GitHub sync does not validate science.
+<!-- END PHASE6R CURRENT -->
+
+
+# Historical Phase 6 failed-layout state — superseded by Phase 6R PASS
+
+Phases 1–5 PASS. Phase 5 parent: `fb972a16de9e606f6fceae062527b62a5d56460c`.
+
+Phase 6 reference, SOP, source-integrity, and numerical audits are complete; all 390 static checks pass. Working-manuscript repairs are saved. Word rendering, list refresh, the current page count, and all-page visual inspection are unverified. There is no release candidate, PDF, manifest, or Phase 6 PASS commit. Phase 7 has not started. **NOT sidang-ready.**
+
+Remaining blockers: native Word access and final page-flow, table-continuation, and field verification. Exact indentation and frozen-plot decimal presentation need interpretation. Supervisor approval of five chapters, the software product, and signatory layout remains UNKNOWN. Vendor semantics and primary-text access limits remain documented. No administrative requirement is proven complete: 11 unknown template statuses, 29 user actions, and 9 provisionally deferred requirements.
+
+A normal Word-open diagnostic is pending. See FINAL_MANUSCRIPT_QA.md and FORMAT_AUDIT.md.
+
+## Historical checkpoint records
+
+
 # Project state
 
 **Phase 1 PASS** — c728f88b25cf2139b76dd5d2d503cf322286da01.
@@ -45,3 +69,9 @@ SCIENTIFIC_AUDIT.md, ERROR_ANALYSIS.md, RESULTS_INTERPRETATION.md and STATISTICA
 - Formal significance is unestablished. Descriptive Path A is implemented; supervisor review of faculty hypothesis-heading requirements remains. No formal test was run.
 - References, applicable SOP and defense preparation remain unresolved. Phase 5 rendering is verified separately; final faculty/page aesthetics remain later work. Exact legacy figures ZIP and SOP Jur TI.zip were missing at Phase 1; timestamped SOP archive is separately preserved.
 - Only the authorized working DOCX changes in Phase 5; original title/source files preserved. Phase 6 NOT STARTED. NOT sidang-ready.
+
+
+## Final Git checkpoint observation —2026-10-03
+
+Final live GitHub check PASS: remote main, cached origin/main and local HEAD all equal fb972a16de9e606f6fceae062527b62a5d56460c (Phase5). No new push. Git diff whitespace check exits0. Working tree remains nonempty uncommitted recovery work; exact git status --short in logs/phase6r_git_status_v2_final.txt. No Phase6Rfinal commit.
+Live GitHub metadata checked2026-10-04: Mweheh/nvda-h1-thesis remains PRIVATE, default branch main, push permission available, not archived. Evidence: logs/phase6r_github_live_metadata.json. This is backup authorization/state evidence, not scientific validation.

@@ -1,0 +1,1012 @@
+{
+  "status": "PASS",
+  "PDF_path": "E:\\Thesis\\logs\\phase6r_manual_word_export_v3.pdf",
+  "PDF_sha256": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+  "DOCX_sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+  "PDF_pages": 62,
+  "Word_pages": 62,
+  "Word_count_basis": "Native Word final save62; user confirms manual PDFv3count62",
+  "dpi": 110,
+  "qa_directory": "C:\\Users\\fathu\\AppData\\Local\\Temp\\nvda-phase6r-v3-qa",
+  "metadata": {
+    "/Author": "Fathur Achmad Hanafi",
+    "/Creator": "Microsoft® Word LTSC",
+    "/CreationDate": "D:20261003235258+07'00'",
+    "/ModDate": "D:20261003235258+07'00'",
+    "/Producer": "Microsoft® Word LTSC"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "bcf9ac3ed82c301004135f28847a0bb5f35762e3e5ff5fe54f947ab2899840e6",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": " \n \nPERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF LSTM, \nGRU, XGBOOST, ",
+      "issues": []
+    },
+    {
+      "page": 2,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "a6dd5badc2521dd18b6fd412ae55ac3512e27e3d87c8783aa8655652ee6f513d",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": " \nii \nLEMBAR PENGESAHAN \nPERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF ",
+      "issues": []
+    },
+    {
+      "page": 3,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "3575c5a44645a7a447ac818db8689acecd16710f90df7c3d2e068e3947588a8c",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": " \niii \nHALAMAN PERNYATAAN \nYang bertanda tangan di bawah ini: \n             Nama  :  Fathur Achmad Hanafi  \n             NIM  :  09021282025069 \n     ",
+      "issues": []
+    },
+    {
+      "page": 4,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "c9a7bf6f2bcef2ef8af2d944df9d45000f3b0dab1a7bc6f60327e8fe809feb5e",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \niv \nMOTTO DAN PERSEMBAHAN \nMotto: \n“The best time to plant a tree was 20 years ago. The second best time is \nnow.” \nPersembahan: \nDengan mengucap sy",
+      "issues": [],
+      "review_note": "Inherited motto/foreword gap preserved; no new clipping."
+    },
+    {
+      "page": 5,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "fff1435fc9a3d8cae46f78c8416485a652e524b659c2f8a9a364e1c4e63facf2",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nv \nRandom Forest” ini dapat diselesaikan. Skripsi ini disusun sebagai syarat dalam \nmemperoleh gelar Sarjana Komputer (S.Kom) pada Program Studi Tek",
+      "issues": [],
+      "review_note": "Foreword continuation readable; administrative names/date remain unverified."
+    },
+    {
+      "page": 6,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "d0590f22a91304aab08406e9a66aa6862e5d1368543307f3f391862d67f6c5a6",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nvi \nABSTRACT \nThis study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA \n(NVDA) closing-price forecasting one trading day ahead, Close_(t",
+      "issues": [],
+      "review_note": "English abstract fully readable."
+    },
+    {
+      "page": 7,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "f14f0e855298625f9c1a37a65d4a896583fdcb8d89de0eab09978b7e4771f773",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nvii \nABSTRAK \nPenelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk \nperamalan harga penutupan NVIDIA (NVDA) satu hari perdaganga",
+      "issues": [],
+      "review_note": "Indonesian abstract fully readable."
+    },
+    {
+      "page": 8,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "72e6b04c4db85a31e488840a6fef275ec2a26a28c3713360258b0d5a78ca53af",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nviii \nDAFTAR ISI \nLEMBAR PENGESAHAN ......................................................................... ii \nHALAMAN PERNYATAAN ...............",
+      "issues": [],
+      "review_note": "2.1.2 title wraps cleanly and locator II-1 is separate."
+    },
+    {
+      "page": 9,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "0dbb16ae5175749f7f4aeb5c46be237e5e12cb88ca19926b41101a269ee334a2",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nix \n2.1.6 Konsep Ensemble Learning ................................................... II-9 \n2.1.7 Algoritma Random Forest (RF) ....................",
+      "issues": [],
+      "review_note": "TOC chronological page locators refreshed; no duplicate entry."
+    },
+    {
+      "page": 10,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "e999db90e9cbb07a7a19578f304b1ce1f9f9b1cf6981a86049252f58c8dc4ce2",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nx \nBAB V KESIMPULAN DAN SARAN .................................................. V-1 \n5.1 Kesimpulan ...............................................",
+      "issues": [],
+      "review_note": "Appendix portion native title-only entries; one intentional field separator, no duplicate title."
+    },
+    {
+      "page": 11,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "f0fe96c3cc8e8b8968e51bd357c2b3a722cb656c92b3fa1436b0d6f44e6cff4b",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nxi \nDAFTAR GAMBAR \nGambar 2.1 Arsitektur Blok Sel Memori LSTM .................................... II-6 \nGambar 2.2 Mekanisme Random Forest untuk Re",
+      "issues": [],
+      "review_note": "All12 figure-list entries readable and chapter-prefixed locators correspond to figure pages."
+    },
+    {
+      "page": 12,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "8b468e8b4c8a8bd79e2b2d2aae33e3f3aaa6870039633da9531a40deb1505dac",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nxii \nDAFTAR TABEL \nTabel 2.1 Matriks Penelitian Terdahulu ................................................ II-16 \nTabel 3.1 Jumlah baris dan sampel ",
+      "issues": [],
+      "review_note": "All13 table-list entries readable; 3.5 III-8 /3.6 III-9 correspond to pages42/43."
+    },
+    {
+      "page": 13,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "4ed6c9048cb9301132b07fc8124fd12fb21728ecb33bfeb4540b881d29b27981",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nxiii \nDAFTAR LAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber \nLampiran 2. Arsip Seleksi Model \nLampiran 3. Cuplikan Kode Program Utama \n ",
+      "issues": [],
+      "review_note": "All3 appendix entries individually verified, no arbitrary6/7/8 labels."
+    },
+    {
+      "page": 14,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "7bf8df45aba5917ef419296d9fab4c4428246ea515974219d5bc28ab2de61bcf",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nI-1 \nBAB I PENDAHULUAN \n1.1 Latar Belakang Masalah \nHarga saham berubah dari waktu ke waktu sehingga evaluasi prediksi perlu \nmempertahankan urutan ",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 15,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "312a32f443c7cf4b3b40575de4b20ba563cc91b0631f61e85a7359ffa35407ee",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "I-2 \n \n1.2 Rumusan Masalah \nBerdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian \nini adalah sebagai berikut: \n1. Bagaimana men",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 16,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "3cb4e46d18b8cef925ab7a05eb9d55af527d5e2c50488efc7e672510988b0c5b",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "I-3 \n \n• Bagi Akademisi:  Menjadi referensi tambahan mengenai p erbandingan \nperforma antara kelompok algoritma Deep Learning  dan Ensemble \nLearning ",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 17,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "e2480d5cb0cbec2e16c742bd9072e3a10f8e205cf80410af26229713797b9155",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "I-4 \n \n• BAB I PENDAHULUAN  Bab ini menguraikan latar belakang masalah, \nrumusan masalah, tujuan penelitian, manfaat penelitian, batasan masalah, \ndan",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 18,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "81026cd68db569167c462c605c56efa443bec56df25edb24ebba300b756f9921",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "I-5 \n \npenerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji \nkonfirmatori formal yang ditetapkan sebelumnya. \nDugaan penelitian di",
+      "issues": [],
+      "review_note": "Inherited short ChapterI tail retained under six-defect scope."
+    },
+    {
+      "page": 19,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "9b1d2b2dc97e3d58f25ef8c8386dbdeca5653c47afb67d0a272a81ea68f7092d",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nII-1 \nBAB II TINJAUAN PUSTAKA \n2.1 Landasan Teori \n2.1.1 Pasar Modal dan Saham \nBerdasarkan definisi Hartono (2017), pasar modal merupakan sarana \nb",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 20,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "910c73fc0b4b3698614b8be42a9e9db57be567bb879375aed7c31b95fd28bb05",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-2 \n \nteknikal melalui rekayasa fitur ( feature engineering ). Pilihan representasi ini \nmerupakan bagian dari desain penelitian, bukan jaminan siny",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 21,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "78a776524567ab8bd6248310a16b9a87f483ccb40717ef0f2600ac1fb6d4d6f3",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-3 \n \n𝑃𝑡  : harga penutupan pada hari ke-𝑡  \n𝐸𝑀𝐴𝑡−1  : nilai EMA pada hari sebelumnya  \n𝑛  : panjang periode EMA \n3. Relative Strength Index (RSI) \n",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 22,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "8dd82e02e597b565108127b3ab3f1413a8042c0c3b33c5e9bb1e296ef4d391ec",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-4 \n \n(2.5) \n𝑀𝐴𝐶𝐷 = 𝐸𝑀𝐴12 − 𝐸𝑀𝐴26 \nKeterangan:  \n𝐸𝑀𝐴12  : nilai Exponential Moving Average periode 12 hari  \n𝐸𝑀𝐴26  : nilai Exponential Moving Avera",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 23,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "0f21971b17c99e34708e6826363f51b2282f016e61bc87a47a6df5d5b50aaf19",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-5 \n \nlapisan tersembunyi ( hidden layers ) yang memungkinkannya mengekstraksi \nrepresentasi fitur secara hierarkis dari data berdimensi tinggi (Goo",
+      "issues": [],
+      "review_note": "Forget gate space corrected; inherited diagram lead-in gap preserved."
+    },
+    {
+      "page": 24,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "0fb43eb8c09b25dd35a411a45f64961d7d3c36fd6f22532460be16d8587ed272",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-6 \n \n \nGambar 2.1 Arsitektur Blok Sel Memori LSTM \nSumber: ilustrasi penulis berdasarkan konsep LSTM Hochreiter dan Schmidhuber (1997), \nforget gat",
+      "issues": [],
+      "review_note": "LSTM diagram fully readable with source credit; formula intact."
+    },
+    {
+      "page": 25,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "ecf2cde521069694be2f4ba3ab8553eaa28f33bd063d101300edd1c836f59942",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "II-7 \n \nKeterangan:  \n𝑓𝑡  : keluaran forget gate pada waktu 𝑡  \n𝜎  : fungsi aktivasi sigmoid  \n𝑊𝑓  : matriks bobot forget gate  \nℎ𝑡−1  : hidden state ",
+      "issues": []
+    },
+    {
+      "page": 26,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "252a17120ac88a3bf9bda39b97c815f3ea614498f629c73041f98f6bc9665fda",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "II-8 \n \nOutput Gate secara matematis dirumuskan sebagai: \n(2.12) \n𝑜𝑡 = 𝜎(𝑊𝑜 ⋅ [ℎ𝑡−1, 𝑥𝑡] + 𝑏𝑜) \n(2.13) \nℎ𝑡 = 𝑜𝑡 ⋅ tanh(𝐶𝑡) \nKeterangan:  \n𝑜𝑡  : keluar",
+      "issues": []
+    },
+    {
+      "page": 27,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "bcee622744bcb88ce583cea39660d78cd6d0973cf117de2001344c3d3c7283c5",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-9 \n \nFinal Hidden State secara matematis dirumuskan sebagai: Tahap akhir \nini menghitung interpolasi linear antara memori lama dan kandidat memori ",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 28,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "df8e5815e0098528d1a7f07588ea3eb498e9f344a96f389365cd4f5feacbe338",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-10 \n \n2.1.7 Algoritma Random Forest (RF) \nRandom Forest  merupakan algoritma berbasi s metode Bagging yang \nmembangun sejumlah besar pohon keputusa",
+      "issues": [],
+      "review_note": "RF/bagging diagram fully readable with source credit."
+    },
+    {
+      "page": 29,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "96f398a10e50876c633d2e9234b8ddbde992ab548907678cad306dab59e5dd46",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-11 \n \n(2.18) \n𝑦̂ = 1\n𝐵 ∑ 𝑇𝑏\n𝐵\n𝑏=1\n(𝑥) \nKeterangan:  \n𝑦̂  : nilai prediksi akhir Random Forest  \n𝐵  : jumlah total pohon keputusan (estimators) dala",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 30,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "3bacfbe5758fcdff0ca234f0134a3ec5ab89373dd7a85169619799aee6dbeb81",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-12 \n \n𝑇  : jumlah daun dalam pohon  \n𝜆  : parameter regularisasi L2  \n∥ 𝑤 ∥2  : norma L2 dari bobot daun pohon \n2.1.9 Optimasi Hyperparameter denga",
+      "issues": [],
+      "review_note": "hasil tersebut and efisiensi atau konfigurasi correctly spaced, formula readable."
+    },
+    {
+      "page": 31,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "f589db21a5ffe4144571526a2fbe763a7c9c808c15318c99b8d62387ea25c249",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "II-13 \n \nRMSE. MAE tetap dipengaruhi galat besar dan tidak kebal terhadap outlier \n(Willmott dan Matsuura, 2005). \n(2.22) \n𝑀𝐴𝐸 = 1\n𝑛 ∑ |\n𝑛\n𝑖=1\n𝑦𝑖 − 𝑦̂",
+      "issues": []
+    },
+    {
+      "page": 32,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "2b8358e19cb8f9d41e9db443d4a9959c8701421b01a999328e01e9d946238bdb",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-14 \n \n- Nilai 𝑅2  mendekati 1.0 menunjukkan model mampu \nmenjelaskan hampir seluruh variabilitas data  \nR2 negatif menunjukkan jumlah kuadrat galat",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 33,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "4ae149de9252cb034898843972df209f4c1980a3c037be85a5cc0893211c2cc3",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-15 \n \nSecara keseluruhan, kombinasi keempat algoritma ini dirancang untuk \nmerepresentasikan dua paradigma utama yang paling relevan dalam prediksi",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 34,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "42cd2f3407b00fd03e3c3b8f647259fdc04624baaafd6502a6e373f1c4dd3ce6",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "II-16 \n \nTabel 2.1 Matriks Penelitian Terdahulu \nNo Peneliti (Tahun) Judul Penelitian Metode / \nAlgoritma \nPerbedaan dengan Penelitian \nIni \n1 Oktavia",
+      "issues": [],
+      "review_note": "Table2.1 fits; no clipped row."
+    },
+    {
+      "page": 35,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "8b2160b852e94c370ddf0e43f0a90dc5b66781074f49793458a61c1226c1d42f",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nIII-1 \nBAB III METODOLOGI PENELITIAN \n3.1 Desain, Objek, dan Kontrak Peramalan \nPenelitian merupakan studi komparatif deskriptif pada data harian NV",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 36,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "c3cdb3ae61587c640bf1c79ec6a29d89e9b3c057db8b6a76c369d714dbc76460",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "III-2 \n \n \nGambar 3.1 Alur Penelitian H+1 dengan Isolasi Final Test \nSumber: ilustrasi penulis berdasarkan sampel, protokol, dan manifest eksperimen H",
+      "issues": []
+    },
+    {
+      "page": 37,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "e09a11dd0babfab6bf4c9edef9b0a9c7de0a239285945f0319394e4fffca1dc4",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-3 \n \n3.2 Sumber Data dan Tahapan Pembentukan Sampel \nSumber operasional adalah berka s lokal NVidia_stock_history.csv yang \ndiarsipkan bersama has",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 38,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "5e057f3fbd710e02dfd44cb37ea0203087862331482f36c0ccad1bf0efbe940a",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-4 \n \nmentah indikator dibatasi tepat 60 hari. Keempat mode l tetap memperoleh \ninformasi kanonis yang sama. \nTabel 3.2 Daftar 25 fitur kanonis ses",
+      "issues": [],
+      "review_note": "25-feature table complete and readable."
+    },
+    {
+      "page": 39,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "0e41c77dedad01ba43e3a4286d6e9f397cfaf916586ce8bb0f0dce6d6732fd2a",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "III-5 \n \nTarget_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan \ntambahan kolom masukan. Tanggal target dibentuk dari tanggal baris ",
+      "issues": []
+    },
+    {
+      "page": 40,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "552505eca3a50a90734d51990bbb6a5210d89df3caf9c7a6d7691c203f4a78ec",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "III-6 \n \nTabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik \nWilayah LSTM / GRU (sekuens) XGBoost / RF (flat) \nSemua sampe",
+      "issues": []
+    },
+    {
+      "page": 41,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "3a90bf2d7d4614cc6c1e787731b5a8e115589f61e10e5fc5eb013ca172fbb8e8",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-7 \n \nmemiliki final-test eval_set. Prosedur ini mengisolasi seleksi model pada wilayah \npre-test, tetapi hasil analisis sebelumnya dan acuan persi",
+      "issues": [],
+      "review_note": "Reflowed prose and 3.6 section readable; no stranded table fragment."
+    },
+    {
+      "page": 42,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "962132a7e1e57ef58e45452fa63711dc0fc33e239b7b51e2d766161a8b21cae2",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-8 \n \nTabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final \nParameter Ruang pencarian LSTM dan GRU \nunits_1 32–256, langkah 32 \nunits_2 16–1",
+      "issues": [],
+      "review_note": "Table3.5 caption+all6rows whole, followed by model-selection prose."
+    },
+    {
+      "page": 43,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "bc880b85ff0c12e6e538fb03100c510302352786d5d352c79739385a36509779",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-9 \n \nTabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final \nModel / parameter Ruang pencarian \nXGB n_estimators [100, 200, 300, 500] \nXGB",
+      "issues": [],
+      "review_note": "Table3.6 caption+all13rows whole; no clipped border/cell."
+    },
+    {
+      "page": 44,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "84b09953c8f32ce4cfb50659966559819e7eb033995b44d6f5e35041de8ef8ee",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "III-10 \n \nSEED = 42 diterapkan pada random Python, NumPy, TensorFlow/Keras, \nKerasTuner, XGBoost, Random Forest, dan pencarian acak yang mendukung see",
+      "issues": [],
+      "review_note": "Two complete paragraphs,13bodylines; no near-empty two-line tail."
+    },
+    {
+      "page": 45,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "f67e881fc093e3338d74d8160e2bb425acabbdb8e254a24e1c2193fd8db5c673",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nIV-1 \nBAB IV HASIL DAN PEMBAHASAN \n4.1 Audit Data, Cakupan Uji, dan Skala Harga \nFinal test berisi 465 target dari 2022 -10-21 sampai 2024 -08-28. J",
+      "issues": [],
+      "review_note": "ChapterIV starts IV-1 with frozen scientific content."
+    },
+    {
+      "page": 46,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "a2268ae1838f31fc7d697e00bd5934ad4a10f85b56a3e8bc987cf5405bc8e545",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-2 \n \nTabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih \nParameter LSTM GRU \nunits_1 96 32 \nunits_2 16 112 \ndropout 0.300000000000000",
+      "issues": []
+    },
+    {
+      "page": 47,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "b6cf8626f0abee32f667534b6f0290a6aaf24f7d63c035bff6d029f2071c273d",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-3 \n \ndefinisinya. Tidak dibuat skor gabungan atau peringkat tunggal yang menyatukan \nmetrik berbeda. \nTabel 4.3 Metrik beku empat model utama pada ",
+      "issues": []
+    },
+    {
+      "page": 48,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "2e021bc096924ea68406ae12c6a264c91d049bd5258c93fde78fce10d533df01",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-4 \n \n \nGambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai \nREFERENCE BASELINE \nGambar 4.1 memperlihatkan nilai prediksi pada",
+      "issues": []
+    },
+    {
+      "page": 49,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "26b9088f6ee2eceea3559460d1c5fadf8ae57f2f699af2d4628b8087e07d8f80",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-5 \n \n \nGambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE \nGambar 4.3 menyajikan galat persentase pada aktual yang sama. Perbedaa",
+      "issues": []
+    },
+    {
+      "page": 50,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "3953c2e310fc3965f6ff454af8c5859e197c8f9213a696684c72b96cd5841290",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "IV-6 \n \n \nGambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE \nBASELINE \nGambar 4.5 menampilkan metrik arah dengan origin ",
+      "issues": [],
+      "review_note": "Frozen DA figure/table readable."
+    },
+    {
+      "page": 51,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "29021f2838e6be52f0664572ed6584fcb33659ed3613585c52eb1e7f5553a69b",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "IV-7 \n \nsatu tidak berubah. Persistence selalu memprediksi perubahan nol sehingga hanya \ncocok dengan satu tanggal tidak berubah: DA = 100/465 = \n0.21",
+      "issues": [],
+      "review_note": "Frozen absolute-error figure readable."
+    },
+    {
+      "page": 52,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "16ef995d26a2693e8a4e2135366f1c32b3819af43b4a8bf6b7571c6e9da502d0",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-8 \n \nTabel 4.5 Galat absolut terbesar dari analisis prediksi beku \nModel Tanggal target Galat absolut maksimum \nLSTM 2024-07-10 94.1371841430664 \nG",
+      "issues": []
+    },
+    {
+      "page": 53,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "66cd1f8c3e43ddd361f4f19882579ff230f19d31a4c1094e67a0ae216ed6adac",
+      "identical_v2_pixels": true,
+      "review_basis": "Previously visually reviewed v2page; exact full-page pixel equality",
+      "visually_reviewed": true,
+      "text_start": "IV-9 \n \nTabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial) \nKeterangan / model Jumlah / RMSE \n2022 (parsial) 49 tanggal \n2023 (penuh dalam cak",
+      "issues": []
+    },
+    {
+      "page": 54,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "ec9bc1f14d125bb818635d154e770b932f12b611c99ed6ac21ad629330158651",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "IV-10 \n \nTidak ada klaim bahwa pergeseran ini disebabkan oleh rezim pasar, split, atau \nkarakter arsitektur tertentu; perbedaan periode hanya dilapork",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 55,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "46b7193a8ff127f6bcee4ab25f32d65f7eeab6269985a3a8fdd422a855106a25",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \nV-1 \nBAB V KESIMPULAN DAN SARAN \n5.1 Kesimpulan \nPertama, empat algoritma berhasil dibandingkan untuk prakiraan harian \nNVDA H+1, Close_(t+1), setel",
+      "issues": [],
+      "review_note": "ChapterV starts V-1; descriptive conclusions preserved."
+    },
+    {
+      "page": 56,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "eaecdd480280484a22ed0b8eb0474ef39883335aa585a7e157e03e28b8b6112b",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "V-2 \n \nmodel tidak setara. Jendela time series bertumpang tindih dan kelompok tahun tidak \nmemiliki cakupan sama. Paparan hasil analisis sebelumnya da",
+      "issues": [],
+      "review_note": "Text/formulas/page label readable; no clipping or new layout regression."
+    },
+    {
+      "page": 57,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "124f622d6652da3519e470299a9e92545aaa55d58df7d7b1f93eefd956563802",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "V-3 \n \nDAFTAR PUSTAKA \nAppel, G., 2005. Technical Analysis: Power Tools for Active Investors. New \nJersey: FT Press. \nBergstra, J. dan Y. Bengio, 2012",
+      "issues": [],
+      "review_note": "Bibliography starts on dedicated page V-3; readable."
+    },
+    {
+      "page": 58,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "5ca9227cf6aab76ab8f3284b9bde0f98434d39baa76392bb06de5b9b903f0e2f",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "V-4 \n \nGoodfellow, I., Y. Bengio dan A. Courville, 2016. Deep Learning. Cambridge: MIT \nPress. \nHartono, J., 2017. Teori Portofolio dan Analisis Inves",
+      "issues": [],
+      "review_note": "Bibliography readable; inherited final reference continues on59."
+    },
+    {
+      "page": 59,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "7533dadd531dbebaf0bb1a7a5937d91d524c14a4c003c2252463cfd2f2be0770",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": "V-5 \n \nhttps://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 \nOktober 2026]. \nOliver Muncharaz, J., 2020. Comparing classic time series mode",
+      "issues": [],
+      "review_note": "Bibliography continuation complete, no clipping."
+    },
+    {
+      "page": 60,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "b3e04ee74b38432a37d16727f0747836828dddacdf3681681f7334cde48818cc",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \n \nLAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber \nSumber operasional: NVidia_stock_history.csv. Arsip reproduksi: \nworking/ML_Algoritma_Predik",
+      "issues": [],
+      "review_note": "Appendix1 native destination, no printed page label."
+    },
+    {
+      "page": 61,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "555836f56dd2c43499898a80e5d2bacd392eeeeb396d1a0d7e856105b6f5ef28",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \n \nLampiran 2. Arsip Seleksi Model \nHasil trial KerasTuner dan CV pohon serta riwayat pemilihan durasi tersimpan pada \nresults/model_selection/. Konf",
+      "issues": [],
+      "review_note": "Appendix2 native destination, no printed page label."
+    },
+    {
+      "page": 62,
+      "render_exists": true,
+      "dimensions": [
+        910,
+        1287
+      ],
+      "pixel_sha256": "f49907d514cf6b549167cf78555e5fc25ce883a53a4190c1b479d37ce32b973a",
+      "identical_v2_pixels": false,
+      "review_basis": "Direct full-resolution PDFv3 visual inspection; lossless two-page image or individual page",
+      "visually_reviewed": true,
+      "text_start": " \n \nLampiran 3. Cuplikan Kode Program Utama \nCuplikan berikut memperlihatkan kontrak target dan representasi yang digunakan; \nparameter final tercantu",
+      "issues": [],
+      "review_note": "Appendix3 readable; no printed page label and no extra terminal blank page."
+    }
+  ],
+  "all62rendered": true,
+  "unchanged_pages": [
+    1,
+    2,
+    3,
+    25,
+    26,
+    31,
+    36,
+    39,
+    40,
+    46,
+    47,
+    48,
+    49,
+    52,
+    53
+  ],
+  "changed_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    41,
+    42,
+    43,
+    44,
+    45,
+    50,
+    51,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "reused_verified_pages": 15,
+  "new_reviewed_pages": 47,
+  "visual_QA_pages": 62,
+  "all_known_defects": "RESOLVED",
+  "methodology_diagrams": "4/4 PASS",
+  "frozen_result_figures": "8/8 PASS",
+  "chapter_numbering": "I-x through V-x; actual appendix pages unprinted",
+  "global_style_regression": false,
+  "administrative_ready": false,
+  "phase7_started": false
+}

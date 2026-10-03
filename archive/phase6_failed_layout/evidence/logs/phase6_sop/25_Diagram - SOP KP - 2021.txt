@@ -1,0 +1,90 @@
+
+=== PAGE 1 ===
+SOP Kerja Praktek – Program Studi Teknik Informatika 2021SOP Kerja Praktek – Program Studi Teknik Informatika 2021
+MahasiswaMahasiswa Dosen PembimbingDosen Pembimbing AdminAdmin PerusahaanPerusahaan
+Mencari 
+Tempat KP
+(1)
+Start
+Komunikasi dengan 
+perusahaan
+(2)
+Memberi info 
+lowongan KP
+(3)
+Membentuk kelompok 
+& mencari Dosen
+(4)
+Mengisi Form 
+Kesediaan Dosen
+(5)
+Membuat 
+Proposal KP
+(6)
+Mengisi Form 
+Permohonan KP
+(7)
+Tanda Tangan 
+Form dan Proposal
+(8)
+Membuat Surat 
+Permohonan Pengantar
+(9)
+Menyerahkan 
+dokumen ke admin
+(10)
+Verifikasi dokumen & 
+membuat pengantar
+(11)
+Memberi Surat 
+Pengantar
+(12)
+Menyerahkan 
+proposal dan surat
+(13)
+Menerima 
+Proposal KP
+(14)
+Keputusan 
+Penerimaan
+Mencari 
+Tempat KP Lain
+(15)
+Memberi form & 
+melaksanakan KP
+(16)
+Meminta nilai 
+pembimbing lapangan
+(17)
+Memberikan
+ nilai KP
+(18)
+Mengambil MK 
+KP pada KRS
+(19)
+Mengisi Form 
+Pembuatan SK
+(21)
+Tanda tangan Form 
+Pembuatan SK
+(22)
+Mendaftar 
+Penilaian KP 
+(23) Membuat SK dan 
+Form Nilai
+(24)
+Menilai KP
+Sidang / Tidak Sidang
+(25)
+Menerima dan 
+input nilai KP
+(26)
+Cetak & menyerahkan 
+Laporan KP
+(27)
+End
+Tidak Diterima
+Diterima
+Membuat 
+Laporan KP 
+(20)

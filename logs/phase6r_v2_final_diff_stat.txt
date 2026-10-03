@@ -1,0 +1,9 @@
+ CLAIM_EVIDENCE_MATRIX.md            |  27 ++++++
+ DECISIONS.md                        | 183 ++++++++++++++++++++++++++++++++++++
+ FILE_PROVENANCE.md                  |  39 ++++++++
+ PAPER_WALKTHROUGH.md                |   6 ++
+ PROJECT_STATE.md                    |  32 +++++++
+ REFERENCES_AUDIT.md                 |  56 +++++++----
+ SIDANG_QA.md                        |  10 ++
+ working/SKRIPSI_MASTER_WORKING.docx | Bin 1330088 -> 2471100 bytes
+ 8 files changed, 333 insertions(+), 20 deletions(-)

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630"><rect width="100%" height="100%" fill="white"/>
+<text x="500" y="40.0" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Features: X_(t-59), ..., X_t | shape: 60 x 25</text>
+<text x="500" y="82.0" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Target: Close_(t+1), outside the input window</text>
+<rect x="35" y="130" width="635" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="352.5" y="162.64" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">Sample 1: trading rows 1..60</text>
+<text x="352.5" y="197.35999999999999" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">25 features per observed trading row</text>
+<rect x="795" y="130" width="175" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="882.5" y="162.02" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Close</text>
+<text x="882.5" y="197.98000000000002" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">row 61</text>
+<polyline points="670.0,180.0 795.0,180.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="795.000,180.000 782.000,175.000 782.000,185.000" fill="#333"/>
+<rect x="35" y="275" width="635" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="352.5" y="307.64" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">Sample 2: trading rows 2..61</text>
+<text x="352.5" y="342.36" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">25 features per observed trading row</text>
+<rect x="795" y="275" width="175" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="882.5" y="307.02" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Close</text>
+<text x="882.5" y="342.97999999999996" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">row 62</text>
+<polyline points="670.0,325.0 795.0,325.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="795.000,325.000 782.000,320.000 782.000,330.000" fill="#333"/>
+<rect x="35" y="420" width="635" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="352.5" y="452.64" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">Sample 3: trading rows 3..62</text>
+<text x="352.5" y="487.36" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">25 features per observed trading row</text>
+<rect x="795" y="420" width="175" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="882.5" y="452.02" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Close</text>
+<text x="882.5" y="487.97999999999996" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">row 63</text>
+<polyline points="670.0,470.0 795.0,470.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="795.000,470.000 782.000,465.000 782.000,475.000" fill="#333"/>
+<text x="500" y="585.0" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">60 trading rows, not 60 calendar days.</text>
+</svg>

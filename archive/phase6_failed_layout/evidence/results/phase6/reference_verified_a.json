@@ -1,0 +1,834 @@
+{
+  "generated_at": "2026-10-02",
+  "scope": "Phase 6 R001–R022; immutable manuscript snapshot logs/phase6_before_blocks.json; body_index is zero-based XML body-block index, not Word page number.",
+  "method": "Live publisher/proceedings/author pages, author full text, DOI Crossref/DataCite metadata. Empty DOI means no identifier verified, not proof no DOI exists. Metadata-only existence does not certify claim support. No manuscript or scientific files edited.",
+  "references": [
+    {
+      "reference_id": "R001",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Gerald Appel",
+      "verified_year": 2005,
+      "verified_title": "Technical Analysis: Power Tools for Active Investors",
+      "verified_venue": "FT Press",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://www.informit.com/store/technical-analysis-power-tools-for-active-investors-9780131479029",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Publisher verifies book metadata. Original book scan, hosted by a third party, was actually read in memory: chapter 8, printed pp.166–167 (PDF indices 186–187), defines MACD as short EMA minus long EMA, illustrates 12/26 days and zero-line crossings. This verifies technical definition, not guaranteed predictive profit. Publisher was used for metadata; rehosted original authored text for claim support.",
+      "context_regex": "Appel",
+      "proposed_minimal_bibliography": "Appel, G., 2005. Technical Analysis: Power Tools for Active Investors. New Jersey: FT Press.",
+      "evidence_urls": [
+        "https://www.informit.com/store/technical-analysis-power-tools-for-active-investors-9780131479029",
+        "https://healholistic.wordpress.com/wp-content/uploads/2013/08/technical-analysis-power-tools-for-active-investors-gerald-appel.pdf"
+      ],
+      "entry_manuscript": "Appel, G., 2005. Technical Analysis: Power Tools for Active Investors. New Jersey: FT Press.",
+      "bibliography_body_index": 524,
+      "body_citation_contexts": [
+        {
+          "body_index": 261,
+          "text": "MACD adalah indikator momentum berbasis tren yang menunjukkan hubungan antara dua EMA dari pergerakan harga (EMA periode 12 hari dan EMA periode 26 hari). Bentuk persamaan matematisnya dirumuskan sebagai berikut: MACD berosilasi di atas dan di bawah garis nol (centerline), memberikan sinyal teknikal penting seperti crossover dan divergensi yang sering dimanfaatkan untuk mengonfirmasi kekuatan suatu tren (Appel, 2005).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B261",
+      "claim_primary_text_source": "https://healholistic.wordpress.com/wp-content/uploads/2013/08/technical-analysis-power-tools-for-active-investors-gerald-appel.pdf"
+    },
+    {
+      "reference_id": "R002",
+      "verification_status": "METADATA_CORRECTED",
+      "verified_authors": "James Bergstra; Yoshua Bengio",
+      "verified_year": 2012,
+      "verified_title": "Random Search for Hyper-Parameter Optimization",
+      "verified_venue": "Journal of Machine Learning Research",
+      "verified_volume_issue": "13(10)",
+      "verified_pages": "281–305",
+      "verified_doi": "",
+      "primary_metadata_source": "https://jmlr.org/papers/v13/bergstra12a.html",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Official JMLR gives article indicator 10, not 2. Random search efficiency is supported on studied hyperparameter spaces, not a universal guarantee. Currently uncited by name; appropriate existing source for repairing B365.",
+      "context_regex": "Bergstra",
+      "proposed_minimal_bibliography": "Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(10), hlm. 281–305.",
+      "evidence_urls": "https://jmlr.org/papers/v13/bergstra12a.html",
+      "entry_manuscript": "Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(2), hlm. 281–305.",
+      "bibliography_body_index": 525,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": "",
+      "metadata_correction": {
+        "new_metadata": "Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(10), hlm. 281–305.",
+        "source_used": "https://jmlr.org/papers/v13/bergstra12a.html",
+        "reason": "Official JMLR gives article indicator 10, not 2. Random search efficiency is supported on studied hyperparameter spaces, not a universal guarantee. Currently uncited by name; appropriate existing source for repairing B365.",
+        "old_metadata": "Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(2), hlm. 281–305."
+      }
+    },
+    {
+      "reference_id": "R003",
+      "verification_status": "METADATA_CORRECTED",
+      "verified_authors": "Gérard Biau",
+      "verified_year": 2012,
+      "verified_title": "Analysis of a Random Forests Model",
+      "verified_venue": "Journal of Machine Learning Research",
+      "verified_volume_issue": "13(38)",
+      "verified_pages": "1063–1095",
+      "verified_doi": "",
+      "primary_metadata_source": "https://jmlr.org/papers/v13/biau12a.html",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Title uses Random Forests, plural. Official journal gives article indicator 38. Consistency/sparsity result is for the analyzed forest model and assumptions; not universal NVDA superiority. No current named body citation.",
+      "context_regex": "Biau",
+      "proposed_minimal_bibliography": "Biau, G., 2012. Analysis of a random forests model. Journal of Machine Learning Research, 13(38), hlm. 1063–1095.",
+      "evidence_urls": "https://jmlr.org/papers/v13/biau12a.html",
+      "entry_manuscript": "Biau, G., 2012. Analysis of a random forest model. Journal of Machine Learning Research, 13, hlm. 1063–1095.",
+      "bibliography_body_index": 526,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": "",
+      "metadata_correction": {
+        "new_metadata": "Biau, G., 2012. Analysis of a random forests model. Journal of Machine Learning Research, 13(38), hlm. 1063–1095.",
+        "source_used": "https://jmlr.org/papers/v13/biau12a.html",
+        "reason": "Title uses Random Forests, plural. Official journal gives article indicator 38. Consistency/sparsity result is for the analyzed forest model and assumptions; not universal NVDA superiority. No current named body citation.",
+        "old_metadata": "Biau, G., 2012. Analysis of a random forest model. Journal of Machine Learning Research, 13, hlm. 1063–1095."
+      }
+    },
+    {
+      "reference_id": "R004",
+      "verification_status": "VERIFIED",
+      "verified_authors": "John Bollinger",
+      "verified_year": 2001,
+      "verified_title": "Bollinger on Bollinger Bands",
+      "verified_venue": "McGraw-Hill Education",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://www.mheducation.com/highered/mhp/product/bollinger-bollinger-bands.html",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Book metadata verified by publisher. Construction corroborated independently by author rules 9 and 12: 20-period and 2 SD are defaults, traditional center line SMA. Rules 6 and 14 reject guaranteed buy/sell and distribution/significance interpretations. Book itself not fully accessed.",
+      "context_regex": "Bollinger",
+      "proposed_minimal_bibliography": "Bollinger, J., 2001. Bollinger on Bollinger Bands. New York: McGraw-Hill Education.",
+      "evidence_urls": [
+        "https://www.mheducation.com/highered/mhp/product/bollinger-bollinger-bands.html",
+        "https://www.bollingerbands.com/bollinger-band-rules"
+      ],
+      "entry_manuscript": "Bollinger, J., 2001. Bollinger on Bollinger Bands. New York: McGraw-Hill Education.",
+      "bibliography_body_index": 527,
+      "body_citation_contexts": [
+        {
+          "body_index": 268,
+          "text": "Bollinger Bands terdiri dari tiga garis yang dibentuk di sekitar SMA, berfungsi sebagai batas volatilitas dinamis (Bollinger, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B268"
+    },
+    {
+      "reference_id": "R005",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Leo Breiman",
+      "verified_year": 2001,
+      "verified_title": "Random Forests",
+      "verified_venue": "Machine Learning",
+      "verified_volume_issue": "45(1)",
+      "verified_pages": "5–32",
+      "verified_doi": "10.1023/A:1010933404324",
+      "primary_metadata_source": "https://link.springer.com/article/10.1023/A:1010933404324",
+      "claim_support_status": "SUPPORTED",
+      "notes": "Author PDF sections 11–12 supports regression averaging and random feature selection on top of bagging. Existing B340 describes method, not superior forecasting. Published journal pagination verified separately from 33-page author manuscript.",
+      "context_regex": "Breiman",
+      "proposed_minimal_bibliography": "Breiman, L., 2001. Random forests. Machine Learning, 45(1), hlm. 5–32. https://doi.org/10.1023/A:1010933404324.",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1023/A:1010933404324",
+        "https://api.crossref.org/works/10.1023/A:1010933404324",
+        "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf"
+      ],
+      "entry_manuscript": "Breiman, L., 2001. Random forests. Machine Learning, 45(1), hlm. 5–32.",
+      "bibliography_body_index": 528,
+      "body_citation_contexts": [
+        {
+          "body_index": 340,
+          "text": "Random Forest merupakan algoritma berbasis metode Bagging yang membangun sejumlah besar pohon keputusan secara paralel pada subset data yang diambil secara acak (bootstrapping). Prediksi akhir untuk kasus regresi diperoleh dengan merata-ratakan keluaran seluruh pohon (Breiman, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B340"
+    },
+    {
+      "reference_id": "R006",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Vitor Cerqueira; Luis Torgo; Igor Mozetič",
+      "verified_year": 2020,
+      "verified_title": "Evaluating time series forecasting models: an empirical study on performance estimation methods",
+      "verified_venue": "Machine Learning",
+      "verified_volume_issue": "109(11)",
+      "verified_pages": "1997–2028",
+      "verified_doi": "10.1007/s10994-020-05910-7",
+      "primary_metadata_source": "https://link.springer.com/article/10.1007/s10994-020-05910-7",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Publisher abstract supports time dependence caveats, blocked CV for stationary data, repeated holdout for nonstationary data. Does not prove a single 80/20 split optimal, gap=0 independence, or fully blind holdout. No current named citation.",
+      "context_regex": "Cerqueira",
+      "proposed_minimal_bibliography": "Cerqueira, V., Torgo, L. dan Mozetič, I., 2020. Evaluating time series forecasting models: An empirical study on performance estimation methods. Machine Learning, 109(11), hlm. 1997–2028. https://doi.org/10.1007/s10994-020-05910-7.",
+      "evidence_urls": [
+        "https://link.springer.com/article/10.1007/s10994-020-05910-7",
+        "https://api.crossref.org/works/10.1007/s10994-020-05910-7"
+      ],
+      "entry_manuscript": "Cerqueira, V. dkk., 2020. Evaluating time series forecasting models: An empirical study on performance estimation methods. Machine Learning, 109(11), hlm. 1997–2028.",
+      "bibliography_body_index": 529,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": ""
+    },
+    {
+      "reference_id": "R007",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Tianqi Chen; Carlos Guestrin",
+      "verified_year": 2016,
+      "verified_title": "XGBoost: A Scalable Tree Boosting System",
+      "verified_venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "verified_volume_issue": "",
+      "verified_pages": "785–794",
+      "verified_doi": "10.1145/2939672.2939785",
+      "primary_metadata_source": "https://arxiv.org/abs/1603.02754",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Author primary full text section 2.1 eq2 describes loss plus tree complexity penalty; regularization helps control overfitting, not universally unique/better stock accuracy. Crossref confirms publication metadata/pages. Appropriate existing replacement citation for B350.",
+      "context_regex": "Chen\\s+(dan|&)\\s+Guestrin|Guestrin",
+      "proposed_minimal_bibliography": "Chen, T. dan Guestrin, C., 2016. XGBoost: A scalable tree boosting system. Dalam: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, hlm. 785–794. https://doi.org/10.1145/2939672.2939785.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1603.02754",
+        "https://api.crossref.org/works/10.1145/2939672.2939785",
+        "https://arxiv.org/html/1603.02754v3"
+      ],
+      "entry_manuscript": "Chen, T. dan Guestrin, C., 2016. XGBoost: A scalable tree boosting system. Dalam: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, hlm. 785–794.",
+      "bibliography_body_index": 530,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": ""
+    },
+    {
+      "reference_id": "R008",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Kyunghyun Cho; Bart van Merriënboer; Caglar Gulcehre; Dzmitry Bahdanau; Fethi Bougares; Holger Schwenk; Yoshua Bengio",
+      "verified_year": 2014,
+      "verified_title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+      "verified_venue": "Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "verified_volume_issue": "",
+      "verified_pages": "1724–1734",
+      "verified_doi": "10.3115/v1/D14-1179",
+      "primary_metadata_source": "https://aclanthology.org/D14-1179/",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Section2.3/P1726 supports reset/update gates, simpler computation and adaptive timescales. B319 must qualify preservation of temporal ability as architecture design, not guaranteed same performance on NVDA. B333 update gate combines retention/update roles as an analogy, not literal LSTM gate fusion.",
+      "context_regex": "Cho",
+      "proposed_minimal_bibliography": "Cho, K. dkk., 2014. Learning phrase representations using RNN encoder-decoder for statistical machine translation. Dalam: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), hlm. 1724–1734. https://doi.org/10.3115/v1/D14-1179.",
+      "evidence_urls": [
+        "https://aclanthology.org/D14-1179/",
+        "https://aclanthology.org/D14-1179.pdf"
+      ],
+      "entry_manuscript": "Cho, K. dkk., 2014. Learning phrase representations using RNN encoder-decoder for statistical machine translation. Dalam: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), hlm. 1724–1734.",
+      "bibliography_body_index": 531,
+      "body_citation_contexts": [
+        {
+          "body_index": 319,
+          "text": "Gated Recurrent Unit (GRU) merupakan penyederhanaan arsitektur LSTM yang diusulkan oleh Cho dkk. (2014). GRU menggabungkan forget gate dan input gate menjadi sebuah update gate tunggal, sehingga kompleksitas komputasi berkurang namun kemampuan menangkap dependensi temporal tetap terjaga.",
+          "tag": "p"
+        },
+        {
+          "body_index": 333,
+          "text": " : keluaran update gate pada waktu , mengontrol seberapa banyak informasi lama dipertahankan . Update gate pada hakikatnya menggabungkan peran dari forget gate dan input gate yang ada pada arsitektur LSTM konvensional, menjadikannya mekanisme utama untuk memutuskan porsi memori masa lalu yang relevan untuk dibawa ke langkah komputasi selanjutnya (Cho dkk., 2014).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B319; B333"
+    },
+    {
+      "reference_id": "R009",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "François Chollet; Keras Contributors",
+      "verified_year": 2015,
+      "verified_title": "Keras",
+      "verified_venue": "Keras software repository",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://raw.githubusercontent.com/keras-team/keras/master/CITATION.cff",
+      "claim_support_status": "UNSUPPORTED",
+      "notes": "Official software citation confirms Keras release 2015-03-27 and contributors. B365 attributes KerasTuner and random-search efficiency to this Keras reference: unsupported by Keras 2015. Repair with official KerasTuner 2019 reference and Bergstra 2012. Historical accessed 1 Aug 2024 remains manuscript assertion, not verified browsing event.",
+      "context_regex": "Chollet",
+      "proposed_minimal_bibliography": "Chollet, F. dkk., 2015. Keras. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024].",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/keras-team/keras/master/CITATION.cff",
+        "https://github.com/keras-team/keras",
+        "https://keras.io/keras_tuner/"
+      ],
+      "entry_manuscript": "Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024].",
+      "bibliography_body_index": 532,
+      "body_citation_contexts": [
+        {
+          "body_index": 365,
+          "text": "Performa algoritma deep learning sangat bergantung pada kombinasi hyperparameter yang ditetapkan sebelum proses pelatihan dimulai. Keras Tuner adalah pustaka (library) Python yang mengotomatiskan pencarian kombinasi hyperparameter terbaik. Metode RandomSearch dalam Keras Tuner mengeksplorasi ruang pencarian (search space) secara acak namun terarah, yang terbukti lebih efisien daripada pencarian kisi (grid search) konvensional, khususnya pada ruang parameter berdimensi tinggi. (Chollet, 2015).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B365",
+      "metadata_correction": {
+        "source_used": "https://raw.githubusercontent.com/keras-team/keras/master/CITATION.cff",
+        "reason": "Official preferred citation identifies title Keras, first release 2015-03-27, François Chollet and contributors; the manuscript uses repository tagline as title and omits contributors.",
+        "old_metadata": "Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024].",
+        "new_metadata": "Chollet, F. dkk., 2015. Keras. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024]."
+      }
+    },
+    {
+      "reference_id": "R010",
+      "verification_status": "DUPLICATE",
+      "verified_authors": "François Chollet; Keras Contributors",
+      "verified_year": 2015,
+      "verified_title": "Keras",
+      "verified_venue": "Keras software repository",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://raw.githubusercontent.com/keras-team/keras/master/CITATION.cff",
+      "claim_support_status": "UNSUPPORTED",
+      "notes": "Same author/year/title/project URL as R009; absence of access date does not identify different work. Preserve both inventory IDs; remove R010 only in verified bibliography repair. Shares unsupported B365 attribution with R009.",
+      "context_regex": "Chollet",
+      "proposed_minimal_bibliography": "",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/keras-team/keras/master/CITATION.cff",
+        "https://github.com/keras-team/keras"
+      ],
+      "entry_manuscript": "Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras.",
+      "bibliography_body_index": 533,
+      "body_citation_contexts": [
+        {
+          "body_index": 365,
+          "text": "Performa algoritma deep learning sangat bergantung pada kombinasi hyperparameter yang ditetapkan sebelum proses pelatihan dimulai. Keras Tuner adalah pustaka (library) Python yang mengotomatiskan pencarian kombinasi hyperparameter terbaik. Metode RandomSearch dalam Keras Tuner mengeksplorasi ruang pencarian (search space) secara acak namun terarah, yang terbukti lebih efisien daripada pencarian kisi (grid search) konvensional, khususnya pada ruang parameter berdimensi tinggi. (Chollet, 2015).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B365",
+      "duplicate_of": "R009"
+    },
+    {
+      "reference_id": "R011",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Junyoung Chung; Caglar Gulcehre; KyungHyun Cho; Yoshua Bengio",
+      "verified_year": 2014,
+      "verified_title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+      "verified_venue": "arXiv preprint arXiv:1412.3555",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "10.48550/arXiv.1412.3555",
+      "primary_metadata_source": "https://arxiv.org/abs/1412.3555",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Primary full text section 3.2 supports reset gate controlling previous-state contribution. Empirical tests are speech/music; B334 should say input sequence, not imply demonstrated relevance inference specifically for stock prices.",
+      "context_regex": "Chung",
+      "proposed_minimal_bibliography": "Chung, J., Gulcehre, C., Cho, K. dan Bengio, Y., 2014. Empirical evaluation of gated recurrent neural networks on sequence modeling. arXiv preprint arXiv:1412.3555. https://doi.org/10.48550/arXiv.1412.3555.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1412.3555",
+        "https://arxiv.org/html/1412.3555v1"
+      ],
+      "entry_manuscript": "Chung, J., Gulcehre, C., Cho, K. dan Bengio, Y., 2014. Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling. arXiv preprint arXiv:1412.3555.",
+      "bibliography_body_index": 534,
+      "body_citation_contexts": [
+        {
+          "body_index": 334,
+          "text": " : keluaran reset gate pada waktu , mengontrol relevansi informasi masa lalu . Secara spesifik, reset gate memungkinkan model untuk menjatuhkan atau 'melupakan' status tersembunyi sebelumnya secara drastis jika informasi tersebut dinilai sudah tidak relevan dengan konteks input harga saham yang baru (Chung dkk., 2014).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B334"
+    },
+    {
+      "reference_id": "R012",
+      "verification_status": "METADATA_CORRECTED",
+      "verified_authors": "David A. Dickey; Wayne A. Fuller",
+      "verified_year": 1979,
+      "verified_title": "Distribution of the Estimators for Autoregressive Time Series with a Unit Root",
+      "verified_venue": "Journal of the American Statistical Association",
+      "verified_volume_issue": "74(366a)",
+      "verified_pages": "427–431",
+      "verified_doi": "10.1080/01621459.1979.10482531",
+      "primary_metadata_source": "https://api.crossref.org/works/10.1080/01621459.1979.10482531",
+      "claim_support_status": "SOURCE NOT ACCESSIBLE",
+      "notes": "Crossref and publisher search metadata confirm issue 366a; PDF access403. No current named body citation; this original unit-root paper does not alone document every modern ADF implementation choice. JSTOR DOI10.2307/2286348 is an alternate identifier, not invented. No source-content claim certified.",
+      "context_regex": "Dickey|Fuller",
+      "proposed_minimal_bibliography": "Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the estimators for autoregressive time series with a unit root. Journal of the American Statistical Association, 74(366a), hlm. 427–431. https://doi.org/10.1080/01621459.1979.10482531.",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1080/01621459.1979.10482531",
+        "https://www.tandfonline.com/doi/abs/10.1080/01621459.1979.10482531"
+      ],
+      "entry_manuscript": "Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the Estimators for Autoregressive Time Series with a Unit Root. Journal of the American Statistical Association, 74(366), hlm. 427-431.",
+      "bibliography_body_index": 535,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": "",
+      "metadata_correction": {
+        "new_metadata": "Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the estimators for autoregressive time series with a unit root. Journal of the American Statistical Association, 74(366a), hlm. 427–431. https://doi.org/10.1080/01621459.1979.10482531.",
+        "source_used": [
+          "https://api.crossref.org/works/10.1080/01621459.1979.10482531",
+          "https://www.tandfonline.com/doi/abs/10.1080/01621459.1979.10482531"
+        ],
+        "reason": "Crossref and publisher search metadata confirm issue 366a; PDF access403. No current named body citation; this original unit-root paper does not alone document every modern ADF implementation choice. JSTOR DOI10.2307/2286348 is an alternate identifier, not invented. No source-content claim certified.",
+        "old_metadata": "Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the Estimators for Autoregressive Time Series with a Unit Root. Journal of the American Statistical Association, 74(366), hlm. 427-431."
+      }
+    },
+    {
+      "reference_id": "R013",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Thomas G. Dietterich",
+      "verified_year": 2000,
+      "verified_title": "Ensemble Methods in Machine Learning",
+      "verified_venue": "Multiple Classifier Systems; Lecture Notes in Computer Science",
+      "verified_volume_issue": "1857",
+      "verified_pages": "1–15",
+      "verified_doi": "10.1007/3-540-45014-9_1",
+      "primary_metadata_source": "https://link.springer.com/chapter/10.1007/3-540-45014-9_1",
+      "claim_support_status": "UNSUPPORTED",
+      "notes": "B338 blanket independent training and statistically significant reductions of both bias and variance are unsupported. Author primary section2 describes statistical/computational/representational reasons ensembles may improve. Boosting sequential dependency also contradicts blanket independently trained claim.",
+      "context_regex": "Dietterich",
+      "proposed_minimal_bibliography": "Dietterich, T.G., 2000. Ensemble methods in machine learning. Dalam: Multiple Classifier Systems. Lecture Notes in Computer Science, 1857. Springer, hlm. 1–15. https://doi.org/10.1007/3-540-45014-9_1.",
+      "evidence_urls": [
+        "https://link.springer.com/chapter/10.1007/3-540-45014-9_1",
+        "https://web.engr.oregonstate.edu/~tgd/publications/mcs-ensembles.pdf"
+      ],
+      "entry_manuscript": "Dietterich, T.G., 2000. Ensemble Methods in Machine Learning. Dalam: Multiple Classifier Systems. Springer, hlm. 1-15.",
+      "bibliography_body_index": 536,
+      "body_citation_contexts": [
+        {
+          "body_index": 338,
+          "text": "Ensemble Learning adalah paradigma di mana beberapa model prediktif dasar (weak learners) dilatih secara mandiri untuk memecahkan masalah yang sama, kemudian prediksinya digabungkan guna menghasilkan satu keluaran yang lebih akurat (strong learner). Paradigma ini terbagi ke dalam dua strategi utama: Bagging (melatih model secara paralel pada subset data yang berbeda) dan Boosting (melatih model secara sekuensial di mana setiap model baru berfokus memperbaiki kesalahan model sebelumnya). Pendekatan ansambel ini secara statistik terbukti mampu mereduksi varians dan bias secara signifikan (Dietterich, 2000).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B338"
+    },
+    {
+      "reference_id": "R014",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Eugene F. Fama",
+      "verified_year": 1970,
+      "verified_title": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+      "verified_venue": "The Journal of Finance",
+      "verified_volume_issue": "25(2)",
+      "verified_pages": "383–417",
+      "verified_doi": "10.2307/2325486",
+      "primary_metadata_source": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1970.tb00518.x",
+      "claim_support_status": "SOURCE NOT ACCESSIBLE",
+      "notes": "Publisher verifies title/year/venue/pages; Crossref JSTOR record and author's institution establish sole author Fama. Wiley shows Malkiel as session chairman, not paper coauthor; do not blindly add him. Full text not accessed; B231 EMH content not certified from metadata. Financial theory is contextual, not evidence current NVDA empirics satisfy it.",
+      "context_regex": "Fama",
+      "proposed_minimal_bibliography": "Fama, E.F., 1970. Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), hlm. 383–417. https://doi.org/10.2307/2325486.",
+      "evidence_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1970.tb00518.x",
+        "https://api.crossref.org/works/10.2307/2325486",
+        "https://www.lib.uchicago.edu/research/help/bibliographies/busfac/fama/"
+      ],
+      "entry_manuscript": "Fama, E.F., 1970. Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), hlm. 383–417.",
+      "bibliography_body_index": 537,
+      "body_citation_contexts": [
+        {
+          "body_index": 231,
+          "text": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B231"
+    },
+    {
+      "reference_id": "R015",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Thomas Fischer; Christopher Krauss",
+      "verified_year": 2018,
+      "verified_title": "Deep learning with long short-term memory networks for financial market predictions",
+      "verified_venue": "European Journal of Operational Research",
+      "verified_volume_issue": "270(2)",
+      "verified_pages": "654–669",
+      "verified_doi": "10.1016/j.ejor.2017.11.054",
+      "primary_metadata_source": "https://www.sciencedirect.com/science/article/pii/S0377221717310652",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Publisher/Crossref verify exact2018 metadata. Accessible author workingpaper2017 abstract+section1 examine S&P 500 1992–2015 directional classification; reported gains prior to transaction costs. Supports contextual stock application, not B231 NVDA specific exploitable dependencies or general LSTM superiority. Published fullpaper not accessed beyond preview.",
+      "context_regex": "Fischer|Krauss",
+      "proposed_minimal_bibliography": "Fischer, T. dan Krauss, C., 2018. Deep learning with long short-term memory networks for financial market predictions. European Journal of Operational Research, 270(2), hlm. 654–669. https://doi.org/10.1016/j.ejor.2017.11.054.",
+      "evidence_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0377221717310652",
+        "https://api.crossref.org/works/10.1016/j.ejor.2017.11.054",
+        "https://www.econstor.eu/bitstream/10419/157808/1/886576210.pdf"
+      ],
+      "entry_manuscript": "Fischer, T. dan Krauss, C., 2018. Deep learning with long short-term memory networks for financial market predictions. European Journal of Operational Research, 270(2), hlm. 654–669.",
+      "bibliography_body_index": 538,
+      "body_citation_contexts": [
+        {
+          "body_index": 231,
+          "text": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B231"
+    },
+    {
+      "reference_id": "R016",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Felix A. Gers; Jürgen Schmidhuber; Fred Cummins",
+      "verified_year": 2000,
+      "verified_title": "Learning to Forget: Continual Prediction with LSTM",
+      "verified_venue": "Neural Computation",
+      "verified_volume_issue": "12(10)",
+      "verified_pages": "2451–2471",
+      "verified_doi": "10.1162/089976600300015015",
+      "primary_metadata_source": "https://api.crossref.org/works/10.1162/089976600300015015",
+      "claim_support_status": "UNSUPPORTED",
+      "notes": "B231 cites architecture/benchmark paper as empirical stock market/NVDA evidence: unsupported. Primary author paper abstract supports adaptive forget gate to reset continuing LSTM memory; move citation to B280/B284–285 discussing modern forget gate extension. AuthorPDF accessible but text encoding corrupt; registry metadata and authorabstract corroborated.",
+      "context_regex": "Gers",
+      "proposed_minimal_bibliography": "Gers, F.A., Schmidhuber, J. dan Cummins, F., 2000. Learning to forget: Continual prediction with LSTM. Neural Computation, 12(10), hlm. 2451–2471. https://doi.org/10.1162/089976600300015015.",
+      "evidence_urls": [
+        "https://api.crossref.org/works/10.1162/089976600300015015",
+        "https://sferics.idsia.ch/pub/juergen/FgGates-NC.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/11032042/"
+      ],
+      "entry_manuscript": "Gers, F.A., Schmidhuber, J. dan Cummins, F., 2000. Learning to forget: Continual prediction with LSTM. Neural Computation, 12(10), hlm. 2451–2471.",
+      "bibliography_body_index": 539,
+      "body_citation_contexts": [
+        {
+          "body_index": 231,
+          "text": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B231"
+    },
+    {
+      "reference_id": "R017",
+      "verification_status": "METADATA_CORRECTED",
+      "verified_authors": "Afshin Gholamy; Vladik Kreinovich; Olga Kosheleva",
+      "verified_year": 2018,
+      "verified_title": "Why 70/30 or 80/20 Relation Between Training and Testing Sets: A Pedagogical Explanation",
+      "verified_venue": "University of Texas at El Paso, Departmental Technical Reports (CS)",
+      "verified_volume_issue": "UTEP-CS-18-09",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://scholarworks.utep.edu/cs_techrep/1209/",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Repository identifies technical report, February 2018, not simply unspecified Texas book. General pedagogical split explanation is not time-series chronology/holdout-independence proof. No current named body citation. No DOI displayed by primary record; leave blank.",
+      "context_regex": "Gholamy",
+      "proposed_minimal_bibliography": "Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 relation between training and testing sets: A pedagogical explanation. Technical Report UTEP-CS-18-09. University of Texas at El Paso. https://scholarworks.utep.edu/cs_techrep/1209/.",
+      "evidence_urls": [
+        "https://scholarworks.utep.edu/cs_techrep/1209/",
+        "https://cs.utep.edu/vladik/2018/tr18-09.pdf"
+      ],
+      "entry_manuscript": "Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 Relation Between Training and Testing Sets: A Pedagogical Explanation. Texas: University of Texas at El Paso.",
+      "bibliography_body_index": 540,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": "",
+      "metadata_correction": {
+        "new_metadata": "Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 relation between training and testing sets: A pedagogical explanation. Technical Report UTEP-CS-18-09. University of Texas at El Paso. https://scholarworks.utep.edu/cs_techrep/1209/.",
+        "source_used": [
+          "https://scholarworks.utep.edu/cs_techrep/1209/",
+          "https://cs.utep.edu/vladik/2018/tr18-09.pdf"
+        ],
+        "reason": "Repository identifies technical report, February 2018, not simply unspecified Texas book. General pedagogical split explanation is not time-series chronology/holdout-independence proof. No current named body citation. No DOI displayed by primary record; leave blank.",
+        "old_metadata": "Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 Relation Between Training and Testing Sets: A Pedagogical Explanation. Texas: University of Texas at El Paso."
+      }
+    },
+    {
+      "reference_id": "R018",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Ian Goodfellow; Yoshua Bengio; Aaron Courville",
+      "verified_year": 2016,
+      "verified_title": "Deep Learning",
+      "verified_venue": "MIT Press",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://www.deeplearningbook.org/",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Author official citation and chapter1 hierarchy support B278 learned hierarchical representations. RMSE squared-error weighting is mathematical, but subjective 'metrik sangat ketat' B368 is not a cited comparative theorem; drop adjective. Book not universal assurance financial DL superiority.",
+      "context_regex": "Goodfellow",
+      "proposed_minimal_bibliography": "Goodfellow, I., Bengio, Y. dan Courville, A., 2016. Deep Learning. Cambridge: MIT Press.",
+      "evidence_urls": [
+        "https://www.deeplearningbook.org/",
+        "https://www.deeplearningbook.org/contents/intro.html"
+      ],
+      "entry_manuscript": "Goodfellow, I., Bengio, Y. dan Courville, A., 2016. Deep Learning. Cambridge: MIT Press.",
+      "bibliography_body_index": 541,
+      "body_citation_contexts": [
+        {
+          "body_index": 278,
+          "text": "Deep Learning merupakan bentuk mutakhir dari machine learning yang terinspirasi dari struktur jaringan saraf biologis. Arsitektur ini memiliki banyak lapisan tersembunyi (hidden layers) yang memungkinkannya mengekstraksi representasi fitur secara hierarkis dari data berdimensi tinggi (Goodfellow dkk., 2016).",
+          "tag": "p"
+        },
+        {
+          "body_index": 368,
+          "text": "1. Root Mean Squared Error (RMSE) yang dirumuskan sebagai berikut: RMSE mengukur akar dari rata-rata kuadrat kesalahan antara nilai prediksi dan aktual. Karena sifat penguadratannya, RMSE memberikan penalti yang lebih besar terhadap kesalahan prediksi yang bernilai ekstrem (outlier), menjadikannya metrik evaluasi yang sangat ketat (Goodfellow dkk., 2016).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B278; B368"
+    },
+    {
+      "reference_id": "R019",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Shihao Gu; Bryan Kelly; Dacheng Xiu",
+      "verified_year": 2020,
+      "verified_title": "Empirical Asset Pricing via Machine Learning",
+      "verified_venue": "The Review of Financial Studies",
+      "verified_volume_issue": "33(5)",
+      "verified_pages": "2223–2273",
+      "verified_doi": "10.1093/rfs/hhaa009",
+      "primary_metadata_source": "https://dachxiu.chicagobooth.edu/download/ML.pdf",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Author-hosted final published PDF supports nonlinear predictor interactions for expected excess returns/riskpremiums. No current named body citation or R² threshold claim found; legacy claim that R² 0.25/0.3 validates NVDA price forecast would be unsupported and not transferable from return prediction.",
+      "context_regex": "\\bGu\\b",
+      "proposed_minimal_bibliography": "Gu, S., Kelly, B. dan Xiu, D., 2020. Empirical asset pricing via machine learning. The Review of Financial Studies, 33(5), hlm. 2223–2273. https://doi.org/10.1093/rfs/hhaa009.",
+      "evidence_urls": [
+        "https://dachxiu.chicagobooth.edu/download/ML.pdf",
+        "https://api.crossref.org/works/10.1093/rfs/hhaa009",
+        "https://academic.oup.com/rfs/article/33/5/2223/5758276"
+      ],
+      "entry_manuscript": "Gu, S., Kelly, B. dan Xiu, D., 2020. Empirical Asset Pricing via Machine Learning. The Review of Financial Studies, 33(5), hlm. 2223-2273.",
+      "bibliography_body_index": 542,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": ""
+    },
+    {
+      "reference_id": "R020",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Jiawei Han; Micheline Kamber; Jian Pei",
+      "verified_year": 2011,
+      "verified_title": "Data Mining: Concepts and Techniques",
+      "verified_venue": "Morgan Kaufmann",
+      "verified_volume_issue": "3rd edition",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://shop.elsevier.com/books/data-mining-concepts-and-techniques/han/978-0-12-381479-1",
+      "claim_support_status": "SOURCE NOT ACCESSIBLE",
+      "notes": "Publisher author/year/title/edition verified, author's official bk3 page confirmsMorgan Kaufmann 2011. No current named body citation. Publisherdescription accessible but full textbook not read; cannot certify page-specific formulas or scaling claims. ISBN 9780123814791; no DOI added.",
+      "context_regex": "\\bHan\\b",
+      "proposed_minimal_bibliography": "Han, J., Kamber, M. dan Pei, J., 2011. Data Mining: Concepts and Techniques. Edisi ke-3. Waltham: Morgan Kaufmann.",
+      "evidence_urls": [
+        "https://shop.elsevier.com/books/data-mining-concepts-and-techniques/han/978-0-12-381479-1",
+        "https://hanj.cs.illinois.edu/bk3/"
+      ],
+      "entry_manuscript": "Han, J., Kamber, M. dan Pei, J., 2011. Data Mining: Concepts and Techniques. Edisi ke-3. Waltham: Morgan Kaufmann.",
+      "bibliography_body_index": 543,
+      "body_citation_contexts": [],
+      "cited_in_body": false,
+      "citation_locations": ""
+    },
+    {
+      "reference_id": "R021",
+      "verification_status": "METADATA_CORRECTED",
+      "verified_authors": "Lingjun He; Richard A. Levine; Juanjuan Fan; Joshua Beemer; Jeanne Stronach",
+      "verified_year": 2018,
+      "verified_title": "Random Forest as a Predictive Analytics Alternative to Regression in Institutional Research",
+      "verified_venue": "Practical Assessment, Research & Evaluation",
+      "verified_volume_issue": "23(1), article 1",
+      "verified_pages": "1–16",
+      "verified_doi": "10.7275/1wpr-m024",
+      "primary_metadata_source": "https://openpublishing.library.umass.edu/pare/article/1665/galley/1616/download/",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "Intended paper established via primary publisher PDF and DataCite API. Correct author initial L, full title, venue, volume/article and16 pages. PDF abstract and sections2–3 concern highereducation/simulations, not financial forecasting. B405 can retain context with explicitdomain; table408 full title should be corrected. DataCite incorrectly separates first author's personal name; PDF controls.",
+      "context_regex": "He dkk|He et|He, L|He, X",
+      "proposed_minimal_bibliography": "He, L., Levine, R.A., Fan, J., Beemer, J. dan Stronach, J., 2018. Random forest as a predictive analytics alternative to regression in institutional research. Practical Assessment, Research & Evaluation, 23(1), hlm. 1–16. https://doi.org/10.7275/1wpr-m024.",
+      "evidence_urls": [
+        "https://openpublishing.library.umass.edu/pare/article/1665/galley/1616/download/",
+        "https://api.datacite.org/dois/10.7275/1wpr-m024"
+      ],
+      "entry_manuscript": "He, X. dkk., 2018. Random forest as a predictive analytics alternative to regression. Journal of Big Data Analytics, 5(1), hlm. 1–25.",
+      "bibliography_body_index": 544,
+      "body_citation_contexts": [
+        {
+          "body_index": 405,
+          "text": "He dkk. (2018) dicantumkan sebagai konteks penggunaan Random Forest. Klaim ketangguhan umum atau superioritas atas regresi tidak digunakan untuk menyimpulkan hasil NVDA; rincian sumber perlu diverifikasi pada audit bibliografi lanjutan.",
+          "tag": "p"
+        },
+        {
+          "body_index": 408,
+          "text": "NoPeneliti (Tahun)Judul PenelitianMetode / AlgoritmaPerbedaan dengan Penelitian Ini1Oktaviani dkk. (2025)Forecasting NVIDIA Stock Prices Using LSTM and RFLSTM, Random ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.2Muncharaz (2020)Comparing Classic Time Series Models and LSTMLSTM, ARIMA, VARIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.3Liu, He & Chen (2024)POY Price Prediction Based on XGBoostXGBoostIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.4He dkk. (2018)Random Forest as Predictive Analytics AlternativeRandom ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.5Penelitian Ini (2026)Perbandingan Deep Learning dan Ensemble Learning untuk Saham NVIDIALSTM, GRU, XGBoost, Random ForestH+1 Close_(t+1), jendela identik 60×25, final holdout kronologis; persistence sebagai reference baseline.",
+          "tag": "tbl"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B405; B408",
+      "metadata_correction": {
+        "new_metadata": "He, L., Levine, R.A., Fan, J., Beemer, J. dan Stronach, J., 2018. Random forest as a predictive analytics alternative to regression in institutional research. Practical Assessment, Research & Evaluation, 23(1), hlm. 1–16. https://doi.org/10.7275/1wpr-m024.",
+        "source_used": [
+          "https://openpublishing.library.umass.edu/pare/article/1665/galley/1616/download/",
+          "https://api.datacite.org/dois/10.7275/1wpr-m024"
+        ],
+        "reason": "Intended paper established via primary publisher PDF and DataCite API. Correct author initial L, full title, venue, volume/article and16 pages. PDF abstract and sections2–3 concern highereducation/simulations, not financial forecasting. B405 can retain context with explicitdomain; table408 full title should be corrected. DataCite incorrectly separates first author's personal name; PDF controls.",
+        "old_metadata": "He, X. dkk., 2018. Random forest as a predictive analytics alternative to regression. Journal of Big Data Analytics, 5(1), hlm. 1–25."
+      }
+    },
+    {
+      "reference_id": "R022",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+      "verified_authors": "Sepp Hochreiter; Jürgen Schmidhuber",
+      "verified_year": 1997,
+      "verified_title": "Long Short-Term Memory",
+      "verified_venue": "Neural Computation",
+      "verified_volume_issue": "9(8)",
+      "verified_pages": "1735–1780",
+      "verified_doi": "10.1162/neco.1997.9.8.1735",
+      "primary_metadata_source": "https://www.bioinf.jku.at/publications/older/2604.pdf",
+      "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+      "notes": "AuthorPDF and Crossref verify original LSTM mechanism. B280 memory and vanishinggradient context supported. Modernforget gate derivationB284–317 should distinguish Gers 2000 extension from1997 original and cite it at B284/285. No guaranteed NVDA superiority supported.",
+      "context_regex": "Hochreiter",
+      "proposed_minimal_bibliography": "Hochreiter, S. dan Schmidhuber, J., 1997. Long short-term memory. Neural Computation, 9(8), hlm. 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735.",
+      "evidence_urls": [
+        "https://www.bioinf.jku.at/publications/older/2604.pdf",
+        "https://api.crossref.org/works/10.1162/neco.1997.9.8.1735"
+      ],
+      "entry_manuscript": "Hochreiter, S. dan Schmidhuber, J., 1997. Long short-term memory. Neural Computation, 9(8), hlm. 1735–1780.",
+      "bibliography_body_index": 545,
+      "body_citation_contexts": [
+        {
+          "body_index": 280,
+          "text": "Recurrent Neural Network (RNN) konvensional seringkali gagal dalam mempelajari deret waktu yang panjang akibat masalah vanishing gradient. Untuk mengatasi kelemahan ini, Hochreiter dan Schmidhuber (1997) memperkenalkan arsitektur Long Short-Term Memory (LSTM) yang dilengkapi dengan sel ingatan (cell state) beserta serangkaian mekanisme gerbang (gates).",
+          "tag": "p"
+        }
+      ],
+      "cited_in_body": true,
+      "citation_locations": "B280"
+    }
+  ],
+  "additional_refs": [
+    {
+      "reference_id": "OPTIONAL_NEW_KERASTUNER",
+      "verification_status": "VERIFIED",
+      "verified_authors": "Tom O'Malley; Elie Bursztein; James Long; François Chollet; Haifeng Jin; Luca Invernizzi; others",
+      "verified_year": 2019,
+      "verified_title": "KerasTuner",
+      "verified_venue": "KerasTuner software repository",
+      "verified_volume_issue": "",
+      "verified_pages": "",
+      "verified_doi": "",
+      "primary_metadata_source": "https://keras.io/keras_tuner/",
+      "claim_support_status": "SUPPORTED",
+      "notes": "Official preferred citation; one additional reference justified only if retaining B365 description of KerasTuner. The preferred author list explicitly ends others; no names invented.",
+      "body_citation_contexts": [
+        {
+          "body_index": 365,
+          "role": "repair source"
+        }
+      ],
+      "proposed_minimal_bibliography": "O'Malley, T. dkk., 2019. KerasTuner. [daring] Tersedia di: https://github.com/keras-team/keras-tuner. [Diakses 2 Oktober 2026]."
+    }
+  ],
+  "claim_repairs": [
+    {
+      "body_index": 231,
+      "reference_ids": [
+        "R015",
+        "R016"
+      ],
+      "status": "UNSUPPORTED as currently worded",
+      "source_location": "Fischer/Krauss author working paper abstract and section 1; Gers paper abstract",
+      "proposed_minimal_text": "Penelitian Fischer dan Krauss (2018) menerapkan LSTM pada prediksi arah saham konstituen S&P 500 dan melaporkan hasil dalam pengaturan evaluasinya. Temuan tersebut memberi konteks penggunaan model recurrent pada data finansial, tetapi tidak membuktikan ketergantungan serial yang dapat dieksploitasi pada NVDA atau keunggulan pada target harga H+1 penelitian ini.",
+      "note": "Retain EMH discussion if independently supported; remove Gers from financial empirical assertion and attach it to forget gate mechanism."
+    },
+    {
+      "body_index": 280,
+      "reference_ids": [
+        "R022",
+        "R016"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION",
+      "source_location": "Original LSTM article abstract; Gers abstract",
+      "proposed_minimal_text": "Hochreiter dan Schmidhuber (1997) memperkenalkan LSTM dengan sel memori dan gerbang untuk mengatasi pembelajaran dependensi panjang. Mekanisme forget gate dikembangkan oleh Gers dkk. (2000) untuk pengolahan aliran masukan berkelanjutan.",
+      "note": "Preserves architecture content; appropriately attributes modern forget gate equations B284–317."
+    },
+    {
+      "body_index": 319,
+      "reference_ids": [
+        "R008",
+        "R011"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION",
+      "source_location": "Cho section 2.3; Chung section 3.2",
+      "proposed_minimal_text": "GRU diusulkan oleh Cho dkk. (2014) sebagai unit recurrent dengan update gate dan reset gate serta komputasi yang lebih sederhana. Gerbang tersebut mengatur kontribusi keadaan sebelumnya dan masukan baru; kinerja pada tugas tertentu tetap memerlukan evaluasi."
+    },
+    {
+      "body_index": 334,
+      "reference_ids": [
+        "R011"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION",
+      "proposed_minimal_text": "Reset gate mengatur kontribusi keadaan tersembunyi sebelumnya dalam pembentukan keadaan kandidat (Chung dkk., 2014).",
+      "note": "Avoid task-specific semantic relevance claim as a guaranteed property."
+    },
+    {
+      "body_index": 338,
+      "reference_ids": [
+        "R013"
+      ],
+      "status": "UNSUPPORTED as currently worded",
+      "source_location": "Dietterich section 2, printed pp.2–4; figure 1",
+      "short_quote": "Three fundamental reasons why an ensemble may work better than a single classifier",
+      "proposed_minimal_text": "Ensemble learning menggabungkan prediksi beberapa model dasar. Bagging membentuk model pada sampel ulang data, sedangkan boosting membentuk model secara berurutan. Penggabungan model dapat memperbaiki prediksi bergantung pada keragaman model, data, dan mekanisme penggabungannya (Dietterich, 2000)."
+    },
+    {
+      "body_index": 350,
+      "reference_ids": [
+        "R007"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION using existing replacement citation",
+      "source_location": "Chen/Guestrin section 2.1, equation 2",
+      "short_quote": "The second term Ω penalizes the complexity of the model",
+      "proposed_minimal_text": "XGBoost menggunakan objektif yang memadukan fungsi loss dan penalti kompleksitas pohon untuk membantu mengendalikan overfitting (Chen dan Guestrin, 2016).",
+      "note": "No unique regularization or universal performance superiority claim."
+    },
+    {
+      "body_index": 365,
+      "reference_ids": [
+        "R002",
+        "R009"
+      ],
+      "status": "UNSUPPORTED with Chollet2015 alone; repair supported by KerasTuner2019 and Bergstra2012",
+      "source_location": "Official KerasTuner page Citing KerasTuner; JMLR abstract",
+      "proposed_minimal_text": "KerasTuner mengotomatiskan pencarian hiperparameter melalui ruang pencarian yang ditentukan, termasuk algoritma RandomSearch (O'Malley dkk., 2019). RandomSearch mengambil konfigurasi secara acak; Bergstra dan Bengio (2012) menunjukkan efisiensi random search dibanding grid search pada ruang hiperparameter yang mereka teliti."
+    },
+    {
+      "body_index": 368,
+      "reference_ids": [
+        "R018"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION",
+      "proposed_minimal_text": "RMSE mengukur akar rata-rata kuadrat kesalahan antara prediksi dan aktual. Penguadratan memberi bobot lebih besar pada kesalahan yang besar.",
+      "note": "Drop subjective very strict metric label; formula is mathematical identity."
+    },
+    {
+      "body_index": 405,
+      "reference_ids": [
+        "R021"
+      ],
+      "status": "SUPPORTED WITH QUALIFICATION",
+      "source_location": "He publisher PDF p.1 abstract; pp.2–3",
+      "proposed_minimal_text": "He dkk. (2018) membahas Random Forest dalam riset institusional pendidikan tinggi. Sumber ini menjadi konteks karakteristik metode, bukan bukti superioritas pada prediksi saham NVDA."
+    },
+    {
+      "body_index": 408,
+      "reference_ids": [
+        "R021"
+      ],
+      "status": "METADATA_CORRECTED",
+      "proposed_table_title": "Random Forest as a Predictive Analytics Alternative to Regression in Institutional Research",
+      "proposed_table_difference": "Domain pendidikan tinggi dan simulasi; tidak mengevaluasi prakiraan saham NVDA."
+    }
+  ],
+  "access_limitations": [
+    "R012 original article full text inaccessible; currently uncited in body.",
+    "R014 full EMH article text inaccessible; metadata and author identity established.",
+    "R020 full textbook inaccessible; currently uncited in body.",
+    "R015 publication preview and author 2017 predecessor accessible; never presented the predecessor as the 2018 published full text."
+  ]
+}

@@ -1,0 +1,207 @@
+
+=== PAGE 1 ===
+SOP Proposal Skripsi-Program Studi Teknik Informatika 2021SOP Proposal Skripsi-Program Studi Teknik Informatika 2021
+MahasiswaMahasiswa Dosen PembimbingDosen Pembimbing AdminAdmin JurusanJurusan Dosen PADosen PA
+Mengambil MK 
+Proposal Skripsi
+(1)
+Mengajukan 
+Judul Skripsi
+(2)
+1 bulan
+Menyetujui 
+Judul Skripsi
+(3)
+Rekap Judul 
+Skripsi
+(5)
+Menentukan Pembimbing 
+dan Membahas Judul
+(6)
+Mengumumkan 
+hasil rapat Jurusan
+(7)
+Hasil Rapat 
+Jurusan
+Konsultasi dan 
+Mengajukan 
+Judul Baru
+(8a) Menyetujui 
+Judul Baru
+(8b)
+Mencatat 
+Perubahan Judul 
+(8c)
+Mengajukan SK 
+Pembimbing
+(9)
+Upload SK ke 
+web Jurusan
+(10)
+Download dan simpan 
+SK Pembimbing
+(11)
+Mengerjakan dan 
+konsultasi Skripsi
+(12)
+Membimbing dan 
+Menyetujui Proposal
+(13)
+Mengajukan 
+Penilaian Proposal
+(14)
+Verifikasi Pendaftaran 
+Penilaian Proposal
+(15)
+Hasil Verifikasi
+Melengkapi 
+Dokumen
+(16)
+Mengirim Form 
+Penilaian
+(17)
+Memberikan 
+Nilai Proposal
+(18)
+Menerima Nilai 
+dan Input ke Simak
+(19)
+Menyerahkan 
+Hardcopy Proposal
+(20)
+Mengambil Ulang 
+MK Proposal Skripsi
+(21)
+Mengajukan Perpanjangan 
+SK Pembimbing
+(22)
+Tidak disetujui
+Disetujui
+Tidak valid
+Valid
+Start
+End
+Menyerahkan Form 
+Pengajuan Judul
+(4)
+
+=== PAGE 2 ===
+SOP Skripsi-Program Studi Teknik Informatika 2021SOP Skripsi-Program Studi Teknik Informatika 2021
+MahasiswaMahasiswa AdminAdminDosen PembimbingDosen Pembimbing Dosen PengujiDosen PengujiJurusanJurusan
+Mengambil 
+MK Skripsi
+(1)
+Start
+Mendaftar Ujian 
+Komprehensif 
+(4)
+Hasil Verifikasi
+Meminta Nama 
+Dosen Penguji
+(7)
+Menentukan 
+Dosen Penguji
+(8)
+Mengumumkan 
+Nama Dosen Penguji
+(9)
+Menyerahkan 
+Laporan Skripsi
+(10)
+Menyerahkan 
+Form Laporan
+(12)
+Menjadwalkan Ujian 
+Komprehensif
+(13)
+Mengumumkan 
+Jadwal Ujian
+(14)
+Ujian 
+Komprehensif 
+dilaksanakan
+(17)
+Hasil Ujian
+Bersiap Mendaftar 
+Ujian Ulang
+(18)
+Menerima nilai 
+Ujian Komprehensif
+(20)
+Memeriksa dan 
+Menyetujui Revisi 
+Skripsi
+(23)
+Melewati Batas 
+Waktu Revisi
+(21)
+Submit Paper 
+ke SJIA
+(25)
+Menyerahkan 
+Laporan Jilid Keras
+(26)
+Menyerahkan Bukti 
+Submit Paper dan 
+Penyerahan Laporan
+(27)
+Input nilai Skripsi 
+dan membuat SK 
+Yudisium
+(28)
+End
+Mengerjakan dan 
+konsultasi Skripsi
+(2)
+Membimbing dan 
+Menyetujui Skripsi
+(3)
+Verifikasi Pendaftaran 
+Ujian Komprehensif 
+(5)
+Melengkapi 
+Dokumen
+(6)
+Memeriksa dan 
+Menyetujui Revisi 
+Skripsi
+(24)
+Batas Waktu 
+Revisi
+Membuat Revisi 
+dan Paper
+(22)
+Mengambil Ulang 
+MK Proposal Skripsi
+(29)
+Mengajukan 
+Perpanjangan SK 
+Pembimbing
+(30)
+Tidak valid
+Valid
+Tidak Lulus
+Lulus
+Melewati Batas Waktu
+Sebelum Batas Waktu
+Menerima & 
+Menandatangani Form
+(11)
+Menerima & 
+Menandatangani Form
+(11)
+Mengirimkan 
+Form Penilaian
+(15)
+Menerima Form 
+Penilaian
+(16)
+Menerima Form 
+Penilaian
+(16)
+Menyerahkan 
+Form Penilaian
+(19)
+Menyerahkan 
+Form Penilaian
+(19)

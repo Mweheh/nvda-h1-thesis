@@ -1,0 +1,428 @@
+{
+  "changes": [
+    {
+      "body_before": 189,
+      "old": "Oktaviani dkk. (2025) dibahas sebagai penelitian terdahulu mengenai peramalan deret waktu. Relevansi metodologisnya tidak digunakan sebagai bukti bahwa model tertentu pasti unggul pada NVDA; validasi bibliografi lengkap masih menjadi pekerjaan lanjutan.",
+      "new": "Oktaviani et al. (2025) membahas peramalan saham NVIDIA dengan LSTM dan Random Forest serta interpretasi KernelSHAP. Metadata prosiding telah diverifikasi; tanpa akses teks lengkap, naskah ini tidak mengadopsi angka kinerja atau klaim superioritas dari penelitian tersebut.",
+      "evidence": "R035: IEEE/Crossref; title-only scope"
+    },
+    {
+      "body_before": 190,
+      "old": "Muncharaz (2020) dibahas sebagai salah satu referensi aplikasi pembelajaran mesin pada saham. Persentase akurasi dari konteks penelitian lain tidak menjadi angka pembanding eksperimen ini karena target, periode, dan evaluasinya berbeda serta klaim persentase tersebut belum terverifikasi dalam audit referensi.",
+      "new": "Oliver Muncharaz (2020) membandingkan LSTM dengan ETS dan ARIMA pada saham S&P 500. Hasil pengurangan galat pada konteks sumber tidak menjadi angka pembanding NVDA karena target, periode, dan desain evaluasinya berbeda.",
+      "evidence": "R030: original paper pp137–148"
+    },
+    {
+      "body_before": 225,
+      "old": "Kebutuhan fakultas untuk mempertahankan format hipotesis H0/H1 perlu ditinjau bersama pembimbing. Apa pun formatnya, kesimpulan penelitian tetap deskriptif dan tidak menyatakan bukti inferensial.",
+      "new": "Panduan lokal memuat hipotesis penelitian, tetapi tidak menetapkan judul formal H0/H1 secara eksplisit. Penelitian ini mempertahankan dugaan deskriptif tanpa penerimaan atau penolakan hipotesis statistik. Persetujuan pembimbing atas struktur lima bab dan penerapan panduan masih belum terkonfirmasi.",
+      "evidence": "Guide T12R1/T13R1/P406–417; user leaves approval unresolved"
+    },
+    {
+      "body_before": 231,
+      "old": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+      "new": "Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) merupakan kerangka pembahasan informasi dan harga aset (Fama, 1970). Malkiel (2003) meninjau kritik terhadap efisiensi pasar dan tetap menekankan keterbatasan upaya memperoleh hasil investasi berlebih secara konsisten. Lo (2004) membahas efisiensi dalam kerangka pasar adaptif. Fischer dan Krauss (2018) meneliti prediksi arah serta strategi pada saham S&P 500 dalam konteks historis tertentu. Hasil tersebut tidak membuktikan prediktabilitas NVDA, keuntungan abnormal, atau manfaat investasi dari prediksi level harga H+1 dalam penelitian ini. Gers, Schmidhuber dan Cummins (2000) membahas mekanisme forget gate LSTM, bukan bukti empiris tentang efisiensi pasar NVDA.",
+      "evidence": "R014 metadata/fulltext limitation; R015 original working paper; R016 mechanism; R027/28 originals"
+    },
+    {
+      "body_before": 280,
+      "old": "Recurrent Neural Network (RNN) konvensional seringkali gagal dalam mempelajari deret waktu yang panjang akibat masalah vanishing gradient. Untuk mengatasi kelemahan ini, Hochreiter dan Schmidhuber (1997) memperkenalkan arsitektur Long Short-Term Memory (LSTM) yang dilengkapi dengan sel ingatan (cell state) beserta serangkaian mekanisme gerbang (gates).",
+      "new": "Recurrent Neural Network (RNN) konvensional dapat menghadapi kesulitan mempelajari dependensi panjang akibat vanishing gradient. Hochreiter dan Schmidhuber (1997) memperkenalkan Long Short-Term Memory (LSTM) dengan sel ingatan dan mekanisme gerbang. Forget gate pada formulasi LSTM yang digunakan secara luas dikembangkan oleh Gers, Schmidhuber dan Cummins (2000). Mekanisme tersebut tidak menjamin keunggulan prediksi pada setiap dataset.",
+      "evidence": "R022 original LSTM; R016 forget-gate paper"
+    },
+    {
+      "body_before": 319,
+      "old": "Gated Recurrent Unit (GRU) merupakan penyederhanaan arsitektur LSTM yang diusulkan oleh Cho dkk. (2014). GRU menggabungkan forget gate dan input gate menjadi sebuah update gate tunggal, sehingga kompleksitas komputasi berkurang namun kemampuan menangkap dependensi temporal tetap terjaga.",
+      "new": "Gated Recurrent Unit (GRU) diperkenalkan dalam arsitektur encoder–decoder oleh Cho et al. (2014). GRU menggunakan reset gate dan update gate untuk mengatur pembaruan keadaan tersembunyi. Arsitekturnya berbeda dari LSTM; kemampuan menangkap dependensi temporal dan kinerja prediksi perlu dievaluasi pada data yang digunakan, bukan diasumsikan setara atau lebih baik.",
+      "evidence": "R008 ACL paper; no stock-performance guarantee"
+    },
+    {
+      "body_before": 338,
+      "old": "Ensemble Learning adalah paradigma di mana beberapa model prediktif dasar (weak learners) dilatih secara mandiri untuk memecahkan masalah yang sama, kemudian prediksinya digabungkan guna menghasilkan satu keluaran yang lebih akurat (strong learner). Paradigma ini terbagi ke dalam dua strategi utama: Bagging (melatih model secara paralel pada subset data yang berbeda) dan Boosting (melatih model secara sekuensial di mana setiap model baru berfokus memperbaiki kesalahan model sebelumnya). Pendekatan ansambel ini secara statistik terbukti mampu mereduksi varians dan bias secara signifikan (Dietterich, 2000).",
+      "new": "Ensemble Learning menggabungkan beberapa model dasar untuk membentuk prediksi kolektif. Bagging menggunakan model yang dilatih pada sampel data berbeda, sedangkan boosting membangun model secara berurutan berdasarkan model sebelumnya. Manfaat penggabungan bergantung pada metode, keragaman model, dan data; pengurangan bias maupun varians tidak dijamin untuk semua penerapan (Dietterich, 2000).",
+      "evidence": "R013 original ensemble chapter"
+    },
+    {
+      "body_before": 350,
+      "old": "Keunggulan utama XGBoost dibandingkan algoritma boosting lainnya terletak pada masuknya suku regularisasi di dalam fungsi objektifnya. Suku regularisasi ini membatasi kompleksitas pohon, sehingga model memiliki ketahanan yang lebih baik terhadap overfitting (Liu dkk., 2024).",
+      "new": "XGBoost memasukkan regularisasi kompleksitas pohon dalam fungsi objektif serta teknik optimasi untuk pembelajaran boosting (Chen dan Guestrin, 2016). Regularisasi bertujuan mengendalikan kompleksitas model, tetapi tidak menjamin bahwa XGBoost selalu lebih tahan terhadap overfitting atau lebih akurat daripada algoritma lain.",
+      "evidence": "R007 ACM original; replaces unsupported R026 claim"
+    },
+    {
+      "body_before": 365,
+      "old": "Performa algoritma deep learning sangat bergantung pada kombinasi hyperparameter yang ditetapkan sebelum proses pelatihan dimulai. Keras Tuner adalah pustaka (library) Python yang mengotomatiskan pencarian kombinasi hyperparameter terbaik. Metode RandomSearch dalam Keras Tuner mengeksplorasi ruang pencarian (search space) secara acak namun terarah, yang terbukti lebih efisien daripada pencarian kisi (grid search) konvensional, khususnya pada ruang parameter berdimensi tinggi. (Chollet, 2015).",
+      "new": "Hyperparameter ditetapkan sebelum pelatihan model. KerasTuner menyediakan otomasi pencarian pada ruang parameter yang ditentukan pengguna (O’Malley et al., 2019). Dalam penelitian ini, RandomSearch mengevaluasi kombinasi acak berdasarkan validasi internal kronologis. Bergstra dan Bengio (2012) menunjukkan manfaat random search pada kondisi ruang pencarian tertentu; hasil tersebut bukan jaminan efisiensi atau konfigurasi optimal untuk semua masalah.",
+      "evidence": "Official KerasTuner preferred citation; R002 JMLR"
+    },
+    {
+      "body_before": 368,
+      "old": "1. Root Mean Squared Error (RMSE) yang dirumuskan sebagai berikut: RMSE mengukur akar dari rata-rata kuadrat kesalahan antara nilai prediksi dan aktual. Karena sifat penguadratannya, RMSE memberikan penalti yang lebih besar terhadap kesalahan prediksi yang bernilai ekstrem (outlier), menjadikannya metrik evaluasi yang sangat ketat (Goodfellow dkk., 2016).",
+      "new": "1. Root Mean Squared Error (RMSE) mengukur akar rata-rata kuadrat selisih prediksi dan aktual. Penguadratan memberi bobot lebih besar pada selisih yang besar. Rumus berikut digunakan untuk evaluasi model dalam penelitian ini (Goodfellow, Bengio dan Courville, 2016).",
+      "evidence": "R018 squared loss; removes unsupported adjective"
+    },
+    {
+      "body_before": 375,
+      "old": "2. Mean Absolute Error (MAE) yang dirumuskan sebagai berikut: Berbeda dengan RMSE, MAE menghitung rata-rata deviasi absolut secara linear tanpa mengkuadratkannya, sehingga memberikan gambaran yang lebih representatif mengenai kesalahan prediksi rata-rata secara seragam tanpa terdistorsi oleh outlier (Willmott dan Matsuura, 2005).",
+      "new": "2. Mean Absolute Error (MAE) menghitung rata-rata nilai absolut selisih prediksi dan aktual. Penalti galat bersifat linear, berbeda dari penalti kuadrat pada RMSE. MAE tetap dipengaruhi galat besar dan tidak kebal terhadap outlier (Willmott dan Matsuura, 2005).",
+      "evidence": "R042 original article"
+    },
+    {
+      "body_before": 380,
+      "old": "3. Mean Absolute Percentage Error (MAPE) yang dirumuskan sebagai berikut: MAPE menyajikan nilai kesalahan dalam bentuk persentase relatif terhadap nilai aktual. Metrik ini sangat bermanfaat dalam interpretasi bisnis dan evaluasi lintas aset karena skalanya terbebas dari unit pengukuran asli (Myer, 2020).",
+      "new": "3. Mean Absolute Percentage Error (MAPE) menghitung rata-rata galat absolut relatif terhadap nilai aktual dalam persen, sesuai rumus berikut. MAPE tidak terdefinisi ketika nilai aktual nol dan dapat sangat besar ketika nilai aktual mendekati nol. Penggunaannya pada penelitian ini dibatasi pada seri aktual final test yang tidak mengandung nol; tidak digunakan untuk menyimpulkan perbandingan universal lintas aset.",
+      "evidence": "Local evaluator formula; removes unresolved R033 citation"
+    },
+    {
+      "body_before": 402,
+      "old": "Oktaviani dkk. (2025), sebagaimana tercantum dalam daftar referensi yang diwarisi, digunakan sebagai konteks penelitian peramalan NVDA. Identitas, isi, dan cakupan pembanding sumber ini masih memerlukan verifikasi bibliografi primer; naskah tidak menggunakan hasilnya sebagai bukti kuantitatif eksperimen ini.",
+      "new": "Oktaviani et al. (2025) membahas perbandingan LSTM dan Random Forest untuk NVIDIA dengan interpretasi KernelSHAP. Identitas prosiding dan DOI terverifikasi, tetapi teks lengkap tidak tersedia dalam audit. Sumber ini dipakai sebagai konteks topik, bukan bukti angka kinerja atau superioritas model pada eksperimen ini.",
+      "evidence": "R035 primary metadata; fulltext limit"
+    },
+    {
+      "body_before": 403,
+      "old": "Muncharaz (2020) dicantumkan dalam konteks perbandingan model deret waktu klasik dan LSTM. Klaim pengurangan galat 85 persen pada versi lama dihilangkan karena belum terverifikasi dan tidak dapat dipindahkan ke target serta periode penelitian ini.",
+      "new": "Oliver Muncharaz (2020) membandingkan LSTM, ETS, dan ARIMA pada saham S&P 500. Teks sumber melaporkan perbaikan galat dalam desainnya sendiri. Persentase tersebut tidak dipindahkan ke eksperimen NVDA H+1 ini karena konteks data, target, dan evaluasi berbeda.",
+      "evidence": "R030 original pp144–145"
+    },
+    {
+      "body_before": 405,
+      "old": "He dkk. (2018) dicantumkan sebagai konteks penggunaan Random Forest. Klaim ketangguhan umum atau superioritas atas regresi tidak digunakan untuk menyimpulkan hasil NVDA; rincian sumber perlu diverifikasi pada audit bibliografi lanjutan.",
+      "new": "He et al. (2018) meneliti Random Forest sebagai alternatif analitik prediktif terhadap regresi dalam penelitian institusional. Sumber ini bukan studi peramalan harga saham. Penggunaannya dibatasi pada konteks metode; tidak menjadi bukti ketangguhan atau superioritas Random Forest pada NVDA.",
+      "evidence": "R021 original PARE paper"
+    },
+    {
+      "body_before": 517,
+      "old": "Keempat, hasil kalender dan galat per tanggal menunjukkan perbedaan kinerja antarbagian periode yang tidak seragam. Kesimpulan tidak menyatakan penerimaan H1, penolakan H0, atau signifikansi inferensial. Format dugaan penelitian dapat ditinjau pembimbing bila fakultas meminta format H0/H1, tanpa mengubah batas bukti deskriptif.",
+      "new": "Keempat, hasil kalender dan galat per tanggal menunjukkan perbedaan kinerja antarbagian periode yang tidak seragam. Kesimpulan tidak menyatakan penerimaan H1, penolakan H0, atau signifikansi inferensial. Panduan lokal tidak menetapkan judul formal H0/H1 secara eksplisit; persetujuan pembimbing atas struktur penelitian tetap perlu dikonfirmasi tanpa mengubah batas bukti deskriptif.",
+      "evidence": "Local guide audit; frozen descriptive Path A"
+    },
+    {
+      "body_before": 522,
+      "old": "Jika inferensi statistik dibutuhkan, prosedur perbandingan untuk galat time series yang saling bergantung perlu dipraspesifikasi, disertai batas interpretasi dan penanganan banyak perbandingan. Verifikasi vendor serta bibliografi perlu dituntaskan sebelum finalisasi akademik. Rekomendasi ini tidak mengubah eksperimen beku dan tidak menjadi pelatihan tambahan pada fase sinkronisasi naskah.",
+      "new": "Jika inferensi statistik dibutuhkan, prosedur perbandingan untuk galat time series yang saling bergantung perlu dipraspesifikasi, disertai batas interpretasi dan penanganan banyak perbandingan. Verifikasi semantik penyesuaian vendor tetap perlu dituntaskan. Rekomendasi ini tidak mengubah eksperimen beku dan tidak menjadi pelatihan tambahan pada fase finalisasi naskah.",
+      "evidence": "Phase4 limits; bibliography no longer pending"
+    },
+    {
+      "body_before": "333–334",
+      "evidence": "R008/R011 mechanism; music/speech study, not stock claim; OMML retained"
+    },
+    {
+      "body_before": 457,
+      "old": "Seri harga di sekitar tanggal split tidak mengalami penurunan mekanis sebesar pembagi 4 atau 10 dan konsisten dengan representasi historis yang telah disesuaikan terhadap split. Konsistensi tersebut bukan sertifikasi semantik penyesuaian vendor. Detail penyesuaian dividen, volume, mata uang, serta ketersediaan point-in-time belum diverifikasi secara menyeluruh. Sumber pemeriksaan peristiwa adalah FAQ Stock Split NVIDIA 2021 dan FAQ NVIDIA 2024; tautan dan temuan audit dicatat pada arsip bukti penelitian.",
+      "new": "Seri harga di sekitar tanggal split tidak mengalami penurunan mekanis sebesar pembagi 4 atau 10 dan konsisten dengan representasi historis yang telah disesuaikan terhadap split. Konsistensi tersebut bukan sertifikasi semantik penyesuaian vendor. Detail penyesuaian dividen, volume, mata uang, serta ketersediaan point-in-time belum diverifikasi secara menyeluruh. Sumber pemeriksaan peristiwa adalah FAQ NVIDIA Corporation (2021; 2024); tautan dan temuan audit dicatat pada arsip bukti penelitian.",
+      "evidence": "Official NVIDIA PDFs"
+    },
+    {
+      "body_before": 572,
+      "old": "Sumber operasional: NVidia_stock_history.csv. Arsip reproduksi: working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb, results/run_manifest.json, results/environment.json, dan hash artefak pada FILE_PROVENANCE.md. Tautan asal Kaggle pada naskah tidak menggantikan verifikasi data lokal.",
+      "new": "Sumber operasional: NVidia_stock_history.csv. Arsip reproduksi: working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb, results/run_manifest.json, results/environment.json, dan hash artefak pada FILE_PROVENANCE.md. Tautan asal Kaggle pada naskah tidak menggantikan verifikasi data lokal. Tautan tersebut merujuk pada notebook D’souza (tanpa tahun), bukan bukti identitas vendor atau versi CSV yang dipertahankan.",
+      "evidence": "R043 first-party Kaggle identity; operational file retained"
+    },
+    {
+      "body_before": 80,
+      "old": "Penelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk memprediksi harga penutupan harian NVIDIA Corporation (NVDA) satu hari perdagangan ke depan, Close_(t+1), setelah hari t ditutup. Setiap model menggunakan informasi yang sama: jendela 60 hari perdagangan dengan 25 fitur. Dari 6442 baris mentah tahun 1999–2024, periode penelitian 2015-01-02 sampai 2024-08-28 memuat 2430 baris; rekayasa fitur menghasilkan 2380 baris dan 2321 sampel kanonis. Pembagian sampel kronologis menghasilkan 1856 sampel pre-test dan 465 sampel final test bertanggal target 2022-10-21 sampai 2024-08-28. Seleksi jaringan menggunakan 1670 sampel pelatihan dan 186 sampel validasi internal; seleksi model pohon menggunakan TimeSeriesSplit(5) hanya pada pre-test. Final test tidak digunakan untuk pemilihan hiperparameter atau penghentian dini.",
+      "new": "Penelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk peramalan Close_(t+1) NVIDIA (NVDA), setelah hari t ditutup. Semua model memakai jendela identik 60 hari perdagangan dengan 25 fitur. Dataset memuat 6442 baris mentah (1999–2024), 2430 baris penelitian (2015-01-02 sampai 2024-08-28), 2380 baris hasil rekayasa, dan 2321 sampel kanonis. Pembagian kronologis menghasilkan 1856 sampel pre-test dan 465 final test bertanggal target 2022-10-21 sampai 2024-08-28. Seleksi jaringan memakai 1670 sampel pelatihan dan 186 validasi internal; seleksi pohon memakai TimeSeriesSplit(5) pada pre-test. Final test tidak digunakan untuk seleksi atau penghentian dini. Metrik berikut berurutan RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU unggul pada galat level dan R2 di antara empat model utama, sedangkan Random Forest unggul pada arah. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, lebih baik pada metrik level; RMSE 2.2456766405558195 dan DA 0.21505376344086022%. Hasil bersifat deskriptif, tanpa bukti superioritas universal, sebab-akibat arsitektur, signifikansi statistik, atau manfaat investasi. Keterbatasannya meliputi satu saham, periode, horizon H+1, seed utama, paparan hasil legacy, dan ketiadaan uji konfirmatori formal.",
+      "evidence": "Guide P370/P720 one paragraph, max250"
+    },
+    {
+      "body_before": 89,
+      "old": "This study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA Corporation (NVDA) daily closing-price forecasting one trading day ahead, Close_(t+1), after trading day t has closed. All four models use the same 60-trading-day window and 25 features. The raw dataset contains 6442 rows spanning 1999–2024; the research period, 2015-01-02 through 2024-08-28, contains 2430 rows. Feature engineering leaves 2380 rows and yields 2321 canonical samples. A chronological sample split assigns 1856 samples to the pre-test region and 465 to the final test, whose target dates span 2022-10-21 through 2024-08-28. Neural model selection uses 1670 training and 186 internal validation samples; tree selection uses TimeSeriesSplit(5) within the pre-test region. The final test is excluded from hyperparameter selection and early stopping.",
+      "new": "This study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA (NVDA) Close_(t+1) forecasting after day t closes. All models use identical 60-trading-day windows with 25 features. The dataset contains 6442 raw rows (1999–2024), 2430 research rows (2015-01-02 through 2024-08-28), 2380 engineered rows, and 2321 canonical samples. A chronological split assigns 1856 samples to pre-test and 465 to final test, with target dates 2022-10-21 through 2024-08-28. Neural selection uses 1670 training and 186 internal validation samples; tree selection uses TimeSeriesSplit(5) on pre-test. Final test is excluded from selection and early stopping. Metrics below are ordered RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU leads level-price errors and R2 among the four primary models; Random Forest leads direction. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, performs better on level metrics; RMSE is 2.2456766405558195 and DA is 0.21505376344086022%. Findings are descriptive and do not establish universal superiority, architecture causality, statistical significance, or investment utility. Limitations include one equity, period, H+1 horizon, main seed, legacy exposure, and no formal confirmatory test.",
+      "evidence": "Guide P362/P707 one paragraph, max250"
+    },
+    {
+      "body_before": 87,
+      "old": "Kata kunci: NVDA; H+1; LSTM; GRU; XGBoost; Random Forest; evaluasi kronologis.",
+      "new": "Kata kunci: NVDA; H+1; jaringan rekuren; ansambel pohon; evaluasi kronologis.",
+      "evidence": "Guide P723: five keywords"
+    },
+    {
+      "body_before": 96,
+      "old": "Keywords: NVDA; H+1; LSTM; GRU; XGBoost; Random Forest; chronological evaluation.",
+      "new": "Keywords: NVDA; H+1; recurrent networks; tree ensembles; chronological evaluation.",
+      "evidence": "Guide P710: five keywords"
+    },
+    {
+      "body_before": 26,
+      "old": "Telah dipertahankan di depan Panitia Penguji Skripsi Fakultas Ilmu Komputer Universitas Sriwijaya Pada tanggal: [TANGGAL_SIDANG]",
+      "new": "DRAF HALAMAN PENGESAHAN — tanggal, tanda tangan, dan persetujuan belum terverifikasi. Telah dipertahankan di depan Panitia Penguji Skripsi Fakultas Ilmu Komputer Universitas Sriwijaya Pada tanggal: [TANGGAL_SIDANG]",
+      "evidence": "No administrative completion evidence; preserve unsigned template"
+    },
+    {
+      "body_before": 236,
+      "new": "Menurut Murphy (1999), analisis teknikal adalah pendekatan evaluasi sekuritas yang didasarkan pada aktivitas pasar masa lalu, terutama harga dan volume transaksi. Dalam penelitian ini, OHLCV diperkaya dengan indikator teknikal melalui rekayasa fitur (feature engineering). Pilihan representasi ini merupakan bagian dari desain penelitian, bukan jaminan sinyal prediktif atau keuntungan investasi.",
+      "evidence": "Murphy definition only; local canonical25 feature choices, no necessity guarantee"
+    },
+    {
+      "body_before": 365,
+      "new": "Penelitian ini menggunakan KerasTuner untuk menjalankan ruang pencarian yang ditentukan dalam pipeline kanonis. RandomSearch mengevaluasi kombinasi acak berdasarkan validasi internal kronologis. Bergstra dan Bengio (2012) menunjukkan manfaat random search pada kondisi ruang pencarian tertentu; hasil tersebut bukan jaminan efisiensi atau konfigurasi optimal untuk semua masalah.",
+      "evidence": "Frozen run/environment/configuration proves software use; R002 supports conditional random search; open-ended software authors not invented"
+    }
+  ],
+  "reference_actions": [
+    {
+      "reference_id": "R001",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Appel, G., 2005. Technical Analysis: Power Tools for Active Investors. New Jersey: FT Press."
+    },
+    {
+      "reference_id": "R002",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Bergstra, J. dan Y. Bengio, 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(10), hlm. 281–305."
+    },
+    {
+      "reference_id": "R003",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R004",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Bollinger, J., 2001. Bollinger on Bollinger Bands. New York: McGraw-Hill Education."
+    },
+    {
+      "reference_id": "R005",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Breiman, L., 2001. Random forests. Machine Learning, 45(1), hlm. 5–32. https://doi.org/10.1023/A:1010933404324. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R006",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R007",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Chen, T. dan C. Guestrin, 2016. XGBoost: A scalable tree boosting system. Dalam: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, hlm. 785–794. https://doi.org/10.1145/2939672.2939785. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R008",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Cho, K., B. van Merriënboer, C. Gulcehre, D. Bahdanau, F. Bougares, H. Schwenk dan Y. Bengio, 2014. Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation. Dalam: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), hlm. 1724–1734. https://doi.org/10.3115/v1/D14-1179. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R009",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "CLAIM_NEEDS_QUALIFICATION"
+    },
+    {
+      "reference_id": "R010",
+      "action": "REMOVE_CONFIRMED_DUPLICATE",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "DUPLICATE"
+    },
+    {
+      "reference_id": "R011",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Chung, J., C. Gulcehre, K. Cho dan Y. Bengio, 2014. Empirical evaluation of gated recurrent neural networks on sequence modeling. arXiv preprint arXiv:1412.3555. https://doi.org/10.48550/arXiv.1412.3555. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R012",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R013",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Dietterich, T.G., 2000. Ensemble methods in machine learning. Dalam: Multiple Classifier Systems. Lecture Notes in Computer Science, 1857. Springer, hlm. 1–15. https://doi.org/10.1007/3-540-45014-9_1. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R014",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Fama, E.F., 1970. Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), hlm. 383–417. https://doi.org/10.2307/2325486. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R015",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Fischer, T. dan C. Krauss, 2018. Deep learning with long short-term memory networks for financial market predictions. European Journal of Operational Research, 270(2), hlm. 654–669. https://doi.org/10.1016/j.ejor.2017.11.054. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R016",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Gers, F.A., J. Schmidhuber dan F. Cummins, 2000. Learning to forget: Continual prediction with LSTM. Neural Computation, 12(10), hlm. 2451–2471. https://doi.org/10.1162/089976600300015015. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R017",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R018",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Goodfellow, I., Y. Bengio dan A. Courville, 2016. Deep Learning. Cambridge: MIT Press."
+    },
+    {
+      "reference_id": "R019",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R020",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R021",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "He, L., R.A. Levine, J. Fan, J. Beemer dan J. Stronach, 2018. Random forest as a predictive analytics alternative to regression in institutional research. Practical Assessment, Research & Evaluation, 23(1), artikel 1, hlm. 1–16. https://doi.org/10.7275/1wpr-m024. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R022",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Hochreiter, S. dan J. Schmidhuber, 1997. Long short-term memory. Neural Computation, 9(8), hlm. 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R023",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Hartono, J., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE."
+    },
+    {
+      "reference_id": "R024",
+      "action": "REMOVE_CONFIRMED_DUPLICATE",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "DUPLICATE"
+    },
+    {
+      "reference_id": "R025",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R026",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Liu, Y.-H., S.-Y. He dan C.-J. Chen, 2024. POY Price Prediction Model based on XGBoost Algorithm. Dalam: Proceedings of the 2024 15th International Conference on E-business, Management and Economics, hlm. 292–298. https://doi.org/10.1145/3691422.3691447. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R027",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Lo, A.W., 2004. The Adaptive Markets Hypothesis. The Journal of Portfolio Management, 30(5), hlm. 15–29. https://doi.org/10.3905/jpm.2004.442611. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R028",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Malkiel, B.G., 2003. The Efficient Market Hypothesis and Its Critics. Journal of Economic Perspectives, 17(1), hlm. 59–82. https://doi.org/10.1257/089533003321164958. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R029",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R030",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Oliver Muncharaz, J., 2020. Comparing classic time series models and the LSTM recurrent neural network: An application to S&P 500 stocks. Finance, Markets and Valuation, 6(2), hlm. 137–148. https://doi.org/10.46503/ZVBS2781. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R031",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Murphy, J.J., 1999. Technical Analysis of the Financial Markets: A Comprehensive Guide to Trading Methods and Applications. New York: New York Institute of Finance."
+    },
+    {
+      "reference_id": "R032",
+      "action": "REMOVE_CONFIRMED_DUPLICATE",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "DUPLICATE"
+    },
+    {
+      "reference_id": "R033",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "SOURCE_NOT_FOUND"
+    },
+    {
+      "reference_id": "R034",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R035",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Oktaviani, Z., N.A. Kurdhi, Z. Siri dan E. Aruchunan, 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R036",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "SOURCE_NOT_FOUND"
+    },
+    {
+      "reference_id": "R037",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R038",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R039",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "SOURCE_NOT_FOUND"
+    },
+    {
+      "reference_id": "R040",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "reference_id": "R041",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Wilder, J.W., 1978. New Concepts in Technical Trading Systems. Greensboro: Trend Research."
+    },
+    {
+      "reference_id": "R042",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "Willmott, C.J. dan K. Matsuura, 2005. Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance. Climate Research, 30, hlm. 79–82. https://doi.org/10.3354/cr030079. [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R043",
+      "action": "RETAIN_VERIFIED_OR_QUALIFIED",
+      "final_bibliography_entry": "D’souza, A., tanpa tahun. NVidia Price Prediction – LSTM using Keras Tuner. Kaggle. Tersedia di: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R044",
+      "action": "REMOVE_UNUSED_AFTER_CLAIM_REPAIR",
+      "reason": "Guide P424; full original record remains in inventory",
+      "verification_status": "METADATA_CORRECTED"
+    },
+    {
+      "reference_id": "R045",
+      "action": "ADD_NECESSARY_PRIMARY_AUTHORITY",
+      "final_bibliography_entry": "NVIDIA Corporation, 2021. NVIDIA 2021 Stock Split Frequently Asked Questions. Tersedia di: https://investor.nvidia.com/files/doc_downloads/doc_faq/06/21/NVIDIA-2021-Stock-Split-FAQ.pdf [Diakses 2 Oktober 2026]."
+    },
+    {
+      "reference_id": "R046",
+      "action": "ADD_NECESSARY_PRIMARY_AUTHORITY",
+      "final_bibliography_entry": "NVIDIA Corporation, 2024. NVIDIA 2024 Stock Split Frequently Asked Questions – Investors. Tersedia di: https://investor.nvidia.com/files/doc_downloads/2024/05/NVIDIA-2024-Stock-Split-FAQ.pdf [Diakses 2 Oktober 2026]."
+    }
+  ],
+  "abstract_word_counts": {
+    "id": 190,
+    "en": 193
+  },
+  "keywords_each": 5,
+  "sections": 7,
+  "decimal_presentation": "comma, exact precision retained; immutable figures/code unchanged",
+  "legacy_illustrations_removed": [
+    "Gambar II-. Arsitektur Blok Sel Memori LSTM (Ilustrasi legacy; sumber gambar belum terverifikasi.)",
+    "Gambar II-. Proses Bagging pada Random Forest (Ilustrasi legacy; sumber gambar belum terverifikasi.)"
+  ],
+  "final_entries": 26,
+  "added_reference_count": 2,
+  "source_author_rule": "Guide P433: first surname/initials; subsequent initials/surname; all identified authors retained"
+}

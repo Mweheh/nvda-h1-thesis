@@ -1,0 +1,5 @@
+{
+  "start": "2026-10-04T00:51:54.4032356+07:00",
+  "pid": 1884,
+  "reason": "Reuse the already audited unchanged Phase5 Merkle-root history and scan every unique added/changed payload; preserve complete-history coverage"
+}

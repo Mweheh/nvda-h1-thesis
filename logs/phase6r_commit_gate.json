@@ -1,0 +1,13 @@
+{
+  "status": "PASS_READY_FOR_ONE_COMMIT",
+  "branch": "main",
+  "head_parent": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "commit_subject": "Finalize recovered thesis references and sidang manuscript candidate",
+  "security_delta_paths": 12,
+  "staged_status_rows": 585,
+  "full_whitespace_returncode": 2,
+  "applicable_authored_whitespace_returncode": 0,
+  "whitespace_exceptions": "Historical archive/raw recordings plus eight individually reviewed old research/helper EOF blank lines retain exact bytes (phase6r_historical_whitespace_preservation.json). All current authored release docs/helpers checked strictly; Windows CRLF recognized.",
+  "history_rewrite": false,
+  "commit_created": false
+}

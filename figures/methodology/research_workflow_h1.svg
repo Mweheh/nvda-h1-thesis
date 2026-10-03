@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1450" viewBox="0 0 1000 1450"><rect width="100%" height="100%" fill="white"/>
+<rect x="40" y="20" width="640" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="43.260000000000005" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">NVidia_stock_history.csv</text>
+<text x="360.0" y="76.74000000000001" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">raw: 6442 rows</text>
+<rect x="40" y="130" width="640" height="95" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="160.76" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Research period: 2015-01-02 to 2024-08-28</text>
+<text x="360.0" y="194.23999999999998" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">2430 rows</text>
+<rect x="40" y="255" width="640" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="278.26" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Feature engineering: 25 canonical features</text>
+<text x="360.0" y="311.74" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">2380 complete engineered rows</text>
+<rect x="40" y="365" width="640" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="398.26" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Canonical samples: window t-59 ... t (60 x 25)</text>
+<text x="360.0" y="431.74" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Target: Close_(t+1) | 2321 samples</text>
+<rect x="40" y="495" width="640" height="65" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="527.5" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Chronological sample split: 80% / 20%</text>
+<polyline points="360.0,100.0 360.0,130.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,130.000 365.000,117.000 355.000,117.000" fill="#333"/>
+<polyline points="360.0,225.0 360.0,255.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,255.000 365.000,242.000 355.000,242.000" fill="#333"/>
+<polyline points="360.0,335.0 360.0,365.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,365.000 365.000,352.000 355.000,352.000" fill="#333"/>
+<polyline points="360.0,465.0 360.0,495.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,495.000 365.000,482.000 355.000,482.000" fill="#333"/>
+<rect x="40" y="590" width="640" height="65" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="622.5" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">PRE-TEST: 1856 samples</text>
+<polyline points="360.0,560.0 360.0,590.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,590.000 365.000,577.000 355.000,577.000" fill="#333"/>
+<rect x="725" y="580" width="250" height="180" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="850.0" y="623.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">FINAL TEST: 465</text>
+<text x="850.0" y="654.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Target dates:</text>
+<text x="850.0" y="685.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">2022-10-21 to</text>
+<text x="850.0" y="716.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">2024-08-28</text>
+<polyline points="680.0,527.0 850.0,527.0 850.0,580.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="850.000,580.000 855.000,567.000 845.000,567.000" fill="#333"/>
+<rect x="40" y="690" width="305" height="275" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="192.5" y="723.34" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">NEURAL: LSTM / GRU</text>
+<text x="192.5" y="753.1" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Internal chronological split</text>
+<text x="192.5" y="782.86" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Training: 1670 | Valid: 186</text>
+<text x="192.5" y="812.62" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Train-only selection scaling</text>
+<text x="192.5" y="842.38" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">KerasTuner:</text>
+<text x="192.5" y="872.14" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">hyperparameters</text>
+<text x="192.5" y="901.9000000000001" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Internal validation:</text>
+<text x="192.5" y="931.6600000000001" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">duration</text>
+<rect x="375" y="690" width="305" height="275" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="527.5" y="738.22" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">TREE MODELS</text>
+<text x="527.5" y="767.98" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">XGBoost / Random Forest</text>
+<text x="527.5" y="797.74" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Same raw 60 x 25 windows</text>
+<text x="527.5" y="827.5" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Flatten: 1500 columns</text>
+<text x="527.5" y="857.26" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">NO MinMax scaling</text>
+<text x="527.5" y="887.02" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">TimeSeriesSplit(5)</text>
+<text x="527.5" y="916.78" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">Parameter selection</text>
+<polyline points="192.0,655.0 192.0,690.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="192.000,690.000 197.000,677.000 187.000,677.000" fill="#333"/>
+<polyline points="527.0,655.0 527.0,690.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="527.000,690.000 532.000,677.000 522.000,677.000" fill="#333"/>
+<rect x="40" y="1000" width="640" height="65" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="1032.5" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Freeze model configurations / neural durations</text>
+<polyline points="192.0,965.0 192.0,1000.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="192.000,1000.000 197.000,987.000 187.000,987.000" fill="#333"/>
+<polyline points="527.0,965.0 527.0,1000.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="527.000,1000.000 532.000,987.000 522.000,987.000" fill="#333"/>
+<rect x="40" y="1100" width="640" height="105" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="1121.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Final refit: ALL 1856 pre-test samples</text>
+<text x="360.0" y="1152.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Neural: fresh pre-test scalers</text>
+<text x="360.0" y="1183.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Trees: raw windows</text>
+<polyline points="360.0,1065.0 360.0,1100.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,1100.000 365.000,1087.000 355.000,1087.000" fill="#333"/>
+<rect x="40" y="1235" width="640" height="65" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="1267.5" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">One canonical final-test inference</text>
+<polyline points="360.0,1205.0 360.0,1235.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,1235.000 365.000,1222.000 355.000,1222.000" fill="#333"/>
+<polyline points="725.0,670.0 705.0,670.0 705.0,1267.0 680.0,1267.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="680.000,1267.000 693.000,1272.000 693.000,1262.000" fill="#333"/>
+<rect x="40" y="1340" width="640" height="85" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="360.0" y="1365.76" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">RMSE / MAE / MAPE / R2</text>
+<text x="360.0" y="1399.24" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Directional Accuracy | Same 465 target dates</text>
+<polyline points="360.0,1300.0 360.0,1340.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="360.000,1340.000 365.000,1327.000 355.000,1327.000" fill="#333"/>
+<rect x="725" y="940" width="250" height="185" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="850.0" y="977.94" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" dominant-baseline="central" fill="#111">Persistence</text>
+<text x="850.0" y="1005.22" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" dominant-baseline="central" fill="#111">REFERENCE</text>
+<text x="850.0" y="1032.5" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" dominant-baseline="central" fill="#111">BASELINE</text>
+<text x="850.0" y="1059.78" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" dominant-baseline="central" fill="#111">Predicted</text>
+<text x="850.0" y="1087.06" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" dominant-baseline="central" fill="#111">Close_(t+1) = Close_t</text>
+<polyline points="850.0,760.0 850.0,940.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="850.000,940.000 855.000,927.000 845.000,927.000" fill="#333"/>
+<polyline points="850.0,1125.0 992.0,1125.0 992.0,1382.0 680.0,1382.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="680.000,1382.000 693.000,1387.000 693.000,1377.000" fill="#333"/>
+</svg>

@@ -1,3 +1,13 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R current manuscript checkpoint — technical PASS
+
+Use working/SKRIPSI_MASTER_NUMBERED_WORKING.docx or its exact release/SKRIPSI_SIDANG_CANDIDATE.docx/PDF copies. Word/PDF and complete visual QA are 62/62. All six local defects are resolved; all four methodology diagrams have verified content and credits, and all eight frozen result figures are preserved. The final bibliography has 28 entries (26 retained audit identities plus the two methodology implementation sources). Earlier rendering failures, missing illustrations and 26-entry counts below are historical. No reference research or scientific experiment was rerun for final closure.
+
+The manuscript still reports descriptive frozen results and documented evidence limits. Technical release does not establish administrative sidang readiness or supervisor approval of five chapters, inherited headings/spacing or software-product applicability. See FINAL_MANUSCRIPT_QA_RECOVERY.md and ADMIN_READINESS_CHECKLIST.md. Phase 7 has not started.
+<!-- END PHASE6R CURRENT -->
+
+## Historical checkpoint records (superseded by current state above)
+
 # Working manuscript walkthrough — Phase 5
 
 Title remains the v5 title; only working/SKRIPSI_MASTER_WORKING.docx changes. Historical v5 paragraph locators remain in logs/SKRIPSI_FINAL_v5_text.txt. Current navigation uses headings and caption numbers.
@@ -20,3 +30,9 @@ Read methods in order:3.1 target/origin;3.2 counts;3.3 ordered features;3.4 samp
 - One equity/period/H+1/seed, unequal search budgets, overlapping windows and legacy exposure limit generalization. No formal confirmatory significance test or trading-profit evaluation.
 - Page-number/TOC aesthetics remain dependent on the Word environment and faculty formatting requirements. Scientific synchronization does not establish sidang readiness.
 - Phase 6 NOT STARTED.
+
+## Historical Phase 6 manuscript checkpoint
+
+Read the corrected 26-entry bibliography with REFERENCE_VERIFICATION_REPORT.md. Literature claims are conditional; identifying a publication does not establish NVDA performance evidence. The abstracts are single paragraphs with five keywords and exact frozen numbers, with English before Indonesian. Decimal-comma presentation preserves every reported digit.
+
+Valid theory and equations remain. Two illustrations without established attribution were removed from the working manuscript only. Faculty-supported font, spacing, caption, and section repairs are prepared, but Word fields, the current PDF, page flow, and all-page visual review remain blocked. PHASE 6 FAIL; no release exists. Five-chapter, software-product, and signatory approval remain UNKNOWN. Phase 7 has not started.

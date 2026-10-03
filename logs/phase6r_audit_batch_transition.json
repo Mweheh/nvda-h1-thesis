@@ -1,0 +1,6 @@
+{
+  "start": "2026-10-04T00:45:12.8474489+07:00",
+  "pid": 1188,
+  "reason": "Replace repeated per-blob Git launches with one read-only batch read; complete scan remains required",
+  "script": "logs/phase6r_github_precommit_audit.py"
+}

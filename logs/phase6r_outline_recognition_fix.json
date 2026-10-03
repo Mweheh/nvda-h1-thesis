@@ -1,0 +1,6 @@
+{
+  "before_sha256": "ed1477858f3a5e0599437b89fadf2a07f96b5cabf9f807ef3afd16718382e3bd",
+  "after_sha256": "fef4a8c65715ea07eb4d9968af973e6f9759d87e4d6ffd8144808e3159a5a229",
+  "only_change": "New scoped abstractNum15 multiLevelType singleLevel\u2192multilevel; existing numbering definitions and every style unchanged",
+  "status": "NATIVE_DIAGNOSIS_PENDING"
+}

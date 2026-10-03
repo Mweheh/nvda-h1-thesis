@@ -1,0 +1,330 @@
+{
+  "status": "NATIVE_CANDIDATE_REFRESHED_NOT_PDF_PASS",
+  "pages": 62,
+  "WordVersion": "16.0",
+  "tables": [
+    {
+      "firstText": "Pembimbing I\r\u0007",
+      "rows": 4,
+      "startPage": 2,
+      "endPage": 2,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Dekan Fasilkom UNSRI\r\u0007",
+      "rows": 4,
+      "startPage": 2,
+      "endPage": 2,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "No\r\u0007",
+      "rows": 6,
+      "startPage": 34,
+      "endPage": 34,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Tahap\r\u0007",
+      "rows": 9,
+      "startPage": 37,
+      "endPage": 37,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "No.\r\u0007",
+      "rows": 26,
+      "startPage": 38,
+      "endPage": 38,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Wilayah\r\u0007",
+      "rows": 6,
+      "startPage": 40,
+      "endPage": 40,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Wilayah\r\u0007",
+      "rows": 4,
+      "startPage": 40,
+      "endPage": 40,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Parameter\r\u0007",
+      "rows": 6,
+      "startPage": 42,
+      "endPage": 42,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Model / parameter\r\u0007",
+      "rows": 13,
+      "startPage": 43,
+      "endPage": 43,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Parameter\r\u0007",
+      "rows": 7,
+      "startPage": 46,
+      "endPage": 46,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Model\r\u0007",
+      "rows": 13,
+      "startPage": 46,
+      "endPage": 46,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Metrik\r\u0007",
+      "rows": 6,
+      "startPage": 47,
+      "endPage": 47,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Metrik\r\u0007",
+      "rows": 6,
+      "startPage": 50,
+      "endPage": 50,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Model\r\u0007",
+      "rows": 6,
+      "startPage": 52,
+      "endPage": 52,
+      "heightPoints": 0.0
+    },
+    {
+      "firstText": "Keterangan / model\r\u0007",
+      "rows": 9,
+      "startPage": 53,
+      "endPage": 53,
+      "heightPoints": 0.0
+    }
+  ],
+  "contents": [
+    {
+      "code": " TOC \\o \"1-3\" \\h \\z \\u \\b Phase6RMainMatter ",
+      "text": "LEMBAR PENGESAHAN\tii\rHALAMAN PERNYATAAN\tiii\rMOTTO DAN PERSEMBAHAN\tiv\rMotto:\tiv\rPersembahan:\tiv\rKATA PENGANTAR\tiv\rABSTRACT\tvi\rABSTRAK\tvii\rBAB I PENDAHULUAN\tI-1\r1.1 Latar Belakang Masalah\tI-1\r1.2 Rumusan Masalah\tI-2\r1.3 Tujuan Penelitian\tI-2\r1.4 Manfaat Penelitian\tI-2\r1.5 Batasan Masalah\tI-3\r1.6 Sistematika Penulisan\tI-3\r1.7 Dugaan Penelitian dan Batas Inferensi\tI-4\rBAB II TINJAUAN PUSTAKA\tII-1\r2.1 Landasan Teori\tII-1\r2.1.1 Pasar Modal dan Saham\tII-1\r2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)\tII-1\r2.1.3 Konsep Dasar Machine Learning dan Deep Learning\tII-4\r2.1.4 Algoritma Long Short-Term Memory (LSTM)\tII-5\r2.1.5 Algoritma Gated Recurrent Unit (GRU)\tII-8\r2.1.6 Konsep Ensemble Learning\tII-9\r2.1.7 Algoritma Random Forest (RF)\tII-10\r2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)\tII-11\r2.1.9 Optimasi Hyperparameter dengan Keras Tuner\tII-12\r2.1.10 Metrik Evaluasi Kinerja Model\tII-12\r2.1.11 Dasar Pemilihan Algoritma\tII-14\r2.2 Penelitian Terdahulu\tII-15\r2.3 Kerangka Pemikiran\tII-16\rBAB III METODOLOGI PENELITIAN\tIII-1\r3.1 Desain, Objek, dan Kontrak Peramalan\tIII-1\r3.2 Sumber Data dan Tahapan Pembentukan Sampel\tIII-3\r3.3 Rekayasa Fitur dan Informasi yang Tersedia\tIII-3\r3.4 Definisi Sampel Kanonis dan Representasi\tIII-5\r3.5 Pembagian Kronologis dan Isolasi Final Test\tIII-6\r3.6 Preprocessing Khusus Model dan Seleksi Jaringan\tIII-7\r3.7 Seleksi Model Pohon\tIII-8\r3.8 Evaluasi, Persistence, dan Reproduksibilitas\tIII-9\rBAB IV HASIL DAN PEMBAHASAN\tIV-1\r4.1 Audit Data, Cakupan Uji, dan Skala Harga\tIV-1\r4.2 Konfigurasi Final yang Terpilih\tIV-1\r4.3 Perbandingan Empat Model Utama\tIV-2\r4.4 Persistence sebagai Reference Baseline\tIV-6\r4.5 Bias, Distribusi, dan Galat Terbesar\tIV-7\r4.6 Diagnostik Kalender dengan Cakupan Tidak Setara\tIV-8\r4.7 Interpretasi dan Batas Klaim\tIV-10\rBAB V KESIMPULAN DAN SARAN\tV-1\r5.1 Kesimpulan\tV-1\r5.2 Keterbatasan\tV-1\r5.3 Saran\tV-2\rDAFTAR PUSTAKA\tV-3\r"
+    },
+    {
+      "code": " TOC \\o \"1-3\" \\h \\z \\u \\b Phase6RAppendixMatter \\n \"1-3\" ",
+      "text": "LAMPIRAN\rLampiran 1. Tautan Dataset dan Kode Sumber\rLampiran 2. Arsip Seleksi Model\rLampiran 3. Cuplikan Kode Program Utama\r"
+    },
+    {
+      "code": " TOC \\t \"Phase6R Appendix Entry;1\" \\h \\z \\n \"1-1\" ",
+      "text": "Lampiran 1. Tautan Dataset dan Kode Sumber\rLampiran 2. Arsip Seleksi Model\rLampiran 3. Cuplikan Kode Program Utama\r"
+    }
+  ],
+  "focusedParagraphs": [
+    {
+      "text": "3.8 Evaluasi, Persistence, dan Reproduksibilitas\tIII-9",
+      "startPage": 9,
+      "endPage": 9,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "LAMPIRAN",
+      "startPage": 10,
+      "endPage": 10,
+      "lines": 4,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 1. Tautan Dataset dan Kode Sumber",
+      "startPage": 10,
+      "endPage": 10,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 2. Arsip Seleksi Model",
+      "startPage": 10,
+      "endPage": 10,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 3. Cuplikan Kode Program Utama",
+      "startPage": 10,
+      "endPage": 10,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final\tIII-8",
+      "startPage": 12,
+      "endPage": 12,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final\tIII-9",
+      "startPage": 12,
+      "endPage": 12,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 1. Tautan Dataset dan Kode Sumber",
+      "startPage": 13,
+      "endPage": 13,
+      "lines": 3,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 2. Arsip Seleksi Model",
+      "startPage": 13,
+      "endPage": 13,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 3. Cuplikan Kode Program Utama",
+      "startPage": 13,
+      "endPage": 13,
+      "lines": 1,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final",
+      "startPage": 42,
+      "endPage": 42,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final",
+      "startPage": 43,
+      "endPage": 43,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "3.8 Evaluasi, Persistence, dan Reproduksibilitas",
+      "startPage": 43,
+      "endPage": 43,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Prediksi per tanggal, metrik, hiperparameter, dan riwayat seleksi ditetapkan sebelum pembahasan hasil. Analisis Bab IV menggunakan prediksi final yang tersimpan, konfigurasi model terpilih, serta perhitungan metrik pada tanggal target yang sama. Pembahasan menggunakan hasil eksperimen tersebut tanpa pelatihan atau optimasi tambahan.",
+      "startPage": 44,
+      "endPage": 44,
+      "lines": 5,
+      "keepNext": 0,
+      "keepTogether": 0,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "HASIL DAN PEMBAHASAN",
+      "startPage": 45,
+      "endPage": 45,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "LAMPIRAN",
+      "startPage": 60,
+      "endPage": 60,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 1. Tautan Dataset dan Kode Sumber",
+      "startPage": 60,
+      "endPage": 60,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": 0,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 2. Arsip Seleksi Model",
+      "startPage": 61,
+      "endPage": 61,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": -1,
+      "widowControl": -1
+    },
+    {
+      "text": "Lampiran 3. Cuplikan Kode Program Utama",
+      "startPage": 62,
+      "endPage": 62,
+      "lines": 1,
+      "keepNext": -1,
+      "keepTogether": -1,
+      "pageBreakBefore": -1,
+      "widowControl": -1
+    }
+  ],
+  "targetTOC": {
+    "text": "2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)\tII-1\r",
+    "rightIndent": 36.0,
+    "tabPositions": [
+      396.35,
+      442.2,
+      552.75
+    ]
+  },
+  "saved": true,
+  "closed": true,
+  "candidate_sha256": "1d565c55c8f7cbcc3575141038841f023ff3d2654ad8ec2e92630fb2f4ac6aff"
+}

@@ -1,0 +1,90 @@
+ M CLAIM_EVIDENCE_MATRIX.md
+ M DECISIONS.md
+ M FILE_PROVENANCE.md
+ M PAPER_WALKTHROUGH.md
+ M PROJECT_STATE.md
+ M REFERENCES_AUDIT.md
+ M SIDANG_QA.md
+ M working/SKRIPSI_MASTER_WORKING.docx
+?? ADMIN_READINESS_CHECKLIST.md
+?? FACULTY_SOP_AUDIT.md
+?? FINAL_MANUSCRIPT_QA.md
+?? FINAL_MANUSCRIPT_QA_RECOVERY.md
+?? FORMAT_AUDIT.md
+?? PHASE6_RECOVERY_CHANGESET.md
+?? REFERENCE_CLAIM_AUDIT.md
+?? REFERENCE_VERIFICATION_REPORT.md
+?? archive/phase6_failed_layout/
+?? diagram/
+?? logs/phase6_before_blocks.json
+?? logs/phase6_before_text.txt
+?? logs/phase6_clean_reports.py
+?? logs/phase6_close_audit.py
+?? logs/phase6_files_changed.json
+?? logs/phase6_final_status.py
+?? logs/phase6_git_status_short.txt
+?? logs/phase6_inventory.py
+?? logs/phase6_manuscript_changes.json
+?? logs/phase6_manuscript_text.txt
+?? logs/phase6_preconditions.json
+?? logs/phase6_reference_entries.json
+?? logs/phase6_reference_repair_review.md
+?? logs/phase6_reference_research_a.md
+?? logs/phase6_reference_research_b.md
+?? logs/phase6_reference_summary.json
+?? logs/phase6_release_gate.json
+?? logs/phase6_render_progress.txt
+?? logs/phase6_render_word.ps1
+?? logs/phase6_repair_followup.py
+?? logs/phase6_repair_inline.py
+?? logs/phase6_repair_manuscript.py
+?? logs/phase6_repair_recovery.json
+?? logs/phase6_reports.py
+?? logs/phase6_sop/
+?? logs/phase6_sop_research.md
+?? logs/phase6_verification.json
+?? logs/phase6_verify.py
+?? logs/phase6_word_owned_pid.txt
+?? logs/phase6r_add_appendix_list.py
+?? logs/phase6r_added_sources.json
+?? logs/phase6r_appendix_list.json
+?? logs/phase6r_apply_content.py
+?? logs/phase6r_baseline.docx
+?? logs/phase6r_baseline_blocks.json
+?? logs/phase6r_baseline_text.txt
+?? logs/phase6r_bibliography_space_repair.docx
+?? logs/phase6r_bibliography_space_repair.json
+?? logs/phase6r_changes.json
+?? logs/phase6r_correct_empty_list_guard.py
+?? logs/phase6r_diagram_content_independent.md
+?? logs/phase6r_figure_audit.json
+?? logs/phase6r_final_git_diff.patch
+?? logs/phase6r_final_state.json
+?? logs/phase6r_finalize_blocked.py
+?? logs/phase6r_git_status_final.txt
+?? logs/phase6r_graph_query.json
+?? logs/phase6r_manuscript_text.txt
+?? logs/phase6r_partial_post_word_verification.json
+?? logs/phase6r_pre_word_verification.json
+?? logs/phase6r_preconditions.json
+?? logs/phase6r_preserve_restore.py
+?? logs/phase6r_reference_review.md
+?? logs/phase6r_refresh_export_word.ps1
+?? logs/phase6r_render_pages.py
+?? logs/phase6r_repair_boundary_space.py
+?? logs/phase6r_style_diff.json
+?? logs/phase6r_update_progress.py
+?? logs/phase6r_verification.json
+?? logs/phase6r_verify.py
+?? logs/phase6r_verify_partial.py
+?? logs/phase6r_verify_post_word.py
+?? logs/phase6r_word_activation_diagnostic.json
+?? logs/phase6r_word_error.json
+?? logs/phase6r_word_export_blocked.json
+?? logs/phase6r_word_interrupted_attempt.json
+?? logs/phase6r_word_owned_process.json
+?? logs/phase6r_word_progress.txt
+?? logs/phase6r_word_serialization_diagnostic.json
+?? logs/phase6r_word_serialization_diagnostic.py
+?? results/phase6/
+?? semua_gambar_skripsi.zip

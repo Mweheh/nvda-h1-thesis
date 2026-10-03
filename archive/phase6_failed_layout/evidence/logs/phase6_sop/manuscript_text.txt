@@ -1,0 +1,567 @@
+P1 [Normal]: PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST
+P2 [Normal]: 
+P3 [Normal]: 
+P4 [Body Text]: Diajukan sebagai Syarat untuk Menyelesaikan 
+P5 [Body Text]: Pendidikan Program Strata-1 
+P6 [Body Text]: pada Jurusan Teknik Informatika
+P7 [Normal]: 
+P8 [Normal]: Oleh:
+P9 [Normal]: Fathur Achmad Hanafi
+P10 [Normal]: NIM: 09021282025069
+P11 [Normal]: 
+P12 [Normal]: 
+P13 [Normal]: PROGRAM STUDI TEKNIK INFORMATIKA
+P14 [Normal]: FAKULTAS ILMU KOMPUTER
+P15 [Normal]: UNIVERSITAS SRIWIJAYA
+P16 [Normal]: 2026
+P17 [Normal]: 
+P18 [Heading 2]: LEMBAR PENGESAHAN
+P19 [Normal]: PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST
+P20 [Body Text]: 
+P21 [Body Text]: 
+P22 [Body Text]: Disusun Oleh: 
+P23 [Body Text]: FATHUR ACHMAD HANAFI 
+P24 [Body Text]: NIM: 09021282025069
+P25 [Body Text]: 
+P26 [Body Text]: Telah dipertahankan di depan Panitia Penguji Skripsi Fakultas Ilmu Komputer Universitas Sriwijaya Pada tanggal: [TANGGAL_SIDANG]
+P27 [Normal]: 
+P28 [Normal]: 
+P29 [Body Text]: 
+P30 [Heading 1]: HALAMAN PERNYATAAN
+P31 [Body Text]: Yang bertanda tangan di bawah ini:
+P32 [Body Text]:              Nama	 :  Fathur Achmad Hanafi 
+P33 [Heading 4]:              NIM	 :  09021282025069
+P34 [Heading 4]:             Program Studi	 :  Teknik Informatika
+P35 [Normal]:    Judul	 : Perbandingan Algoritma Deep Learning dan Ensemble          Learning untuk Prediksi Harga Saham NVIDIA Corporation:   Studi Komparatif LSTM, GRU, XGBoost, dan Random  Forest
+P36 [Body Text]: 
+P37 [Body Text]: Hasil pengecekan iThenticate/Turnitin: _____%
+P38 [Body Text]: 
+P39 [Body Text]: Menyatakan bahwa skripsi ini merupakan hasil karya sendiri dan bukan hasil penjiplakan atau plagiasi. Apabila ditemukan unsur penjiplakan atau plagiasi dalam laporan ini, maka saya bersedia menerima sanksi akademik dari Universitas Sriwijaya sesuai dengan ketentuan yang berlaku.
+P40 [Body Text]: Demikian pernyataan ini dibuat dengan sebenarnya dan tanpa paksaan dari pihak manapun.
+P41 [Body Text]: Palembang, Juli 2026
+P42 [Body Text]: 
+P43 [Body Text]: 
+P44 [Body Text]: Fathur Achmad Hanafi
+NIM: 09021282025069
+P45 [Body Text]: 
+P46 [Normal]: 
+P47 [Heading 2]: MOTTO DAN PERSEMBAHAN
+P48 [Heading 3]: Motto:
+P49 [Block Text1]: “The best time to plant a tree was 20 years ago. The second best time is now.”
+P50 [Heading 3]: Persembahan:
+P51 [First Paragraph]: Dengan mengucap syukur kepada Allah SWT, skripsi ini penulis persembahkan untuk: 1. Kedua orang tua yang tidak pernah berhenti mendoakan dan mendukung di setiap langkah perjuangan. 2. Bapak/Ibu Dosen Pembimbing yang dengan penuh kesabaran memberikan arahan akademis. 3. Seluruh rekan mahasiswa Teknik Informatika UNSRI angkatan 2020. 4. Diri sendiri, yang tidak pernah menyerah di tengah debugging yang panjang dan melelahkan.
+P52 [Normal]: 
+P53 [Normal]: 
+P54 [Normal]: 
+P55 [Normal]: 
+P56 [Normal]: 
+P57 [Normal]: 
+P58 [Normal]: 
+P59 [Normal]: 
+P60 [Normal]: 
+P61 [Normal]: 
+P62 [Normal]: 
+P63 [Heading 2]: KATA PENGANTAR
+P64 [First Paragraph]: Puji syukur penulis panjatkan ke hadirat Allah SWT, atas segala limpahan rahmat dan hidayah-Nya sehingga penulisan skripsi yang berjudul “Perbandingan Algoritma Deep Learning dan Ensemble Learning untuk Prediksi Harga Saham NVIDIA Corporation: Studi Komparatif LSTM, GRU, XGBoost, dan Random Forest” ini dapat diselesaikan. Skripsi ini disusun sebagai syarat dalam memperoleh gelar Sarjana Komputer (S.Kom) pada Program Studi Teknik Informatika, Fakultas Ilmu Komputer, Universitas Sriwijaya.
+P65 [Body Text]: Dalam proses penyusunannya, penulis menyadari bahwa skripsi ini tidak akan selesai tanpa bantuan dan dukungan dari berbagai pihak. Oleh karena itu, penulis menyampaikan terima kasih yang sebesar-besarnya kepada:
+P66 [Normal]: Bapak Prof. Dr. Erwin, S.Si., M.Si. selaku Dekan Fakultas Ilmu Komputer Universitas Sriwijaya.
+P67 [Normal]: Bapak Hadipurnawan Satria, Ph.D. selaku Ketua Program Studi Teknik Informatika.
+P68 [Normal]: Bapak Samsuryadi, M.Kom., Ph.D dan Ibu Mastura Diana Marieska, S.T., M.T. selaku Dosen Pembimbing Skripsi yang telah meluangkan waktu dan tenaga untuk memberikan bimbingan serta arahan.
+P69 [Normal]: Seluruh Dosen dan Staf Administrasi Fasilkom UNSRI yang telah memberikan ilmu dan pelayanan akademik terbaik.
+P70 [Normal]: Keluarga dan sahabat yang selalu menjadi sumber semangat selama masa perkuliahan.
+P71 [First Paragraph]: Penulis menyadari bahwa karya ini masih jauh dari sempurna. Segala kritik dan saran yang bersifat membangun sangat diharapkan demi perbaikan di masa yang akan datang. Semoga skripsi ini bermanfaat bagi pembaca dan dunia akademis.
+P72 [Body Text]: Indralaya, Juli 2026
+P73 [Body Text]: 
+P74 [Body Text]: Fathur Achmad Hanafi
+P75 [Heading 1]: ABSTRAK
+P76 [Normal]: Penelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk memprediksi harga penutupan harian NVIDIA Corporation (NVDA) satu hari perdagangan ke depan, Close_(t+1), setelah hari t ditutup. Setiap model menggunakan informasi yang sama: jendela 60 hari perdagangan dengan 25 fitur. Dari 6442 baris mentah tahun 1999–2024, periode penelitian 2015-01-02 sampai 2024-08-28 memuat 2430 baris; rekayasa fitur menghasilkan 2380 baris dan 2321 sampel kanonis. Pembagian sampel kronologis menghasilkan 1856 sampel pre-test dan 465 sampel final test bertanggal target 2022-10-21 sampai 2024-08-28. Seleksi jaringan menggunakan 1670 sampel pelatihan dan 186 sampel validasi internal; seleksi model pohon menggunakan TimeSeriesSplit(5) hanya pada pre-test. Final test tidak digunakan untuk pemilihan hiperparameter atau penghentian dini.
+P77 [Normal]: Evaluasi memakai RMSE, MAE, MAPE (%), R2, dan Directional Accuracy (DA, %) dengan nilai aktual serta tanggal target yang sama. Berikut nilai lengkap dari hasil beku, dengan urutan RMSE; MAE; MAPE; R2; DA:
+P78 [Normal]: LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488.
+P79 [Normal]: GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928.
+P80 [Normal]: XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064.
+P81 [Normal]: Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504.
+P82 [Normal]: GRU memperoleh galat level harga agregat terendah dan R2 tertinggi di antara empat model utama pada periode uji ini. Random Forest memiliki DA tertinggi, sehingga keunggulan level harga dan arah perlu dibedakan. Persistence (REFERENCE BASELINE), yang memprediksi Close_(t+1) = Close_t, memiliki metrik level lebih baik daripada keempat model; RMSE-nya 2.2456766405558195 dan DA-nya 0.21505376344086022%. Hasil ini bersifat deskriptif, tidak membuktikan superioritas universal, sebab-akibat arsitektur, atau manfaat investasi. Keterbatasan meliputi satu saham, satu periode, satu horizon H+1, satu seed utama, paparan hasil legacy, dan ketiadaan uji konfirmatori formal.
+P83 [Normal]: Kata kunci: NVDA; H+1; LSTM; GRU; XGBoost; Random Forest; evaluasi kronologis.
+P84 [Heading 1]: ABSTRACT
+P85 [Normal]: This study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA Corporation (NVDA) daily closing-price forecasting one trading day ahead, Close_(t+1), after trading day t has closed. All four models use the same 60-trading-day window and 25 features. The raw dataset contains 6442 rows spanning 1999–2024; the research period, 2015-01-02 through 2024-08-28, contains 2430 rows. Feature engineering leaves 2380 rows and yields 2321 canonical samples. A chronological sample split assigns 1856 samples to the pre-test region and 465 to the final test, whose target dates span 2022-10-21 through 2024-08-28. Neural model selection uses 1670 training and 186 internal validation samples; tree selection uses TimeSeriesSplit(5) within the pre-test region. The final test is excluded from hyperparameter selection and early stopping.
+P86 [Normal]: Evaluation uses RMSE, MAE, MAPE (%), R2, and Directional Accuracy (DA, %) on identical actual values and target dates. Exact frozen results are listed in the order RMSE; MAE; MAPE; R2; DA:
+P87 [Normal]: LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488.
+P88 [Normal]: GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928.
+P89 [Normal]: XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064.
+P90 [Normal]: Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504.
+P91 [Normal]: GRU achieves the lowest aggregate level-price errors and highest R2 among the four primary models on this held-out period. Random Forest leads DA, showing that level-price accuracy and directional accuracy answer different questions. Persistence (REFERENCE BASELINE), predicting Close_(t+1) = Close_t, outperforms all four models on level metrics; its RMSE is 2.2456766405558195 and DA is 0.21505376344086022%. These findings are descriptive and do not establish universal superiority, architecture-family causality, or investment utility. Limitations include one equity, one historical period, one H+1 horizon, one main seed, legacy exposure, and no formal confirmatory significance test.
+P92 [Normal]: Keywords: NVDA; H+1; LSTM; GRU; XGBoost; Random Forest; chronological evaluation.
+P93 [Normal]: DAFTAR ISI
+P94 [toc 2]: LEMBAR PENGESAHAN	2
+P95 [toc 1]: HALAMAN PERNYATAAN	3
+P96 [toc 2]: MOTTO DAN PERSEMBAHAN	4
+P97 [toc 3]: Motto:	4
+P98 [toc 3]: Persembahan:	4
+P99 [toc 2]: KATA PENGANTAR	4
+P100 [toc 1]: ABSTRAK	6
+P101 [toc 1]: ABSTRACT	7
+P102 [toc 1]: BAB I PENDAHULUAN	13
+P103 [toc 2]: 1.1 Latar Belakang Masalah	13
+P104 [toc 2]: 1.2 Rumusan Masalah	14
+P105 [toc 2]: 1.3 Tujuan Penelitian	14
+P106 [toc 2]: 1.4 Manfaat Penelitian	14
+P107 [toc 2]: 1.5 Batasan Masalah	15
+P108 [toc 2]: 1.6 Sistematika Penulisan	16
+P109 [toc 2]: 1.7 Dugaan Penelitian dan Batas Inferensi	16
+P110 [toc 1]: BAB II TINJAUAN PUSTAKA	18
+P111 [toc 2]: 2.1 Landasan Teori	18
+P112 [toc 3]: 2.1.1 Pasar Modal dan Saham	18
+P113 [toc 3]: 2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)	19
+P114 [toc 3]: 2.1.3 Konsep Dasar Machine Learning dan Deep Learning	22
+P115 [toc 3]: 2.1.4 Algoritma Long Short-Term Memory (LSTM)	22
+P116 [toc 3]: 2.1.5 Algoritma Gated Recurrent Unit (GRU)	25
+P117 [toc 3]: 2.1.6 Konsep Ensemble Learning	26
+P118 [toc 3]: 2.1.7 Algoritma Random Forest (RF)	27
+P119 [toc 3]: 2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)	28
+P120 [toc 3]: 2.1.9 Optimasi Hyperparameter dengan Keras Tuner	28
+P121 [toc 3]: 2.1.10 Metrik Evaluasi Kinerja Model	29
+P122 [toc 3]: 2.1.11 Dasar Pemilihan Algoritma	31
+P123 [toc 2]: 2.2 Penelitian Terdahulu	32
+P124 [toc 2]: 2.3 Kerangka Pemikiran	33
+P125 [toc 1]: BAB III METODOLOGI PENELITIAN	34
+P126 [toc 2]: 3.1 Desain, Objek, dan Kontrak Peramalan	34
+P127 [toc 2]: 3.2 Sumber Data dan Tahapan Pembentukan Sampel	34
+P128 [toc 2]: 3.3 Rekayasa Fitur dan Informasi yang Tersedia	35
+P129 [toc 2]: 3.4 Definisi Sampel Kanonis dan Representasi	36
+P130 [toc 2]: 3.5 Pembagian Kronologis dan Isolasi Final Test	37
+P131 [toc 2]: 3.6 Preprocessing Khusus Model dan Seleksi Jaringan	38
+P132 [toc 2]: 3.7 Seleksi Model Pohon	39
+P133 [toc 2]: 3.8 Evaluasi, Persistence, dan Reproduksibilitas	40
+P134 [toc 1]: BAB IV HASIL DAN PEMBAHASAN	41
+P135 [toc 2]: 4.1 Audit Data, Cakupan Uji, dan Skala Harga	41
+P136 [toc 2]: 4.2 Konfigurasi Final yang Terpilih	41
+P137 [toc 2]: 4.3 Perbandingan Empat Model Utama	42
+P138 [toc 2]: 4.4 Persistence sebagai Reference Baseline	46
+P139 [toc 2]: 4.5 Bias, Distribusi, dan Galat Terbesar	47
+P140 [toc 2]: 4.6 Diagnostik Kalender dengan Cakupan Tidak Setara	48
+P141 [toc 2]: 4.7 Interpretasi dan Batas Klaim	50
+P142 [toc 1]: BAB V KESIMPULAN DAN SARAN	51
+P143 [toc 2]: 5.1 Kesimpulan	51
+P144 [toc 2]: 5.2 Keterbatasan	52
+P145 [toc 2]: 5.3 Saran	52
+P146 [toc 2]: DAFTAR PUSTAKA	52
+P147 [toc 2]: LAMPIRAN	56
+P148 [toc 3]: Lampiran 1. Tautan Dataset dan Kode Sumber	56
+P149 [toc 3]: Lampiran 2. Arsip Seleksi Model	56
+P150 [toc 3]: Lampiran 3. Cuplikan Kode Program Utama	56
+P151 [Normal]: 
+P152 [Normal]: DAFTAR GAMBAR
+P153 [table of figures]: Gambar 2.1 Arsitektur Blok Sel Memori LSTM	23
+P154 [table of figures]: Gambar 2.2 Proses Bagging pada Random Forest	27
+P155 [table of figures]: Gambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai REFERENCE BASELINE	44
+P156 [table of figures]: Gambar 4.2 Perbandingan RMSE dan MAE; Persistence sebagai REFERENCE BASELINE	44
+P157 [table of figures]: Gambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE	45
+P158 [table of figures]: Gambar 4.4 Perbandingan R2; Persistence sebagai REFERENCE BASELINE	45
+P159 [table of figures]: Gambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE BASELINE	46
+P160 [table of figures]: Gambar 4.6 Distribusi galat absolut; Persistence sebagai REFERENCE BASELINE	47
+P161 [table of figures]: Gambar 4.7 Galat sepanjang waktu; Persistence sebagai REFERENCE BASELINE	48
+P162 [table of figures]: Gambar 4.8 Ringkasan galat tahunan dengan 49/250/166 tanggal; Persistence sebagai REFERENCE BASELINE	49
+P163 [Normal]: 
+P164 [Normal]: 
+P165 [Normal]: DAFTAR TABEL
+P166 [table of figures]: Tabel 2.1 Matriks Penelitian Terdahulu	32
+P167 [table of figures]: Tabel 3.1 Jumlah baris dan sampel pada pipeline kanonis	34
+P168 [table of figures]: Tabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS	35
+P169 [table of figures]: Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik	36
+P170 [table of figures]: Tabel 3.4 Tanggal target pembagian sampel	37
+P171 [table of figures]: Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final	38
+P172 [table of figures]: Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final	39
+P173 [table of figures]: Tabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih	42
+P174 [table of figures]: Tabel 4.2 Hiperparameter final XGBoost dan Random Forest	42
+P175 [table of figures]: Tabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama	43
+P176 [table of figures]: Tabel 4.4 Metrik Persistence — REFERENCE BASELINE	46
+P177 [table of figures]: Tabel 4.5 Galat absolut terbesar dari analisis prediksi beku	47
+P178 [table of figures]: Tabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial)	48
+P179 [Normal]: 
+P180 [Normal]: 
+P181 [Heading 1]: BAB I PENDAHULUAN
+P182 [Heading 2]: 1.1 Latar Belakang Masalah
+P183 [First Paragraph]: Harga saham berubah dari waktu ke waktu sehingga evaluasi prediksi perlu mempertahankan urutan perdagangan. NVDA digunakan sebagai objek studi kasus historis; penelitian ini tidak mengisolasi penyebab ekonomi perubahan harganya.
+P184 [Body Text]: Akurasi peramalan dapat dinilai sebagai masalah prediksi. Namun, galat prediksi yang rendah tidak otomatis menunjukkan keuntungan transaksi atau kelayakan suatu sistem keputusan investasi; biaya, risiko, dan aturan perdagangan tidak diuji dalam penelitian ini.
+P185 [Body Text]: Oktaviani dkk. (2025) dibahas sebagai penelitian terdahulu mengenai peramalan deret waktu. Relevansi metodologisnya tidak digunakan sebagai bukti bahwa model tertentu pasti unggul pada NVDA; validasi bibliografi lengkap masih menjadi pekerjaan lanjutan.
+P186 [Body Text]: Muncharaz (2020) dibahas sebagai salah satu referensi aplikasi pembelajaran mesin pada saham. Persentase akurasi dari konteks penelitian lain tidak menjadi angka pembanding eksperimen ini karena target, periode, dan evaluasinya berbeda serta klaim persentase tersebut belum terverifikasi dalam audit referensi.
+P187 [Body Text]: Random Forest dipilih sebagai representasi ensemble berbasis bagging. Hasil pada konteks atau dataset lain tidak menjamin hasil pada data dan horizon yang digunakan dalam penelitian ini.
+P188 [Body Text]: XGBoost dipilih sebagai representasi ensemble berbasis boosting. Penelitian terdahulu digunakan sebagai konteks pemilihan metode, bukan sebagai bukti dominasi umum atau hasil eksperimen NVDA ini.
+P189 [Body Text]: Penelitian ini mengisi kebutuhan perbandingan yang jelas target dan informasi masukannya pada satu studi kasus NVDA. Tanpa tinjauan sistematis lengkap, penelitian ini tidak mengklaim bahwa belum pernah ada penelitian serupa. Judul penelitian tetap “Perbandingan Algoritma Deep Learning dan Ensemble Learning untuk Prediksi Harga Saham NVIDIA Corporation: Studi Komparatif LSTM, GRU, XGBoost, dan Random Forest”.
+P190 [Heading 2]: 1.2 Rumusan Masalah
+P191 [First Paragraph]: Berdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian ini adalah sebagai berikut:
+P192 [Normal]: Bagaimana menerapkan LSTM, GRU, XGBoost, dan Random Forest untuk memprediksi Close_(t+1) NVDA satu hari perdagangan ke depan menggunakan informasi yang tersedia sampai setelah penutupan hari t?
+P193 [Normal]: Bagaimana perbandingan deskriptif RMSE, MAE, MAPE, R2, dan Directional Accuracy keempat model pada 465 tanggal target final test yang sama?
+P194 [Normal]: Model manakah yang memperoleh galat level harga terendah dan model manakah yang memperoleh Directional Accuracy tertinggi pada periode uji, serta bagaimana hasil level harga dibandingkan dengan persistence sebagai REFERENCE BASELINE?
+P195 [Heading 2]: 1.3 Tujuan Penelitian
+P196 [First Paragraph]: Adapun tujuan dari penelitian ini adalah:
+P197 [Normal]: Membangun perbandingan empat model dengan target Close_(t+1), horizon H+1, dan jendela fitur 60 hari yang sama serta seleksi model hanya di wilayah pre-test.
+P198 [Normal]: Mendeskripsikan hasil tiap metrik pada final holdout kronologis dan membandingkan level harga dengan persistence tanpa menyimpulkan superioritas universal atau manfaat investasi.
+P199 [Heading 2]: 1.4 Manfaat Penelitian
+P200 [First Paragraph]: Manfaat yang diharapkan dari hasil penelitian ini adalah:
+P201 [Normal]: Bagi Peneliti: Memberikan pengalaman langsung dalam mengaplikasikan ilmu Machine Learning dan analisis Time Series untuk menyelesaikan permasalahan nyata di bidang pasar modal.
+P202 [Normal]: Bagi Akademisi: Menjadi referensi tambahan mengenai perbandingan performa antara kelompok algoritma Deep Learning dan Ensemble Learning pada sektor finansial, khususnya untuk data saham bervolatilitas tinggi.
+P203 [Heading 2]: 1.5 Batasan Masalah
+P204 [First Paragraph]: Agar ruang lingkup penelitian lebih terarah dan terhindar dari penyimpangan, batasan masalah dalam penelitian ini adalah sebagai berikut:
+P205 [Normal]: Data mentah berjumlah 6442 baris (1999-01-22 sampai 2024-08-28). Periode penelitian adalah 2015-01-02 sampai 2024-08-28 dengan 2430 baris; setelah rekayasa fitur tersedia 2380 baris dan 2321 sampel. Dataset lokal berasal dari NVidia_stock_history.csv; verifikasi semantik penyesuaian vendor secara menyeluruh belum dilakukan.
+P206 [Normal]: Masukan adalah 25 fitur kanonis yang dirinci pada Bab III, termasuk Close_t yang sah karena prakiraan dibuat setelah hari t ditutup. Jendela memuat baris t-59 sampai t; target Close_(t+1) berasal dari baris perdagangan berikutnya dan berada di luar jendela. Target_Diff hanya diagnostik, bukan target utama.
+P207 [Normal]: Pemodelan hanya dilakukan menggunakan empat algoritma yang telah ditetapkan, yaitu LSTM, GRU, XGBoost, dan Random Forest.
+P208 [Normal]: Metrik utama adalah RMSE, MAE, MAPE, dan R2; metrik sekunder adalah Directional Accuracy yang membandingkan arah perubahan terhadap Close_t. Persistence merupakan REFERENCE BASELINE, bukan algoritma kelima dalam judul.
+P209 [Normal]: Penelitian tidak melibatkan data sentimen berita, media sosial, maupun variabel makroekonomi eksternal.
+P210 [Heading 2]: 1.6 Sistematika Penulisan
+P211 [First Paragraph]: Untuk memberikan gambaran yang jelas mengenai isi skripsi ini, penulis menyusun sistematika penulisan sebagai berikut:
+P212 [Body Text]: BAB I PENDAHULUAN Bab ini menguraikan latar belakang masalah, rumusan masalah, tujuan penelitian, manfaat penelitian, batasan masalah, dan sistematika penulisan.
+P213 [Body Text]: BAB II TINJAUAN PUSTAKA Bab ini memaparkan kajian teori yang mendasari penelitian, meliputi teori saham, analisis teknikal, konsep Machine Learning dan Deep Learning, algoritma yang digunakan (LSTM, GRU, XGBoost, Random Forest), evaluasi model, penelitian terdahulu, dan kerangka pemikiran.
+P214 [Body Text]: BAB III METODOLOGI PENELITIAN Bab ini menguraikan desain penelitian, sumber data, tahapan penelitian, proses pra-pemrosesan data, pembuatan jendela waktu sekuensial, pembagian data, skenario pemodelan, dan evaluasi kinerja.
+P215 [Body Text]: BAB IV HASIL DAN PEMBAHASAN Bab ini menyajikan hasil eksperimen secara terperinci, grafik perbandingan prediksi, serta analisis mendalam mengenai kinerja masing-masing model berdasarkan metrik yang ditetapkan.
+P216 [Body Text]: BAB V KESIMPULAN DAN SARAN Bab ini merangkum kesimpulan yang ditarik berdasarkan hasil penelitian dan memberikan saran untuk pengembangan penelitian selanjutnya.
+P217 [Heading 2]: 1.7 Dugaan Penelitian dan Batas Inferensi
+P218 [First Paragraph]: Dugaan penelitian berikut digunakan sebagai orientasi perbandingan deskriptif, bukan hipotesis konfirmatori yang diuji dengan statistik inferensial.
+P219 [Normal]: Dugaan kerja: perbedaan representasi dan bias induktif LSTM, GRU, XGBoost, dan Random Forest dapat disertai perbedaan galat pada evaluasi H+1 NVDA yang sama.
+P220 [Normal]: Dugaan tersebut dievaluasi melalui metrik final holdout, dengan memisahkan kinerja level harga dari ketepatan arah. Tidak ada keputusan penerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji konfirmatori formal yang ditetapkan sebelumnya.
+P221 [First Paragraph]: Kebutuhan fakultas untuk mempertahankan format hipotesis H0/H1 perlu ditinjau bersama pembimbing. Apa pun formatnya, kesimpulan penelitian tetap deskriptif dan tidak menyatakan bukti inferensial.
+P222 [Heading 1]: BAB II TINJAUAN PUSTAKA
+P223 [Heading 2]: 2.1 Landasan Teori
+P224 [Heading 3]: 2.1.1 Pasar Modal dan Saham
+P225 [First Paragraph]: Berdasarkan definisi Jogiyanto (2017), pasar modal merupakan sarana bertemunya pihak yang memiliki kelebihan dana (surplus fund) dengan pihak yang memerlukan dana (deficit fund), di mana instrumen finansial utama yang diperdagangkan adalah saham. Saham merupakan bukti kepemilikan proporsional seseorang atas suatu perusahaan publik. Keuntungan dari kepemilikan saham terdiri dari dua jenis: dividen (pembagian laba) dan capital gain (selisih harga beli dan harga jual).
+P226 [Body Text]: Pergerakan harga saham dicatat secara berkala setiap hari bursa dalam format yang dikenal sebagai OHLCV, yaitu Open (harga pembukaan), High (harga tertinggi harian), Low (harga terendah harian), Close (harga penutupan), dan Volume (total lembar saham yang diperdagangkan). Dalam studi prediksi berbasis time-series, target yang paling lazim diprediksi adalah harga penutupan (Close price) karena nilai ini merepresentasikan konsensus akhir antara sentimen pembeli dan penjual dalam satu sesi perdagangan.
+P227 [Body Text]: Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).
+P228 [Heading 3]: 2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)
+P229 [First Paragraph]: Menurut Murphy (1999), analisis teknikal adalah pendekatan evaluasi sekuritas yang didasarkan pada rekam jejak statistik aktivitas pasar masa lalu, terutama variabel harga dan volume transaksi. Dalam pemodelan machine learning, data mentah OHLCV seringkali belum cukup representatif untuk memberikan sinyal prediktif yang memadai. Oleh sebab itu, diperlukan proses rekayasa fitur (feature engineering) dengan mengekstraksi sejumlah indikator teknikal.
+P230 [Body Text]: 1. Simple Moving Average (SMA)
+P231 [Body Text]: SMA merupakan indikator berbasis tren yang menghaluskan fluktuasi harga dengan menghitung rata-rata sederhana harga penutupan selama periode  hari.
+P232 [First Paragraph]: (2.1)
+P233 [Body Text]: 
+P234 [Body Text]: Keterangan: 
+P235 [Body Text]:  	: nilai Simple Moving Average pada periode ke- 
+P236 [Body Text]:  	: harga penutupan pada hari ke- 
+P237 [Body Text]:  	: panjang jendela waktu (window)
+P238 [Body Text]: 2. Exponential Moving Average (EMA)
+P239 [Body Text]: EMA memberikan bobot eksponensial yang lebih besar pada data harga terbaru sehingga lebih responsif terhadap perubahan harga mendadak dibandingkan SMA. Bentuk persamaan matematisnya dirumuskan sebagai berikut: Dengan memberikan penalti atau bobot eksponensial yang menurun (exponentially decreasing weight) pada data historis yang lebih lama, EMA mampu meminimalkan efek kelambatan (lag) yang sering menjadi kelemahan utama pada indikator berbasis moving average (Murphy, 1999).
+P240 [First Paragraph]: (2.2)
+P241 [Body Text]: 
+P242 [Body Text]: Keterangan: 
+P243 [Body Text]:  	: nilai EMA pada hari ke-
+P244 [Body Text]:  	: harga penutupan pada hari ke- 
+P245 [Body Text]:  	: nilai EMA pada hari sebelumnya 
+P246 [Body Text]:  	: panjang periode EMA
+P247 [Body Text]: 3. Relative Strength Index (RSI)
+P248 [Body Text]: RSI adalah osilator momentum yang mengukur kecepatan dan besaran perubahan harga, berayun antara nilai 0 hingga 100. Nilai RSI di atas 70 mengindikasikan kondisi overbought, sedangkan di bawah 30 mengindikasikan oversold (Wilder, 1978). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P249 [First Paragraph]: (2.3)
+P250 [Body Text]: 
+P251 [First Paragraph]: (2.4)
+P252 [Body Text]: 
+P253 [Body Text]: Keterangan: 
+P254 [Body Text]:  	: nilai Relative Strength Index 
+P255 [Body Text]:  	: rasio rata-rata keuntungan terhadap rata-rata kerugian dalam periode   hari
+P256 [Body Text]: 4. Moving Average Convergence Divergence (MACD)
+P257 [Body Text]: MACD adalah indikator momentum berbasis tren yang menunjukkan hubungan antara dua EMA dari pergerakan harga (EMA periode 12 hari dan EMA periode 26 hari). Bentuk persamaan matematisnya dirumuskan sebagai berikut: MACD berosilasi di atas dan di bawah garis nol (centerline), memberikan sinyal teknikal penting seperti crossover dan divergensi yang sering dimanfaatkan untuk mengonfirmasi kekuatan suatu tren (Appel, 2005).
+P258 [First Paragraph]: (2.5)
+P259 [Body Text]: 
+P260 [Body Text]: Keterangan: 
+P261 [Body Text]:  	: nilai Exponential Moving Average periode 12 hari 
+P262 [Body Text]:  	: nilai Exponential Moving Average periode 26 hari
+P263 [Body Text]: 5. Bollinger Bands
+P264 [Body Text]: Bollinger Bands terdiri dari tiga garis yang dibentuk di sekitar SMA, berfungsi sebagai batas volatilitas dinamis (Bollinger, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P265 [First Paragraph]: (2.6)
+P266 [Body Text]: 
+P267 [First Paragraph]: (2.7)
+P268 [Body Text]: 
+P269 [Body Text]: Keterangan: 
+P270 [Body Text]:  	: Simple Moving Average periode 20 hari 
+P271 [Body Text]:  	: standar deviasi harga penutupan pada periode 20 hari yang sama
+P272 [Heading 3]: 2.1.3 Konsep Dasar Machine Learning dan Deep Learning
+P273 [First Paragraph]: Machine Learning (ML) merupakan sub-bidang utama dari kecerdasan buatan (Artificial Intelligence) yang mengembangkan algoritma yang memungkinkan komputer belajar dari data dan membuat keputusan atau prediksi tanpa pemrograman eksplisit. Kasus prediksi harga saham dalam penelitian ini termasuk ke dalam kategori pembelajaran terarah (supervised learning) dengan jenis masalah regresi (memprediksi variabel target kontinu).
+P274 [Body Text]: Deep Learning merupakan bentuk mutakhir dari machine learning yang terinspirasi dari struktur jaringan saraf biologis. Arsitektur ini memiliki banyak lapisan tersembunyi (hidden layers) yang memungkinkannya mengekstraksi representasi fitur secara hierarkis dari data berdimensi tinggi (Goodfellow dkk., 2016).
+P275 [Heading 3]: 2.1.4 Algoritma Long Short-Term Memory (LSTM)
+P276 [First Paragraph]: Recurrent Neural Network (RNN) konvensional seringkali gagal dalam mempelajari deret waktu yang panjang akibat masalah vanishing gradient. Untuk mengatasi kelemahan ini, Hochreiter dan Schmidhuber (1997) memperkenalkan arsitektur Long Short-Term Memory (LSTM) yang dilengkapi dengan sel ingatan (cell state) beserta serangkaian mekanisme gerbang (gates).
+P277 [Body Text]: 
+P278 [Caption]: Gambar 2.1 Arsitektur Blok Sel Memori LSTM
+P279 [Source Code]: 
+P280 [Body Text]: Secara matematis, proses aliran informasi dalam LSTM dirumuskan melalui empat tahapan berikut:
+P281 [Body Text]: Forget Gate — memutuskan informasi mana yang perlu dilupakan dari cell state sebelumnya secara matematis dirumuskan sebagai:
+P282 [First Paragraph]: (2.8)
+P283 [Body Text]: 
+P284 [Body Text]: Keterangan: 
+P285 [Body Text]:  	: keluaran forget gate pada waktu  
+P286 [Body Text]:  	: fungsi aktivasi sigmoid 
+P287 [Body Text]:  	: matriks bobot forget gate 
+P288 [Body Text]:  	: hidden state dari langkah waktu sebelumnya 
+P289 [Body Text]:  	: data input pada langkah waktu  
+P290 [Body Text]:  	: vektor bias forget gate
+P291 [Body Text]: Input Gate dan Candidate Cell — memutuskan informasi baru apa yang akan disimpan secara matematis dirumuskan sebagai:
+P292 [First Paragraph]: (2.9)
+P293 [Body Text]: 
+P294 [First Paragraph]: (2.10)
+P295 [Body Text]: 
+P296 [Body Text]: Keterangan: 
+P297 [Body Text]:  	: keluaran input gate pada waktu  
+P298 [Body Text]:  	: candidate cell state (nilai baru yang dicalonkan untuk disimpan) 
+P299 [Body Text]:  	: matriks bobot masing-masing gerbang
+P300 [Body Text]: Pembaruan Cell State secara matematis dirumuskan sebagai:
+P301 [First Paragraph]: (2.11)
+P302 [Body Text]: 
+P303 [Body Text]: Keterangan: 
+P304 [Body Text]:  	: cell state yang diperbarui pada waktu  
+P305 [Body Text]:  	: cell state dari langkah waktu sebelumnya
+P306 [Body Text]: Output Gate secara matematis dirumuskan sebagai:
+P307 [First Paragraph]: (2.12)
+P308 [Body Text]: 
+P309 [First Paragraph]: (2.13)
+P310 [Body Text]: 
+P311 [Body Text]: Keterangan: 
+P312 [Body Text]:  	: keluaran output gate pada waktu  
+P313 [Body Text]:  	: hidden state baru yang menjadi output sel LSTM
+P314 [Heading 3]: 2.1.5 Algoritma Gated Recurrent Unit (GRU)
+P315 [First Paragraph]: Gated Recurrent Unit (GRU) merupakan penyederhanaan arsitektur LSTM yang diusulkan oleh Cho dkk. (2014). GRU menggabungkan forget gate dan input gate menjadi sebuah update gate tunggal, sehingga kompleksitas komputasi berkurang namun kemampuan menangkap dependensi temporal tetap terjaga.
+P316 [Body Text]: Update Gate secara matematis dirumuskan sebagai:
+P317 [First Paragraph]: (2.14)
+P318 [Body Text]: 
+P319 [Body Text]: Reset Gate secara matematis dirumuskan sebagai:
+P320 [First Paragraph]: (2.15)
+P321 [Body Text]: 
+P322 [Body Text]: Current Memory Content secara matematis dirumuskan sebagai: Kandidat memori ini merangkum informasi potensial terbaru yang akan dimasukkan ke dalam memori utama, di mana proporsi masa lalu yang dipertimbangkan diatur secara langsung oleh hasil aktivasi dari reset gate.
+P323 [First Paragraph]: (2.16)
+P324 [Body Text]: 
+P325 [Body Text]: Final Hidden State secara matematis dirumuskan sebagai: Tahap akhir ini menghitung interpolasi linear antara memori lama dan kandidat memori baru berdasarkan koefisien yang dihasilkan oleh update gate, sehingga model dapat menangkap dependensi jangka pendek dan jangka panjang secara dinamis.
+P326 [First Paragraph]: (2.17)
+P327 [Body Text]: 
+P328 [Body Text]: Keterangan: 
+P329 [Body Text]:  	: keluaran update gate pada waktu , mengontrol seberapa banyak informasi lama dipertahankan . Update gate pada hakikatnya menggabungkan peran dari forget gate dan input gate yang ada pada arsitektur LSTM konvensional, menjadikannya mekanisme utama untuk memutuskan porsi memori masa lalu yang relevan untuk dibawa ke langkah komputasi selanjutnya (Cho dkk., 2014).
+P330 [Body Text]:  	: keluaran reset gate pada waktu , mengontrol relevansi informasi masa lalu . Secara spesifik, reset gate memungkinkan model untuk menjatuhkan atau 'melupakan' status tersembunyi sebelumnya secara drastis jika informasi tersebut dinilai sudah tidak relevan dengan konteks input harga saham yang baru (Chung dkk., 2014).
+P331 [Body Text]:  	: candidate hidden state baru 
+P332 [Body Text]:  	: hidden state akhir GRU pada waktu 
+P333 [Heading 3]: 2.1.6 Konsep Ensemble Learning
+P334 [First Paragraph]: Ensemble Learning adalah paradigma di mana beberapa model prediktif dasar (weak learners) dilatih secara mandiri untuk memecahkan masalah yang sama, kemudian prediksinya digabungkan guna menghasilkan satu keluaran yang lebih akurat (strong learner). Paradigma ini terbagi ke dalam dua strategi utama: Bagging (melatih model secara paralel pada subset data yang berbeda) dan Boosting (melatih model secara sekuensial di mana setiap model baru berfokus memperbaiki kesalahan model sebelumnya). Pendekatan ansambel ini secara statistik terbukti mampu mereduksi varians dan bias secara signifikan (Dietterich, 2000).
+P335 [Heading 3]: 2.1.7 Algoritma Random Forest (RF)
+P336 [First Paragraph]: Random Forest merupakan algoritma berbasis metode Bagging yang membangun sejumlah besar pohon keputusan secara paralel pada subset data yang diambil secara acak (bootstrapping). Prediksi akhir untuk kasus regresi diperoleh dengan merata-ratakan keluaran seluruh pohon (Breiman, 2001). Bentuk persamaan matematisnya dirumuskan sebagai berikut:
+P337 [First Paragraph]: 
+P338 [Caption]: Gambar 2.2 Proses Bagging pada Random Forest
+P339 [First Paragraph]: (2.18)
+P340 [Body Text]: 
+P341 [Body Text]: Keterangan: 
+P342 [Body Text]:  	: nilai prediksi akhir Random Forest 
+P343 [Body Text]:  	: jumlah total pohon keputusan (estimators) dalam hutan 
+P344 [Body Text]:  	: prediksi dari pohon keputusan ke- untuk input 
+P345 [Heading 3]: 2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost)
+P346 [First Paragraph]: Keunggulan utama XGBoost dibandingkan algoritma boosting lainnya terletak pada masuknya suku regularisasi di dalam fungsi objektifnya. Suku regularisasi ini membatasi kompleksitas pohon, sehingga model memiliki ketahanan yang lebih baik terhadap overfitting (Liu dkk., 2024).
+P347 [Body Text]: Fungsi objektif XGBoost () didefinisikan sebagai:
+P348 [First Paragraph]: (2.19)
+P349 [Body Text]: 
+P350 [First Paragraph]: (2.20)
+P351 [Body Text]: 
+P352 [Body Text]: Keterangan: 
+P353 [Body Text]:  	: nilai total fungsi objektif yang diminimumkan 
+P354 [Body Text]:  	: fungsi kerugian antara nilai aktual  dan prediksi  
+P355 [Body Text]:  	: suku regularisasi untuk pohon ke- 
+P356 [Body Text]:  	: parameter penalti untuk setiap daun (leaf) tambahan 
+P357 [Body Text]:  	: jumlah daun dalam pohon 
+P358 [Body Text]:  	: parameter regularisasi L2 
+P359 [Body Text]:  	: norma L2 dari bobot daun pohon
+P360 [Heading 3]: 2.1.9 Optimasi Hyperparameter dengan Keras Tuner
+P361 [First Paragraph]: Performa algoritma deep learning sangat bergantung pada kombinasi hyperparameter yang ditetapkan sebelum proses pelatihan dimulai. Keras Tuner adalah pustaka (library) Python yang mengotomatiskan pencarian kombinasi hyperparameter terbaik. Metode RandomSearch dalam Keras Tuner mengeksplorasi ruang pencarian (search space) secara acak namun terarah, yang terbukti lebih efisien daripada pencarian kisi (grid search) konvensional, khususnya pada ruang parameter berdimensi tinggi. (Chollet, 2015).
+P362 [Heading 3]: 2.1.10 Metrik Evaluasi Kinerja Model
+P363 [First Paragraph]: Empat metrik berikut digunakan untuk mengukur dan membandingkan kinerja model prediktif secara kuantitatif.
+P364 [Body Text]: 1. Root Mean Squared Error (RMSE) yang dirumuskan sebagai berikut: RMSE mengukur akar dari rata-rata kuadrat kesalahan antara nilai prediksi dan aktual. Karena sifat penguadratannya, RMSE memberikan penalti yang lebih besar terhadap kesalahan prediksi yang bernilai ekstrem (outlier), menjadikannya metrik evaluasi yang sangat ketat (Goodfellow dkk., 2016).
+P365 [First Paragraph]: (2.21)
+P366 [Body Text]: 
+P367 [Body Text]: Keterangan: 
+P368 [Body Text]:  	: jumlah total sampel data uji 
+P369 [Body Text]:  	: harga saham aktual pada hari ke- 
+P370 [Body Text]:  	: harga saham hasil prediksi model pada hari ke-
+P371 [Body Text]: 2. Mean Absolute Error (MAE) yang dirumuskan sebagai berikut: Berbeda dengan RMSE, MAE menghitung rata-rata deviasi absolut secara linear tanpa mengkuadratkannya, sehingga memberikan gambaran yang lebih representatif mengenai kesalahan prediksi rata-rata secara seragam tanpa terdistorsi oleh outlier (Willmott dan Matsuura, 2005).
+P372 [First Paragraph]: (2.22)
+P373 [Body Text]: 
+P374 [Body Text]: Keterangan: 
+P375 [Body Text]: variabel mengikuti definisi pada persamaan (2.21).
+P376 [Body Text]: 3. Mean Absolute Percentage Error (MAPE) yang dirumuskan sebagai berikut: MAPE menyajikan nilai kesalahan dalam bentuk persentase relatif terhadap nilai aktual. Metrik ini sangat bermanfaat dalam interpretasi bisnis dan evaluasi lintas aset karena skalanya terbebas dari unit pengukuran asli (Myer, 2020).
+P377 [First Paragraph]: (2.23)
+P378 [Body Text]: 
+P379 [Body Text]: Keterangan: 
+P380 [Body Text]: variabel mengikuti definisi pada persamaan (2.21). 
+P381 [Body Text]: MAPE menyatakan tingkat kesalahan dalam satuan persentase relatif.
+P382 [Body Text]: 4. R-Squared (R² / Koefisien Determinasi)
+P383 [First Paragraph]: (2.24)
+P384 [Body Text]: 
+P385 [Body Text]: Keterangan: 
+P386 [Body Text]:  	: rata-rata dari seluruh nilai harga saham aktual 
+P387 [Body Text]: - Nilai  mendekati 1.0 menunjukkan model mampu menjelaskan hampir seluruh variabilitas data 
+P388 [Body Text]: R2 negatif menunjukkan jumlah kuadrat galat lebih besar daripada pembanding konstan rata-rata nilai aktual pada periode evaluasi. Rata-rata aktual final test tersebut merupakan pembanding matematis dalam definisi R2, bukan prakiraan operasional yang tersedia pada origin. Persistence Close_t digunakan terpisah sebagai acuan H+1 yang sah.
+P389 [Heading 3]: 2.1.11 Dasar Pemilihan Algoritma
+P390 [First Paragraph]: Pemilihan keempat algoritma dalam penelitian ini didasarkan pada pertimbangan ilmiah yang sistematis, bukan semata-mata perbandingan yang sewenang-wenang. Berikut adalah justifikasi masing-masing algoritma:
+P391 [Normal]: LSTM dipilih sebagai model recurrent yang menggunakan memory cell dan gerbang untuk pemrosesan urutan. Teori dan penelitian finansial terkait memberi konteks pemilihan, tetapi bukan bukti bahwa LSTM akan unggul pada eksperimen NVDA ini.
+P392 [Normal]: GRU merupakan alternatif recurrent dengan mekanisme gerbang yang berbeda dari LSTM. Kinerja relatifnya pada NVDA ditentukan secara deskriptif dari hasil beku, bukan diasumsikan dari teori atau studi lain.
+P393 [Normal]: XGBoost merupakan ensemble boosting yang memproses kolom fitur tabular. Dalam penelitian ini setiap posisi lag tetap diwakili kolom tersendiri; hasil aktual tidak menjamin superioritas ataupun kegagalan universal.
+P394 [Normal]: Random Forest dipilih sebagai ensemble bagging untuk dibandingkan dengan boosting XGBoost. Mekanisme penggabungan pohon tidak menjamin bebas overfitting; kinerja dalam penelitian ini ditentukan oleh hasil holdout yang tercatat.
+P395 [First Paragraph]: Secara keseluruhan, kombinasi keempat algoritma ini dirancang untuk merepresentasikan dua paradigma utama yang paling relevan dalam prediksi deret waktu finansial: sequential deep learning (LSTM/GRU) versus tree-based ensemble (XGBoost/RF).
+P396 [Heading 2]: 2.2 Penelitian Terdahulu
+P397 [First Paragraph]: Penelitian terdahulu memegang peranan esensial sebagai bahan rujukan, pembanding, dan tolok ukur kebaruan (novelty) dari penelitian yang dilakukan. Berikut adalah penelitian-penelitian yang relevan.
+P398 [Body Text]: Oktaviani dkk. (2025), sebagaimana tercantum dalam daftar referensi yang diwarisi, digunakan sebagai konteks penelitian peramalan NVDA. Identitas, isi, dan cakupan pembanding sumber ini masih memerlukan verifikasi bibliografi primer; naskah tidak menggunakan hasilnya sebagai bukti kuantitatif eksperimen ini.
+P399 [Body Text]: Muncharaz (2020) dicantumkan dalam konteks perbandingan model deret waktu klasik dan LSTM. Klaim pengurangan galat 85 persen pada versi lama dihilangkan karena belum terverifikasi dan tidak dapat dipindahkan ke target serta periode penelitian ini.
+P400 [Body Text]: Liu, He, dan Chen (2024) dicantumkan sebagai referensi aplikasi XGBoost. Klaim peningkatan generalisasi atau pengurangan overfitting pada penelitian ini tidak diturunkan dari sumber tersebut; verifikasi isi sumber masih diperlukan.
+P401 [Body Text]: He dkk. (2018) dicantumkan sebagai konteks penggunaan Random Forest. Klaim ketangguhan umum atau superioritas atas regresi tidak digunakan untuk menyimpulkan hasil NVDA; rincian sumber perlu diverifikasi pada audit bibliografi lanjutan.
+P402 [Body Text]: Guna memperjelas posisi penelitian ini terhadap penelitian-penelitian sebelumnya, disajikan matriks perbandingan berikut:
+P403 [Caption]: Tabel 2.1 Matriks Penelitian Terdahulu
+P404 [Normal]: 
+P405 [Heading 2]: 2.3 Kerangka Pemikiran
+P406 [First Paragraph]: Kerangka penelitian dimulai dari pengurutan tanggal, penyaringan periode, rekayasa fitur berbasis informasi yang tersedia sampai t, dan pembentukan sampel H+1. Sampel kanonis dibagi kronologis sebelum seleksi model. LSTM/GRU menerima tensor 60×25 dengan scaler yang dipasang hanya pada pelatihan yang relevan; XGBoost/Random Forest menerima jendela yang sama dalam bentuk 1500 kolom tanpa scaling. Pemilihan konfigurasi dilakukan di pre-test, kemudian hasil final test dibandingkan dengan persistence. Alur rinci dan jumlah sampel dijelaskan pada Bab III.
+P407 [Heading 1]: BAB III METODOLOGI PENELITIAN
+P408 [Heading 2]: 3.1 Desain, Objek, dan Kontrak Peramalan
+P409 [Normal]: Penelitian merupakan studi komparatif deskriptif pada data harian NVIDIA Corporation (NVDA). Origin prakiraan adalah setelah hari perdagangan t ditutup, sehingga Open, High, Low, Close, dan Volume hari t telah tersedia. Target utama semua model adalah Target_Close = Close.shift(-1), yaitu Close_(t+1) dari baris perdagangan berikutnya. Horizon H+1 berarti satu hari perdagangan, bukan selalu satu hari kalender. Target_Diff = Target_Close − Close hanya merupakan DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET.
+P410 [Normal]: Model utama adalah LSTM, GRU, XGBoost, dan Random Forest. Persistence digunakan sebagai REFERENCE BASELINE dan tidak mengubah empat algoritma pada judul. Seluruh hasil berasal dari satu eksekusi beku dengan SEED = 42; tidak ada pemilihan ulang setelah pemeriksaan metrik final test.
+P411 [Heading 2]: 3.2 Sumber Data dan Tahapan Pembentukan Sampel
+P412 [Normal]: Sumber operasional adalah berkas lokal NVidia_stock_history.csv yang diarsipkan bersama hash SHA-256. Tautan Kaggle yang dicantumkan pada sumber naskah merupakan keterangan asal, bukan bukti bahwa seluruh semantik penyesuaian vendor telah diperiksa. Tanggal diurutkan secara kronologis dan periode penelitian disaring sebelum rekayasa fitur. Urutan baris mempertahankan hari perdagangan yang tersedia; tidak ada imputasi hari libur menjadi hari perdagangan baru.
+P413 [Caption]: Tabel 3. Jumlah baris dan sampel pada pipeline kanonis
+P414 [Normal]: Angka 6442 tidak menyatakan jumlah baris periode 2015–2024. Pengurangan dari 2430 menjadi 2380 terkait kebutuhan riwayat indikator, lag, dan target berikutnya; jumlah di atas ditelusuri ke run_manifest.json dan audit data Phase 4. Pembagian dilakukan pada sampel yang telah lengkap, bukan dengan membangun definisi target terpisah untuk keluarga algoritma.
+P415 [Heading 2]: 3.3 Rekayasa Fitur dan Informasi yang Tersedia
+P416 [Normal]: FEATURE_COLS memiliki tepat 25 kolom dalam urutan berikut. Indikator rolling/lag memakai hari saat ini dan masa lalu; tidak ada fitur yang mengambil baris masa depan. Sebuah baris fitur dapat merangkum riwayat mentah sebelum t-59, misalnya MA50, sehingga jendela tensor 60 baris tidak berarti seluruh riwayat mentah indikator dibatasi tepat 60 hari. Keempat model tetap memperoleh informasi kanonis yang sama.
+P417 [Caption]: Tabel 3. Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS
+P418 [Normal]: EMA dibahas pada landasan teori dan menjadi bagian operasi MACD, tetapi tidak tercantum sebagai kolom fitur EMA tersendiri dalam FEATURE_COLS. Target_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan tambahan kolom masukan. Tanggal target dibentuk dari tanggal baris perdagangan berikutnya, bukan dari penambahan satu hari kalender.
+P419 [Heading 2]: 3.4 Definisi Sampel Kanonis dan Representasi
+P420 [Normal]: Untuk origin t, satu sampel terdiri atas fitur hari t-59, …, t (60×25), Close_t, tanggal origin t, Close_(t+1), dan tanggal target t+1. Target berada di luar jendela masukan. Array tanggal, current_close_t, dan target_close_t_plus_1 disimpan sejajar sehingga tiap prakiraan dapat dibandingkan pada tanggal yang sama. Data lengkap harus bebas NaN/Inf dan tanggal target meningkat tanpa irisan train/test.
+P421 [Caption]: Tabel 3. Representasi identik secara informasi, berbeda secara bentuk numerik
+P422 [Normal]: LSTM dan GRU menerima tensor tiga dimensi. XGBoost dan Random Forest menerima X_window.reshape(n_samples, 60 × 25) dengan urutan posisi waktu tetap, dari baris tertua ke terbaru. Flattening menghilangkan dimensi sekuens recurrent yang eksplisit, tetapi posisi lag tetap terkode sebagai kolom tabular tersendiri. Operasi ini tidak menghancurkan seluruh informasi kronologis dan tidak menambah informasi bagi suatu keluarga model.
+P423 [Heading 2]: 3.5 Pembagian Kronologis dan Isolasi Final Test
+P424 [Caption]: Tabel 3. Tanggal target pembagian sampel
+P425 [Normal]: Sebanyak 80% sampel pertama menjadi wilayah pre-test dan 20% sisanya final holdout. Di dalam pre-test, 1670 sampel pertama digunakan untuk pelatihan internal jaringan dan 186 sampel terakhir untuk validasi kronologis. Tidak ada pengacakan keanggotaan final holdout atau validasi. Empat model dan persistence dievaluasi pada 465 tanggal target yang sama dan nilai aktual Close_(t+1) yang identik.
+P426 [Normal]: Final test tidak digunakan dalam KerasTuner, validation loss, EarlyStopping, ReduceLROnPlateau, pemilihan epoch, pemilihan arsitektur, atau RandomizedSearchCV. Fit akhir XGBoost memakai n_estimators terpilih dan tidak memiliki final-test eval_set. Prosedur ini mengisolasi seleksi model dalam kode yang diperbaiki, tetapi hasil legacy dan acuan persistence pernah terlihat sebelumnya; evaluasi tidak diklaim sebagai holdout yang sepenuhnya buta.
+P427 [Normal]: Jendela masukan antar-sampel dapat saling tumpang tindih. Pada origin di dalam periode test, data yang telah benar-benar diamati sampai hari t sah digunakan. Ini adalah rangkaian prakiraan H+1 bergulir dengan informasi harian tersedia, bukan prakiraan 465 langkah sekaligus dari satu origin. TimeSeriesSplit memakai gap=0; pemisahan kronologis tidak dimaksudkan sebagai klaim bahwa sampel time series saling independen.
+P428 [Heading 2]: 3.6 Preprocessing Khusus Model dan Seleksi Jaringan
+P429 [Normal]: Pohon menerima jendela mentah tanpa MinMax scaling. Untuk seleksi LSTM/GRU, feature scaler dipasang pada jendela 1670 sampel internal training yang diratakan per baris fitur; target scaler dipasang pada target Close_(t+1) internal training. Validasi hanya ditransformasikan. Setelah hiperparameter dan durasi ditetapkan, scaler baru dipasang pada seluruh 1856 sampel pre-test untuk fit akhir. Test hanya ditransformasikan; nilai hasil transformasi di luar [0,1] dapat terjadi karena clipping tidak digunakan.
+P430 [Normal]: Kedua jaringan terdiri atas dua lapisan recurrent, dropout setelah setiap lapisan, Dense ReLU, dan keluaran linear tunggal. Optimizer Adam, loss Huber, metrik MAE, batch_size=64, dan shuffle=False dipakai. KerasTuner RandomSearch menggunakan delapan trial per model, satu eksekusi per trial, objective val_mae, dan maksimum 50 epoch per trial. Callback memantau val_loss: EarlyStopping patience=15 dengan restore_best_weights dan ReduceLROnPlateau factor=0.5, patience=7.
+P431 [Caption]: Tabel 3. Ruang pencarian jaringan, bukan konfigurasi final
+P432 [Normal]: Setelah konfigurasi dipilih, model seleksi baru digunakan untuk menentukan durasi melalui minimum val_loss dalam pelatihan maksimum 200 epoch. Riwayat yang tersimpan memuat 48 epoch LSTM dan 20 epoch GRU; epoch terpilih adalah 33 dan 5. Ini berbeda dari objective val_mae pada pencarian hiperparameter. Fit akhir memakai jaringan baru dengan durasi tetap tersebut pada seluruh pre-test, tanpa validasi final test dan tanpa callback penghentian dini final test.
+P433 [Heading 2]: 3.7 Seleksi Model Pohon
+P434 [Normal]: XGBoost dan Random Forest menggunakan RandomizedSearchCV pada X_train_flat dan target Close_(t+1) pre-test. TimeSeriesSplit(n_splits=5, gap=0) mempertahankan urutan waktu; scoring adalah neg_root_mean_squared_error. Pencarian XGBoost memiliki 25 kandidat dan Random Forest 20 kandidat. Anggaran delapan trial jaringan, 25 kandidat XGBoost, dan 20 kandidat RF tidak setara; eksperimen ini tidak mengisolasi efek keluarga arsitektur dari pengaruh anggaran pencarian.
+P435 [Caption]: Tabel 3. Ruang pencarian model pohon, bukan konfigurasi final
+P436 [Normal]: Fit akhir XGBoost menggunakan objective reg:squarederror dan tree_method=hist tanpa eval_set. RF memakai bootstrap dengan oob_score=True; OOB merupakan diagnostik bootstrap, bukan kriteria seleksi kronologis. Keduanya memakai n_jobs=-1 dan random_state=42. Parameter terpilih lengkap dilaporkan pada Bab IV.
+P437 [Heading 2]: 3.8 Evaluasi, Persistence, dan Reproduksibilitas
+P438 [Normal]: Dengan y_i = Close_(t+1), p_i = Predicted_Close_(t+1), c_i = Close_t, dan n = 465: RMSE = sqrt((1/n) Σ(p_i − y_i)^2); MAE = (1/n) Σ|p_i − y_i|; MAPE = (100/n) Σ|(p_i − y_i)/y_i|; R2 = 1 − Σ(p_i − y_i)^2/Σ(y_i − mean(y))^2. Harga aktual pada himpunan uji tidak nol. RMSE/MAE menggunakan skala Close sumber, MAPE dan DA dilaporkan dalam persen, dan R2 tidak berdimensi.
+P439 [Normal]: Directional Accuracy = (100/n) Σ I[sign(y_i − c_i) = sign(p_i − c_i)]. Nilai sign adalah −1, 0, atau +1 dan equality memasukkan kasus tidak berubah. Arah tidak dihitung dari selisih antarprediksi bertetangga. Persistence memprediksi p_i = c_i pada tanggal yang sama, sehingga arahnya selalu nol. Nilai DA baseline yang rendah tidak bertentangan dengan galat level harga yang rendah.
+P440 [Normal]: SEED = 42 diterapkan pada random Python, NumPy, TensorFlow/Keras, KerasTuner, XGBoost, Random Forest, dan pencarian acak yang mendukung seed. Reproduksibilitas bersifat best-effort, bukan jaminan bitwise lintas perangkat. Eksekusi beku menggunakan Colab Tesla T4 dengan versi antara lain NumPy 2.1.3, pandas 2.2.3, scikit-learn 1.6.1, TensorFlow 2.20.0, Keras 3.13.2, KerasTuner 1.4.8, XGBoost 3.4.1, dan ta 0.11.0; rincian lengkap tersimpan dalam environment.json dan run_manifest.json.
+P441 [Normal]: Prediksi per tanggal, metrik, hiperparameter, riwayat seleksi, dan hash artefak dibekukan sebelum pembahasan. Analisis Bab IV bersumber dari predictions_final.csv, metrics_final.csv, baseline_metrics.csv, hyperparameters_final.json, dan audit results/phase4. Tidak ada pelatihan atau optimasi baru untuk sinkronisasi naskah.
+P442 [Heading 1]: BAB IV HASIL DAN PEMBAHASAN
+P443 [Heading 2]: 4.1 Audit Data, Cakupan Uji, dan Skala Harga
+P444 [Normal]: Final test berisi 465 target dari 2022-10-21 sampai 2024-08-28. Jumlah, target, dan tanggal identik untuk LSTM, GRU, XGBoost, Random Forest, serta persistence. Pemeriksaan Phase 4 mencocokkan ulang metrik dari prediksi beku, memeriksa keselarasan tanggal dan nilai Close_t, serta memeriksa bahwa hasil tidak berubah. Pembahasan berikut tidak menggunakan angka keluaran legacy.
+P445 [Normal]: Dalam periode penelitian, Close minimum adalah 0.4594532549381256 (2015-01-07), Close maksimum 135.5800018310547 (2024-06-18), dan High maksimum 140.75999450683594. Angka ini menggunakan skala harga dalam berkas sumber; Interpretasi harga dibatasi pada skala seri yang dievaluasi. Observasi Stock Splits mencatat 4.0 pada 2021-07-20 dan 10.0 pada 2024-06-10. FAQ resmi NVIDIA mengonfirmasi pemecahan 4:1 dan 10:1 serta awal perdagangan yang disesuaikan pada tanggal tersebut.
+P446 [Normal]: Seri harga di sekitar tanggal split tidak mengalami penurunan mekanis sebesar pembagi 4 atau 10 dan konsisten dengan representasi historis yang telah disesuaikan terhadap split. Konsistensi tersebut bukan sertifikasi semantik penyesuaian vendor. Detail penyesuaian dividen, volume, mata uang, serta ketersediaan point-in-time belum diverifikasi secara menyeluruh. Sumber pemeriksaan peristiwa adalah FAQ Stock Split NVIDIA 2021 dan FAQ NVIDIA 2024; tautan dan temuan audit dicatat pada arsip bukti penelitian.
+P447 [Heading 2]: 4.2 Konfigurasi Final yang Terpilih
+P448 [Normal]: Tabel 4.1 dan 4.2 menyatakan konfigurasi yang benar-benar dipilih pada wilayah pre-test, berbeda dari ruang pencarian pada Tabel 3.5 dan 3.6. Semua angka disalin dari hyperparameters_final.json; panjang desimal dropout LSTM dipertahankan sesuai representasi floating-point artefak.
+P449 [Caption]: Tabel 4. Hiperparameter final LSTM dan GRU serta epoch terpilih
+P450 [Caption]: Tabel 4. Hiperparameter final XGBoost dan Random Forest
+P451 [Normal]: Jaringan final dilatih ulang pada 1856 sampel pre-test dengan scaler pre-test, 33 epoch untuk LSTM dan 5 untuk GRU. Pohon dilatih pada 1500 kolom yang berasal dari jendela 60×25 tanpa scaling. Pemilihan parameter, durasi, dan fit akhir selesai sebelum evaluasi empat model pada final test; tidak ada final-test early stopping.
+P452 [Heading 2]: 4.3 Perbandingan Empat Model Utama
+P453 [Normal]: Tabel 4.3 menyajikan nilai CSV beku tanpa pembulatan tambahan. RMSE, MAE, dan MAPE lebih kecil lebih baik; R2 dan DA lebih besar lebih baik menurut definisinya. Tidak dibuat skor gabungan atau peringkat tunggal yang menyatukan metrik berbeda.
+P454 [Caption]: Tabel 4. Metrik beku empat model utama pada 465 tanggal target yang sama
+P455 [Normal]: GRU memperoleh RMSE 32.969095097845752, MAE 22.117786850467805, MAPE 28.824069710587651%, dan R2 0.086700172003245202, terbaik di antara model utama pada agregat periode ini. Untuk empat metrik level tersebut, urutan deskriptifnya adalah GRU, LSTM, Random Forest, lalu XGBoost. R2 LSTM dan kedua model pohon negatif; hal ini menjelaskan galat relatif terhadap rata-rata aktual pada definisi R2, bukan sebab kegagalan arsitektur.
+P456 [Normal]: Random Forest memperoleh DA 45.376344086021504%, tertinggi di antara empat model utama, diikuti GRU, XGBoost, dan LSTM. Keunggulan DA RF tidak menjadikan RF terbaik pada galat level harga. Hasil DA juga tidak langsung menunjukkan profitabilitas strategi atau dibandingkan secara inferensial dengan peluang 50%.
+P457 [Normal]: 
+P458 [Caption]: Gambar 4. Harga aktual dan prediksi H+1 empat model; Persistence sebagai REFERENCE BASELINE
+P459 [Normal]: Gambar 4.1 memperlihatkan nilai prediksi pada tanggal target yang sama. Rentang prediksi empat model lebih rendah daripada sebagian besar nilai aktual pada bagian akhir uji. Pola ini merupakan observasi, bukan bukti sebab tertentu.
+P460 [Normal]: 
+P461 [Caption]: Gambar 4. Perbandingan RMSE dan MAE; Persistence sebagai REFERENCE BASELINE
+P462 [Normal]: Gambar 4.2 mendukung pemisahan antara perbandingan empat model utama dan acuan persistence. Jarak galat level terhadap acuan harus tetap dilaporkan.
+P463 [Normal]: 
+P464 [Caption]: Gambar 4. Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE
+P465 [Normal]: Gambar 4.3 menyajikan galat persentase pada aktual yang sama. Perbedaan dengan RMSE dapat terjadi karena normalisasi oleh level harga aktual.
+P466 [Normal]: 
+P467 [Caption]: Gambar 4. Perbandingan R2; Persistence sebagai REFERENCE BASELINE
+P468 [Normal]: Gambar 4.4 menunjukkan bahwa R2 GRU positif kecil, sementara tiga model utama lain negatif; persistence memiliki R2 jauh lebih tinggi pada periode ini.
+P469 [Normal]: 
+P470 [Caption]: Gambar 4. Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE BASELINE
+P471 [Normal]: Gambar 4.5 menampilkan metrik arah dengan origin Close_t yang sejajar. DA persistence rendah karena prakiraannya selalu tidak berubah.
+P472 [Heading 2]: 4.4 Persistence sebagai Reference Baseline
+P473 [Normal]: Persistence tidak merupakan model utama kelima. Pada setiap origin, prediksi Close_(t+1) = Close_t memakai harga terakhir yang telah tersedia. Metrik dihitung oleh fungsi dan pada tanggal yang sama seperti empat model utama.
+P474 [Caption]: Tabel 4. Metrik Persistence — REFERENCE BASELINE
+P475 [Normal]: Persistence memiliki RMSE, MAE, MAPE lebih rendah dan R2 lebih tinggi daripada keempat model utama. Karena perubahan harga H+1 dapat kecil relatif terhadap level harga, prakiraan level yang dekat dengan harga terakhir dapat sangat akurat tanpa menyatakan arah. Actual direction terdiri atas 260 naik, 204 turun, dan satu tidak berubah. Persistence selalu memprediksi perubahan nol sehingga hanya cocok dengan satu tanggal tidak berubah: DA = 100/465 = 0.21505376344086022%. Ini bukan kontradiksi antara level harga dan arah, melainkan perbedaan sasaran metrik.
+P476 [Heading 2]: 4.5 Bias, Distribusi, dan Galat Terbesar
+P477 [Normal]: Galat bertanda didefinisikan p_i − y_i, sehingga nilai negatif berarti underprediction. Rata-rata galat LSTM −25.114885863437447, GRU −22.04321822299752, XGBoost −29.053942914162914, dan Random Forest −28.836539416152515; persistence −0.24299161357264362. Angka berasal dari diagnostic_summary.csv, bukan dari penjelasan kausal.
+P478 [Normal]: 
+P479 [Caption]: Gambar 4. Distribusi galat absolut; Persistence sebagai REFERENCE BASELINE
+P480 [Normal]: Gambar 4.6 menunjukkan sebaran galat, sehingga rerata agregat tidak menjadi satu-satunya ringkasan. Distribusi empat model utama memuat galat besar pada sebagian tanggal; bentuk sebaran tidak mengidentifikasi penyebab ekonomi atau arsitektur.
+P481 [Caption]: Tabel 4. Galat absolut terbesar dari analisis prediksi beku
+P482 [Normal]: 
+P483 [Caption]: Gambar 4. Galat sepanjang waktu; Persistence sebagai REFERENCE BASELINE
+P484 [Normal]: Gambar 4.7 menunjukkan galat lebih besar pada sebagian bagian akhir periode uji. Rentang level harga yang berbeda merupakan penjelasan yang mungkin, tetapi tidak diuji sebagai penyebab. Analisis ini tidak memisahkan pengaruh target, scaling, konfigurasi, arsitektur, dan periode.
+P485 [Heading 2]: 4.6 Diagnostik Kalender dengan Cakupan Tidak Setara
+P486 [Normal]: Kelompok kalender 2022 hanya memuat 49 tanggal sejak 2022-10-21; 2023 memuat 250 tanggal dan mencakup tahun kalender penuh di dalam test; 2024 hanya memuat 166 tanggal sampai 2024-08-28. Kelompok tersebut memiliki cakupan tidak setara, sehingga tidak diperlakukan sebagai tiga replikasi eksperimen yang setara.
+P487 [Caption]: Tabel 4. Cakupan dan diagnostik RMSE tahun 2024 (parsial)
+P488 [Normal]: 
+P489 [Caption]: Gambar 4. Ringkasan galat tahunan dengan 49/250/166 tanggal; Persistence sebagai REFERENCE BASELINE
+P490 [Normal]: Gambar 4.8 bersumber dari metrics_by_year.csv. Pohon lebih baik daripada jaringan pada bagian 2022; GRU memiliki RMSE utama terendah pada 2023 dan 2024. Pada 2023, MAPE pohon lebih baik daripada LSTM. Karena itu, keunggulan agregat jaringan tidak sama dengan keunggulan pada setiap subperiode dan setiap metrik.
+P491 [Normal]: Pada 2024, DA keempat model utama sama, 43.373493975903614%. Persistence tetap memiliki galat level paling rendah pada setiap kelompok kalender. Tidak ada klaim bahwa pergeseran ini disebabkan oleh rezim pasar, split, atau karakter arsitektur tertentu; perbedaan periode hanya dilaporkan sebagai diagnostik deskriptif.
+P492 [Heading 2]: 4.7 Interpretasi dan Batas Klaim
+P493 [Normal]: Target pre-test maksimum adalah 33.32164764404297, sedangkan maksimum aktual final test adalah 135.5800018310547; 317 target test berada di atas maksimum pre-test. Maksimum prediksi LSTM 42.82941436767578, GRU 50.020145416259766, XGBoost 30.595848083496094, dan RF 29.95431334177653. Ini konsisten dengan keterbatasan mengikuti level yang lebih tinggi pada eksperimen ini, tetapi tidak membuktikan bahwa flattening, ketidakmampuan extrapolation pohon, atau suatu arsitektur merupakan satu-satunya sebab.
+P494 [Normal]: Jaringan secara eksplisit memproses tensor temporal dan pohon memproses kolom lag-position-specific; bias induktif keduanya berbeda. Eksperimen tidak memiliki ablation atau anggaran pencarian setara untuk mengisolasi sebab perbedaan keluarga. Tidak dilakukan uji konfirmatori formal atau koreksi pengujian multipel. Pembahasan mengikuti Path A deskriptif: hasil menjawab performa pada dataset, konfigurasi, dan periode ini saja.
+P495 [Heading 1]: BAB V KESIMPULAN DAN SARAN
+P496 [Heading 2]: 5.1 Kesimpulan
+P497 [Normal]: Pertama, empat algoritma berhasil dibandingkan untuk prakiraan harian NVDA H+1, Close_(t+1), setelah penutupan hari t, dengan jendela fitur identik 60×25 dan 2321 sampel kanonis. Sebanyak 1856 sampel digunakan sebagai wilayah pre-test dan 465 sebagai final holdout bertanggal target 2022-10-21 sampai 2024-08-28. Pohon memakai 1500 kolom hasil flattening jendela yang sama; Target_Diff tidak menjadi target utama.
+P498 [Normal]: Kedua, GRU memperoleh RMSE 32.969095097845752, MAE 22.117786850467805, MAPE 28.824069710587651%, dan R2 0.086700172003245202, terbaik pada agregat empat model utama. Pernyataan ini terbatas pada periode test dan metrik level harga yang digunakan. Hasil tidak menetapkan superioritas universal deep learning atau membuktikan sebab arsitektur.
+P499 [Normal]: Ketiga, Random Forest memiliki DA tertinggi di antara model utama, 45.376344086021504%. Ini menjawab pertanyaan arah secara terpisah dari level harga. Persistence sebagai REFERENCE BASELINE memiliki RMSE 2.2456766405558195, MAE 1.3670465079686975, MAPE 2.3847026994850262%, dan R2 0.99576265559352262, lebih baik pada level harga daripada empat model, dengan DA 0.21505376344086022% karena selalu memprediksi tidak berubah. Tidak ada model yang dinyatakan sebagai sistem investasi yang terbukti menguntungkan.
+P500 [Normal]: Keempat, hasil kalender dan galat per tanggal menunjukkan perbedaan kinerja antarbagian periode yang tidak seragam. Kesimpulan tidak menyatakan penerimaan H1, penolakan H0, atau signifikansi inferensial. Format dugaan penelitian dapat ditinjau pembimbing bila fakultas meminta format H0/H1, tanpa mengubah batas bukti deskriptif.
+P501 [Heading 2]: 5.2 Keterbatasan
+P502 [Normal]: Cakupan dibatasi satu equity NVDA, satu periode historis, satu horizon H+1, fitur teknikal/historis harga, dan satu seed utama. Anggaran pencarian antar-model tidak setara. Jendela time series bertumpang tindih dan kelompok tahun tidak memiliki cakupan sama. Paparan hasil legacy dan persistence menghalangi klaim evaluasi yang sepenuhnya buta. Tidak ada uji konfirmatori formal. Semantik penyesuaian vendor, termasuk dividen/volume dan ketersediaan point-in-time, belum sepenuhnya diverifikasi. Akurasi harga tidak mencakup biaya transaksi, risiko, atau keuntungan perdagangan.
+P503 [Heading 2]: 5.3 Saran
+P504 [Normal]: Penelitian lanjutan dapat menguji ketahanan pada saham, periode, horizon, atau seed tambahan dengan kontrak serta holdout baru yang ditetapkan sebelum hasil diamati. Anggaran seleksi yang sebanding dan ablation terencana diperlukan bila tujuan berikutnya adalah memisahkan pengaruh representasi, scaling, dan keluarga model. Persistence tetap perlu dipertahankan sebagai acuan sederhana yang sah.
+P505 [Normal]: Jika inferensi statistik dibutuhkan, prosedur perbandingan untuk galat time series yang saling bergantung perlu dipraspesifikasi, disertai batas interpretasi dan penanganan banyak perbandingan. Verifikasi vendor serta bibliografi perlu dituntaskan sebelum finalisasi akademik. Rekomendasi ini tidak mengubah eksperimen beku dan tidak menjadi pelatihan tambahan pada fase sinkronisasi naskah.
+P506 [Heading 2]: DAFTAR PUSTAKA
+P507 [Normal]: Appel, G., 2005. Technical Analysis: Power Tools for Active Investors. New Jersey: FT Press.
+P508 [Normal]: Bergstra, J. dan Bengio, Y., 2012. Random search for hyper-parameter optimization. Journal of Machine Learning Research, 13(2), hlm. 281–305.
+P509 [First Paragraph]: Biau, G., 2012. Analysis of a random forest model. Journal of Machine Learning Research, 13, hlm. 1063–1095.
+P510 [Body Text]: Bollinger, J., 2001. Bollinger on Bollinger Bands. New York: McGraw-Hill Education.
+P511 [Body Text]: Breiman, L., 2001. Random forests. Machine Learning, 45(1), hlm. 5–32.
+P512 [Normal]: Cerqueira, V. dkk., 2020. Evaluating time series forecasting models: An empirical study on performance estimation methods. Machine Learning, 109(11), hlm. 1997–2028.
+P513 [Body Text]: Chen, T. dan Guestrin, C., 2016. XGBoost: A scalable tree boosting system. Dalam: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, hlm. 785–794.
+P514 [Body Text]: Cho, K. dkk., 2014. Learning phrase representations using RNN encoder-decoder for statistical machine translation. Dalam: Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP), hlm. 1724–1734.
+P515 [Body Text]: Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras [Diakses 1 Agustus 2024].
+P516 [Normal]: Chollet, F., 2015. Keras: Deep Learning for humans. [daring] Tersedia di: https://github.com/keras-team/keras.
+P517 [Normal]: Chung, J., Gulcehre, C., Cho, K. dan Bengio, Y., 2014. Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling. arXiv preprint arXiv:1412.3555.
+P518 [Normal]: Dickey, D.A. dan Fuller, W.A., 1979. Distribution of the Estimators for Autoregressive Time Series with a Unit Root. Journal of the American Statistical Association, 74(366), hlm. 427-431.
+P519 [Normal]: Dietterich, T.G., 2000. Ensemble Methods in Machine Learning. Dalam: Multiple Classifier Systems. Springer, hlm. 1-15.
+P520 [Body Text]: Fama, E.F., 1970. Efficient capital markets: A review of theory and empirical work. The Journal of Finance, 25(2), hlm. 383–417.
+P521 [Body Text]: Fischer, T. dan Krauss, C., 2018. Deep learning with long short-term memory networks for financial market predictions. European Journal of Operational Research, 270(2), hlm. 654–669.
+P522 [Body Text]: Gers, F.A., Schmidhuber, J. dan Cummins, F., 2000. Learning to forget: Continual prediction with LSTM. Neural Computation, 12(10), hlm. 2451–2471.
+P523 [Body Text]: Gholamy, A., Kreinovich, V. dan Kosheleva, O., 2018. Why 70/30 or 80/20 Relation Between Training and Testing Sets: A Pedagogical Explanation. Texas: University of Texas at El Paso.
+P524 [Body Text]: Goodfellow, I., Bengio, Y. dan Courville, A., 2016. Deep Learning. Cambridge: MIT Press.
+P525 [Normal]: Gu, S., Kelly, B. dan Xiu, D., 2020. Empirical Asset Pricing via Machine Learning. The Review of Financial Studies, 33(5), hlm. 2223-2273.
+P526 [Normal]: Han, J., Kamber, M. dan Pei, J., 2011. Data Mining: Concepts and Techniques. Edisi ke-3. Waltham: Morgan Kaufmann.
+P527 [Body Text]: He, X. dkk., 2018. Random forest as a predictive analytics alternative to regression. Journal of Big Data Analytics, 5(1), hlm. 1–25.
+P528 [Body Text]: Hochreiter, S. dan Schmidhuber, J., 1997. Long short-term memory. Neural Computation, 9(8), hlm. 1735–1780.
+P529 [Body Text]: Jogiyanto, H., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.
+P530 [Normal]: Jogiyanto, H.M., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.
+P531 [Normal]: LeCun, Y., Bengio, Y. dan Hinton, G., 2015. Deep Learning. Nature, 521(7553), hlm. 436-444.
+P532 [Body Text]: Liu, S., He, J. dan Chen, H., 2024. POY price prediction model based on XGBoost algorithm. International Journal of Computer Science, 21(2), hlm. 44–58.
+P533 [Normal]: Lo, A.W., 2004. The Adaptive Markets Hypothesis. The Journal of Portfolio Management, 30(5), hlm. 15-29.
+P534 [Normal]: Malkiel, B.G., 2003. The Efficient Market Hypothesis and Its Critics. The Journal of Economic Perspectives, 17(1), hlm. 59-82.
+P535 [Body Text]: Mehtab, S. dan Sen, J., 2020. Stock price prediction using CNN and LSTM-based deep learning models. Dalam: Proceedings of the 2020 International Conference on Decision Aid Sciences, hlm. 1–5.
+P536 [Body Text]: Muncharaz, J.C., 2020. Comparing classic time series models and the LSTM recurrent neural network. Finance Research Letters, 32, hlm. 101–112.
+P537 [Body Text]: Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.
+P538 [Normal]: Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.
+P539 [Normal]: Myer, P., 2020. Business Forecasting with Machine Learning. Wiley.
+P540 [Normal]: Nelson, C.R. dan Plosser, C.I., 1982. Trends and Random Walks in Macroeconomic Time Series: Some Evidence and Implications. Journal of Monetary Economics, 10(2), hlm. 139-162.
+P541 [Body Text]: Oktaviani, R. dkk., 2025. Forecasting NVIDIA stock prices using LSTM and random forest: A comparative study with XAI-based KernelSHAP interpretation. Journal of Computational Finance, 28(1), hlm. 1–24.
+P542 [Body Text]: Rahman, A. dkk., 2021. A hybrid LSTM-GRU model for stock price prediction. IEEE Access, 9, hlm. 45671–45683.
+P543 [Body Text]: Sezer, O.B., Gudelek, M.U. dan Ozbayoglu, A.M., 2020. Financial time series forecasting with deep learning: A systematic literature review 2005–2019. Applied Soft Computing, 90, 106181.
+P544 [Body Text]: Siami-Namini, S. dan Namin, A.S., 2018. Forecasting economics and financial time series: ARIMA vs. LSTM. Dalam: Proceedings of the IEEE International Conference on Machine Learning and Applications, hlm. 1–9.
+P545 [Body Text]: Smith, J. dkk., 2022. Forecasting copper price with machine learning algorithms. Resources Policy, 75, hlm. 102–115.
+P546 [Normal]: Sugiyono, 2019. Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Bandung: Alfabeta.
+P547 [Body Text]: Wilder, J.W., 1978. New Concepts in Technical Trading Systems. Greensboro: Trend Research.
+P548 [Normal]: Willmott, C.J. dan Matsuura, K., 2005. Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance. Climate Research, 30(1), hlm. 79-82.
+P549 [Body Text]: Yahoo Finance, 2024. NVIDIA Corporation (NVDA) historical data. [daring] Tersedia di: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner [Diakses 28 Agustus 2024].
+P550 [Body Text]: Zhang, L. dkk., 2020. Stock price prediction method based on XGBoost algorithm. Journal of Finance and Data Science, 6(1), hlm. 1–15.
+P551 [Normal]: 
+P552 [Normal]: 
+P553 [Heading 2]: LAMPIRAN
+P554 [Heading 3]: Lampiran 1. Tautan Dataset dan Kode Sumber
+P555 [First Paragraph]: Sumber operasional: NVidia_stock_history.csv. Arsip reproduksi: working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb, results/run_manifest.json, results/environment.json, dan hash artefak pada FILE_PROVENANCE.md. Tautan asal Kaggle pada naskah tidak menggantikan verifikasi data lokal.
+P556 [Heading 3]: Lampiran 2. Arsip Seleksi Model
+P557 [First Paragraph]: Hasil trial KerasTuner dan CV pohon serta riwayat pemilihan durasi tersimpan pada results/model_selection/. Konfigurasi yang terpilih tercatat pada results/hyperparameters_final.json; tidak digunakan tangkapan hasil legacy sebagai bukti baru.
+P558 [Heading 3]: Lampiran 3. Cuplikan Kode Program Utama
+P559 [First Paragraph]: Cuplikan berikut memperlihatkan kontrak target dan representasi yang digunakan; parameter final tercantum pada Tabel 4.1 dan 4.2. Cuplikan bukan hasil eksekusi baru.
+P560 [Source Code]: Target_Close = Close.shift(-1)
+Target_Diff = Target_Close - Close  # diagnostic only
+# Each canonical window: FEATURE_COLS at t-59 ... t
+# Target: Close_(t+1), next trading-row date, outside window
+X_flat = X_window.reshape(n_samples, 60 * 25)
+# Neural: train-only scaling; trees: raw windows
+# Final holdout is excluded from every selection/early-stop fit.

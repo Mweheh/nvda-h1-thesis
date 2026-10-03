@@ -1,0 +1,9 @@
+{
+  "status": "BLOCKED",
+  "stage": "exporting_pdf",
+  "native_word_process_present": false,
+  "pdf_created": false,
+  "reason": "Native export did not return; no WINWORD process remained in the verified process inventory.",
+  "helper_process_id": 10740,
+  "checked_at": "2026-10-03T02:34:34.4359963+07:00"
+}

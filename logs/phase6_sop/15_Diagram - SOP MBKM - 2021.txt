@@ -1,0 +1,60 @@
+
+=== PAGE 1 ===
+SOP Pendaftaran MBKM – Program Studi Teknik Informatika 2021SOP Pendaftaran MBKM – Program Studi Teknik Informatika 2021
+MahasiswaMahasiswa Dosen PADosen PA JurusanJurusan AdminAdmin
+Mempelajari 
+Program MBKM
+(1)
+Start
+Konsultasi 
+Keikutsertaan
+(2)
+Menghubungi 
+Sekretaris Jurusan
+(3)
+Memberi Rekomendasi 
+MK Konversi
+(4)
+Meneruskan Info 
+MK Konversi
+(5)
+Memutuskan 
+Keikutsertaan
+(6)
+Keputusan 
+Keikutsertaan
+Mengisi Form 
+Pendaftaran
+(8)
+Menerima Form 
+Pendaftaran
+(9)
+Mendaftar MBKM 
+seusai aturan
+(7)
+End
+Ya
+Tidak
+Keputusan 
+Penerimaan
+Mengusulkan 
+Penerbitan SK Konversi
+(10)
+Mengambil MK 
+Konversi pada Simak
+(11)
+Mengikuti Program 
+MBKM
+(12)
+Menyerahkan nilai 
+& sertifikat MBKM
+(13)
+Menerima 
+Sertifikat & Nilai
+(14)Menentukan Nilai MK 
+Konversi
+(15)
+Input nilai ke 
+Simak 
+(16)
+YaTidak

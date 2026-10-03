@@ -1,0 +1,148 @@
+{
+  "query": "Canonical LSTM Random Forest source basis",
+  "vocabulary_matches": [
+    {
+      "id": "daftar_referensi_lengkap_muncharaz_2020",
+      "label": "Unverified catalogue entry: Muncharaz time-series LSTM 2020",
+      "author": null,
+      "captured_at": null,
+      "community": 0,
+      "community_name": "Reference catalogue",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "unverified catalogue entry: muncharaz time-series lstm 2020",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 197\u2013201",
+      "source_url": null
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_lstm",
+      "label": "LSTM",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Temporal sequence targets",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "lstm",
+      "source_file": "Panduan_Lengkap_ML_NVDA.html",
+      "source_location": "lines 1331\u20131367",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_fischer_krauss_2018",
+      "label": "Catalogue entry: Fischer Krauss financial-market LSTM 2018",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Temporal sequence targets",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: fischer krauss financial-market lstm 2018",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 141\u2013146",
+      "source_url": null
+    },
+    {
+      "id": "panduan_lengkap_ml_nvda_random_forest",
+      "label": "Random Forest",
+      "author": null,
+      "captured_at": null,
+      "community": 3,
+      "community_name": "Legacy flat targets",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "random forest",
+      "source_file": "Panduan_Lengkap_ML_NVDA.html",
+      "source_location": "lines 1703\u20131714",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_breiman_2001",
+      "label": "Catalogue entry: Breiman Random Forests 2001",
+      "author": null,
+      "captured_at": null,
+      "community": 3,
+      "community_name": "Legacy flat targets",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: breiman random forests 2001",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 129\u2013134",
+      "source_url": null
+    }
+  ],
+  "one_hop_links": [
+    {
+      "source": "daftar_referensi_lengkap_catalogue",
+      "target": "daftar_referensi_lengkap_breiman_2001",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 129\u2013134",
+      "weight": 1.0
+    },
+    {
+      "source": "daftar_referensi_lengkap_catalogue",
+      "target": "daftar_referensi_lengkap_fischer_krauss_2018",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 141\u2013146",
+      "weight": 1.0
+    },
+    {
+      "source": "daftar_referensi_lengkap_catalogue",
+      "target": "daftar_referensi_lengkap_muncharaz_2020",
+      "relation": "cites",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 197\u2013201",
+      "weight": 1.0
+    },
+    {
+      "source": "panduan_lengkap_ml_nvda_lstm",
+      "target": "panduan_lengkap_ml_nvda_sequence_target",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Panduan_Lengkap_ML_NVDA.html",
+      "source_location": "line 1764",
+      "weight": 1.0
+    },
+    {
+      "source": "panduan_lengkap_ml_nvda_random_forest",
+      "target": "panduan_lengkap_ml_nvda_flat_target",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "Panduan_Lengkap_ML_NVDA.html",
+      "source_location": "lines 1089 and 2305\u20132306",
+      "weight": 1.0
+    },
+    {
+      "source": "daftar_referensi_lengkap_breiman_2001",
+      "target": "panduan_lengkap_ml_nvda_random_forest",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 129\u2013134",
+      "weight": 1.0
+    },
+    {
+      "source": "daftar_referensi_lengkap_fischer_krauss_2018",
+      "target": "panduan_lengkap_ml_nvda_lstm",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 142\u2013146",
+      "weight": 1.0
+    }
+  ],
+  "limitation": "Catalogue graph does not validate frozen code or new diagrams."
+}

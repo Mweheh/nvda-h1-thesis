@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,re,hashlib
+R=Path('E:/Thesis');a=json.loads((R/'logs/phase6r_github_precommit_audit.json').read_text());rx=re.compile(rb'(?i)\b(?:api[_-]?key|access[_-]?token|auth[_-]?token|client[_-]?secret|password|passwd|secret[_-]?key|authorization)\s*["\x27]?\s*[:=]\s*["\x27]([^"\x27\r\n]{6,200})["\x27]');out=[]
+for f in a['secret_candidates_redacted']:
+ data=(R/f['location']).read_bytes();m=next(m for m in rx.finditer(data) if m.start()==f['offset']);value=m.group(1);assert hashlib.sha256(value).hexdigest()==f['value_fingerprint_sha256'];safe=rx.sub(lambda x:x.group(0).replace(x.group(1),b'[REDACTED]'),data);pos=safe.find(b'[REDACTED]');context=safe[max(0,pos-200):pos+200].decode('utf-8',errors='replace');out.append({'path':f['location'],'fingerprint':f['value_fingerprint_sha256'],'value_length':len(value),'contains_whitespace':bool(re.search(rb'\s',value)),'looks_like_explanatory_sentence':bool(re.search(rb'\b(?:without|only|unchanged|source|document|required|no|not|cannot|existing|original|preserved)\b',value,re.I)),'sanitized_context':context})
+(R/'logs/phase6r_secret_candidate_review_redacted.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2),flush=True)

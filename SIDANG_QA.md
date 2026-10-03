@@ -1,3 +1,13 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R current manuscript checkpoint — technical PASS
+
+Use working/SKRIPSI_MASTER_NUMBERED_WORKING.docx or its exact release/SKRIPSI_SIDANG_CANDIDATE.docx/PDF copies. Word/PDF and complete visual QA are 62/62. All six local defects are resolved; all four methodology diagrams have verified content and credits, and all eight frozen result figures are preserved. The final bibliography has 28 entries (26 retained audit identities plus the two methodology implementation sources). Earlier rendering failures, missing illustrations and 26-entry counts below are historical. No reference research or scientific experiment was rerun for final closure.
+
+The manuscript still reports descriptive frozen results and documented evidence limits. Technical release does not establish administrative sidang readiness or supervisor approval of five chapters, inherited headings/spacing or software-product applicability. See FINAL_MANUSCRIPT_QA_RECOVERY.md and ADMIN_READINESS_CHECKLIST.md. Phase 7 has not started.
+<!-- END PHASE6R CURRENT -->
+
+## Historical checkpoint records (superseded by current state above)
+
 # Evidence-grounded manuscript questions — Phase 5
 
 This is a claim-defense aid, not a completed defense presentation or sidang-readiness claim.
@@ -25,3 +35,13 @@ This is a claim-defense aid, not a completed defense presentation or sidang-read
 - One equity/period/H+1/seed, unequal search budgets, overlapping windows and legacy exposure limit generalization. No formal confirmatory significance test or trading-profit evaluation.
 - Page-number/TOC aesthetics remain dependent on the Word environment and faculty formatting requirements. Scientific synchronization does not establish sidang readiness.
 - Phase 6 NOT STARTED.
+
+## Historical Phase 6 questions and answers
+
+- Are references verified? All 44 original entries are classified with old/new metadata and primary evidence. Twenty-six used entries remain, including two official NVIDIA FAQs. Three unidentified unused entries remain in the audit, without supporting manuscript claims.
+- Does He (2018) establish stock-forecasting superiority? No. It concerns institutional research. Liu (2024) concerns POY; Oktaviani (2025) concerns NVDA, LSTM, RF, and KernelSHAP by title, but its full text was inaccessible.
+- Are Oliver Muncharaz’s percentages NVDA evidence? No. The verified source compares LSTM, ETS, and ARIMA on S&P 500 stocks under a different design.
+- Does the local guide demand H0/H1 acceptance? No explicit formal-heading mandate was found. No statistical test was conducted; descriptive Path A remains.
+- Is the five-chapter structure approved? UNKNOWN. The user explicitly left supervisor approval unresolved. Also confirm whether the canonical notebook satisfies the software-product requirement and which signatory version applies.
+- Is administrative sidang readiness established? No: 0 proven complete, 11 blank templates with unknown status, 29 user-action requirements, and 9 provisionally deferred requirements.
+- Is there a final release? No. Word rendering, field refresh, and all-page visual review remain blocked. PHASE 6 FAIL; layout is uncertified and no PASS commit exists. The old Phase 5 count of 56 pages is not current proof.

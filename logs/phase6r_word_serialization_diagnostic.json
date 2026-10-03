@@ -1,0 +1,29 @@
+{
+  "omml_count_baseline": 91,
+  "omml_count_current": 91,
+  "formula_differences": [
+    {
+      "index": 17,
+      "old_text": "RS",
+      "new_text": "RS",
+      "diff": [
+        "--- \n",
+        "+++ \n",
+        "@@ -3,7 +3,6 @@\n",
+        "     <w:rPr>",
+        "       <w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/>",
+        "     </w:rPr>",
+        "-    <w:lastRenderedPageBreak/>",
+        "     <m:t>RS</m:t>",
+        "   </m:r>",
+        " </m:oMath>"
+      ]
+    }
+  ],
+  "bibliography_only_current": [
+    "Oktaviani, Z., N.A. Kurdhi, Z. Siri dan E. Aruchunan, 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conferenceon Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 Oktober 2026]."
+  ],
+  "bibliography_only_expected": [
+    "Oktaviani, Z., N.A. Kurdhi, Z. Siri dan E. Aruchunan, 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 Oktober 2026]."
+  ]
+}

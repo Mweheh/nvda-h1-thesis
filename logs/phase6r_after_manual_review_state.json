@@ -1,0 +1,19 @@
+{
+  "status": "PHASE6R_FAIL_PENDING_APPROVAL_AND_FINAL_PDF",
+  "working_sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b",
+  "candidate_sha256": "79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23",
+  "candidate_checks_passed": 217,
+  "candidate_checks_total": 217,
+  "working_preservation_checks_passed": 394,
+  "working_checks_total": 399,
+  "old_PDF_pages_reviewed": 59,
+  "old_PDF_status": "FAIL_VISUAL_GATES",
+  "native_repaired_Word_pages": 62,
+  "approval": "Awaiting explicit reply after explanation; clarification is not authorization",
+  "release_created": false,
+  "Phase6R_commit_created": false,
+  "Phase7_started": false,
+  "GitHub_origin_main": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "GitHub_initial_backup_verified": true,
+  "uncommitted_recovery_pushed": false
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1110" viewBox="0 0 900 1110"><rect width="100%" height="100%" fill="white"/>
+<rect x="40" y="20" width="820" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="450.0" y="60.0" font-family="Arial, sans-serif" font-size="30" text-anchor="middle" dominant-baseline="central" fill="#111">Shared input: z_t = [h_(t-1), x_t]</text>
+<rect x="25" y="150" width="250" height="120" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="150.0" y="193.88" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">f_t = sigmoid</text>
+<text x="150.0" y="226.12" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">(W_f z_t + b_f)</text>
+<polyline points="150.0,100.0 150.0,150.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="150.000,150.000 155.000,137.000 145.000,137.000" fill="#333"/>
+<rect x="325" y="150" width="250" height="120" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="450.0" y="193.88" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">i_t = sigmoid</text>
+<text x="450.0" y="226.12" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">(W_i z_t + b_i)</text>
+<polyline points="450.0,100.0 450.0,150.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="450.000,150.000 455.000,137.000 445.000,137.000" fill="#333"/>
+<rect x="625" y="150" width="250" height="120" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="750.0" y="193.88" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">C_tilde_t = tanh</text>
+<text x="750.0" y="226.12" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">(W_C z_t + b_C)</text>
+<polyline points="750.0,100.0 750.0,150.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="750.000,150.000 755.000,137.000 745.000,137.000" fill="#333"/>
+<rect x="25" y="325" width="140" height="90" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="95.0" y="370.0" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">C_(t-1)</text>
+<circle cx="225" cy="370" r="28" fill="white" stroke="#333" stroke-width="2"/>
+<text x="225" y="370.0" font-family="Segoe UI Symbol" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">⊙</text>
+<circle cx="600" cy="370" r="28" fill="white" stroke="#333" stroke-width="2"/>
+<text x="600" y="370.0" font-family="Segoe UI Symbol" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">⊙</text>
+<circle cx="425" cy="495" r="28" fill="white" stroke="#333" stroke-width="2"/>
+<text x="425" y="495.0" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">+</text>
+<polyline points="165.0,370.0 197.0,370.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="197.000,370.000 184.000,365.000 184.000,375.000" fill="#333"/>
+<polyline points="150.0,270.0 150.0,300.0 225.0,300.0 225.0,342.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="225.000,342.000 230.000,329.000 220.000,329.000" fill="#333"/>
+<polyline points="450.0,270.0 450.0,300.0 600.0,300.0 600.0,342.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="600.000,342.000 605.000,329.000 595.000,329.000" fill="#333"/>
+<polyline points="750.0,270.0 750.0,370.0 628.0,370.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="628.000,370.000 641.000,375.000 641.000,365.000" fill="#333"/>
+<polyline points="225.0,398.0 225.0,495.0 397.0,495.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="397.000,495.000 384.000,490.000 384.000,500.000" fill="#333"/>
+<polyline points="600.0,398.0 600.0,495.0 453.0,495.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="453.000,495.000 466.000,500.000 466.000,490.000" fill="#333"/>
+<rect x="340" y="560" width="170" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="425.0" y="600.0" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">C_t</text>
+<polyline points="425.0,523.0 425.0,560.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="425.000,560.000 430.000,547.000 420.000,547.000" fill="#333"/>
+<rect x="340" y="690" width="170" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="425.0" y="730.0" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" dominant-baseline="central" fill="#111">tanh(C_t)</text>
+<polyline points="425.0,640.0 425.0,690.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="425.000,690.000 430.000,677.000 420.000,677.000" fill="#333"/>
+<circle cx="425" cy="870" r="28" fill="white" stroke="#333" stroke-width="2"/>
+<text x="425" y="870.0" font-family="Segoe UI Symbol" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">⊙</text>
+<polyline points="425.0,770.0 425.0,842.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="425.000,842.000 430.000,829.000 420.000,829.000" fill="#333"/>
+<rect x="595" y="800" width="260" height="140" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="725.0" y="853.88" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">o_t = sigmoid</text>
+<text x="725.0" y="886.12" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">(W_o z_t + b_o)</text>
+<polyline points="860.0,60.0 885.0,60.0 885.0,870.0 855.0,870.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="855.000,870.000 868.000,875.000 868.000,865.000" fill="#333"/>
+<polyline points="595.0,870.0 453.0,870.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="453.000,870.000 466.000,875.000 466.000,865.000" fill="#333"/>
+<rect x="340" y="950" width="170" height="80" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="425.0" y="990.0" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" dominant-baseline="central" fill="#111">h_t</text>
+<polyline points="425.0,898.0 425.0,950.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="425.000,950.000 430.000,937.000 420.000,937.000" fill="#333"/>
+<text x="440" y="1060.0" font-family="Segoe UI Symbol" font-size="24" text-anchor="middle" dominant-baseline="central" fill="#111">C_t = f_t ⊙ C_(t-1) + i_t ⊙ C_tilde_t</text>
+<text x="440" y="1090.0" font-family="Segoe UI Symbol" font-size="23" text-anchor="middle" dominant-baseline="central" fill="#111">h_t = o_t ⊙ tanh(C_t) | ⊙ = elementwise product</text>
+</svg>

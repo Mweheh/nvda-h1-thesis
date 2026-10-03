@@ -1,0 +1,53 @@
+{
+  "LSTM architecture diagram": {
+    "status": "REQUIRED AND PRESENT",
+    "evidence": [
+      "Gambar 2.1 Arsitektur Blok Sel Memori LSTM"
+    ],
+    "scientific_correctness": "FAIL: wrong cell-state and gate-operation topology",
+    "provenance": "Human-confirmed Antigravity; exact supplied variant not matched",
+    "audit": "logs/phase6r_diagram_content_independent.md"
+  },
+  "Random Forest/bagging diagram": {
+    "status": "REQUIRED AND PRESENT",
+    "evidence": [
+      "Gambar 2.2 Proses Bagging pada Random Forest"
+    ],
+    "scientific_correctness": "PASS under narrow bagging caption; incomplete as full RF",
+    "provenance": "Human-confirmed Antigravity; exact local-file byte/pixel match",
+    "audit": "logs/phase6r_diagram_content_independent.md"
+  },
+  "Research workflow/flowchart": {
+    "status": "NOT USED IN CURRENT MANUSCRIPT",
+    "evidence": "No workflow/flowchart caption or image exists in exact Phase5 figure inventory; methodology is described in prose. No lost relationship."
+  },
+  "Sliding-window illustration": {
+    "status": "NOT USED IN CURRENT MANUSCRIPT",
+    "evidence": "60-day window is defined in prose/code/table; no separate illustration caption or image in exact Phase5 inventory."
+  },
+  "full_phase5_captions": [
+    "Gambar 2.1 Arsitektur Blok Sel Memori LSTM",
+    "Gambar 2.2 Proses Bagging pada Random Forest",
+    "Tabel 2.1 Matriks Penelitian Terdahulu",
+    "Tabel 3.1 Jumlah baris dan sampel pada pipeline kanonis",
+    "Tabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS",
+    "Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik",
+    "Tabel 3.4 Tanggal target pembagian sampel",
+    "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final",
+    "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final",
+    "Tabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih",
+    "Tabel 4.2 Hiperparameter final XGBoost dan Random Forest",
+    "Tabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama",
+    "Gambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai REFERENCE BASELINE",
+    "Gambar 4.2 Perbandingan RMSE dan MAE; Persistence sebagai REFERENCE BASELINE",
+    "Gambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE",
+    "Gambar 4.4 Perbandingan R2; Persistence sebagai REFERENCE BASELINE",
+    "Gambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE BASELINE",
+    "Tabel 4.4 Metrik Persistence — REFERENCE BASELINE",
+    "Gambar 4.6 Distribusi galat absolut; Persistence sebagai REFERENCE BASELINE",
+    "Tabel 4.5 Galat absolut terbesar dari analisis prediksi beku",
+    "Gambar 4.7 Galat sepanjang waktu; Persistence sebagai REFERENCE BASELINE",
+    "Tabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial)",
+    "Gambar 4.8 Ringkasan galat tahunan dengan 49/250/166 tanggal; Persistence sebagai REFERENCE BASELINE"
+  ]
+}

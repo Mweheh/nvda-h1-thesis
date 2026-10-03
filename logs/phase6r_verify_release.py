@@ -1,0 +1,14 @@
+from pathlib import Path
+import subprocess,json,hashlib
+R=Path('E:/Thesis');L=R/'logs';G=r'C:\Users\fathu\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe';base=[G,'-c','safe.directory=E:/Thesis','-c','core.autocrlf=false','-c','core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol']
+def git(*args):return subprocess.run(base+list(args),cwd=R,capture_output=True,check=True).stdout.decode('utf-8',errors='replace')
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();m=json.loads((R/'release/RELEASE_MANIFEST.json').read_text());checks={}
+for key in ['canonical_source','manual_PDF_source','preserved_alternative','release_DOCX','release_PDF','frozen_predictions','frozen_metrics','diagram_audit','reference_audit','visual_QA','final_QA_report','integrity_audit']:
+ a=m[key];checks[key]=sha(R/a['path'])==a['sha256']
+checks['DOCX_exact_copy']=m['canonical_source']['sha256']==m['release_DOCX']['sha256'];checks['PDF_exact_copy']=m['manual_PDF_source']['sha256']==m['release_PDF']['sha256'];checks['pages_match']=m['Word_pages']==m['PDF_pages']==m['visual_QA_pages']==62
+q=json.loads((L/'phase6r_v3_pdf_qa.json').read_text());checks['all62_rendered_reviewed']=len(q['pages'])==62 and all(x['render_exists'] and x['visually_reviewed'] and not x['issues'] for x in q['pages']);checks['integrity_pass']=json.loads((L/'phase6r_v3_manual_save_integrity.json').read_text())['status']=='PASS'
+changed=git('diff','--name-only').splitlines();checks['no_original_changes']=not any(p in changed for p in ['ML_Algoritma_Prediksi_NVDA_Fixed.ipynb','SKRIPSI_FINAL_v4.docx','SKRIPSI_FINAL_v5.docx','SKRIPSI_FINAL_v6.docx','NVidia_stock_history.csv','DAFTAR_REFERENSI_LENGKAP.md','Panduan_Lengkap_ML_NVDA.html'])
+whitespace=subprocess.run(base+['diff','--check'],cwd=R,capture_output=True);checks['whitespace']=whitespace.returncode==0
+status=git('status','--short','--untracked-files=all');(L/'phase6r_status_before_commit.txt').write_text(status,encoding='utf-8');(L/'phase6r_tracked_text_diff_before_commit.patch').write_text(git('diff','--','.gitignore','PROJECT_STATE.md','DECISIONS.md','FILE_PROVENANCE.md','CLAIM_EVIDENCE_MATRIX.md','PAPER_WALKTHROUGH.md','REFERENCES_AUDIT.md','SIDANG_QA.md'),encoding='utf-8')
+result={'status':'PASS' if all(checks.values()) else 'FAIL','checks':checks,'tracked_changed_paths':changed,'diff_stat':git('diff','--stat'),'branch':git('branch','--show-current').strip(),'head':git('rev-parse','HEAD').strip(),'remote':git('remote','-v'),'staged_paths':git('diff','--cached','--name-only').splitlines(),'status_line_count':len(status.splitlines()),'phase7_started':False};(L/'phase6r_release_verification.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print(json.dumps(result,indent=2),flush=True)
+raise SystemExit(0 if result['status']=='PASS' else 1)

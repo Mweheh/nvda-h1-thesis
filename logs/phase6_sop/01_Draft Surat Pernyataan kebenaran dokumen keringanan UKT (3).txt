@@ -1,0 +1,23 @@
+P1: SURAT PERNYATAAN KEBENARAN DOKUMEN
+P2: KERINGANAN UKT DARI PEMBIMBING AKADEMIK
+P3: 
+P4: Yang bertanda tangan di bawah ini:
+P5: Nama		: 
+P6: NIP		: 
+P7: Hubungan	: Dosen Pembimbing Akademik 
+P8: Fakultas	: Ilmu Komputer
+P9: Jurusan	: Teknik Informatika
+P10: Dengan ini menyatakan bahwa mahasiswa bimbingan akademik saya di bawah ini hendak mengajukan keringanan UKT:
+P11: Nama		: 
+P12: NIM		: 
+P13: Program Studi	: Teknik Informatika
+P14: Terkait pengajuan tersebut, dengan itikad baik saya  telah melakukan investigasi sejauh kemampuan saya (menggunakan metode tanya jawab, observasi, verifikasi dokumen, penggunaan akal sehat ataupun lainnya) terhadap latar belakang finansial mahasiswa yang bersangkutan. Dan berdasarkan investigasi ini, dengan penuh kejujuran saya menyimpulkan bahwa kondisi finansial mahasiswa ini adalah benar adanya.
+P15: Demikian surat pernyataan ini dibuat dengan sesungguhnya dan tanpa ada paksaan dari pihak manapun. 
+P16: Indralaya, 	 2025
+P17: Yang membuat pernyataan,
+P18: 
+P19: 
+P20: 
+P21: <Dosen Pembimbing Akademik>
+P22: NIP.
+P23: 

@@ -1,0 +1,55 @@
+Form 1FORMULIR PENDAFTARAN JUDUL SKRIPSIDATA MAHASISWANIM	: .............................................................................................Nama	: ..................................... .......................................................Tempat/Tgl Lahir	: .............................................................................................Alamat	: .............................................................................................Telepon/HP	: .............................................................................................Total SKS telah ditempuh	: .............................................................................................IPK	: .............................................................................................DATA SKRIPSIJudul	: 
+.Deskripsi Singkat	: 
+Judul telah dikonsultasikan dengan calon pembimbing : (nama dosen calon pembimbing / boleh kosong) Inderalaya, (tgl 
+ tahun)Mengetahui	Mahasiswa,Pembimbing Akademik,Nama Dosen PA	Nama MahasiswaNIP	NIM
+Form 2FORMULIR REVISI JUDUL SKRIPSI	Nama Mahasiswa	: ...............................................................NIM			: ...............................................................Dosen Pembimbing 1	: ...............................................................Dosen Pembimbing 2	: ...............................................................
+Judul yang Diajukan	:
+Judul Hasil Revisi	:Inderalaya, (tgl 
+ tahun)Dosen Pembimbing 1(               nama & nip            )
+Dosen Pembimbing 2(              nama & nip                 )
+Mengetahui,Ketua Jurusan Teknik Informatika,Nama Ketua JurusanNIP 
+Form 3KARTU KONSULTASI	Nama Mahasiswa	: ...............................................................NIM			: ...............................................................Program Studi		: ...............................................................Judul Skripsi		: ...............................................................Dosen Pembimbing 1	: ...............................................................Dosen Pembimbing 2	: ...............................................................No
+Mengetahui,Ketua Jurusan Teknik Informatika Nama Ketua JurusanNIP
+Form 4FORMULIR PENERIMAAN PROPOSAL SKRIPSI*Nama Mahasiswa	 : ...............................................................NIM			 : ...............................................................Judul Proposal Skripsi : ...............................................................NO
+Nama Admin Jurusan TI 
+ tahun)	Mahasiswa,	Nama Mahasiswa	NIM*Dalam bentuk file pdf yang diupload ke : 
+ HYPERLINK "https://forms.gle/v22Ehho53nvkqDJv5" 
+https://forms.gle/v22Ehho53nvkqDJv5
+Form 5FORM PENDAFTARAN UJIAN KOMPREHENSIFKami yang bertanda tangan di bawah ini, menerangkan bahwa:Nama Mahasiswa	: ...............................................................NIM			: ...............................................................Judul Skripsi		: ...............................................................Mahasiswa yang namanya tercantum di atas telah siap penulisan Skripsi dan dinyatakan telah memenuhi persyaratan untuk mengikuti ujian komprehensif.Inderalaya, (tgl 
+ tahun)Pembimbing I(               nama & nip            )
+Pembimbing II(              nama & nip                 )
+Mengetahui,Ketua Jurusan Teknik Informatika,Nama Ketua JurusanNIP 
+Form 6FORM PENYERAHAN LAPORAN SKRIPSI	Nama Mahasiswa	: ...............................................................NIM			: ...............................................................Judul Skripsi		: ...............................................................NO
+Nama Dosen Pembimbing/Penguji
+ tahun)	Mahasiswa,	Nama Mahasiswa	NIM
+Form 7FORM PENERIMAAN JILID KERAS LAPORAN SKRIPSINama Mahasiswa		: ...............................................................NIM				: ...............................................................Judul Skripsi			: ...............................................................Tanggal Sidang Skripsi	: ...............................................................No
+Perpustakaan Unsri Inderalaya
+Perpustakaan Fasilkom Inderalaya
+ tahun)Mengetahui	Mahasiswa,Ketua Jurusan Teknik Informatika,Nama Ketua Jurusan	Nama MahasiswaNIP	NIM*Dapat berubah softcopy (CD) **Dalam bentuk file pdf yang diupload ke : 
+ HYPERLINK "https://forms.gle/1y9noSkb8Zs4Hdwc7" 
+https://forms.gle/1y9noSkb8Zs4Hdwc7
+Form 8FORM PERUBAHAN PEMBIMBING SKRIPSINama Mahasiswa	: ...............................................................NIM			: ...............................................................Nomor Telepon		: ...............................................................Status Skripsi *		: Proposal Skripsi / SkripsiJudul Skripsi		: ...............................................................Nomor SK Pembimbing	: ...............................................................Dosen Pembimbing sesuai SKDosen Pembimbing 1	: ...............................................................Dosen Pembimbing 2	: ...............................................................Usulan Dosen Pembimbing PenggantiDosen Pembimbing 1	: ...............................................................Dosen Pembimbing 2	: ...............................................................Inderalaya, (tgl 
+ tahun)Calon Pembimbing I(               nama & nip            )
+Calon Pembimbing II(              nama & nip                 )
+Mengetahui,Ketua Jurusan Teknik Informatika,Nama Ketua JurusanNIP 
+*coret yang tidak perlu
+UNIVERSITAS SRIWIJAYAFAKULTAS ILMU KOMPUTERJURUSAN TEKNIK INFORMATIKAJl. Palembang 
+ Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : 
+HYPERLINK "mailto:ilkom@unsri.ac.id" \h
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+theme/theme/themeManager.xml
+theme/theme/theme1.xml
+theme/theme/_rels/themeManager.xml.rels
+[Content_Types].xmlPK
+theme/theme/themeManager.xmlPK
+theme/theme/theme1.xmlPK
+theme/theme/_rels/themeManager.xml.relsPK
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+ANDJAS WAHYU ARDIANSYAH
+Microsoft Office Word
+<?xml version="1.0" standalone="no"?><b:Sources xmlns:b="http://schemas.openxmlformats.org/officeDocument/2006/bibliography" xmlns="http://schemas.openxmlformats.org/officeDocument/2006/bibliography" SelectedStyle="/IEEE2006OfficeOnline.xsl" StyleName="IEEE" Version="2006"></b:Sources>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ds:datastoreItem ds:itemID="{F8831CF4-2202-EF4F-8716-A40F33A500BB}" xmlns:ds="http://schemas.openxmlformats.org/officeDocument/2006/customXml"><ds:schemaRefs><ds:schemaRef ds:uri="http://schemas.openxmlformats.org/officeDocument/2006/bibliography"/></ds:schemaRefs></ds:datastoreItem>
+Microsoft Word 97-2003 Document

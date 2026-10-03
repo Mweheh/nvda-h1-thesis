@@ -1,0 +1,9 @@
+{
+  "status": "EXTRA_SPACE_FIXED_SCOPE_VALIDATION_PENDING",
+  "post_native_style_change_ids": [],
+  "automatic_style_reverted": false,
+  "Forgetgate_correction": [
+    "Recurrent Neural Network (RNN) konvensional dapat menghadapi kesulitan mempelajari dependensi panjang akibat vanishing gradient. Hochreiter dan Schmidhuber (1997) memperkenalkan Long Short-Term Memory (LSTM) dengan sel ingatan dan mekanisme gerbang. Forget gate pada formulasi LSTM yang digunakan secara luas dikembangkan oleh Gers, Schmidhuber dan Cummins (2000). Mekanisme tersebut tidak menjamin keunggulan prediksi pada setiap dataset."
+  ],
+  "candidate_sha256": "a56dfa7b92ff45c831e05bc795d86467ae8518278f4a60fc03bee06e38cc6af3"
+}

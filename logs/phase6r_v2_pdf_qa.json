@@ -1,0 +1,663 @@
+{
+  "status": "PHASE_6R_FAIL",
+  "pdf_path": "E:\\Thesis\\logs\\phase6r_manual_word_export_v2.pdf",
+  "pdf_pages": 62,
+  "word_live_page_count": 62,
+  "word_count_basis": "User attachment manual export confirmation2026-10-03",
+  "word_saved_property_pages": "1",
+  "pdf_metadata": {
+    "/Author": "Fathur Achmad Hanafi",
+    "/Creator": "Microsoft® Word LTSC",
+    "/CreationDate": "D:20261003194431+07'00'",
+    "/ModDate": "D:20261003194431+07'00'",
+    "/Producer": "Microsoft® Word LTSC"
+  },
+  "pdf_sha256": "e14addda8183920d995245c7846e6ccba37de0f9e983ca08fb39aa3491eca4a9",
+  "numbered_docx_sha256": "cbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2",
+  "preserved_docx_sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b",
+  "qa_directory": "C:\\Users\\fathu\\AppData\\Local\\Temp\\nvda-phase6r-v2-qa",
+  "dpi": 110,
+  "pages": [
+    {
+      "page": 1,
+      "text_start": " \n \nPERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF LSTM, \nGRU, XGBOOST, DAN RANDOM FOREST \n \n \nDiajukan sebagai Syarat unt",
+      "text_chars": 419,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "none",
+      "review_note": "One cover and one intended UNSRI logo; title readable; no duplicated title page; no printed page number.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 2,
+      "text_start": " \nii \nLEMBAR PENGESAHAN \nPERBANDINGAN ALGORITMA DEEP LEARNING DAN \nENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM \nNVIDIA CORPORATION: STUDI KOMPARATIF LSTM, \nGRU, XGBOOST, DAN RANDOM FOREST \n \n \nDisusu",
+      "text_chars": 694,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "ii",
+      "review_note": "Approval page readable; ii centered below. Exam date and signature fields remain administrative placeholders.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 3,
+      "text_start": " \niii \nHALAMAN PERNYATAAN \nYang bertanda tangan di bawah ini: \n             Nama  :  Fathur Achmad Hanafi  \n             NIM  :  09021282025069 \n            Program Studi  :  Teknik Informatika  \n   J",
+      "text_chars": 874,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "iii",
+      "review_note": "Declaration readable; iii below; no accidental BAB prefix. Plagiarism percentage/signatures remain unverified.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 4,
+      "text_start": " \niv \nMOTTO DAN PERSEMBAHAN \nMotto: \n“The best time to plant a tree was 20 years ago. The second best time is \nnow.” \nPersembahan: \nDengan mengucap syukur kepada Allah SWT, skripsi ini penulis persemb",
+      "text_chars": 891,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "iv",
+      "review_note": "Motto/persembahan and start of foreword readable. Large inherited gap before foreword; heading followed by prose, not orphaned.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 5,
+      "text_start": " \nv \nRandom Forest” ini dapat diselesaikan. Skripsi ini disusun sebagai syarat dalam \nmemperoleh gelar Sarjana Komputer (S.Kom) pada Program Studi Teknik \nInformatika, Fakultas Ilmu Komputer, Universi",
+      "text_chars": 1287,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "v",
+      "review_note": "Foreword continuation readable; v below; inherited continuation, no duplicated paragraph block.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 6,
+      "text_start": " \nvi \nABSTRACT \nThis study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA \n(NVDA) closing-price forecasting one trading day ahead, Close_(t+1), after day t closes. \nAll models use identical",
+      "text_chars": 1589,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "vi",
+      "review_note": "English ABSTRACT readable, one paragraph and keywords. Existing heading appearance retained; vi below.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 7,
+      "text_start": " \nvii \nABSTRAK \nPenelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk \nperamalan harga penutupan NVIDIA (NVDA) satu hari perdagangan ke depan, \nClose_(t+1), setelah hari t ditutup. ",
+      "text_chars": 1626,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "vii",
+      "review_note": "Indonesian ABSTRAK readable, one paragraph and keywords; vii below.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 8,
+      "text_start": " \nviii \nDAFTAR ISI \nLEMBAR PENGESAHAN ......................................................................... ii \nHALAMAN PERNYATAAN .................................................................",
+      "text_chars": 2335,
+      "visually_reviewed": true,
+      "issues": [
+        "TOC title/locator spacing at2.1.2 needs local repair"
+      ],
+      "printed_label": "viii",
+      "review_note": "TOC populated. Long2.1.2 title touches II-1 locator without a visible leader/space: minor list-layout defect.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 9,
+      "text_start": " \nix \n2.1.7 Algoritma Random Forest (RF) ........................................... II-10 \n2.1.8 Algoritma eXtreme Gradient Boosting (XGBoost) .............. II-11 \n2.1.9 Optimasi Hyperparameter deng",
+      "text_chars": 2247,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "ix",
+      "review_note": "TOC continuation populated, chapter-prefixed destinations visible; no duplicated entries/broken field code.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 10,
+      "text_start": " \nx \n5.1 Kesimpulan ........................................................................................ V-1 \n5.2 Keterbatasan .....................................................................",
+      "text_chars": 794,
+      "visually_reviewed": true,
+      "issues": [
+        "Appendix list locator interpretation unresolved"
+      ],
+      "printed_label": "x",
+      "review_note": "TOC continuation populated. Appendix logical locators6/7/8 have no matching printed appendix labels; interpretation unresolved.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 11,
+      "text_start": " \nxi \nDAFTAR GAMBAR \nGambar 2.1 Arsitektur Blok Sel Memori LSTM .................................... II-6 \nGambar 2.2 Mekanisme Random Forest untuk Regresi ....................... II-10 \nGambar 3.1 Al",
+      "text_chars": 1744,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "xi",
+      "review_note": "List of Figures populated:12 entries, readable chapter-prefixed destinations, no duplicates.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 12,
+      "text_start": " \nxii \nDAFTAR TABEL \nTabel 2.1 Matriks Penelitian Terdahulu ................................................ II-16 \nTabel 3.1 Jumlah baris dan sampel pada pipeline kanonis .................... III-3 \n",
+      "text_chars": 1311,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "xii",
+      "review_note": "List of Tables populated:13 entries, readable chapter-prefixed destinations, no duplicates.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 13,
+      "text_start": " \nxiii \nDAFTAR LAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber .......................................... 6 \nLampiran 2. Arsip Seleksi Model ......................................................",
+      "text_chars": 299,
+      "visually_reviewed": true,
+      "issues": [
+        "Appendix logical6/7/8 do not match visible page labels"
+      ],
+      "printed_label": "xiii",
+      "review_note": "List of Appendices populated:3 distinct entries. Locators6/7/8 are unprinted Word logical values, not physical60/61/62.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 14,
+      "text_start": " \nI-1 \nBAB I PENDAHULUAN \n1.1 Latar Belakang Masalah \nHarga saham berubah dari waktu ke waktu sehingga evaluasi prediksi perlu \nmempertahankan urutan perdagangan. NVDA digunakan sebagai objek studi ka",
+      "text_chars": 1820,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "I-1",
+      "review_note": "BAB I opening readable; I-1 bottom center; chapter title intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 15,
+      "text_start": "I-2 \n \n1.2 Rumusan Masalah \nBerdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian \nini adalah sebagai berikut: \n1. Bagaimana menerapkan LSTM, GRU, XGBoost, dan Random Forest untu",
+      "text_chars": 1403,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "I-2",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 16,
+      "text_start": "I-3 \n \n• Bagi Akademisi:  Menjadi referensi tamb ahan mengenai perbandingan \nperforma antara kelompok algoritma Deep Learning  dan Ensemble \nLearning pada sektor finansial, khususnya untuk data saham ",
+      "text_chars": 1651,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "I-3",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 17,
+      "text_start": "I-4 \n \n• BAB I PENDAHULUAN  Bab ini menguraikan latar belakang masalah, \nrumusan masalah, tujuan penelitian, manfaat penelitian, batasan masalah, \ndan sistematika penulisan. \n• BAB II TINJAUAN PUSTAKA",
+      "text_chars": 1588,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "I-4",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 18,
+      "text_start": "I-5 \n \npenerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji \nkonfirmatori formal yang ditetapkan sebelumnya. \nDugaan penelitian digunakan secara deskriptif. Kesimpulan tidak menyat",
+      "text_chars": 281,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "I-5",
+      "review_note": "I-5 short closing paragraph and chapter-boundary whitespace; inherited layout, not new page inflation.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 19,
+      "text_start": " \nII-1 \nBAB II TINJAUAN PUSTAKA \n2.1 Landasan Teori \n2.1.1 Pasar Modal dan Saham \nBerdasarkan definisi Hartono (2017), pasar modal merupakan sarana \nbertemunya pihak yang memiliki kelebihan dana (surp",
+      "text_chars": 1961,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-1",
+      "review_note": "BAB II opening readable; II-1 bottom center; heading and formula symbols intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 20,
+      "text_start": "II-2 \n \nteknikal melalui rekayasa fitur ( feature engineering ). Pilihan representasi ini \nmerupakan bagian dari desain penelitian, bukan jaminan sinyal prediktif atau \nkeuntungan investasi. \n1. Simpl",
+      "text_chars": 1179,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-2",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 21,
+      "text_start": "II-3 \n \n𝑃𝑡  : harga penutupan pada hari ke-𝑡  \n𝐸𝑀𝐴𝑡−1  : nilai EMA pada hari sebelumnya  \n𝑛  : panjang periode EMA \n3. Relative Strength Index (RSI) \nRSI adalah osilator momentum yang mengukur kecepat",
+      "text_chars": 1166,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-3",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 22,
+      "text_start": "II-4 \n \n(2.5) \n𝑀𝐴𝐶𝐷 = 𝐸𝑀𝐴12 − 𝐸𝑀𝐴26 \nKeterangan:  \n𝐸𝑀𝐴12  : nilai Exponential Moving Average periode 12 hari  \n𝐸𝑀𝐴26  : nilai Exponential Moving Average periode 26 hari \n5. Bollinger Bands \nBollinger ",
+      "text_chars": 1236,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-4",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 23,
+      "text_start": "II-5 \n \nlapisan tersembunyi ( hidden layers ) yang memungkinkannya mengekstraksi \nrepresentasi fitur secara hierarkis dari data berdimensi tinggi (Goodfellow, Bengio \ndan Courville, 2016). \n2.1.4 Algo",
+      "text_chars": 684,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-5",
+      "review_note": "II-5 substantial bottom whitespace before large LSTM figure; inherited figure placement, not global spacing drift.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 24,
+      "text_start": "II-6 \n \n \nGambar 2.1 Arsitektur Blok Sel Memori LSTM \nSumber: ilustrasi penulis berdasarkan konsep LSTM Hochreiter dan Schmidhuber (1997), \nforget gate Gers et al. (2000), serta implementasi Keras 3.1",
+      "text_chars": 481,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-6",
+      "review_note": "Verified LSTM cell diagram readable;15-edge gate/cell topology, arrows and symbols intact; caption/source credit present.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 25,
+      "text_start": "II-7 \n \nKeterangan:  \n𝑓𝑡  : keluaran forget gate pada waktu 𝑡  \n𝜎  : fungsi aktivasi sigmoid  \n𝑊𝑓  : matriks bobot forget gate  \nℎ𝑡−1  : hidden state dari langkah waktu sebelumnya  \n𝑥𝑡  : data input p",
+      "text_chars": 835,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-7",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 26,
+      "text_start": "II-8 \n \nOutput Gate secara matematis dirumuskan sebagai: \n(2.12) \n𝑜𝑡 = 𝜎(𝑊𝑜 ⋅ [ℎ𝑡−1, 𝑥𝑡] + 𝑏𝑜) \n(2.13) \nℎ𝑡 = 𝑜𝑡 ⋅ tanh(𝐶𝑡) \nKeterangan:  \n𝑜𝑡  : keluaran output gate pada waktu 𝑡  \nℎ𝑡  : hidden state b",
+      "text_chars": 1148,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-8",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 27,
+      "text_start": "II-9 \n \nFinal Hidden State secara matematis dirumuskan sebagai: Tahap akhir \nini menghitung interpolasi linear antara memori lama dan kandidat memori baru \nberdasarkan koefisien yang dihasilkan oleh u",
+      "text_chars": 1416,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-9",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 28,
+      "text_start": "II-10 \n \n2.1.7 Algoritma Random Forest (RF) \nRandom Forest  merupakan alg oritma berbasis metode Bagging yang \nmembangun sejumlah besar pohon keputusan secara paralel pada subset data yang \ndiambil se",
+      "text_chars": 579,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-10",
+      "review_note": "Verified Random Forest diagram readable; bootstrap trees and random feature selection per split visible; caption/source credit present.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 29,
+      "text_start": "II-11 \n \n(2.18) \n𝑦̂ = 1\n𝐵 ∑ 𝑇𝑏\n𝐵\n𝑏=1\n(𝑥) \nKeterangan:  \n𝑦̂  : nilai prediksi akhir Random Forest  \n𝐵  : jumlah total pohon keputusan (estimators) dalam hutan  \n𝑇𝑏(𝑥)  : prediksi dari pohon keputusan k",
+      "text_chars": 979,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-11",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 30,
+      "text_start": "II-12 \n \n𝑇  : jumlah daun dalam pohon  \n𝜆  : parameter regularisasi L2  \n∥ 𝑤 ∥2  : norma L2 dari bobot daun pohon \n2.1.9 Optimasi Hyperparameter dengan Keras Tuner \nPenelitian ini meng gunakan KerasTu",
+      "text_chars": 1321,
+      "visually_reviewed": true,
+      "issues": [
+        "Missing word spaces: hasiltersebut; efisiensiataukonfigurasi"
+      ],
+      "printed_label": "II-12",
+      "review_note": "II-12 KerasTuner prose has literal missing boundaries: hasiltersebut and efisiensiataukonfigurasi. Confirmed in DOCX XML. Earlier RMSE/MAE word-space repairs display correctly.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 31,
+      "text_start": "II-13 \n \nRMSE. MAE tetap dipengaruhi galat besar dan tidak kebal terhadap outlier \n(Willmott dan Matsuura, 2005). \n(2.22) \n𝑀𝐴𝐸 = 1\n𝑛 ∑ |\n𝑛\n𝑖=1\n𝑦𝑖 − 𝑦̂𝑖| \nKeterangan:  \nvariabel mengikuti definisi pada",
+      "text_chars": 993,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-13",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 32,
+      "text_start": "II-14 \n \n- Nilai 𝑅2  mendekati 1.0 menunjukkan model mampu \nmenjelaskan hampir seluruh variabilitas data  \nR2 negatif menunjukkan jumlah kuadrat galat lebih besar \ndaripada pembanding konstan rata -ra",
+      "text_chars": 1613,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-14",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 33,
+      "text_start": "II-15 \n \nSecara keseluruhan, kombinasi keempat algoritma ini dirancang untuk \nmerepresentasikan dua paradigma utama yang paling relevan dalam prediksi deret \nwaktu finansial: sequential deep learning ",
+      "text_chars": 1573,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-15",
+      "review_note": "Body text, headings and any equations on this page are legible; no clipping, duplicated paragraph block, isolated caption, broken symbols or unexpected internal audit prose observed.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 34,
+      "text_start": "II-16 \n \nTabel 2.1 Matriks Penelitian Terdahulu \nNo Peneliti (Tahun) Judul Penelitian Metode / \nAlgoritma \nPerbedaan dengan Penelitian \nIni \n1 Oktaviani et al. \n(2025) \nForecasting NVIDIA \nStock Price",
+      "text_chars": 1774,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "II-16",
+      "review_note": "Table2.1 readable, borders/content intact; II-16 printed; chapter-end flow sane.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 35,
+      "text_start": " \nIII-1 \nBAB III METODOLOGI PENELITIAN \n3.1 Desain, Objek, dan Kontrak Peramalan \nPenelitian merupakan studi komparatif deskriptif pada data harian NVIDIA \nCorporation (NVDA). Origin prakiraan adalah ",
+      "text_chars": 891,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-1",
+      "review_note": "BAB III opening readable; III-1 bottom center; canonical H+1 contract intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 36,
+      "text_start": "III-2 \n \n \nGambar 3.1 Alur Penelitian H+1 dengan Isolasi Final Test \nSumber: ilustrasi penulis berdasarkan sampel, protokol, dan manifest eksperimen H+1 \nyang dibekukan. \n",
+      "text_chars": 169,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-2",
+      "review_note": "Canonical research workflow diagram readable, arrows/counts/isolation intact; caption/source present. Whitespace belongs to a large diagram page.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 37,
+      "text_start": "III-3 \n \n3.2 Sumber Data dan Tahapan Pembentukan Sampel \nSumber operasional adalah berkas lokal NVidia_stock_history.cs v yang \ndiarsipkan bersama hash SHA-256. Tautan Kaggle yang dicantumkan pada sum",
+      "text_chars": 1744,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-3",
+      "review_note": "Data preparation and Table3.1 readable; sample counts unchanged.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 38,
+      "text_start": "III-4 \n \nmentah indikator dibatasi tepat 60 hari. Keempat model tetap memperoleh \ninformasi kanonis yang sama. \nTabel 3.2 Daftar 25 fitur kanonis sesuai urutan FEATURE_COLS \nNo. Fitur Makna \n1 Open Ha",
+      "text_chars": 1262,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-4",
+      "review_note": "Ordered25-feature table and explanatory prose readable; no clipped cells/content.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 39,
+      "text_start": "III-5 \n \nTarget_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan \ntambahan kolom masukan. Tanggal target dibentuk dari tanggal baris perdagangan \nberikutnya, bukan dari penambahan sat",
+      "text_chars": 893,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-5",
+      "review_note": "Canonical sample/scaling explanation readable; Table3.3 caption moved with whole table to next page.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 40,
+      "text_start": "III-6 \n \nTabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik \nWilayah LSTM / GRU (sekuens) XGBoost / RF (flat) \nSemua sampel (2321, 60, 25) (2321, 1500) \nPre-test (1856, 60,",
+      "text_chars": 1720,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "III-6",
+      "review_note": "Table3.3 is whole and readable with caption/header/borders; model-selection prose follows.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 41,
+      "text_start": "III-7 \n \nmemiliki final-test eval_set. Prosedur ini mengisolasi seleksi model pada wilayah \npre-test, tetapi hasil analisis sebelumnya dan acuan persistence pernah terlihat \nsebelumnya; evaluasi tidak",
+      "text_chars": 1909,
+      "visually_reviewed": true,
+      "issues": [
+        "Table3.5 splits to42; continuation caption absent there"
+      ],
+      "printed_label": "III-7",
+      "review_note": "Table3.5 begins with caption/header and3rows; remaining2rows continue next page.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 42,
+      "text_start": "III-8 \n \nParameter Ruang pencarian LSTM dan GRU \ndense_units 16–64, langkah 16 \nlearning_rate Kontinu logaritmik 0.0001–0.01 \nSetelah konfigurasi dipilih, model seleksi baru digunakan untuk \nmenentuka",
+      "text_chars": 1565,
+      "visually_reviewed": true,
+      "issues": [
+        "Table3.5 continuation lacks caption; Table3.6 splits to43"
+      ],
+      "printed_label": "III-8",
+      "review_note": "Table3.5 continuation has repeated header but no continuation caption. Table3.6 begins and then splits after10rows. Cells readable, but continuation-caption rule unmet.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 43,
+      "text_start": "III-9 \n \nModel / parameter Ruang pencarian \nRF min_samples_leaf randint(1, 8): bilangan bulat 1–7 \nRF max_features [sqrt, log2, 0.5, 0.7] \nFit akhir XGBoost menggunakan objective reg:squarederror dan ",
+      "text_chars": 2000,
+      "visually_reviewed": true,
+      "issues": [
+        "Table3.6 continuation lacks caption"
+      ],
+      "printed_label": "III-9",
+      "review_note": "Table3.6 final2rows have repeated header but no continuation caption. Evaluation formulas/symbols remain readable.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 44,
+      "text_start": "III-10 \n \nyang sama. Pembahasan menggunakan hasil eksperimen tersebut tanpa pelatihan \natau optimasi tambahan. ",
+      "text_chars": 110,
+      "visually_reviewed": true,
+      "issues": [
+        "New near-empty page contains only two trailing lines"
+      ],
+      "printed_label": "III-10",
+      "review_note": "III-10 contains only two trailing prose lines at top; excessive new page-tail whitespace from local table reflow. Local flow defect remains.",
+      "visual_result": "ISSUE_REMAINS"
+    },
+    {
+      "page": 45,
+      "text_start": " \nIV-1 \nBAB IV HASIL DAN PEMBAHASAN \n4.1 Audit Data, Cakupan Uji, dan Skala Harga \nFinal test berisi 465 target dari 2022 -10-21 sampai 2024 -08-28. Jumlah, \ntarget, dan tanggal identik untuk LSTM, GR",
+      "text_chars": 1694,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-1",
+      "review_note": "BAB IV opening readable; IV-1 bottom center; frozen experiment scope intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 46,
+      "text_start": "IV-2 \n \nTabel 4.1 Hiperparameter final LSTM dan GRU serta epoch terpilih \nParameter LSTM GRU \nunits_1 96 32 \nunits_2 16 112 \ndropout 0.30000000000000004 0.2 \ndense_units 32 32 \nlearning_rate 0.0003069",
+      "text_chars": 1190,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-2",
+      "review_note": "Tables4.1/4.2 readable; numerical configurations unchanged.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 47,
+      "text_start": "IV-3 \n \ndefinisinya. Tidak dibuat skor gabungan atau peringkat tunggal yang menyatukan \nmetrik berbeda. \nTabel 4.3 Metrik beku empat model utama pada 465 tanggal target yang sama \nMetrik LSTM GRU XGBo",
+      "text_chars": 1390,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-3",
+      "review_note": "Table4.3 frozen metric values readable, no clipping/border loss; evaluation prose intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 48,
+      "text_start": "IV-4 \n \n \nGambar 4.1 Harga aktual dan prediksi H+1 empat model; Persistence sebagai \nREFERENCE BASELINE \nGambar 4.1 memperlihatkan nilai prediksi pada tanggal target yang sama. \nRentang prediksi empat",
+      "text_chars": 572,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-4",
+      "review_note": "Frozen result figures4.1(actual/prediction) and4.2(RMSE/MAE) readable; captions present.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 49,
+      "text_start": "IV-5 \n \n \nGambar 4.3 Perbandingan MAPE; Persistence sebagai REFERENCE BASELINE \nGambar 4.3 menyajikan galat persentase pada aktual yang sama. Perbedaan \ndengan RMSE dapat terjadi karena normalisasi ol",
+      "text_chars": 447,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-5",
+      "review_note": "Frozen result figures4.3(MAPE) and4.4(R2) readable; captions present.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 50,
+      "text_start": "IV-6 \n \n \nGambar 4.5 Directional Accuracy berbasis Close_t; Persistence sebagai REFERENCE \nBASELINE \nGambar 4.5 menampilkan metrik arah dengan origin Close_t yang sejajar. \nDA persistence rendah karen",
+      "text_chars": 1023,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-6",
+      "review_note": "Frozen result figure4.5(DA) readable; origin-aligned DA explanation intact.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 51,
+      "text_start": "IV-7 \n \nsatu tidak berubah. Persistence selalu memprediksi perubahan nol sehingga hanya \ncocok dengan satu tanggal tidak berubah: DA = 100/465 = \n0.21505376344086022%. Ini bukan kontradiksi antara lev",
+      "text_chars": 959,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-7",
+      "review_note": "Persistence table and frozen result figure4.6(error distribution) readable; baseline clearly labelled.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 52,
+      "text_start": "IV-8 \n \nTabel 4.5 Galat absolut terbesar dari analisis prediksi beku \nModel Tanggal target Galat absolut maksimum \nLSTM 2024-07-10 94.1371841430664 \nGRU 2024-06-18 86.19338607788086 \nXGBoost 2024-07-1",
+      "text_chars": 1050,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-8",
+      "review_note": "Table4.5 now whole with caption/header/borders. Frozen result figure4.7(error over time) readable.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 53,
+      "text_start": "IV-9 \n \nTabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial) \nKeterangan / model Jumlah / RMSE \n2022 (parsial) 49 tanggal \n2023 (penuh dalam cakupan uji) 250 tanggal \n2024 (parsial) 166 tanggal ",
+      "text_chars": 944,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-9",
+      "review_note": "Table4.6 now whole with caption/header/borders. Frozen result figure4.8(calendar groups) readable.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 54,
+      "text_start": "IV-10 \n \nTidak ada klaim bahwa pergeseran ini disebabkan oleh rezim pasar, split, atau \nkarakter arsitektur tertentu; perbedaan periode hanya dilaporkan sebagai diagnostik \ndeskriptif. \n4.7 Interpreta",
+      "text_chars": 1170,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "IV-10",
+      "review_note": "IV-10 interpretation and limits readable; no significance or forced-winner claim.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 55,
+      "text_start": " \nV-1 \nBAB V KESIMPULAN DAN SARAN \n5.1 Kesimpulan \nPertama, empat algoritma berhasil dibandingkan untuk prakiraan harian \nNVDA H+1, Close_(t+1), setelah penutupan hari t, dengan jendela fitur identik ",
+      "text_chars": 1735,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "V-1",
+      "review_note": "BAB V opening readable; V-1 bottom center. Conclusions readable;5.2 has following prose before page break.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 56,
+      "text_start": "V-2 \n \nmodel tidak setara. Jendela time series bertumpang tindih dan kelompok tahun tidak \nmemiliki cakupan sama. Paparan hasil analisis sebelum nya dan persistence \nmenghalangi klaim evaluasi yang se",
+      "text_chars": 1243,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "V-2",
+      "review_note": "Limitations/suggestions readable, no orphan heading or duplicated paragraph block.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 57,
+      "text_start": "V-3 \n \nDAFTAR PUSTAKA \nAppel, G., 2005. Technical Analysis: Power Tools for Active Investors. New \nJersey: FT Press. \nBergstra, J. dan Y. Bengio, 2012. Random search for hyper-parameter optimization. ",
+      "text_chars": 2501,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "V-3",
+      "review_note": "Bibliography begins on dedicated page; entries readable, hanging layout intact; no duplicated block.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 58,
+      "text_start": "V-4 \n \nGoodfellow, I., Y. Bengio dan A. Courville, 2016. Deep Learning. Cambridge: MIT \nPress. \nHartono, J., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: \nBPFE. \nHe, L., R.A",
+      "text_chars": 2401,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "V-4",
+      "review_note": "Bibliography continuation readable; long URLs/entries wrap within margins. Oktaviani entry continues DOI/access lines on59.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 59,
+      "text_start": "V-5 \n \nhttps://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 \nOktober 2026]. \nOliver Muncharaz, J., 2020. Comparing classic time series models and the LSTM \nrecurrent neural network: An appl",
+      "text_chars": 888,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "V-5",
+      "review_note": "Final bibliography page readable; DOI/access continuation at top belongs to preceding entry. No source entry lost or duplicated.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 60,
+      "text_start": " \n \nLAMPIRAN \nLampiran 1. Tautan Dataset dan Kode Sumber \nSumber operasional: NVidia_stock_history.csv. Arsip reproduksi: \nworking/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb, \nresults/run_manifest.js",
+      "text_chars": 420,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "none",
+      "review_note": "Appendix1 starts separately with LAMPIRAN heading, readable archive/data-source explanation; no printed appendix page number.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 61,
+      "text_start": " \n \nLampiran 2. Arsip Seleksi Model \nHasil trial KerasTuner dan CV pohon serta riwayat pemilihan durasi tersimpan pada \nresults/model_selection/. Konfigurasi yang terpilih terc atat pada \nresults/hype",
+      "text_chars": 283,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "none",
+      "review_note": "Appendix2 starts separately; readable model-selection archive description. Inherited blue heading appearance retained; no printed number.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    },
+    {
+      "page": 62,
+      "text_start": " \n \nLampiran 3. Cuplikan Kode Program Utama \nCuplikan berikut memperlihatkan kontrak target dan representasi yang digunakan; \nparameter final tercantum p ada Tabel 4.1 dan 4.2. Cuplikan bukan hasil ek",
+      "text_chars": 575,
+      "visually_reviewed": true,
+      "issues": [],
+      "printed_label": "none",
+      "review_note": "Appendix3 starts separately; code excerpt readable, H+1/diagnostic-only target contract intact. No unexpected blank terminal page or printed number.",
+      "visual_result": "REVIEWED_NO_NEW_CRITICAL_DEFECT"
+    }
+  ],
+  "render_complete": true,
+  "visually_reviewed_pages": 62,
+  "all_pages_visually_reviewed": true,
+  "review_method": "Every page PNG at110dpi viewed at original resolution in31 labelled two-page pairs; no sampling. Text/XML/hash checks supplement, do not replace, visual review.",
+  "release_gate_pass": false
+}

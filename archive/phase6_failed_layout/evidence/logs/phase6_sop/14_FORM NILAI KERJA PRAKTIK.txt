@@ -1,0 +1,103 @@
+P1: 
+P2: FORM NILAI KERJA PRAKTEK (KP)
+P3: 
+P4: 
+P5: 
+P6: 
+P7: 
+P8: 								Inderalaya,    
+P9: 								Dosen Pembimbing,
+P10: 
+P11: 
+P12: 
+P13: 							
+P14: 								
+P15: 								NIP. 
+P16: 	
+P17: 
+P18: 
+P19: 
+P20: Keterangan:
+P21: Form nilai setelah diisi dan ditandatangani oleh Dosen Pembimbing KP kemudian direkap dengan nilai dari pembimbing lapangan dan nilai ujian KP
+P22: 
+P23: 
+P24: REKAP NILAI KERJA PRAKTEK
+P25: 
+P26: 
+P27: 
+P28: Total Nilai 	: 
+P29: Dinyatakan	: Lulus / Tidak Lulus dengan indeks nilai
+P30: 
+P31: 								Inderalaya,   
+P32: Mengetahui
+P33: Kepala Departemen,						Dosen Pembimbing, 
+P34: 
+P35: 
+P36: 
+P37: 
+P38: Hadipurnawan Satria, Ph.D.					Novi Yusliani, S.Kom., M.T.
+P39: NIP 198004182020121001					NIP. 198211082012122001
+P40: 
+P41: Catatan :
+P42: Sebagai lampiran sertakan Form Penilaian Dosen Pembimbing, Pembimbing Lapangan dan Nilai dari Penguji KP
+P43: 
+P44: 
+P45: BERITA ACARA UJIAN KP
+P46: 
+P47: Pada hari ini Senin tanggal 01 bulan September tahun Dua Ribu Dua Puluh Lima  telah dilaksanakan ujian KP mahasiswa:
+P48: 
+P49: 
+P50: 
+P51: 
+P52: 
+P53: 								Inderalaya,    
+P54: 								Dosen Pembimbing,
+P55: 
+P56: 
+P57: 
+P58: 							
+P59: 								Novi Yusliani, S.Kom., M.T.
+P60: 								NIP. 198211082012122001
+P61: 
+T1R1: Nama Mahasiswa | : | 
+T1R2: NIM | : | 
+T1R3: Program Studi | : | 
+T1R4: Tempat KP | : | 
+T1R5: Judul Laporan KP | : | 
+
+
+
+T1R6: Waktu Pelaksanaan KP | : | 
+T1R7: Dosen Pembimbing | : | 
+T1R8: Pembimbing Lapangan | : | 
+T2R1: No. | Penilaian | Bobot (B) | Nilai (N) | B x N
+T2R2: 1. | Kesesuaian Laporan dengan Format | 30% |  | 
+T2R3: 2. | Penguasaan Materi KP | 30% |  | 
+T2R4: 3. | Analisis dan Perancangan | 30% |  | 
+T2R5: 4. | Sikap dan Etika | 10% |  | 
+T2R6: Rata - Rata | Rata - Rata |  |  | 
+T3R1: Nama Mahasiswa | : |  | 
+T3R2: NIM | : |  | 
+T3R3: Program Studi | : |  | 
+T3R4: Tempat KP | : |  | 
+T3R5: Judul Laporan KP | : |  | 
+
+T3R6: Waktu Pelaksanaan KP | : |  | 
+T3R7: Dosen Pembimbing | : |  | 
+T3R8: Pembimbing Lapangan | : |  | 
+T4R1: No. | Nama | Bobot (B) | Nilai (N) | B x N
+T4R2: 1. | Pembimbing KP | 70% |  | 
+T4R3: 2. | Pembimbing Lapangan | 30% |  | 
+T4R4: Rata – Rata Nilai | Rata – Rata Nilai | Rata – Rata Nilai |  | 
+T5R1: Nama Mahasiswa | : |  | 
+T5R2: NIM | : |  | 
+T5R3: Program Studi | : |  | 
+T5R4: Tempat KP | : |  | 
+T5R5: Judul Laporan KP | : |  | 
+T5R6: Waktu Pelaksanaan KP | : |  | 
+T5R7: Dosen Pembimbing | : |  | 
+T5R8: Pembimbing Lapangan | : |  | 
+T6R1: No. | Nama Penguji | Status | Tanda Tangan
+T6R2: 1. | 
+Novi Yusliani, S.Kom., M.T.
+ | Dosen Pembimbing KP | 

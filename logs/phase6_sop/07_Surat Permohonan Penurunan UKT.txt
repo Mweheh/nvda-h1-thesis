@@ -1,0 +1,27 @@
+P1: Perihal	: Permohonan Penurunan UKT (Uang Kuliah Tunggal)                         Indralaya,          2024  
+P2: 
+P3: Kepada Yth.
+P4: Dekan Fakultas Ilmu Komputer
+P5: Universitas Sriwijaya
+P6: di Tempat
+P7: 
+P8: Saya yang bertanda tangan di bawah ini	:
+P9: 
+P10: Nama	: 
+P11: NIM	: 
+P12: Prodi / Fakultas	:  
+P13: UKT	: 
+P14: Alamat	: 
+P15: No. Telepon / Hp	: 
+P16: 
+P17: Dengan ini menyatakan untuk mengajukan permohonan penurunan pembayaran UKT dikarenakan (jelaskan alasannya)
+P18: 
+P19: Demikian surat permohonan penurunan ini saya buat dengan sebenarnya, secara sadar dan tanpa adanya paksaan dari pihak manapun.
+P20: 
+P21: 
+P22: 
+T1R1:  |  | Indralaya,            2024
+T1R2: Orang Tua |  | Hormat Saya
+T1R3:  |  | 
+T1R4: (Nama Orang Tua) |  | (Nama Mahasiswa)
+T1R5:  |  | NIM. 

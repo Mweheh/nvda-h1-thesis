@@ -11,3 +11,5 @@ __pycache__/
 /kt_gru/
 .graphify_cache/
 graphify-out/cache/
+# Transient Google Drive upload cache; full project backup is untouched.
+/.tmp.driveupload/

@@ -1,0 +1,12 @@
+{
+  "status": "STRUCTURAL_FIX_PASS_NATIVE_POPULATION_PENDING",
+  "before_sha256": "ae8d4e52a66b20d446ef741ce026d96914e77d40e4b672fff4a8941cadef2604",
+  "after_sha256": "e53cc3837505fb68f4774b4e8bf07d6dccf5af358fe36e26c6510ef3e7084ce0",
+  "host_list_separator": ";",
+  "before_code": " TOC \\t \"Phase6R Appendix Entry,1\" \\h \\z ",
+  "after_code": " TOC \\t \"Phase6R Appendix Entry;1\" \\h \\z ",
+  "only_changed_part": "word/document.xml",
+  "only_semantic_change": "Comma to semicolon in isolated appendix TOC style-level mapping",
+  "primary_basis": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/68f1577f-0efe-453b-bad9-cfd69f740b30",
+  "native_QA": "Manual full field refresh/PDF export required; cached entry/page number not fabricated"
+}

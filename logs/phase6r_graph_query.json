@@ -1,0 +1,109 @@
+{
+  "vocabulary_query": [
+    "bibliography",
+    "catalogue",
+    "thesis"
+  ],
+  "nodes": [
+    {
+      "id": "daftar_referensi_lengkap_catalogue",
+      "label": "Local thesis bibliography catalogue",
+      "author": null,
+      "captured_at": null,
+      "community": 0,
+      "community_name": "Reference catalogue",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "local thesis bibliography catalogue",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_chen_guestrin_2016",
+      "label": "Catalogue entry: Chen and Guestrin XGBoost 2016",
+      "author": null,
+      "captured_at": null,
+      "community": 0,
+      "community_name": "Reference catalogue",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: chen and guestrin xgboost 2016",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 20–26",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_gu_kelly_xiu_2020",
+      "label": "Catalogue entry: Gu Kelly Xiu Empirical Asset Pricing 2020",
+      "author": null,
+      "captured_at": null,
+      "community": 0,
+      "community_name": "Reference catalogue",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: gu kelly xiu empirical asset pricing 2020",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 68–73",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_muncharaz_2020",
+      "label": "Unverified catalogue entry: Muncharaz time-series LSTM 2020",
+      "author": null,
+      "captured_at": null,
+      "community": 0,
+      "community_name": "Reference catalogue",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "unverified catalogue entry: muncharaz time-series lstm 2020",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 197–201",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_cho_2014",
+      "label": "Catalogue entry: Cho et al RNN encoder decoder 2014",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Temporal sequence targets",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: cho et al rnn encoder decoder 2014",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 29–35",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_fischer_krauss_2018",
+      "label": "Catalogue entry: Fischer Krauss financial-market LSTM 2018",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Temporal sequence targets",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: fischer krauss financial-market lstm 2018",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 141–146",
+      "source_url": null
+    },
+    {
+      "id": "daftar_referensi_lengkap_breiman_2001",
+      "label": "Catalogue entry: Breiman Random Forests 2001",
+      "author": null,
+      "captured_at": null,
+      "community": 3,
+      "community_name": "Legacy flat targets",
+      "contributor": null,
+      "file_type": "paper",
+      "norm_label": "catalogue entry: breiman random forests 2001",
+      "source_file": "DAFTAR_REFERENSI_LENGKAP.md",
+      "source_location": "lines 129–134",
+      "source_url": null
+    }
+  ],
+  "adjacent_edges": [],
+  "limitation": "Graph bibliography catalogue does not contain the Phase6R layout evidence; detailed decisions use verified source reports."
+}

@@ -1,0 +1,392 @@
+{
+  "renderer": "Deterministic Python SVG and Pillow primitives, fixed coordinates; both formats share drawing instructions",
+  "font_file": "C:\\Windows\\Fonts\\arial.ttf",
+  "font_sha256": "c9b76220a5be42ead4733611e417cd65c5fd8aeaa33eb56576ac378a37d130a1",
+  "symbol_font": "C:/Windows/Fonts/seguisym.ttf",
+  "symbol_font_sha256": "d2f8326a354456d93e78b0537c58793e7072c3617af7d9ee187f10d6d595f510",
+  "pillow_version": "12.3.0",
+  "source_manifest_sha256": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+  "diagrams": {
+    "research_workflow_h1": {
+      "svg_sha256": "26d8d4ed07cc009c311fb7b088d5b436117f0a17c1d6720b6ffb0c19a3e69e6e",
+      "png_sha256": "a42f3c1a141e81041e69824e0e20a983b398a647fdf74ba6b65d23d0d4a45815",
+      "svg_viewbox": [
+        1000,
+        1450
+      ],
+      "png_pixels": [
+        3000,
+        4350
+      ],
+      "labels": [
+        "NVidia_stock_history.csv",
+        "raw: 6442 rows",
+        "Research period: 2015-01-02 to 2024-08-28",
+        "2430 rows",
+        "Feature engineering: 25 canonical features",
+        "2380 complete engineered rows",
+        "Canonical samples: window t-59 ... t (60 x 25)",
+        "Target: Close_(t+1) | 2321 samples",
+        "Chronological sample split: 80% / 20%",
+        "PRE-TEST: 1856 samples",
+        "FINAL TEST: 465",
+        "Target dates:",
+        "2022-10-21 to",
+        "2024-08-28",
+        "NEURAL: LSTM / GRU",
+        "Internal chronological split",
+        "Training: 1670 | Valid: 186",
+        "Train-only selection scaling",
+        "KerasTuner:",
+        "hyperparameters",
+        "Internal validation:",
+        "duration",
+        "TREE MODELS",
+        "XGBoost / Random Forest",
+        "Same raw 60 x 25 windows",
+        "Flatten: 1500 columns",
+        "NO MinMax scaling",
+        "TimeSeriesSplit(5)",
+        "Parameter selection",
+        "Freeze model configurations / neural durations",
+        "Final refit: ALL 1856 pre-test samples",
+        "Neural: fresh pre-test scalers",
+        "Trees: raw windows",
+        "One canonical final-test inference",
+        "RMSE / MAE / MAPE / R2",
+        "Directional Accuracy | Same 465 target dates",
+        "Persistence",
+        "REFERENCE",
+        "BASELINE",
+        "Predicted",
+        "Close_(t+1) = Close_t"
+      ],
+      "edges": [
+        [
+          "100",
+          "130"
+        ],
+        [
+          "225",
+          "255"
+        ],
+        [
+          "335",
+          "365"
+        ],
+        [
+          "465",
+          "495"
+        ],
+        [
+          "split",
+          "pretest"
+        ],
+        [
+          "split",
+          "test"
+        ],
+        [
+          "pretest",
+          "neural_select"
+        ],
+        [
+          "pretest",
+          "tree_select"
+        ],
+        [
+          "neural_select",
+          "freeze"
+        ],
+        [
+          "tree_select",
+          "freeze"
+        ],
+        [
+          "freeze",
+          "refit"
+        ],
+        [
+          "refit",
+          "inference"
+        ],
+        [
+          "test",
+          "inference"
+        ],
+        [
+          "inference",
+          "metrics"
+        ],
+        [
+          "test",
+          "persistence"
+        ],
+        [
+          "persistence",
+          "metrics"
+        ]
+      ],
+      "status": "PASS",
+      "purpose": "research_workflow_h1",
+      "manuscript_section": "3.1 Desain, Objek, dan Kontrak Peramalan",
+      "concept_basis": "Frozen run_manifest / canonical notebook and protocol",
+      "conceptual_checks": "Counts, chronological split, internal validation, selection/duration, raw trees, frozen refit, final test and reference baseline verified.",
+      "independent_review": "logs/phase6r_continuation_primary_review.md"
+    },
+    "sliding_window_h1": {
+      "svg_sha256": "f29e2f1006b31c9724a8a9dbd25246138608b23836b66bccd4acdf0f6b5bbded",
+      "png_sha256": "8f8f742f877ac2cd64bf017a6d0236372921656b8598e93a0ea812f21d055d2a",
+      "svg_viewbox": [
+        1000,
+        630
+      ],
+      "png_pixels": [
+        3000,
+        1890
+      ],
+      "labels": [
+        "Features: X_(t-59), ..., X_t | shape: 60 x 25",
+        "Target: Close_(t+1), outside the input window",
+        "Sample 1: trading rows 1..60",
+        "25 features per observed trading row",
+        "Close",
+        "row 61",
+        "Sample 2: trading rows 2..61",
+        "25 features per observed trading row",
+        "Close",
+        "row 62",
+        "Sample 3: trading rows 3..62",
+        "25 features per observed trading row",
+        "Close",
+        "row 63",
+        "60 trading rows, not 60 calendar days."
+      ],
+      "edges": [
+        [
+          "window1",
+          "target1"
+        ],
+        [
+          "window2",
+          "target2"
+        ],
+        [
+          "window3",
+          "target3"
+        ]
+      ],
+      "status": "PASS",
+      "purpose": "sliding_window_h1",
+      "manuscript_section": "3.4 Definisi Sampel Kanonis dan Representasi",
+      "concept_basis": "Canonical notebook sample construction",
+      "conceptual_checks": "Rows1..60 to61,2..61 to62,3..62 to63; 60x25; observed trading rows; target outside each window.",
+      "independent_review": "logs/phase6r_continuation_primary_review.md"
+    },
+    "lstm_cell_verified": {
+      "svg_sha256": "0614fa9bf6995053074eeb051c014c54c20df32d0ce89c97e1f5d36b1b17bcc9",
+      "png_sha256": "05b0f519aea1a8ff9297f48098f5c6f56d22e18558a980192f698667a5c629da",
+      "svg_viewbox": [
+        900,
+        1110
+      ],
+      "png_pixels": [
+        2700,
+        3330
+      ],
+      "labels": [
+        "Shared input: z_t = [h_(t-1), x_t]",
+        "f_t = sigmoid",
+        "(W_f z_t + b_f)",
+        "i_t = sigmoid",
+        "(W_i z_t + b_i)",
+        "C_tilde_t = tanh",
+        "(W_C z_t + b_C)",
+        "C_(t-1)",
+        "⊙",
+        "⊙",
+        "+",
+        "C_t",
+        "tanh(C_t)",
+        "⊙",
+        "o_t = sigmoid",
+        "(W_o z_t + b_o)",
+        "h_t",
+        "C_t = f_t ⊙ C_(t-1) + i_t ⊙ C_tilde_t",
+        "h_t = o_t ⊙ tanh(C_t) | ⊙ = elementwise product"
+      ],
+      "edges": [
+        [
+          "z",
+          "f"
+        ],
+        [
+          "z",
+          "i"
+        ],
+        [
+          "z",
+          "g"
+        ],
+        [
+          "cprev",
+          "keep"
+        ],
+        [
+          "f",
+          "keep"
+        ],
+        [
+          "i",
+          "write"
+        ],
+        [
+          "g",
+          "write"
+        ],
+        [
+          "keep",
+          "sum"
+        ],
+        [
+          "write",
+          "sum"
+        ],
+        [
+          "sum",
+          "c"
+        ],
+        [
+          "c",
+          "tanh"
+        ],
+        [
+          "tanh",
+          "output"
+        ],
+        [
+          "z",
+          "o"
+        ],
+        [
+          "o",
+          "output"
+        ],
+        [
+          "output",
+          "h"
+        ]
+      ],
+      "status": "PASS",
+      "purpose": "lstm_cell_verified",
+      "manuscript_section": "2.1.4 Algoritma Long Short-Term Memory (LSTM)",
+      "concept_basis": "Hochreiter/Schmidhuber1997; Gers et al.2000; frozen Keras3.13.2 implementation",
+      "conceptual_checks": "All15 graph dependencies checked; prior carry is input; two products form current carry; independent output gate multiplies tanh(current carry); symbols visibly verified.",
+      "independent_review": "logs/phase6r_continuation_primary_review.md"
+    },
+    "random_forest_verified": {
+      "svg_sha256": "2ca51d5af79c4bf8f404c78c1b9522c86065fa5fa6e42f0536966713e6a5c6f8",
+      "png_sha256": "ea53e6ec57fd02cc2b389f24b4f56d1afa6c5248e5da780e7796252c1bc0f21b",
+      "svg_viewbox": [
+        1000,
+        1050
+      ],
+      "png_pixels": [
+        3000,
+        3150
+      ],
+      "labels": [
+        "Training data (X, y)",
+        "Pre-test samples only",
+        "Bootstrap sample 1",
+        "(with replacement)",
+        "Decision tree 1",
+        "Random subset of",
+        "candidate features",
+        "considered at",
+        "EACH split",
+        "Prediction: y_hat_1",
+        "Bootstrap sample 2",
+        "(with replacement)",
+        "Decision tree 2",
+        "Random subset of",
+        "candidate features",
+        "considered at",
+        "EACH split",
+        "Prediction: y_hat_2",
+        "Bootstrap sample B",
+        "(with replacement)",
+        "Decision tree B",
+        "Random subset of",
+        "candidate features",
+        "considered at",
+        "EACH split",
+        "Prediction: y_hat_B",
+        "Arithmetic mean: (1/B) sum_b y_hat_b",
+        "Same forecasting sample for every tree",
+        "Final prediction: Close_(t+1)",
+        "Frozen RF: B = 300; max_features = 0.7"
+      ],
+      "edges": [
+        [
+          "train",
+          "bootstrap1"
+        ],
+        [
+          "bootstrap1",
+          "tree1"
+        ],
+        [
+          "tree1",
+          "pred1"
+        ],
+        [
+          "pred1",
+          "mean"
+        ],
+        [
+          "train",
+          "bootstrap2"
+        ],
+        [
+          "bootstrap2",
+          "tree2"
+        ],
+        [
+          "tree2",
+          "pred2"
+        ],
+        [
+          "pred2",
+          "mean"
+        ],
+        [
+          "train",
+          "bootstrapB"
+        ],
+        [
+          "bootstrapB",
+          "treeB"
+        ],
+        [
+          "treeB",
+          "predB"
+        ],
+        [
+          "predB",
+          "mean"
+        ],
+        [
+          "mean",
+          "forecast"
+        ]
+      ],
+      "status": "PASS",
+      "purpose": "random_forest_verified",
+      "manuscript_section": "2.1.7 Algoritma Random Forest (RF)",
+      "concept_basis": "Breiman2001; scikit-learn1.6.1 documentation/source",
+      "conceptual_checks": "Bootstrap with replacement, per-split random candidate features on each tree, shared-sample predictions, arithmetic mean, B300/max_features0.7 verified.",
+      "independent_review": "logs/phase6r_continuation_primary_review.md"
+    }
+  }
+}

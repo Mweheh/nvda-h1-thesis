@@ -1,0 +1,14 @@
+{
+  "csv_columns_pass": true,
+  "unique_ids_pass": true,
+  "93_quotes_match_source": true,
+  "source_paths_present": true,
+  "archive_preserved": true,
+  "original_manuscript_readonly_snapshot_sha256": "5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e",
+  "output_sha256": {
+    "FACULTY_SOP_AUDIT.md": "d44e5913f58c714d5952f8e40b13247001bdfcfa0f235a8262e44d0ab49896b6",
+    "ADMIN_READINESS_CHECKLIST.md": "a1693069bd9043e3f6a71474eb210a068a75f5847347c0db4d215cfa45fb4174",
+    "results/phase6/sop_requirements.csv": "c9c035bb6ae0fcb591c9236d8f6e9b8f64a5ab5d14beebb3ae0df15b9a806be5",
+    "logs/phase6_sop_research.md": "421993ac63c5e922fd99e71da3063d2616d3d6b093ed499ff2f7b5eed78f7bc9"
+  }
+}

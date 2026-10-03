@@ -1,0 +1,33 @@
+﻿{
+    "status":  "FAIL",
+    "stage":  {
+                  "value":  "repaginating_saving\r\n",
+                  "PSPath":  "E:\\Thesis\\logs\\phase6r_continue_word_progress.txt",
+                  "PSParentPath":  "E:\\Thesis\\logs",
+                  "PSChildName":  "phase6r_continue_word_progress.txt",
+                  "PSDrive":  {
+                                  "CurrentLocation":  "Thesis",
+                                  "Name":  "E",
+                                  "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                  "Root":  "E:\\",
+                                  "Description":  "New Volume",
+                                  "MaximumSize":  null,
+                                  "Credential":  "System.Management.Automation.PSCredential",
+                                  "DisplayRoot":  null
+                              },
+                  "PSProvider":  {
+                                     "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                     "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                     "Name":  "FileSystem",
+                                     "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                     "ModuleName":  "Microsoft.PowerShell.Core",
+                                     "Module":  null,
+                                     "Description":  "",
+                                     "Capabilities":  52,
+                                     "Home":  "C:\\Users\\fathu",
+                                     "Drives":  "C E F G"
+                                 },
+                  "ReadCount":  1
+              },
+    "error":  "The file \u0027E:\\Thesis\\working\\SKRIPSI_MASTER_WORKING.docx\u0027 cannot be read: The process cannot access the file \u0027E:\\Thesis\\working\\SKRIPSI_MASTER_WORKING.docx\u0027 because it is being used by another process."
+}

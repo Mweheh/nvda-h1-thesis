@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('logs/phase6r_build_canonical_diagrams.py');s=p.read_text().replace('KerasTuner: hyperparameters\\nInternal validation: duration','KerasTuner: hyperparameters'.replace(': ',':\\n')+'\\nInternal validation:\\nduration');p.write_text(s,encoding='utf-8')

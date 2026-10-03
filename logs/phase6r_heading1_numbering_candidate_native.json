@@ -1,0 +1,55 @@
+﻿{
+    "pages":  62,
+    "headings":  [
+                     {
+                         "text":  "HALAMAN PERNYATAAN",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRACT",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRAK",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "PENDAHULUAN",
+                         "list_type":  4,
+                         "list_string":  "BAB I",
+                         "linked_style":  "Heading 1"
+                     },
+                     {
+                         "text":  "TINJAUAN PUSTAKA",
+                         "list_type":  4,
+                         "list_string":  "BAB II",
+                         "linked_style":  "Heading 1"
+                     },
+                     {
+                         "text":  "METODOLOGI PENELITIAN",
+                         "list_type":  4,
+                         "list_string":  "BAB III",
+                         "linked_style":  "Heading 1"
+                     },
+                     {
+                         "text":  "HASIL DAN PEMBAHASAN",
+                         "list_type":  4,
+                         "list_string":  "BAB IV",
+                         "linked_style":  "Heading 1"
+                     },
+                     {
+                         "text":  "KESIMPULAN DAN SARAN",
+                         "list_type":  4,
+                         "list_string":  "BAB V",
+                         "linked_style":  "Heading 1"
+                     }
+                 ],
+    "pdf_export_attempted":  false,
+    "sha256":  "79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23"
+}

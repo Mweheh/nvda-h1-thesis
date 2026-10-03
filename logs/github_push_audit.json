@@ -1,0 +1,714 @@
+{
+  "status": "PASS",
+  "branch": "master",
+  "head": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "commit_count_all_refs": 7,
+  "reachable_objects": 318,
+  "unique_blobs": 255,
+  "uncompressed_unique_blob_bytes": 153907422,
+  "largest30": [
+    {
+      "oid": "40b935106c1c9521a3fa086914f1794fc057333b",
+      "bytes": 50491030,
+      "paths": [
+        "results/models/random_forest.joblib"
+      ]
+    },
+    {
+      "oid": "a81d03e0bb2873caaed97a47fa03a34798bae0e6",
+      "bytes": 44413965,
+      "paths": [
+        "phase3_output_bundle.zip"
+      ]
+    },
+    {
+      "oid": "4d11ec8ad143e93ae8c0a9397998c2a7ced52536",
+      "bytes": 8371565,
+      "paths": [
+        "SOP Jur TI-20260916T171732Z-1-001.zip"
+      ]
+    },
+    {
+      "oid": "fb199f0b1fbd5f7faafae379863752ffc5f9200f",
+      "bytes": 5892720,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "7db50d416c192913162e6192ede07f507bd242b5",
+      "bytes": 4512368,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "86e9071cf7d2b5567fbcefc03eb516bf4ba9f192",
+      "bytes": 4448880,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "c50835458cba2b91151da72cc4ce11382d8e284e",
+      "bytes": 3412592,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "76b460f63605e64df010a301b7ff9ff85c9de1d9",
+      "bytes": 3133040,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "34ccd1a05af49b23a84c65f1ad0d8ccdc5f53a4f",
+      "bytes": 2859632,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "e08aa6faf756c50bda377ab77ef6e97cd775f0b9",
+      "bytes": 2371568,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "d6c22c21579d0b6046f0af1a4cc15698e4b94cdb",
+      "bytes": 2357842,
+      "paths": [
+        "SKRIPSI_FINAL_v4.docx"
+      ]
+    },
+    {
+      "oid": "7e57912fa29991f8338af8165c99296683ebdaa1",
+      "bytes": 2195821,
+      "paths": [
+        "SKRIPSI_FINAL_v5.docx",
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ]
+    },
+    {
+      "oid": "254a9c19ddfa5d2dd315539f54690c25651f9cd0",
+      "bytes": 2170736,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "e768b1e4bb8cae6dd15c12e7a12382ad69b2125c",
+      "bytes": 2101887,
+      "paths": [
+        "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb"
+      ]
+    },
+    {
+      "oid": "f7c76aaf3db6ecfea6f975356b42791363324d40",
+      "bytes": 1995824,
+      "paths": [
+        "SKRIPSI_FINAL_v6.docx"
+      ]
+    },
+    {
+      "oid": "377caebf2a3adc1d20ef3f3bcd678f1a0f56556d",
+      "bytes": 1330088,
+      "paths": [
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ]
+    },
+    {
+      "oid": "7b825c73c9f57b4a5f1e99a13c5eb13ac873498e",
+      "bytes": 949872,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "a06c971b0abd3a2d88f7870145c4b0a33ae38828",
+      "bytes": 795760,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "628ddcce4c15b46a1e01bbefb83fd3f6162d6c9d",
+      "bytes": 776541,
+      "paths": [
+        "NVidia_stock_history.csv",
+        "colab/input/NVidia_stock_history.csv"
+      ]
+    },
+    {
+      "oid": "e6415f094922c20607b616139ef00759ef3e1745",
+      "bytes": 742328,
+      "paths": [
+        "results/models/gru.keras"
+      ]
+    },
+    {
+      "oid": "dd26992478ee44f37f96a321f24ba88f994029a2",
+      "bytes": 737648,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "ce07aa536864e9da41764914f560389f96c44b95",
+      "bytes": 697828,
+      "paths": [
+        "results/models/lstm.keras"
+      ]
+    },
+    {
+      "oid": "84c91656f0cda007fe66c83d9b9179d0a485b26f",
+      "bytes": 693104,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "82b89a67a0c3830cf5727afa9aeded4bd59d7e24",
+      "bytes": 629744,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "55049cd146c1c4837a33d168271b8e9e37556132",
+      "bytes": 533232,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "ed4ca3e15c951faf6352c9f65f693719429f6c41",
+      "bytes": 407597,
+      "paths": [
+        "results/phase4/per_date_errors.csv"
+      ]
+    },
+    {
+      "oid": "7ac12de407ba08f38d754ef091da12c5b09949cd",
+      "bytes": 379860,
+      "paths": [
+        "results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb"
+      ]
+    },
+    {
+      "oid": "719f5d6ca879899f4c7d1e4db49fa73aa13c5dfa",
+      "bytes": 304396,
+      "paths": [
+        "colab/phase3_input_bundle.zip"
+      ]
+    },
+    {
+      "oid": "ead09d527911d30a5011e62cf5d0f02e390d2918",
+      "bytes": 291269,
+      "paths": [
+        "figures/phase4/error_over_time.png"
+      ]
+    },
+    {
+      "oid": "52c5a3bb406bf6161253dde6d1cb7d2b92bedf56",
+      "bytes": 248121,
+      "paths": [
+        "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb"
+      ]
+    }
+  ],
+  "blobs_ge50MB": [
+    {
+      "oid": "40b935106c1c9521a3fa086914f1794fc057333b",
+      "bytes": 50491030,
+      "paths": [
+        "results/models/random_forest.joblib"
+      ]
+    }
+  ],
+  "blobs_ge100MB": [],
+  "github_blobs_gt100MiB": [],
+  "secret_findings_redacted": [],
+  "sensitive_paths": [],
+  "private_configuration_paths": [],
+  "generated_models_checkpoints": [
+    {
+      "oid": "40b935106c1c9521a3fa086914f1794fc057333b",
+      "path": "results/models/random_forest.joblib",
+      "bytes": 50491030
+    },
+    {
+      "oid": "fb199f0b1fbd5f7faafae379863752ffc5f9200f",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5",
+      "bytes": 5892720
+    },
+    {
+      "oid": "7db50d416c192913162e6192ede07f507bd242b5",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5",
+      "bytes": 4512368
+    },
+    {
+      "oid": "86e9071cf7d2b5567fbcefc03eb516bf4ba9f192",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5",
+      "bytes": 4448880
+    },
+    {
+      "oid": "c50835458cba2b91151da72cc4ce11382d8e284e",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5",
+      "bytes": 3412592
+    },
+    {
+      "oid": "76b460f63605e64df010a301b7ff9ff85c9de1d9",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5",
+      "bytes": 3133040
+    },
+    {
+      "oid": "34ccd1a05af49b23a84c65f1ad0d8ccdc5f53a4f",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5",
+      "bytes": 2859632
+    },
+    {
+      "oid": "e08aa6faf756c50bda377ab77ef6e97cd775f0b9",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5",
+      "bytes": 2371568
+    },
+    {
+      "oid": "254a9c19ddfa5d2dd315539f54690c25651f9cd0",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5",
+      "bytes": 2170736
+    },
+    {
+      "oid": "7b825c73c9f57b4a5f1e99a13c5eb13ac873498e",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5",
+      "bytes": 949872
+    },
+    {
+      "oid": "a06c971b0abd3a2d88f7870145c4b0a33ae38828",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5",
+      "bytes": 795760
+    },
+    {
+      "oid": "e6415f094922c20607b616139ef00759ef3e1745",
+      "path": "results/models/gru.keras",
+      "bytes": 742328
+    },
+    {
+      "oid": "dd26992478ee44f37f96a321f24ba88f994029a2",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5",
+      "bytes": 737648
+    },
+    {
+      "oid": "ce07aa536864e9da41764914f560389f96c44b95",
+      "path": "results/models/lstm.keras",
+      "bytes": 697828
+    },
+    {
+      "oid": "84c91656f0cda007fe66c83d9b9179d0a485b26f",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5",
+      "bytes": 693104
+    },
+    {
+      "oid": "82b89a67a0c3830cf5727afa9aeded4bd59d7e24",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5",
+      "bytes": 629744
+    },
+    {
+      "oid": "55049cd146c1c4837a33d168271b8e9e37556132",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5",
+      "bytes": 533232
+    },
+    {
+      "oid": "6a705645ac041359979e74834beae595fd50670b",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/checkpoint.weights.h5",
+      "bytes": 239216
+    },
+    {
+      "oid": "4fd2b6966277318f6429ba9a613e6c50ef3ed766",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5",
+      "bytes": 194288
+    },
+    {
+      "oid": "812b0bf093033ef223992ff11a8fe780ffeb8fff",
+      "path": "results/models/xgboost.json",
+      "bytes": 193078
+    },
+    {
+      "oid": "8d7639b38f392194398fd46345a041676de33da4",
+      "path": "logs/checkpoints/selection_LSTM.json",
+      "bytes": 6222
+    },
+    {
+      "oid": "1b645f692a4a863c972c99a5fc67e1b5e8dc0ce7",
+      "path": "logs/checkpoints/selection_GRU.json",
+      "bytes": 6137
+    },
+    {
+      "oid": "9a7c06ba7b4f66e1ded73e0d358c79640f967aec",
+      "path": "results/models/gru_scalers.joblib",
+      "bytes": 2026
+    },
+    {
+      "oid": "9a7c06ba7b4f66e1ded73e0d358c79640f967aec",
+      "path": "results/models/lstm_scalers.joblib",
+      "bytes": 2026
+    },
+    {
+      "oid": "093db5eaebdffd4b0c8b88842f962d1f6baaca01",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/oracle.json",
+      "bytes": 1930
+    },
+    {
+      "oid": "093db5eaebdffd4b0c8b88842f962d1f6baaca01",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/oracle.json",
+      "bytes": 1930
+    },
+    {
+      "oid": "494e0ae6f6e706425a096a220cfd9797503b25bf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/trial.json",
+      "bytes": 1597
+    },
+    {
+      "oid": "7df08b70f20032b12b2a38a692b32999083d904c",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/trial.json",
+      "bytes": 1597
+    },
+    {
+      "oid": "711b64a55b8482bfe4b8a6345bebb952ae1d0ce1",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json",
+      "bytes": 1596
+    },
+    {
+      "oid": "96c10fd5fe0f8309165ebed475f2aac995ee9d4a",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json",
+      "bytes": 1593
+    },
+    {
+      "oid": "353990d555ffc86f6da1e42a06f76d5670ec5280",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json",
+      "bytes": 1591
+    },
+    {
+      "oid": "5bffa20a3ff35273949635ece82ef85ac2f15ca0",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/trial.json",
+      "bytes": 1588
+    },
+    {
+      "oid": "75c589cd4b8277cbffa584879be5d9079031ef7c",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/trial.json",
+      "bytes": 1583
+    },
+    {
+      "oid": "ed7a4b175a0f8d11209146276bd58c573b6ff033",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/trial.json",
+      "bytes": 1582
+    },
+    {
+      "oid": "dce67b41ef19e164845d20b59b39a66340f14da0",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json",
+      "bytes": 1580
+    },
+    {
+      "oid": "6ebed0f72cb280146090f30c4f6e8348f5c5c8a7",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json",
+      "bytes": 1579
+    },
+    {
+      "oid": "09df413c3bea562db333e729126ae6db3e6ae260",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/trial.json",
+      "bytes": 1578
+    },
+    {
+      "oid": "6e42bdfca2d25aebc4463a08e56d4979764960c8",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/trial.json",
+      "bytes": 1578
+    },
+    {
+      "oid": "2620b7bf93fe4d0318862ce671e66e4fd9b11bee",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/trial.json",
+      "bytes": 1576
+    },
+    {
+      "oid": "dd33f6df6203a328d9750b4b61430e4baceb0ff8",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json",
+      "bytes": 1575
+    },
+    {
+      "oid": "6eab37ac478634e0617b8d876fd520a1408b8090",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json",
+      "bytes": 1572
+    },
+    {
+      "oid": "b2271dec6d4662a3115890e0df5f43dca29122a8",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json",
+      "bytes": 1571
+    },
+    {
+      "oid": "ed5a9c7b31c6a6522d91c395ec7b20246dd973bf",
+      "path": "logs/checkpoints/selection_XGBoost.json",
+      "bytes": 617
+    },
+    {
+      "oid": "96c1c12ca70b501d3e74e398505bc57ddc56b26f",
+      "path": "logs/checkpoints/final_LSTM.json",
+      "bytes": 605
+    },
+    {
+      "oid": "64704deb7456090986b0c7e0f19213d7e9273fef",
+      "path": "logs/checkpoints/final_GRU.json",
+      "bytes": 602
+    },
+    {
+      "oid": "9ac7126d52a66303ef764d5f8a036565a48962c1",
+      "path": "logs/checkpoints/selection_Random_Forest.json",
+      "bytes": 580
+    },
+    {
+      "oid": "48dca5b48b43bc0a18e6d1512633711aa2148315",
+      "path": "logs/checkpoints/final_Random_Forest.json",
+      "bytes": 383
+    },
+    {
+      "oid": "9d41a5de44030272de97621007f80ccee316cad9",
+      "path": "logs/checkpoints/final_XGBoost.json",
+      "bytes": 375
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "1904000a1de1489673bedfe5f23789313e468eaf",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/build_config.json",
+      "bytes": 31
+    },
+    {
+      "oid": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json",
+      "bytes": 2
+    },
+    {
+      "oid": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/tuner0.json",
+      "bytes": 2
+    }
+  ],
+  "archives": [
+    {
+      "oid": "a81d03e0bb2873caaed97a47fa03a34798bae0e6",
+      "paths": [
+        "phase3_output_bundle.zip"
+      ],
+      "members": 92,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "4d11ec8ad143e93ae8c0a9397998c2a7ced52536",
+      "paths": [
+        "SOP Jur TI-20260916T171732Z-1-001.zip"
+      ],
+      "members": 38,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "d6c22c21579d0b6046f0af1a4cc15698e4b94cdb",
+      "paths": [
+        "SKRIPSI_FINAL_v4.docx"
+      ],
+      "members": 34,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "7e57912fa29991f8338af8165c99296683ebdaa1",
+      "paths": [
+        "SKRIPSI_FINAL_v5.docx",
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ],
+      "members": 33,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "f7c76aaf3db6ecfea6f975356b42791363324d40",
+      "paths": [
+        "SKRIPSI_FINAL_v6.docx"
+      ],
+      "members": 33,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "377caebf2a3adc1d20ef3f3bcd678f1a0f56556d",
+      "paths": [
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ],
+      "members": 28,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "e6415f094922c20607b616139ef00759ef3e1745",
+      "paths": [
+        "results/models/gru.keras"
+      ],
+      "members": 3,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "ce07aa536864e9da41764914f560389f96c44b95",
+      "paths": [
+        "results/models/lstm.keras"
+      ],
+      "members": 3,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    },
+    {
+      "oid": "719f5d6ca879899f4c7d1e4db49fa73aa13c5dfa",
+      "paths": [
+        "colab/phase3_input_bundle.zip"
+      ],
+      "members": 6,
+      "container_type": "ZIP/OOXML/Keras/NPZ"
+    }
+  ],
+  "notebook_execution_state": [
+    {
+      "oid": "e768b1e4bb8cae6dd15c12e7a12382ad69b2125c",
+      "paths": [
+        "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb"
+      ],
+      "cells": 68,
+      "output_cells": 42,
+      "execution_count_cells": 0,
+      "valid_JSON": true
+    },
+    {
+      "oid": "7ac12de407ba08f38d754ef091da12c5b09949cd",
+      "paths": [
+        "results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb"
+      ],
+      "cells": 66,
+      "output_cells": 21,
+      "execution_count_cells": 23,
+      "valid_JSON": true
+    },
+    {
+      "oid": "52c5a3bb406bf6161253dde6d1cb7d2b92bedf56",
+      "paths": [
+        "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb"
+      ],
+      "cells": 66,
+      "output_cells": 15,
+      "execution_count_cells": 0,
+      "valid_JSON": true
+    },
+    {
+      "oid": "88ad5cca96e82b30b2febd95df7d6664d8482159",
+      "paths": [
+        "colab/input/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb"
+      ],
+      "cells": 66,
+      "output_cells": 0,
+      "execution_count_cells": 0,
+      "valid_JSON": true
+    },
+    {
+      "oid": "29d5ad6784238147c34cc40fb74ebecbe157d72c",
+      "paths": [
+        "colab/PHASE3_COLAB_RUNNER.ipynb"
+      ],
+      "cells": 20,
+      "output_cells": 0,
+      "execution_count_cells": 0,
+      "valid_JSON": true
+    }
+  ],
+  "temporary_paths": [],
+  "unreadable": [],
+  "scan_counts": {
+    "raw_blobs_or_members": 273,
+    "archive_members": 534
+  },
+  "placeholder_exclusions": {},
+  "scanner": "Deterministic offline provider-pattern + literal-assignment scan of every reachable blob; recursive ZIP/OOXML/Keras members, XML joined text, PDF extraction; no execution/unpickle/network validation",
+  "limitations": "Pattern scanning does not prove absence of all unknown secret formats; model binaries scanned raw without loading; encrypted/unreadable content blocks push; values never logged",
+  "blockers": [],
+  "remote": "origin\thttps://github.com/Mweheh/nvda-h1-thesis.git (fetch)\norigin\thttps://github.com/Mweheh/nvda-h1-thesis.git (push)\n",
+  "privacy": "GitHub connector live metadata confirmed private, admin/push permission, size0 beforepush",
+  "Drive": "Full file backup remains separate; no Drive/local file removed or changed by this audit",
+  "no_history_changes": true,
+  "no_stage_or_commit": true
+}

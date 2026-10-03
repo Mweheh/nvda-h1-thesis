@@ -1,0 +1,37 @@
+﻿[
+    {
+        "heading":  "PENDAHULUAN",
+        "outline_level":  1,
+        "list_type":  4,
+        "list_string":  "BAB I",
+        "outline_numbered":  true
+    },
+    {
+        "heading":  "TINJAUAN PUSTAKA",
+        "outline_level":  1,
+        "list_type":  4,
+        "list_string":  "BAB II",
+        "outline_numbered":  true
+    },
+    {
+        "heading":  "METODOLOGI PENELITIAN",
+        "outline_level":  1,
+        "list_type":  4,
+        "list_string":  "BAB III",
+        "outline_numbered":  true
+    },
+    {
+        "heading":  "HASIL DAN PEMBAHASAN",
+        "outline_level":  1,
+        "list_type":  4,
+        "list_string":  "BAB IV",
+        "outline_numbered":  true
+    },
+    {
+        "heading":  "KESIMPULAN DAN SARAN",
+        "outline_level":  1,
+        "list_type":  4,
+        "list_string":  "BAB V",
+        "outline_numbered":  true
+    }
+]

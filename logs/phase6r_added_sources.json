@@ -1,0 +1,12 @@
+{
+  "purpose": "New user-supplied immutable provenance inputs; not replacements for frozen scientific figures",
+  "sha256": {
+    "diagram/diagram_1062599628056995263.png": "76762fc9e8e173044145f3e6bd6d9fb2c651040597fa2e25d1b322663e6f46ba",
+    "diagram/diagram_1101167260800339445.png": "624080822d37998cd2877f15f829302fc98c08fa2032b9310bc68a78abd2b888",
+    "diagram/diagram_8918313694076199459.png": "ed2662392505dac6eeab47e2b7b7365602507e4f9de0ba1d86601f20c524bc0c",
+    "diagram/diagram_iterasi_fixed2.png": "aa669da64ec404a7191a9c9ea8b96bce573a049715f72f37f7a6c36a67caa9bb",
+    "diagram/diagram_lstm.png": "7fdfaf918b0e9de486c37cc2624f4bb5e2608380a6f9f17296e1117759321e70",
+    "diagram/diagram_lstm1.png": "90075c9faeef7d67959931358606ea60f4840345df7eb98ddaa8a71f53378536",
+    "semua_gambar_skripsi.zip": "673c85ea1f990d1b3a419956322841926f3678f41745d52994e8e59d904e9d8e"
+  }
+}

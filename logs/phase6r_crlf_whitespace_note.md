@@ -1,0 +1,2 @@
+# Whitespace verification on Windows
+Initial Git whitespace check treated carriage returns in REFERENCES_AUDIT.md as trailing whitespace because this repository preserves its raw line endings. The verifier now explicitly permits CR at line end (core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol), retaining checks for actual trailing spaces, excess EOF blank lines and space-before-tab. No manuscript, original source or audit text was rewritten to satisfy this check. Initial result retained in phase6r_release_verification_initial_crlf.json.

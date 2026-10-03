@@ -1,0 +1,12 @@
+{
+  "reason": "Word serialization removed a boundary space not marked xml:space=preserve; restore audited conference name",
+  "old": "Oktaviani, Z., N.A. Kurdhi, Z. Siri dan E. Aruchunan, 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conferenceon Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 Oktober 2026].",
+  "new": "Oktaviani, Z., N.A. Kurdhi, Z. Siri dan E. Aruchunan, 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310. [Diakses 2 Oktober 2026].",
+  "before_sha256": "ea1950bdab3765d5d922a366b9cdcdceefa5aa93f3795c5f7b828ed086ec5e43",
+  "after_sha256": "5e3b01ec9748c5d3a071ec26b796d87ab9fec8c557344f5a63c5dfd446b961c9",
+  "changed_package_parts": [
+    "word/document.xml"
+  ],
+  "layout_impact": "One boundary space only; no properties modified",
+  "status": "APPLIED"
+}

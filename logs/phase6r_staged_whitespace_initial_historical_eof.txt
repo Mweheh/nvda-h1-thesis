@@ -1,0 +1,8 @@
+logs/phase6_reference_research_b.md:490: new blank line at EOF.
+logs/phase6_render_word.ps1:56: new blank line at EOF.
+logs/phase6_sop/write_audit.py:115: new blank line at EOF.
+logs/phase6r_test_chapter_style_link_ordered.ps1:28: new blank line at EOF.
+logs/phase6r_test_chapter_style_link_ordered.py:17: new blank line at EOF.
+logs/phase6r_test_heading1_numbering.ps1:28: new blank line at EOF.
+logs/phase6r_test_isolated_chapter_style.ps1:28: new blank line at EOF.
+logs/phase6r_test_isolated_chapter_style.py:25: new blank line at EOF.

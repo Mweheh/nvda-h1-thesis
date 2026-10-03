@@ -1,0 +1,2256 @@
+{
+  "phase": 6,
+  "static_status": "PASS",
+  "release_gate": "PENDING_RENDER_AND_ALL_PAGE_VISUAL_REVIEW",
+  "parent": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "working_sha256": "2bec4d1fb5d5ebc19e5fc2865e3bd4c8c1ea7176e3dde740dc3131c1106621f2",
+  "protected_sha256": {
+    "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+    "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+    "DAFTAR_REFERENSI_LENGKAP.md": "68f6f14770fc938735f80680aac2edd9d7152a5f42aa2858687cb2254e6ad706",
+    "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb": "8767b8a90daf6d97685ca0599dea37d545b46ff6b29e382b18051049cbf60a57",
+    "NVidia_stock_history.csv": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac",
+    "Panduan_Lengkap_ML_NVDA.html": "dc469be05afd0d2457bb21b97e17e7f6c3a71c0692b8a0b894f6d9573c99d4ec",
+    "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb": "2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce",
+    "SKRIPSI_FINAL_v4.docx": "f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a",
+    "SKRIPSI_FINAL_v5.docx": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708",
+    "SKRIPSI_FINAL_v6.docx": "ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175",
+    "SOP Jur TI-20260916T171732Z-1-001.zip": "2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98",
+    "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+    "logs/FINAL_TEST_EXPOSED.json": "ea8de9db1f82f79f5bba2c701a244e509555f04aeb07dfc135f0bc1f8cec12d9",
+    "logs/INFERENCE_STARTED.json": "88897d3d93fa5d6692bd51109da4094f347498b345ce487d1a24c0b262d28871",
+    "logs/bootstrap_failure.json": "7dbe9dcf785fb4b82aec9c5433b17ab7ddfd0114f555b782c769af81ed813b7a",
+    "logs/bootstrap_import_failures.json": "70c235668ebfb0287e8d4693244433114c96d63285d667133482c01a5a5b0738",
+    "logs/bootstrap_resolution.json": "6b3fdb54a7907414670982b0310a6a237074b77cc616aa5d5281fffeec11c469",
+    "logs/checkpoints/final_GRU.json": "dfb5abe7d447da25135f70e621fd36efc5a4412b20973e14a815875c07f100d5",
+    "logs/checkpoints/final_LSTM.json": "a6759539f585f67589c49a8b0aae5b928e1a16e69da697bc33e17db9fcc4e950",
+    "logs/checkpoints/final_Random_Forest.json": "b787c1e40e89789f0c7c853794452e4927cc3f3d8634b2d2512ae968d1033129",
+    "logs/checkpoints/final_XGBoost.json": "f97715e740cc339a1ae1c0b852ed8843cb79317d145bf6b8d1c70db6e2cb1593",
+    "logs/checkpoints/selection_GRU.json": "530b6ab12be5066e81fc5bbf0217b46287cca0f8cbb9582187920ca704f80efc",
+    "logs/checkpoints/selection_LSTM.json": "0d5b7182cc6a27723d79187b58fbd6ea501621bb27f55d285bc80eaa33f54834",
+    "logs/checkpoints/selection_Random_Forest.json": "6b7f9fa44deb7293fbf841455e82c615cb41bd6283c5bfd871ea6b783e846aef",
+    "logs/checkpoints/selection_XGBoost.json": "5ccea6e610fa7807a3d7584e7be743bb844cc8b55efa12d7f3a36c9439ba10b0",
+    "logs/colab_verification.json": "99c85145e3d95d73ce8f5b47a9f3170d275240d047d5243a998438cedd96047b",
+    "logs/phase3_model_selection_freeze.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+    "logs/phase3_model_selection_freeze.sha256": "a68456185ef5c096d4c7c5dfc589c63ffb0cb85845a33fd0fcf6bf5d268b8b04",
+    "logs/preparation.json": "5dfe83c759ddf50b54bac86a97b412d998489d2e2bf5163a4e83073972e86e0e",
+    "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+    "results/environment.json": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538",
+    "results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb": "ebd98344024d0a8d436dfebe020eaddcec81d40b3a379b5e47ad9222809b3b24",
+    "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+    "results/model_selection/gru_final_history.csv": "9b72cf185a5acccfe73b94a9efa650be42023dba593f6572e88a1eef0ebef947",
+    "results/model_selection/gru_history.csv": "cc15aa91ec526f05430486c5dce9c71eb34acfadae7ae90ad39874d5384f7ef6",
+    "results/model_selection/gru_trials.csv": "8eecd8cf7cb6563d223b35c22313a831c9e3b6a92ded017300b2e6745e8330a2",
+    "results/model_selection/lstm_final_history.csv": "7b715dd801ae3455c49fa9a2dae75809421071ac3a3274c09a28f79212d7e7ae",
+    "results/model_selection/lstm_history.csv": "bf74c6f912b1f85495a422ec83baf06e9832cb0020bf17b67364a61d2e09e57e",
+    "results/model_selection/lstm_trials.csv": "1438f3b5670f9b343d6ca60deb6e4834c44c5d676f52cf77b18e74b15f334634",
+    "results/model_selection/random_forest_cv_results.csv": "d90ec946a8d2258336abf5d18f79a111e01584b7e4a69f3294304d69f25933ba",
+    "results/model_selection/tuners/kt_gru/gru_nvda/oracle.json": "6c4d66bc8d6a16b0d229f795bfa25e9fe10536a24dada3b4d6b2411cda7091ed",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5": "d9ac335b99c034d81ded979ba96c36025d341690bdea12bf4a7dc5408111de9e",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json": "59b8cb66764aa9bcb609bd18e5e080ba187988c93302de38d05bd558911445aa",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5": "32040d4485717292da6f42aea4d8b61a43d960a1f3df398f75ed04103e4304d8",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json": "6405938053713e7f04c6ebe99e4930c76b799efe27d40767323b06b4d32b5a87",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5": "fbc25dfd0b9e74dac2370e2e09e9456bc10cf7276773b89a31be2977a0d5463d",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json": "8d2e8e3dc3d7c48bbed79f8ebd0b04712a2465a94e279e5d75dfe4e3f0906d48",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5": "2034bbe3b066c0c6a016995ce0ea412fd8e700625a02ef4e652db534230b501f",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json": "8f6477a82cb0dfda9226a0b50184e56d69dbee1f3d2c8c73a02ad11d0b663740",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5": "731681f8a610776fe7e2c2798b4ea06d7fd0d5ddc76994f51a2c448e8a50340d",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json": "88d574e7670f4367b4a0a4dc5ca142b7f9537bfd7e23ea4e4036ae1d3d2ac86c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5": "5647c5c09b1928818254948d4941fabc05350d64a5f0ea14adcbbf537e626ce2",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json": "ca61d2593767178c43735f97ca7966dc6fdac4732045a7d24e666811eb1bf711",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5": "71c2c926c103202bebafd4e3c76d322b8e3b0ec3a4fc0bf3f6cbe65e4fa2621b",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json": "382d110b892894e183cf813dc24a7bfd6d324af7a0cca83696a05da099778c00",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5": "22e9d62ff0043f9dcfa699ab1552f6ccce03c7e5b54b20297e7d6f4c448baaec",
+    "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json": "167b6e51a148bfaf3115f0b22f1e0c99a00c7bb0c8a8551bf3f09f54520ec0f6",
+    "results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/oracle.json": "6c4d66bc8d6a16b0d229f795bfa25e9fe10536a24dada3b4d6b2411cda7091ed",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5": "b217b758645870449f65dbb2ae1a16931dc96fd98fe047c2f5addd94128bc5a4",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/trial.json": "2b3177c4e96ef09f1bb737a0537e142d2ddfaf1953d6ce45a1a17419592e8728",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5": "435bcc0489305d41dbefb716245a3a11ff9e230d8f869aa53fb04a1160e35521",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/trial.json": "5d20ca6119f02561a8c69ee67bc87f9f0ff7f92c924569d73a554de3466edbbc",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5": "91b66f782bdb0839ce4b3864cf8eb1ec009a11eb72137e173606cfdfd3fed543",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/trial.json": "265b2f8940dd79f6b490e389f9ffcb9dceaf20aff16b98479129397ce5b60192",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/checkpoint.weights.h5": "4ca97726c44ebc922e6ee7273387e6abd6b3fb061e03f1a52644fee78b4579f8",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/trial.json": "4cf9993cb44c62984b174d95ab81b487de770582ece2f26b02ce181b5f883b90",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5": "5801a00db21447507f51f184860c4a0931d42c9bda8e7d4f0742e5ebb79f4170",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/trial.json": "1a31ddbc6457f166100ff845af8fe082496f994fa6dbd8cd974abba3bb3fef96",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5": "1b3e445fe9fd9cab38371469320bf631069cdf8eb9194a2fa347dcd082ebe558",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/trial.json": "1742f0d3c9ae65ec52afbaf9fd548a64b9e9d05d592c59f7b40f0f5938a9c6b9",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5": "67e0de2fa8870294bdac8e1f694a42b6a9d179107850e2504f3ac90311a6af7a",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/trial.json": "1b99b0ace1a3041e23f4a894c89df4a2dd4ba017da5d8df624556276286d01d8",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/build_config.json": "29c141a3d86679f1690761670193cfee8a7cb166635c45edbb3785fd53bdd16c",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5": "7fc0e2bed94d2e07e3b50f669abc2fac0647b313ec818ae2cf11f8170260ef94",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/trial.json": "143b2f68747f5b866a430746217b6d381dd6fbe88bc15ca3d8902df69441528a",
+    "results/model_selection/tuners/kt_lstm/lstm_nvda/tuner0.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/model_selection/xgboost_cv_results.csv": "86f0b38825e9518b7ba11107e993373c2c1cf9f9e29f372970130002c64390dd",
+    "results/models/gru.keras": "6154d6080a4438a3c6d659dece396ed34133fa366ac0bbd72648a285a4c3ac72",
+    "results/models/gru_scalers.joblib": "6fa6d7bc49ab8dc8cd2ab7dde04b8a17af8bab14fcbbba1e2e9cd2cc505c2bf3",
+    "results/models/lstm.keras": "fe951d043c1edb1fe4b228fd7fac05e0f7e6b58c2b978f5cea14d4d5ea197ed5",
+    "results/models/lstm_scalers.joblib": "6fa6d7bc49ab8dc8cd2ab7dde04b8a17af8bab14fcbbba1e2e9cd2cc505c2bf3",
+    "results/models/random_forest.joblib": "af57b6232864b874718696d056c7c74bbd8205837f736e1e27ccf7cdb95fdb38",
+    "results/models/xgboost.json": "6adc9f1f66677bf8d31274fb7f175b0f95b185f429e6a3e400a12f8792600e46",
+    "results/requirements_frozen.txt": "1df8359ea49f7f55c8ee58a01f8deff2db930730d83a15c54d5f03eb24a66fe8",
+    "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+    "logs/phase3_local_final_verification.json": "e2adbb3043db716854c741d935208ab80bdd082ec0e4833eb010cf2bfc23138c",
+    "logs/sha256_manifest.json": "e4546e1b3a4a26bb66bcd8e98225faa9dc5affbee2218d32d7a5c3a877d47a00",
+    "logs/phase2_validation.json": "85d9e7bc149a061ebf19fb3e584bc693f7146171199fb943364913e4fcaaea0d",
+    "ERROR_ANALYSIS.md": "e94fb77cac75263f157a650bb318ae27a6aab680f130fd487d09d1c878deaeb9",
+    "STATISTICAL_CLAIMS_DECISION.md": "1cbb29053dd21cbd2ce5514b7d06d47e0b9b2a16f5e49dac003b9666ab1ee574",
+    "SCIENTIFIC_AUDIT.md": "ff3db68660da1ca1e9350340028cd52583dd750ac5572dd4a9492e5dba52341b",
+    "EVALUATION.md": "69cca43f37e6da2376bd5fbd1c5f6ca46151a2c0f984b8ad51d1aaea9ae3822e",
+    "RESULTS_INTERPRETATION.md": "a826e76a63c4eef1c19197e828a646b1c300941c82ddecc3c85ce2c6854bdbeb",
+    "logs/phase4_verification.json": "3ce342f6c27dc3b0ea25ef78ec2a457861514cc99fbc2977b03c69870914b7db",
+    "results/phase4/data_split_audit.json": "202e728be63637538b596ce7c9e96cb77cfd686f038d3d461ff9d4854c8b0aba",
+    "results/phase4/baseline_comparison.csv": "64170d21b95e324922cdb54786e8309086ef6a7e004a7e76d2c6ec2472fbf51f",
+    "results/phase4/largest_errors.csv": "50a7cf1b1b32d27f94fb38b65310cb983d470395661a5cb9dabbae6ba2e530aa",
+    "results/phase4/metrics_by_year.csv": "425488adc2aebcb0021f93763b5538006935cab841d6b40d134bf3d6408b0eaf",
+    "results/phase4/analysis_summary.json": "b019f1125b77de7c563f5f74816b915ad2412a8b6cd4a98e4788d0fd451103e4",
+    "results/phase4/diagnostic_summary.csv": "843fa57cbd67d63dee2b53fa78c7b9e851c53e90665b18a153e26396f7baea79",
+    "results/phase4/per_date_errors.csv": "fdd4aaf85ccefca967cb972a3261c7d31bf685ea7bd66a4ec142406e0ed86e5d",
+    "figures/phase4/absolute_error_distribution.png": "d92167ad0bfd22c711048ac388d9b102889391b15bc176b7aa6ee98bbe293376",
+    "figures/phase4/actual_vs_predictions_all_models.png": "77a93bad04689bb0a68f3e0d2a6bf81d1f032de0d692e4600c66bc6288a9e97d",
+    "figures/phase4/directional_accuracy_comparison.png": "cad95eb9c1a869f7f55b9f1f2f73fca0a43d8675720447b2054b82b1bdd478bd",
+    "figures/phase4/error_over_time.png": "361edba8dfdfca36874b29117ca30bbe3d5f4156b5b6d0749a2ba1719c935bb6",
+    "figures/phase4/mape_comparison.png": "f7d168057ac61c3558def8f9f87ccedd6f92f3ab50c71d9b9fceffd36aaf39bb",
+    "figures/phase4/r2_comparison.png": "0c9cc3ae39aeca62c59c3fe0c18e285c4a1d0b0fb00a56bc0bd7f2521f8afd61",
+    "figures/phase4/rmse_mae_comparison.png": "114fcf5bf702aae99a22eb0bc5acb1b94a1314f7997a9308eeeca0057e0cc05d",
+    "figures/phase4/yearly_error_summary.png": "e2993c7edd6f8e26ffdaf8de2005c405cc63a6bf39e4b59faff0fd7298b1ec1e"
+  },
+  "checks_passed": 390,
+  "checks_total": 390,
+  "checks": [
+    {
+      "name": "immutable:results/predictions_final.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/metrics_final.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:DAFTAR_REFERENSI_LENGKAP.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:NVidia_stock_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:Panduan_Lengkap_ML_NVDA.html",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:SKRIPSI_FINAL_v4.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:SKRIPSI_FINAL_v5.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:SKRIPSI_FINAL_v6.docx",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:SOP Jur TI-20260916T171732Z-1-001.zip",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/FINAL_TEST_EXPOSED.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/INFERENCE_STARTED.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/bootstrap_failure.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/bootstrap_import_failures.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/bootstrap_resolution.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/final_GRU.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/final_LSTM.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/final_Random_Forest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/final_XGBoost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/selection_GRU.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/selection_LSTM.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/selection_Random_Forest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/checkpoints/selection_XGBoost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/colab_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/phase3_model_selection_freeze.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/phase3_model_selection_freeze.sha256",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/preparation.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/baseline_metrics.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/environment.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/hyperparameters_final.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/gru_final_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/gru_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/gru_trials.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/lstm_final_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/lstm_history.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/lstm_trials.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/random_forest_cv_results.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/oracle.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/oracle.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/build_config.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/trial.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/tuners/kt_lstm/lstm_nvda/tuner0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/model_selection/xgboost_cv_results.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/gru.keras",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/gru_scalers.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/lstm.keras",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/lstm_scalers.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/random_forest.joblib",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/models/xgboost.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/requirements_frozen.txt",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/run_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/phase3_local_final_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/sha256_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/phase2_validation.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:ERROR_ANALYSIS.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:STATISTICAL_CLAIMS_DECISION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:SCIENTIFIC_AUDIT.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:EVALUATION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:RESULTS_INTERPRETATION.md",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:logs/phase4_verification.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/data_split_audit.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/baseline_comparison.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/largest_errors.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/metrics_by_year.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/analysis_summary.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/diagnostic_summary.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:results/phase4/per_date_errors.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/absolute_error_distribution.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/actual_vs_predictions_all_models.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/directional_accuracy_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/error_over_time.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/mape_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/r2_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/rmse_mae_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "immutable:figures/phase4/yearly_error_summary.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "HEAD remains Phase5 before authorized Phase6 commit",
+      "pass": true,
+      "detail": "fb972a16de9e606f6fceae062527b62a5d56460c"
+    },
+    {
+      "name": "Phase5 Git blob matches prescribed working parent hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "ZIP CRC",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:[Content_Types].xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:_rels/.rels",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:customXml/_rels/item1.xml.rels",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:customXml/item1.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:customXml/itemProps1.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:docProps/app.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:docProps/core.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/_rels/document.xml.rels",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/document.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/endnotes.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/fontTable.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer1.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer10.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer11.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer12.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer13.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer14.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer2.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer3.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer4.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer5.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer6.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer7.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer8.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footer9.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/footnotes.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header1.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header10.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header11.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header12.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header13.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header14.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header2.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header3.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header4.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header5.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header6.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header7.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header8.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/header9.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/numbering.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/settings.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/styles.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/theme/theme1.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "XML:word/webSettings.xml",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "relationship:_rels/.rels:rId3",
+      "pass": true,
+      "detail": "docProps/app.xml"
+    },
+    {
+      "name": "relationship:_rels/.rels:rId2",
+      "pass": true,
+      "detail": "docProps/core.xml"
+    },
+    {
+      "name": "relationship:_rels/.rels:rId1",
+      "pass": true,
+      "detail": "word/document.xml"
+    },
+    {
+      "name": "relationship:customXml/_rels/item1.xml.rels:rId1",
+      "pass": true,
+      "detail": "customXml/itemProps1.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId8",
+      "pass": true,
+      "detail": "word/media/image1.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId13",
+      "pass": true,
+      "detail": "word/media/image6.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId18",
+      "pass": true,
+      "detail": "word/media/image11.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId3",
+      "pass": true,
+      "detail": "word/styles.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId7",
+      "pass": true,
+      "detail": "word/endnotes.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId12",
+      "pass": true,
+      "detail": "word/media/image5.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId17",
+      "pass": true,
+      "detail": "word/media/image10.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId2",
+      "pass": true,
+      "detail": "word/numbering.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId16",
+      "pass": true,
+      "detail": "word/media/image9.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId20",
+      "pass": true,
+      "detail": "word/theme/theme1.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId1",
+      "pass": true,
+      "detail": "customXml/item1.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId6",
+      "pass": true,
+      "detail": "word/footnotes.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId11",
+      "pass": true,
+      "detail": "word/media/image4.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId5",
+      "pass": true,
+      "detail": "word/webSettings.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId15",
+      "pass": true,
+      "detail": "word/media/image8.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId10",
+      "pass": true,
+      "detail": "word/media/image3.jpeg"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId19",
+      "pass": true,
+      "detail": "word/fontTable.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId4",
+      "pass": true,
+      "detail": "word/settings.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId9",
+      "pass": true,
+      "detail": "word/media/image2.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId14",
+      "pass": true,
+      "detail": "word/media/image7.png"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId21",
+      "pass": true,
+      "detail": "word/media/image12.jpg"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId22",
+      "pass": true,
+      "detail": "word/header1.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId23",
+      "pass": true,
+      "detail": "word/footer1.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId24",
+      "pass": true,
+      "detail": "word/header2.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId25",
+      "pass": true,
+      "detail": "word/footer2.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId26",
+      "pass": true,
+      "detail": "word/header3.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId27",
+      "pass": true,
+      "detail": "word/footer3.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId28",
+      "pass": true,
+      "detail": "word/header4.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId29",
+      "pass": true,
+      "detail": "word/footer4.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId30",
+      "pass": true,
+      "detail": "word/header5.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId31",
+      "pass": true,
+      "detail": "word/footer5.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId32",
+      "pass": true,
+      "detail": "word/header6.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId33",
+      "pass": true,
+      "detail": "word/footer6.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId34",
+      "pass": true,
+      "detail": "word/header7.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId35",
+      "pass": true,
+      "detail": "word/footer7.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId36",
+      "pass": true,
+      "detail": "word/header8.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId37",
+      "pass": true,
+      "detail": "word/footer8.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId38",
+      "pass": true,
+      "detail": "word/header9.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId39",
+      "pass": true,
+      "detail": "word/footer9.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId40",
+      "pass": true,
+      "detail": "word/header10.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId41",
+      "pass": true,
+      "detail": "word/footer10.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId42",
+      "pass": true,
+      "detail": "word/header11.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId43",
+      "pass": true,
+      "detail": "word/footer11.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId44",
+      "pass": true,
+      "detail": "word/header12.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId45",
+      "pass": true,
+      "detail": "word/footer12.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId46",
+      "pass": true,
+      "detail": "word/header13.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId47",
+      "pass": true,
+      "detail": "word/footer13.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId48",
+      "pass": true,
+      "detail": "word/header14.xml"
+    },
+    {
+      "name": "relationship:word/_rels/document.xml.rels:rId49",
+      "pass": true,
+      "detail": "word/footer14.xml"
+    },
+    {
+      "name": "byte-identical embedded frozen figure:absolute_error_distribution.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:actual_vs_predictions_all_models.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:directional_accuracy_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:error_over_time.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:mape_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:r2_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:rmse_mae_comparison.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "byte-identical embedded frozen figure:yearly_error_summary.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all Phase5 mathematical formula content preserved",
+      "pass": true,
+      "detail": {
+        "before": 91,
+        "after": 91
+      }
+    },
+    {
+      "name": "exact metric retained:LSTM:RMSE",
+      "pass": true,
+      "detail": "36.751169942166783"
+    },
+    {
+      "name": "exact metric retained:LSTM:MAE",
+      "pass": true,
+      "detail": "25.119533428069083"
+    },
+    {
+      "name": "exact metric retained:LSTM:MAPE",
+      "pass": true,
+      "detail": "34.493620116096047"
+    },
+    {
+      "name": "exact metric retained:LSTM:R2",
+      "pass": true,
+      "detail": "-0.13485835530015611"
+    },
+    {
+      "name": "exact metric retained:LSTM:Directional_Accuracy",
+      "pass": true,
+      "detail": "43.870967741935488"
+    },
+    {
+      "name": "exact metric retained:GRU:RMSE",
+      "pass": true,
+      "detail": "32.969095097845752"
+    },
+    {
+      "name": "exact metric retained:GRU:MAE",
+      "pass": true,
+      "detail": "22.117786850467805"
+    },
+    {
+      "name": "exact metric retained:GRU:MAPE",
+      "pass": true,
+      "detail": "28.824069710587651"
+    },
+    {
+      "name": "exact metric retained:GRU:R2",
+      "pass": true,
+      "detail": "0.086700172003245202"
+    },
+    {
+      "name": "exact metric retained:GRU:Directional_Accuracy",
+      "pass": true,
+      "detail": "44.731182795698928"
+    },
+    {
+      "name": "exact metric retained:XGBoost:RMSE",
+      "pass": true,
+      "detail": "43.169711987919094"
+    },
+    {
+      "name": "exact metric retained:XGBoost:MAE",
+      "pass": true,
+      "detail": "29.175598331164288"
+    },
+    {
+      "name": "exact metric retained:XGBoost:MAPE",
+      "pass": true,
+      "detail": "36.76924854190554"
+    },
+    {
+      "name": "exact metric retained:XGBoost:R2",
+      "pass": true,
+      "detail": "-0.56587692317170823"
+    },
+    {
+      "name": "exact metric retained:XGBoost:Directional_Accuracy",
+      "pass": true,
+      "detail": "44.516129032258064"
+    },
+    {
+      "name": "exact metric retained:Random Forest:RMSE",
+      "pass": true,
+      "detail": "43.109409457460195"
+    },
+    {
+      "name": "exact metric retained:Random Forest:MAE",
+      "pass": true,
+      "detail": "29.027957930513612"
+    },
+    {
+      "name": "exact metric retained:Random Forest:MAPE",
+      "pass": true,
+      "detail": "36.460080514308487"
+    },
+    {
+      "name": "exact metric retained:Random Forest:R2",
+      "pass": true,
+      "detail": "-0.56150532161182487"
+    },
+    {
+      "name": "exact metric retained:Random Forest:Directional_Accuracy",
+      "pass": true,
+      "detail": "45.376344086021504"
+    },
+    {
+      "name": "exact metric retained:Persistence:RMSE",
+      "pass": true,
+      "detail": "2.2456766405558195"
+    },
+    {
+      "name": "exact metric retained:Persistence:MAE",
+      "pass": true,
+      "detail": "1.3670465079686975"
+    },
+    {
+      "name": "exact metric retained:Persistence:MAPE",
+      "pass": true,
+      "detail": "2.3847026994850262"
+    },
+    {
+      "name": "exact metric retained:Persistence:R2",
+      "pass": true,
+      "detail": "0.99576265559352262"
+    },
+    {
+      "name": "exact metric retained:Persistence:Directional_Accuracy",
+      "pass": true,
+      "detail": "0.21505376344086022"
+    },
+    {
+      "name": "primary model column:LSTM",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:LSTM:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:LSTM:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:LSTM:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:LSTM:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:LSTM:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary model column:GRU",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:GRU:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:GRU:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:GRU:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:GRU:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:GRU:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary model column:XGBoost",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:XGBoost:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:XGBoost:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:XGBoost:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:XGBoost:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:XGBoost:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "primary model column:Random Forest",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:Random Forest:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:Random Forest:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:Random Forest:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:Random Forest:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact primary table:Random Forest:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline table:RMSE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline table:MAE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline table:MAPE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline table:R2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact baseline table:Directional_Accuracy",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "frozen HP:LSTM:units_1",
+      "pass": true,
+      "detail": "96"
+    },
+    {
+      "name": "frozen HP:LSTM:dropout",
+      "pass": true,
+      "detail": "0.30000000000000004"
+    },
+    {
+      "name": "frozen HP:LSTM:units_2",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "name": "frozen HP:LSTM:dense_units",
+      "pass": true,
+      "detail": "32"
+    },
+    {
+      "name": "frozen HP:LSTM:learning_rate",
+      "pass": true,
+      "detail": "0.0003069273045576997"
+    },
+    {
+      "name": "frozen HP:GRU:units_1",
+      "pass": true,
+      "detail": "32"
+    },
+    {
+      "name": "frozen HP:GRU:dropout",
+      "pass": true,
+      "detail": "0.2"
+    },
+    {
+      "name": "frozen HP:GRU:units_2",
+      "pass": true,
+      "detail": "112"
+    },
+    {
+      "name": "frozen HP:GRU:dense_units",
+      "pass": true,
+      "detail": "32"
+    },
+    {
+      "name": "frozen HP:GRU:learning_rate",
+      "pass": true,
+      "detail": "0.0005509513888645584"
+    },
+    {
+      "name": "frozen HP:XGBoost:subsample",
+      "pass": true,
+      "detail": "0.8"
+    },
+    {
+      "name": "frozen HP:XGBoost:n_estimators",
+      "pass": true,
+      "detail": "100"
+    },
+    {
+      "name": "frozen HP:XGBoost:min_child_weight",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "frozen HP:XGBoost:max_depth",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "frozen HP:XGBoost:learning_rate",
+      "pass": true,
+      "detail": "0.1"
+    },
+    {
+      "name": "frozen HP:XGBoost:gamma",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "frozen HP:XGBoost:colsample_bytree",
+      "pass": true,
+      "detail": "0.6"
+    },
+    {
+      "name": "frozen HP:Random Forest:max_depth",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "name": "frozen HP:Random Forest:max_features",
+      "pass": true,
+      "detail": "0.7"
+    },
+    {
+      "name": "frozen HP:Random Forest:min_samples_leaf",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "frozen HP:Random Forest:min_samples_split",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "name": "frozen HP:Random Forest:n_estimators",
+      "pass": true,
+      "detail": "300"
+    },
+    {
+      "name": "canonical ordered-feature presence:Open",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:High",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Low",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Close",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Volume",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MA7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MA20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MA50",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:RSI",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MACD",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MACD_signal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:MACD_diff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:BB_upper",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:BB_lower",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:BB_width",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Volume_MA10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Daily_Return",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Volatility_10d",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:HL_range",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Close_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Close_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Close_3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Close_5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Return_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical ordered-feature presence:Lag_Return_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:6442",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:2430",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:2380",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:2321",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:1856",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:465",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:1670",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical sample count:186",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:60",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:1500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:2015-01-02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:2024-08-28",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:2022-10-21",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:2022-10-20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:Close_(t+1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:t-59",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:TimeSeriesSplit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:1670",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:186",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:SEED = 42",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "canonical term:REFERENCE BASELINE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:14",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "scientific table unchanged:15",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "same thesis title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no stale affirmative score/architecture/investment/model-family claims",
+      "pass": true,
+      "detail": [
+        {
+          "term": "contextual audit",
+          "line": 85,
+          "context": "This study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA (NVDA) Close_(t+1) forecasting after day t closes. All models use identical 60-trading-day windows with 25 features. The dataset contains 6442 raw rows (1999–2024), 2430 research rows (2015-01-02 through 2024-08-28), 2380 engineered rows, and 2321 canonical samples. A chronological split assigns 1856 samples to pre-test and 465 to final test, with target dates 2022-10-21 through 2024-08-28. Neural selection uses 1670 training and 186 internal validation samples; tree selection uses TimeSeriesSplit(5) on pre-test. Final test is excluded from selection and early stopping. Metrics below are ordered RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU leads level-price errors and R2 among the four primary models; Random Forest leads direction. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, performs better on level metrics; RMSE is 2.2456766405558195 and DA is 0.21505376344086022%. Findings are descriptive and do not establish universal superiority, architecture causality, statistical significance, or investment utility. Limitations include one equity, period, H+1 horizon, main seed, legacy exposure, and no formal confirmatory test.",
+          "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+        },
+        {
+          "term": "contextual audit",
+          "line": 88,
+          "context": "Penelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk peramalan Close_(t+1) NVIDIA (NVDA), setelah hari t ditutup. Semua model memakai jendela identik 60 hari perdagangan dengan 25 fitur. Dataset memuat 6442 baris mentah (1999–2024), 2430 baris penelitian (2015-01-02 sampai 2024-08-28), 2380 baris hasil rekayasa, dan 2321 sampel kanonis. Pembagian kronologis menghasilkan 1856 sampel pre-test dan 465 final test bertanggal target 2022-10-21 sampai 2024-08-28. Seleksi jaringan memakai 1670 sampel pelatihan dan 186 validasi internal; seleksi pohon memakai TimeSeriesSplit(5) pada pre-test. Final test tidak digunakan untuk seleksi atau penghentian dini. Metrik berikut berurutan RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU unggul pada galat level dan R2 di antara empat model utama, sedangkan Random Forest unggul pada arah. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, lebih baik pada metrik level; RMSE 2.2456766405558195 dan DA 0.21505376344086022%. Hasil bersifat deskriptif, tanpa bukti superioritas universal, sebab-akibat arsitektur, signifikansi statistik, atau manfaat investasi. Keterbatasannya meliputi satu saham, periode, horizon H+1, seed utama, paparan hasil legacy, dan ketiadaan uji konfirmatori formal.",
+          "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+        },
+        {
+          "term": "contextual audit",
+          "line": 136,
+          "context": "Data mentah berjumlah 6442 baris (1999-01-22 sampai 2024-08-28). Periode penelitian adalah 2015-01-02 sampai 2024-08-28 dengan 2430 baris; setelah rekayasa fitur tersedia 2380 baris dan 2321 sampel. Dataset lokal berasal dari NVidia_stock_history.csv; verifikasi semantik penyesuaian vendor secara menyeluruh belum dilakukan.",
+          "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+        },
+        {
+          "term": "contextual audit",
+          "line": 137,
+          "context": "Masukan adalah 25 fitur kanonis yang dirinci pada Bab III, termasuk Close_t yang sah karena prakiraan dibuat setelah hari t ditutup. Jendela memuat baris t-59 sampai t; target Close_(t+1) berasal dari baris perdagangan berikutnya dan berada di luar jendela. Target_Diff hanya diagnostik, bukan target utama.",
+          "classification": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 151,
+          "context": "Dugaan tersebut dievaluasi melalui metrik final holdout, dengan memisahkan kinerja level harga dari ketepatan arah. Tidak ada keputusan penerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji konfirmatori formal yang ditetapkan sebelumnya.",
+          "classification": "DESCRIPTIVE_BOUNDARY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 152,
+          "context": "Panduan lokal memuat hipotesis penelitian, tetapi tidak menetapkan judul formal H0/H1 secara eksplisit. Penelitian ini mempertahankan dugaan deskriptif tanpa penerimaan atau penolakan hipotesis statistik. Persetujuan pembimbing atas struktur lima bab dan penerapan panduan masih belum terkonfirmasi.",
+          "classification": "DESCRIPTIVE_BOUNDARY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 366,
+          "context": "Penelitian merupakan studi komparatif deskriptif pada data harian NVIDIA Corporation (NVDA). Origin prakiraan adalah setelah hari perdagangan t ditutup, sehingga Open, High, Low, Close, dan Volume hari t telah tersedia. Target utama semua model adalah Target_Close = Close.shift(-1), yaitu Close_(t+1) dari baris perdagangan berikutnya. Horizon H+1 berarti satu hari perdagangan, bukan selalu satu hari kalender. Target_Diff = Target_Close − Close hanya merupakan DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET.",
+          "classification": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 375,
+          "context": "6442",
+          "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+        },
+        {
+          "term": "contextual audit",
+          "line": 398,
+          "context": "Angka 6442 tidak menyatakan jumlah baris periode 2015–2024. Pengurangan dari 2430 menjadi 2380 terkait kebutuhan riwayat indikator, lag, dan target berikutnya; jumlah di atas ditelusuri ke run_manifest.json dan audit data Phase 4. Pembagian dilakukan pada sampel yang telah lengkap, bukan dengan membangun definisi target terpisah untuk keluarga algoritma.",
+          "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+        },
+        {
+          "term": "contextual audit",
+          "line": 480,
+          "context": "EMA dibahas pada landasan teori dan menjadi bagian operasi MACD, tetapi tidak tercantum sebagai kolom fitur EMA tersendiri dalam FEATURE_COLS. Target_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan tambahan kolom masukan. Tanggal target dibentuk dari tanggal baris perdagangan berikutnya, bukan dari penambahan satu hari kalender.",
+          "classification": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 765,
+          "context": "Pertama, empat algoritma berhasil dibandingkan untuk prakiraan harian NVDA H+1, Close_(t+1), setelah penutupan hari t, dengan jendela fitur identik 60×25 dan 2321 sampel kanonis. Sebanyak 1856 sampel digunakan sebagai wilayah pre-test dan 465 sebagai final holdout bertanggal target 2022-10-21 sampai 2024-08-28. Pohon memakai 1500 kolom hasil flattening jendela yang sama; Target_Diff tidak menjadi target utama.",
+          "classification": "DIAGNOSTIC_ONLY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 768,
+          "context": "Keempat, hasil kalender dan galat per tanggal menunjukkan perbedaan kinerja antarbagian periode yang tidak seragam. Kesimpulan tidak menyatakan penerimaan H1, penolakan H0, atau signifikansi inferensial. Panduan lokal tidak menetapkan judul formal H0/H1 secara eksplisit; persetujuan pembimbing atas struktur penelitian tetap perlu dikonfirmasi tanpa mengubah batas bukti deskriptif.",
+          "classification": "DESCRIPTIVE_BOUNDARY"
+        },
+        {
+          "term": "contextual audit",
+          "line": 810,
+          "context": "Target_Close = Close.shift(-1)Target_Diff = Target_Close - Close  # diagnostic only# Each canonical window: FEATURE_COLS at t-59 ... t# Target: Close_(t+1), next trading-row date, outside windowX_flat = X_window.reshape(n_samples, 60 * 25)# Neural: train-only scaling; trees: raw windows# Final holdout is excluded from every selection/early-stop fit.",
+          "classification": "DIAGNOSTIC_ONLY"
+        }
+      ]
+    },
+    {
+      "name": "no broken Word field messages",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "original44 occur once in46-row inventory",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no pending external verification left unclassified",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "final26 bibliography records",
+      "pass": true,
+      "detail": 26
+    },
+    {
+      "name": "bibliography alphabetical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "inventory matches exact final bibliography",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "removed unresolved source keys absent in narrative",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "one-paragraph abstract:ABSTRAK",
+      "pass": true,
+      "detail": 190
+    },
+    {
+      "name": "single-spaced abstract:ABSTRAK",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "one-paragraph abstract:ABSTRACT",
+      "pass": true,
+      "detail": 193
+    },
+    {
+      "name": "single-spaced abstract:ABSTRACT",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "seven chronological page-number sections",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "A4 and margins section:6",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "stale_occurrences": [
+    {
+      "term": "contextual audit",
+      "line": 85,
+      "context": "This study compares LSTM, GRU, XGBoost, and Random Forest for NVIDIA (NVDA) Close_(t+1) forecasting after day t closes. All models use identical 60-trading-day windows with 25 features. The dataset contains 6442 raw rows (1999–2024), 2430 research rows (2015-01-02 through 2024-08-28), 2380 engineered rows, and 2321 canonical samples. A chronological split assigns 1856 samples to pre-test and 465 to final test, with target dates 2022-10-21 through 2024-08-28. Neural selection uses 1670 training and 186 internal validation samples; tree selection uses TimeSeriesSplit(5) on pre-test. Final test is excluded from selection and early stopping. Metrics below are ordered RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU leads level-price errors and R2 among the four primary models; Random Forest leads direction. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, performs better on level metrics; RMSE is 2.2456766405558195 and DA is 0.21505376344086022%. Findings are descriptive and do not establish universal superiority, architecture causality, statistical significance, or investment utility. Limitations include one equity, period, H+1 horizon, main seed, legacy exposure, and no formal confirmatory test.",
+      "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+    },
+    {
+      "term": "contextual audit",
+      "line": 88,
+      "context": "Penelitian ini membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk peramalan Close_(t+1) NVIDIA (NVDA), setelah hari t ditutup. Semua model memakai jendela identik 60 hari perdagangan dengan 25 fitur. Dataset memuat 6442 baris mentah (1999–2024), 2430 baris penelitian (2015-01-02 sampai 2024-08-28), 2380 baris hasil rekayasa, dan 2321 sampel kanonis. Pembagian kronologis menghasilkan 1856 sampel pre-test dan 465 final test bertanggal target 2022-10-21 sampai 2024-08-28. Seleksi jaringan memakai 1670 sampel pelatihan dan 186 validasi internal; seleksi pohon memakai TimeSeriesSplit(5) pada pre-test. Final test tidak digunakan untuk seleksi atau penghentian dini. Metrik berikut berurutan RMSE; MAE; MAPE (%); R2; Directional Accuracy (%): LSTM: 36.751169942166783; 25.119533428069083; 34.493620116096047; -0.13485835530015611; 43.870967741935488. GRU: 32.969095097845752; 22.117786850467805; 28.824069710587651; 0.086700172003245202; 44.731182795698928. XGBoost: 43.169711987919094; 29.175598331164288; 36.76924854190554; -0.56587692317170823; 44.516129032258064. Random Forest: 43.109409457460195; 29.027957930513612; 36.460080514308487; -0.56150532161182487; 45.376344086021504. GRU unggul pada galat level dan R2 di antara empat model utama, sedangkan Random Forest unggul pada arah. Persistence (REFERENCE BASELINE), Close_(t+1) = Close_t, lebih baik pada metrik level; RMSE 2.2456766405558195 dan DA 0.21505376344086022%. Hasil bersifat deskriptif, tanpa bukti superioritas universal, sebab-akibat arsitektur, signifikansi statistik, atau manfaat investasi. Keterbatasannya meliputi satu saham, periode, horizon H+1, seed utama, paparan hasil legacy, dan ketiadaan uji konfirmatori formal.",
+      "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+    },
+    {
+      "term": "contextual audit",
+      "line": 136,
+      "context": "Data mentah berjumlah 6442 baris (1999-01-22 sampai 2024-08-28). Periode penelitian adalah 2015-01-02 sampai 2024-08-28 dengan 2430 baris; setelah rekayasa fitur tersedia 2380 baris dan 2321 sampel. Dataset lokal berasal dari NVidia_stock_history.csv; verifikasi semantik penyesuaian vendor secara menyeluruh belum dilakukan.",
+      "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+    },
+    {
+      "term": "contextual audit",
+      "line": 137,
+      "context": "Masukan adalah 25 fitur kanonis yang dirinci pada Bab III, termasuk Close_t yang sah karena prakiraan dibuat setelah hari t ditutup. Jendela memuat baris t-59 sampai t; target Close_(t+1) berasal dari baris perdagangan berikutnya dan berada di luar jendela. Target_Diff hanya diagnostik, bukan target utama.",
+      "classification": "DIAGNOSTIC_ONLY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 151,
+      "context": "Dugaan tersebut dievaluasi melalui metrik final holdout, dengan memisahkan kinerja level harga dari ketepatan arah. Tidak ada keputusan penerimaan H1 atau penolakan H0 karena penelitian ini tidak memiliki uji konfirmatori formal yang ditetapkan sebelumnya.",
+      "classification": "DESCRIPTIVE_BOUNDARY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 152,
+      "context": "Panduan lokal memuat hipotesis penelitian, tetapi tidak menetapkan judul formal H0/H1 secara eksplisit. Penelitian ini mempertahankan dugaan deskriptif tanpa penerimaan atau penolakan hipotesis statistik. Persetujuan pembimbing atas struktur lima bab dan penerapan panduan masih belum terkonfirmasi.",
+      "classification": "DESCRIPTIVE_BOUNDARY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 366,
+      "context": "Penelitian merupakan studi komparatif deskriptif pada data harian NVIDIA Corporation (NVDA). Origin prakiraan adalah setelah hari perdagangan t ditutup, sehingga Open, High, Low, Close, dan Volume hari t telah tersedia. Target utama semua model adalah Target_Close = Close.shift(-1), yaitu Close_(t+1) dari baris perdagangan berikutnya. Horizon H+1 berarti satu hari perdagangan, bukan selalu satu hari kalender. Target_Diff = Target_Close − Close hanya merupakan DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET.",
+      "classification": "DIAGNOSTIC_ONLY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 375,
+      "context": "6442",
+      "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+    },
+    {
+      "term": "contextual audit",
+      "line": 398,
+      "context": "Angka 6442 tidak menyatakan jumlah baris periode 2015–2024. Pengurangan dari 2430 menjadi 2380 terkait kebutuhan riwayat indikator, lag, dan target berikutnya; jumlah di atas ditelusuri ke run_manifest.json dan audit data Phase 4. Pembagian dilakukan pada sampel yang telah lengkap, bukan dengan membangun definisi target terpisah untuk keluarga algoritma.",
+      "classification": "RAW1999_2024_NOT_RESEARCH_SUBSET"
+    },
+    {
+      "term": "contextual audit",
+      "line": 480,
+      "context": "EMA dibahas pada landasan teori dan menjadi bagian operasi MACD, tetapi tidak tercantum sebagai kolom fitur EMA tersendiri dalam FEATURE_COLS. Target_Close, Target_Diff, forecast_origin_dates, dan target_dates bukan tambahan kolom masukan. Tanggal target dibentuk dari tanggal baris perdagangan berikutnya, bukan dari penambahan satu hari kalender.",
+      "classification": "DIAGNOSTIC_ONLY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 765,
+      "context": "Pertama, empat algoritma berhasil dibandingkan untuk prakiraan harian NVDA H+1, Close_(t+1), setelah penutupan hari t, dengan jendela fitur identik 60×25 dan 2321 sampel kanonis. Sebanyak 1856 sampel digunakan sebagai wilayah pre-test dan 465 sebagai final holdout bertanggal target 2022-10-21 sampai 2024-08-28. Pohon memakai 1500 kolom hasil flattening jendela yang sama; Target_Diff tidak menjadi target utama.",
+      "classification": "DIAGNOSTIC_ONLY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 768,
+      "context": "Keempat, hasil kalender dan galat per tanggal menunjukkan perbedaan kinerja antarbagian periode yang tidak seragam. Kesimpulan tidak menyatakan penerimaan H1, penolakan H0, atau signifikansi inferensial. Panduan lokal tidak menetapkan judul formal H0/H1 secara eksplisit; persetujuan pembimbing atas struktur penelitian tetap perlu dikonfirmasi tanpa mengubah batas bukti deskriptif.",
+      "classification": "DESCRIPTIVE_BOUNDARY"
+    },
+    {
+      "term": "contextual audit",
+      "line": 810,
+      "context": "Target_Close = Close.shift(-1)Target_Diff = Target_Close - Close  # diagnostic only# Each canonical window: FEATURE_COLS at t-59 ... t# Target: Close_(t+1), next trading-row date, outside windowX_flat = X_window.reshape(n_samples, 60 * 25)# Neural: train-only scaling; trees: raw windows# Final holdout is excluded from every selection/early-stop fit.",
+      "classification": "DIAGNOSTIC_ONLY"
+    }
+  ],
+  "abstract_words": {
+    "ABSTRAK": 190,
+    "ABSTRACT": 193
+  },
+  "source_integrity_unchanged": true,
+  "no_training_tuning_inference": true
+}

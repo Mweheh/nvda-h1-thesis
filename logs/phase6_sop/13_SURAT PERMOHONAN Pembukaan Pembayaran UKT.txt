@@ -1,0 +1,27 @@
+P1: Perihal : 	Permohonan Pembukaan Akses Pembayaran 
+P2: 	Uang Kuliah Tunggal (UKT)	Palembang,      Agustus 2024
+P3: 		Kepada Yth. 
+P4: 		KPS/Ketua Jurusan __________ 
+P5: 		Fakultas Ilmu Komputer
+P6: 		Universitas Sriwijaya
+P7: 		Di Tempat
+P8: 
+P9: Dengan hormat,
+P10: Sehubungan dengan masa pembayaran Uang Kuliah Tunggal (UKT) yang telah berakhir, dengan ini saya mengajukan permohonan Pembukaan Akses Pembayaran UKT [Tulis Semester yang melewati batas pembayaran contoh: Semester Ganjil 2024/2025]  a.n. :
+P11: 	Nama	: 
+P12: 	NIM	: 
+P13: 	Jurusan 	: 
+P14: 	UKT	:  
+P15: 	Alamat	:
+P16: 	No. Telp	: 
+P17: 
+P18: Saya mengajukan permohonan pembukaan pembayaran UKT Semester Ganjil 2024/2025 ini dikarenakan [alasan keterlambatan saudara contoh: keterbatasan ekonomi].
+P19: 
+P20: Demikian surat permohonan ini dibuat, atas perhatian Bapak/Ibu [pilih salah satu sesuai KPS/Kajur saudara] saya ucapkan terima kasih.
+P21: 
+P22: 	Orang Tua		Hormat Saya, 
+P23: 
+P24: 
+P25: 
+P26: 
+P27: [Nama Orang Tua]		        [Nama Mahasiswa]

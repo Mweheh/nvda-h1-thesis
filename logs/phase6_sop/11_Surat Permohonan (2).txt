@@ -1,0 +1,22 @@
+P1: Perihal	: Permohonan Penundaan Pembayaran UKT                                       Indralaya, 7 Januari 2026
+P2: 
+P3: Kepada Yth.										Koordinator Program Studi Teknik Informatika                                                                                    Universitas Sriwijaya                                                                                                                         Dengan hormat,
+P4: Sehubungan dengan masa pembayaran Uang Kuliah Tunggal (UKT) pada Semester Genap Tahun Akademik 2025/2026, dengan ini saya:
+P5: Nama          		: Rizki Ardiansyah
+P6: NIM             		: 09021282429114
+P7: Jenjang       	 : S1
+P8: Program Studi 	 : Teknik Informatika
+P9: Fakultas      	 : Fakultas Ilmu Komputer
+P10: Semester      	 : 4 
+P11: Nominal UKT  	 : RP 4.500.000
+P12: Nomor HP     	 : 081398475902
+P13: Mengajukan permohonan penundaan pembayaran UKT pada Semester Genap Tahun Akademik 2025/2026, di mana saya belum dapat melakukan pembayaran UKT pada tanggal yang telah ditetapkan oleh Universitas Sriwijaya karena keterbatasan dana untuk melunasi UKT sesuai dengan nominal yang ditentukan. Saat ini saya sedang mengupayakan pengumpulan dana tambahan dan memperkirakan dapat memenuhi kewajiban pembayaran UKT tersebut dalam jangka waktu kurang lebih 2 (dua) bulan.
+P14: Selanjutnya saya akan melakukan pembayaran UKT pada tanggal 10 Maret 2026. Demikianlah surat permohonan ini saya buat, atas perhatian dan bantuan Bapak/Ibu saya ucapkan terima kasih.
+P15: 
+P16: Tembusan: Direktur Direktorat Akademik Universitas Sriwijaya
+P17: 
+T1R1: Mengetahui | Mengetahui | 
+T1R2: Orang Tua |  | Hormat Saya
+T1R3:  |  | 
+T1R4: Suhanik |  | Rizki Ardiansyah 
+T1R5:  |  | 09021282429114

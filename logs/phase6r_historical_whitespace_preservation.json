@@ -1,0 +1,45 @@
+{
+  "reviewed": [
+    {
+      "path": "logs/phase6_reference_research_b.md",
+      "sha256": "3cc21d9bef5dccda76c9505c232f87a0fb5b8ee2257d19d1ce6478124085d7c1",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6_render_word.ps1",
+      "sha256": "30bed85f6402d554d2ee9fa1dd774df3c99b37f9cebb28cb297c92491e139057",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6_sop/write_audit.py",
+      "sha256": "2a89ea824326197164a42a336c3547a3875b7a31516329892951600481a7b576",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6r_test_chapter_style_link_ordered.ps1",
+      "sha256": "85ad4cd4c55343206deac5d192290763dff854d214678f0f326e104712e5ca8c",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6r_test_chapter_style_link_ordered.py",
+      "sha256": "6f6402fb0e74afe9db228527fbaff389b03af44039c6cbfafea97a0296079fda",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6r_test_heading1_numbering.ps1",
+      "sha256": "eff29274367257f14b394da83be3f6a216433c3382fa454d39732e14959d5d2a",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6r_test_isolated_chapter_style.ps1",
+      "sha256": "bdedc6460830f18d0b7b17f5feecdc531522e1098b45e8009bbff6de5c034ae1",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    },
+    {
+      "path": "logs/phase6r_test_isolated_chapter_style.py",
+      "sha256": "67cd6e36984cc847d1356021af2ac97fc3ca2457bcefe9e6b2daedd418429290",
+      "issue": "Extra EOF blank line in preserved historical research/helper artifact; no text/code change, no current release defect"
+    }
+  ],
+  "decision": "Preserve exact historical evidence; check all other applicable authored files strictly"
+}

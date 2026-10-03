@@ -1,0 +1,7 @@
+{
+  "audited_head": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "push_exit": 1,
+  "command": "git push -u origin HEAD:main",
+  "phase6r_commit_created": false,
+  "only_already_committed_history": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "NATIVE_EXPORT_BLOCKED",
+  "reason": "Word saved59pages; export stalled without PDF for more than10minutes",
+  "word_id": 12348,
+  "word_start_utc_ms": 1791024878881,
+  "helper_id": 9288,
+  "confirmed_saved": true,
+  "cleanup": "Only exact task-owned helper and Word process stopped; no user session affected"
+}

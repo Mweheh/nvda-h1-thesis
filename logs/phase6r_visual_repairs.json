@@ -1,0 +1,73 @@
+{
+  "status": "LOCAL_REPAIRS_PREPARED_NATIVE_QA_PENDING",
+  "before_sha256": "9ceb2b7f136fecdf0b38eb6f4e92268e4399c41f809ee5cfc8cd1a5fc1dd8425",
+  "after_sha256": "0948a4a7a184918fced97ff1612ef51c99c721ab97f21e344f802ddb1e5a53d8",
+  "source_PDF_sha256": "151903eb6ff8f1f6dd196647f816a38e037038567c488e4fdbb8ca9891a7c9a2",
+  "defects": {
+    "page_numbers": "Absent PAGE/header/footer parts",
+    "blank_page58": "Empty page-break paragraph at appendix boundary compounded by Heading2 page-break behavior",
+    "short_table_splits": [
+      "Tabel 3.3 Representasi identik secara informasi, berbeda secara bentuk numerik",
+      "Tabel 4.5 Galat absolut terbesar dari analisis prediksi beku",
+      "Tabel 4.6 Cakupan dan diagnostik RMSE tahun 2024 (parsial)"
+    ],
+    "word_spaces": [
+      "(RMSE)mengukur",
+      "(MAE)menghitung"
+    ],
+    "appendix_starts": "Three shared a page contrary to localguide"
+  },
+  "scope": "No global style/font/line-spacing normalization; no scientific values or formula edits",
+  "numbering": "One new direct outline numbering definition, applied only5existingHeading1 chapterparagraphs; generated BABRoman prefix replaces equivalent literal prefix",
+  "sections": 7,
+  "boundaries": [
+    {
+      "before": "BAB I PENDAHULUAN",
+      "preceding_region": "front",
+      "reused_empty_break": false
+    },
+    {
+      "before": "BAB II TINJAUAN PUSTAKA",
+      "preceding_region": "chapter",
+      "reused_empty_break": false
+    },
+    {
+      "before": "BAB III METODOLOGI PENELITIAN",
+      "preceding_region": "chapter",
+      "reused_empty_break": false
+    },
+    {
+      "before": "BAB IV HASIL DAN PEMBAHASAN",
+      "preceding_region": "chapter",
+      "reused_empty_break": false
+    },
+    {
+      "before": "BAB V KESIMPULAN DAN SARAN",
+      "preceding_region": "chapter",
+      "reused_empty_break": false
+    },
+    {
+      "before": "LAMPIRAN",
+      "preceding_region": "chapter",
+      "reused_empty_break": true
+    }
+  ],
+  "frontmatter": "lowerRoman bottomcenter; cover firstnumber hidden; singlecover preserved",
+  "chapter_pages": "Native section chapStyle1/chapSephyphen/start1; defaulttopright, firstbottomcenter,1.5cm edge",
+  "appendix": "Explicit blank header/footer; no printed page numbers; list/page-ref ambiguity remains disclosed",
+  "styles_xml_identical": true,
+  "all_image_bytes_identical": true,
+  "changed_parts": [
+    "[Content_Types].xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/numbering.xml"
+  ],
+  "new_parts": [
+    "word/header_phase6r_rId23.xml",
+    "word/footer_phase6r_rId24.xml",
+    "word/header_phase6r_rId25.xml",
+    "word/footer_phase6r_rId26.xml"
+  ],
+  "acceptance": "Native PAGE/TOC prefix and EVERY newPDFpage must still be verified; old59-pagePDF no longer validates revisedDOCX"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "FAIL",
+  "checks": {
+    "canonical_source": true,
+    "manual_PDF_source": true,
+    "preserved_alternative": true,
+    "release_DOCX": true,
+    "release_PDF": true,
+    "frozen_predictions": true,
+    "frozen_metrics": true,
+    "diagram_audit": true,
+    "reference_audit": true,
+    "visual_QA": true,
+    "final_QA_report": true,
+    "integrity_audit": true,
+    "DOCX_exact_copy": true,
+    "PDF_exact_copy": true,
+    "pages_match": true,
+    "all62_rendered_reviewed": true,
+    "integrity_pass": true,
+    "no_original_changes": true,
+    "whitespace": false
+  },
+  "tracked_changed_paths": [
+    ".gitignore",
+    "CLAIM_EVIDENCE_MATRIX.md",
+    "DECISIONS.md",
+    "FILE_PROVENANCE.md",
+    "PAPER_WALKTHROUGH.md",
+    "PROJECT_STATE.md",
+    "REFERENCES_AUDIT.md",
+    "SIDANG_QA.md",
+    "working/SKRIPSI_MASTER_WORKING.docx"
+  ],
+  "diff_stat": " .gitignore                          |   2 +\n CLAIM_EVIDENCE_MATRIX.md            |  23 ++++\n DECISIONS.md                        | 209 ++++++++++++++++++++++++++++++++++++\n FILE_PROVENANCE.md                  |  45 ++++++++\n PAPER_WALKTHROUGH.md                |  16 +++\n PROJECT_STATE.md                    |  29 +++++\n REFERENCES_AUDIT.md                 |  16 +++\n SIDANG_QA.md                        |  20 ++++\n working/SKRIPSI_MASTER_WORKING.docx | Bin 1330088 -> 2471100 bytes\n 9 files changed, 360 insertions(+)\n",
+  "branch": "master",
+  "head": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "remote": "origin\thttps://github.com/Mweheh/nvda-h1-thesis.git (fetch)\norigin\thttps://github.com/Mweheh/nvda-h1-thesis.git (push)\n",
+  "staged_paths": [],
+  "status_line_count": 559,
+  "phase7_started": false
+}

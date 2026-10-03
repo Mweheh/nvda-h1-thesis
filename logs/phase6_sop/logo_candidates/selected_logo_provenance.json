@@ -1,0 +1,15 @@
+{
+  "source_archive": "SOP Jur TI-20260916T171732Z-1-001.zip",
+  "source_document": "SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.pdf",
+  "source_location": "PDF page47 (printed47), Appendix1 outer/inner title cover example, XObject /Im2",
+  "source_pdf_sha256": "05f535309e9d2b6bfae85c8395e2f99c9d03282960aaa1ce9ce4b00bcb7e7d92",
+  "asset_path": "E:\\Thesis\\logs\\phase6_sop\\logo_candidates\\UNSRI_cover_Panduan2017_page47_Im2_original.jpg",
+  "asset_sha256": "3d60ca6133bdbe03cfb16dcb7d4ba8d7d48bf84c120206882155d48e89afdf52",
+  "asset_dimensions": [
+    512,
+    432
+  ],
+  "original_stream_bytes_identical": true,
+  "visual_inspection": "Legible monochrome UNSRI emblem and motto, no header black bar; white margin on right retained exactly. Existing JPEG unedited; suitable for a small thesis-cover emblem subject to final page rendering.",
+  "extraction_note": "Selected original DCTDecode stream bytes directly; pypdf page.images convenience output re-encoded JPEG and is not selected."
+}

@@ -1,0 +1,744 @@
+[
+  {
+    "reference_id": "R023",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Jogiyanto Hartono",
+    "verified_year": "2017",
+    "verified_title": "Teori Portofolio dan Analisis Investasi",
+    "verified_venue": "BPFE, Yogyakarta",
+    "verified_volume_issue": "Edisi ke-11",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://readily.ipb.ac.id/opac/detail-buku?id=131318",
+    "primary_url": "https://readily.ipb.ac.id/opac/detail-buku?id=131318",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Official IPB catalogue confirms Ed.11/Cet.2, 2017, ISBN 9789795036135. Author UGM profile confirms identity/title (older original). No primary full text of this edition accessed; B 229 definition/dividends/capital-gain passage requires page-level check. R 024 duplicates same work; catalogue, not publisher, is fallback metadata authority.",
+    "proposed_minimal_bibliography_text": "Hartono, J., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://readily.ipb.ac.id/opac/detail-buku?id=131318",
+      "https://acadstaff.ugm.ac.id/karya_files/teori-portofolio-dan-analisis-investasi-66bd094d51463241fbecaf0b32146c75"
+    ],
+    "original_entry": "Jogiyanto, H., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.",
+    "bibliography_body_index_before": 546,
+    "body_citation_contexts": [
+      {
+        "body_index": 229,
+        "text": "Berdasarkan definisi Jogiyanto (2017), pasar modal merupakan sarana bertemunya pihak yang memiliki kelebihan dana (surplus fund) dengan pihak yang memerlukan dana (deficit fund), di mana instrumen finansial utama yang diperdagangkan adalah saham. Saham merupakan bukti kepemilikan proporsional seseorang atas suatu perusahaan publik. Keuntungan dari kepemilikan saham terdiri dari dua jenis: dividen (pembagian laba) dan capital gain (selisih harga beli dan harga jual).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B229",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R024",
+    "verification_status": "DUPLICATE",
+    "verified_authors": "Jogiyanto Hartono",
+    "verified_year": "2017",
+    "verified_title": "Teori Portofolio dan Analisis Investasi",
+    "verified_venue": "BPFE, Yogyakarta",
+    "verified_volume_issue": "Edisi ke-11",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://readily.ipb.ac.id/opac/detail-buku?id=131318",
+    "primary_url": "https://readily.ipb.ac.id/opac/detail-buku?id=131318",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Duplicate of R 023: author initials vary but same title/year/edition/publisher. Retain inventory ID; deduplicate bibliography only after review. Claim-page unavailable.",
+    "proposed_minimal_bibliography_text": "Same verified work as R023; remove duplicate bibliography paragraph if deduplication authorized.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://readily.ipb.ac.id/opac/detail-buku?id=131318"
+    ],
+    "original_entry": "Jogiyanto, H.M., 2017. Teori Portofolio dan Analisis Investasi. Edisi ke-11. Yogyakarta: BPFE.",
+    "bibliography_body_index_before": 547,
+    "body_citation_contexts": [
+      {
+        "body_index": 229,
+        "text": "Berdasarkan definisi Jogiyanto (2017), pasar modal merupakan sarana bertemunya pihak yang memiliki kelebihan dana (surplus fund) dengan pihak yang memerlukan dana (deficit fund), di mana instrumen finansial utama yang diperdagangkan adalah saham. Saham merupakan bukti kepemilikan proporsional seseorang atas suatu perusahaan publik. Keuntungan dari kepemilikan saham terdiri dari dua jenis: dividen (pembagian laba) dan capital gain (selisih harga beli dan harga jual).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B229",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R025",
+    "verification_status": "VERIFIED",
+    "verified_authors": "Yann LeCun; Yoshua Bengio; Geoffrey Hinton",
+    "verified_year": "2015",
+    "verified_title": "Deep learning",
+    "verified_venue": "Nature",
+    "verified_volume_issue": "521(7553)",
+    "verified_pages": "436–444",
+    "verified_doi": "10.1038/nature14539",
+    "primary_metadata_source": "https://www.nature.com/articles/nature14539",
+    "primary_url": "https://www.nature.com/articles/nature14539",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Nature and Crossref confirm metadata. Abstract supports layered representation learning and sequential-data applications; no direct Le Cun body citation found in pre-edit blocks, so no manuscript claim assessed. Do not infer universal financial forecast superiority. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "LeCun, Y., Bengio, Y. dan Hinton, G., 2015. Deep learning. Nature, 521(7553), hlm. 436–444. https://doi.org/10.1038/nature14539.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.nature.com/articles/nature14539",
+      "https://api.crossref.org/works/10.1038/nature14539"
+    ],
+    "original_entry": "LeCun, Y., Bengio, Y. dan Hinton, G., 2015. Deep Learning. Nature, 521(7553), hlm. 436-444.",
+    "bibliography_body_index_before": 548,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R026",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Yu-Hao Liu; Si-Yuan He; Cheng-Jun Chen",
+    "verified_year": "2024",
+    "verified_title": "POY Price Prediction Model based on XGBoost Algorithm",
+    "verified_venue": "Proceedings of the 2024 15th International Conference on E-business, Management and Economics",
+    "verified_volume_issue": "",
+    "verified_pages": "292–298",
+    "verified_doi": "10.1145/3691422.3691447",
+    "primary_metadata_source": "https://dl.acm.org/doi/10.1145/3691422.3691447",
+    "primary_url": "https://dl.acm.org/doi/10.1145/3691422.3691447",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "ACM publisher and Crossref identify exact-title work: inherited author initials, journal/volume/pages wrong. Abstract supports POY procurement-price application using 2014–2023 data. Full text unavailable; B 350 claim of greater overfitting resistance versus other boosting cannot be verified from abstract and is stronger than merely having regularization. Cite original Chen/Guestrin for objective regularization; qualify comparative superiority. B 404/B 408 topic context only is supported.",
+    "proposed_minimal_bibliography_text": "Liu, Y.-H., He, S.-Y. dan Chen, C.-J., 2024. POY Price Prediction Model based on XGBoost Algorithm. Dalam: Proceedings of the 2024 15th International Conference on E-business, Management and Economics, hlm. 292–298. https://doi.org/10.1145/3691422.3691447.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://dl.acm.org/doi/10.1145/3691422.3691447",
+      "https://api.crossref.org/works/10.1145/3691422.3691447"
+    ],
+    "original_entry": "Liu, S., He, J. dan Chen, H., 2024. POY price prediction model based on XGBoost algorithm. International Journal of Computer Science, 21(2), hlm. 44–58.",
+    "bibliography_body_index_before": 549,
+    "body_citation_contexts": [
+      {
+        "body_index": 350,
+        "text": "Keunggulan utama XGBoost dibandingkan algoritma boosting lainnya terletak pada masuknya suku regularisasi di dalam fungsi objektifnya. Suku regularisasi ini membatasi kompleksitas pohon, sehingga model memiliki ketahanan yang lebih baik terhadap overfitting (Liu dkk., 2024).",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 404,
+        "text": "Liu, He, dan Chen (2024) dicantumkan sebagai referensi aplikasi XGBoost. Klaim peningkatan generalisasi atau pengurangan overfitting pada penelitian ini tidak diturunkan dari sumber tersebut; verifikasi isi sumber masih diperlukan.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 408,
+        "text": "NoPeneliti (Tahun)Judul PenelitianMetode / AlgoritmaPerbedaan dengan Penelitian Ini1Oktaviani dkk. (2025)Forecasting NVIDIA Stock Prices Using LSTM and RFLSTM, Random ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.2Muncharaz (2020)Comparing Classic Time Series Models and LSTMLSTM, ARIMA, VARIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.3Liu, He & Chen (2024)POY Price Prediction Based on XGBoostXGBoostIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.4He dkk. (2018)Random Forest as Predictive Analytics AlternativeRandom ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.5Penelitian Ini (2026)Perbandingan Deep Learning dan Ensemble Learning untuk Saham NVIDIALSTM, GRU, XGBoost, Random ForestH+1 Close_(t+1), jendela identik 60×25, final holdout kronologis; persistence sebagai reference baseline.",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B350; B404; B408",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R027",
+    "verification_status": "VERIFIED",
+    "verified_authors": "Andrew W. Lo",
+    "verified_year": "2004",
+    "verified_title": "The Adaptive Markets Hypothesis",
+    "verified_venue": "The Journal of Portfolio Management",
+    "verified_volume_issue": "30(5)",
+    "verified_pages": "15–29",
+    "verified_doi": "10.3905/jpm.2004.442611",
+    "primary_metadata_source": "https://alo.mit.edu/topic/foundations-of-financial-behavior-and-adaptive-markets/page/4/",
+    "primary_url": "https://alo.mit.edu/topic/foundations-of-financial-behavior-and-adaptive-markets/page/4/",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Crossref gives short publisher title; author's MIT bibliography gives expanded subtitle Market Efficiency from an Evolutionary Perspective. Author abstract supports proposed evolutionary reconciliation, not proof NVDA exploitable patterns. B 231 word disempurnakan should mean framework proposed, not settled replacement/empirical validation.",
+    "proposed_minimal_bibliography_text": "Lo, A.W., 2004. The Adaptive Markets Hypothesis. The Journal of Portfolio Management, 30(5), hlm. 15–29. https://doi.org/10.3905/jpm.2004.442611.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://alo.mit.edu/topic/foundations-of-financial-behavior-and-adaptive-markets/page/4/",
+      "https://api.crossref.org/works/10.3905/jpm.2004.442611"
+    ],
+    "original_entry": "Lo, A.W., 2004. The Adaptive Markets Hypothesis. The Journal of Portfolio Management, 30(5), hlm. 15-29.",
+    "bibliography_body_index_before": 550,
+    "body_citation_contexts": [
+      {
+        "body_index": 231,
+        "text": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B231",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R028",
+    "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+    "verified_authors": "Burton G. Malkiel",
+    "verified_year": "2003",
+    "verified_title": "The Efficient Market Hypothesis and Its Critics",
+    "verified_venue": "Journal of Economic Perspectives",
+    "verified_volume_issue": "17(1)",
+    "verified_pages": "59–82",
+    "verified_doi": "10.1257/089533003321164958",
+    "primary_metadata_source": "https://www.aeaweb.org/articles?id=10.1257/089533003321164958",
+    "primary_url": "https://www.aeaweb.org/articles?id=10.1257/089533003321164958",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Publisher metadata verified. B 231 portrayal as criticism is incomplete: paper surveys attacks but concludes markets more efficient and less predictable than many recent papers suggest. Minimal change: Malkiel reviews debate/criticisms, Lo proposes adaptive framework; neither establishes NVDA prediction/profit.",
+    "proposed_minimal_bibliography_text": "Malkiel, B.G., 2003. The Efficient Market Hypothesis and Its Critics. Journal of Economic Perspectives, 17(1), hlm. 59–82. https://doi.org/10.1257/089533003321164958.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.aeaweb.org/articles?id=10.1257/089533003321164958",
+      "https://api.crossref.org/works/10.1257/089533003321164958"
+    ],
+    "original_entry": "Malkiel, B.G., 2003. The Efficient Market Hypothesis and Its Critics. The Journal of Economic Perspectives, 17(1), hlm. 59-82.",
+    "bibliography_body_index_before": 551,
+    "body_citation_contexts": [
+      {
+        "body_index": 231,
+        "text": "Pembahasan mengenai prediktabilitas harga saham tidak dapat dilepaskan dari Hipotesis Efisiensi Pasar (Efficient Market Hypothesis/EMH) yang diajukan oleh Fama (1970). Hipotesis ini menyatakan bahwa harga aset secara penuh dan segera mencerminkan seluruh informasi yang tersedia di pasar. Dalam bentuknya yang paling lemah (weak-form efficiency), EMH mengklaim bahwa informasi historis mengenai harga dan volume transaksi tidak dapat digunakan untuk menghasilkan keuntungan abnormal secara konsisten di masa depan. Implikasi langsung dari EMH terhadap penelitian ini adalah bahwa upaya prediksi harga saham menggunakan data historis secara teoretis seharusnya tidak menghasilkan keuntungan berlebih. Meskipun demikian, sejumlah besar penelitian empiris menunjukkan bahwa pasar saham individual—khususnya saham berkapitalisasi besar dengan volatilitas tinggi seperti NVIDIA—sering kali menunjukkan pola non-linear dan ketergantungan serial (serial dependency) yang dapat dieksploitasi oleh model machine learning non-parametrik (Gers dkk., 2000; Fischer dan Krauss, 2018). Kondisi ini memberikan justifikasi empiris bagi penelitian berbasis machine learning untuk memprediksi harga saham, sekaligus menempatkan penelitian ini dalam diskursus akademis yang lebih luas mengenai batas-batas efisiensi pasar. Di sisi lain, batas-batas efisiensi pasar ini telah dikritisi oleh Malkiel (2003) dan disempurnakan melalui Hipotesis Pasar Adaptif (Lo, 2004).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B231",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R029",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Sidra Mehtab; Jaydip Sen",
+    "verified_year": "2020",
+    "verified_title": "Stock Price Prediction Using CNN and LSTM-Based Deep Learning Models",
+    "verified_venue": "2020 International Conference on Decision Aid Sciences and Application (DASA)",
+    "verified_volume_issue": "",
+    "verified_pages": "447–453",
+    "verified_doi": "10.1109/DASA51403.2020.9317207",
+    "primary_metadata_source": "https://ieeexplore.ieee.org/document/9317207/",
+    "primary_url": "https://ieeexplore.ieee.org/document/9317207/",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "IEEE title/venue/DOI and live Crossref authors/pages verify correction from 1–5 to 447–453 and full conference name. Abstract uses NIFTY 50 weekly multistep open forecasts and walk-forward retraining; cannot transfer results to frozen H+1 NVDA Close. No pre-edit direct body citation found. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Mehtab, S. dan Sen, J., 2020. Stock Price Prediction Using CNN and LSTM-Based Deep Learning Models. Dalam: 2020 International Conference on Decision Aid Sciences and Application (DASA), hlm. 447–453. https://doi.org/10.1109/DASA51403.2020.9317207.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://ieeexplore.ieee.org/document/9317207/",
+      "https://api.crossref.org/works/10.1109/DASA51403.2020.9317207"
+    ],
+    "original_entry": "Mehtab, S. dan Sen, J., 2020. Stock price prediction using CNN and LSTM-based deep learning models. Dalam: Proceedings of the 2020 International Conference on Decision Aid Sciences, hlm. 1–5.",
+    "bibliography_body_index_before": 552,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R030",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Javier Oliver Muncharaz",
+    "verified_year": "2020",
+    "verified_title": "Comparing classic time series models and the LSTM recurrent neural network: An application to S&P 500 stocks",
+    "verified_venue": "Finance, Markets and Valuation",
+    "verified_volume_issue": "6(2)",
+    "verified_pages": "137–148",
+    "verified_doi": "10.46503/ZVBS2781",
+    "primary_metadata_source": "https://riunet.upv.es/bitstreams/4b750158-d013-4616-b55e-189231dad0c5/download",
+    "primary_url": "https://riunet.upv.es/bitstreams/4b750158-d013-4616-b55e-189231dad0c5/download",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Author institutional repository/PDF and Crossref verify exact-title correction. Supplied candidate DOI 10.1016/j.frl.2019.04.015 belongs to Wang/Chen/Chen Announcement effect and its determinants of exchangeable bonds (2019), not this paper. Abstract/p 137 methods LSTM/ETS/ARIMA, 284 S&P 500 stocks, MAE; B 408 VAR unsupported. Conclusion p 144 really states >85% reduction, while Table 2 p 145 means do not directly reproduce 85%; B 190/B 403 claim percentage unverified now needs contextual wording. Keep external percentage out of NVDA result. Four stocks worse than classical models; cannot claim universal superiority.",
+    "proposed_minimal_bibliography_text": "Oliver Muncharaz, J., 2020. Comparing classic time series models and the LSTM recurrent neural network: An application to S&P 500 stocks. Finance, Markets and Valuation, 6(2), hlm. 137–148. https://doi.org/10.46503/ZVBS2781.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://riunet.upv.es/bitstreams/4b750158-d013-4616-b55e-189231dad0c5/download",
+      "https://riunet.upv.es/entities/publication/1be7d461-80d0-4739-a7ae-972b0ff9bdad",
+      "https://api.crossref.org/works/10.46503/ZVBS2781",
+      "https://api.crossref.org/works/10.1016/j.frl.2019.04.015"
+    ],
+    "original_entry": "Muncharaz, J.C., 2020. Comparing classic time series models and the LSTM recurrent neural network. Finance Research Letters, 32, hlm. 101–112.",
+    "bibliography_body_index_before": 553,
+    "body_citation_contexts": [
+      {
+        "body_index": 190,
+        "text": "Muncharaz (2020) dibahas sebagai salah satu referensi aplikasi pembelajaran mesin pada saham. Persentase akurasi dari konteks penelitian lain tidak menjadi angka pembanding eksperimen ini karena target, periode, dan evaluasinya berbeda serta klaim persentase tersebut belum terverifikasi dalam audit referensi.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 403,
+        "text": "Muncharaz (2020) dicantumkan dalam konteks perbandingan model deret waktu klasik dan LSTM. Klaim pengurangan galat 85 persen pada versi lama dihilangkan karena belum terverifikasi dan tidak dapat dipindahkan ke target serta periode penelitian ini.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 408,
+        "text": "NoPeneliti (Tahun)Judul PenelitianMetode / AlgoritmaPerbedaan dengan Penelitian Ini1Oktaviani dkk. (2025)Forecasting NVIDIA Stock Prices Using LSTM and RFLSTM, Random ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.2Muncharaz (2020)Comparing Classic Time Series Models and LSTMLSTM, ARIMA, VARIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.3Liu, He & Chen (2024)POY Price Prediction Based on XGBoostXGBoostIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.4He dkk. (2018)Random Forest as Predictive Analytics AlternativeRandom ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.5Penelitian Ini (2026)Perbandingan Deep Learning dan Ensemble Learning untuk Saham NVIDIALSTM, GRU, XGBoost, Random ForestH+1 Close_(t+1), jendela identik 60×25, final holdout kronologis; persistence sebagai reference baseline.",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B190; B403; B408",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R031",
+    "verification_status": "VERIFIED",
+    "verified_authors": "John J. Murphy",
+    "verified_year": "1999",
+    "verified_title": "Technical Analysis of the Financial Markets: A Comprehensive Guide to Trading Methods and Applications",
+    "verified_venue": "New York Institute of Finance, New York",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+    "primary_url": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Publisher confirms author/year/title/ISBN 9780735200661, 576 pp; current imprint Prentice Hall Press. World Cat OCLC 39615008 confirms original New York Institute of Finance, New York 1999, so no forced imprint change. Publisher description supports technical-analysis topic; no primary chapter passage accessed to certify B 233 definition or B 243 EMA lag wording. R 032 exact duplicate.",
+    "proposed_minimal_bibliography_text": "Murphy, J.J., 1999. Technical Analysis of the Financial Markets: A Comprehensive Guide to Trading Methods and Applications. New York: New York Institute of Finance.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+      "https://search.worldcat.org/title/Technical-analysis-of-the-financial-markets-%3A-a-comprehensive-guide-to-trading-methods-and-applications/oclc/39615008"
+    ],
+    "original_entry": "Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.",
+    "bibliography_body_index_before": 554,
+    "body_citation_contexts": [
+      {
+        "body_index": 233,
+        "text": "Menurut Murphy (1999), analisis teknikal adalah pendekatan evaluasi sekuritas yang didasarkan pada rekam jejak statistik aktivitas pasar masa lalu, terutama variabel harga dan volume transaksi. Dalam pemodelan machine learning, data mentah OHLCV seringkali belum cukup representatif untuk memberikan sinyal prediktif yang memadai. Oleh sebab itu, diperlukan proses rekayasa fitur (feature engineering) dengan mengekstraksi sejumlah indikator teknikal.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 243,
+        "text": "EMA memberikan bobot eksponensial yang lebih besar pada data harga terbaru sehingga lebih responsif terhadap perubahan harga mendadak dibandingkan SMA. Bentuk persamaan matematisnya dirumuskan sebagai berikut: Dengan memberikan penalti atau bobot eksponensial yang menurun (exponentially decreasing weight) pada data historis yang lebih lama, EMA mampu meminimalkan efek kelambatan (lag) yang sering menjadi kelemahan utama pada indikator berbasis moving average (Murphy, 1999).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B233; B243",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R032",
+    "verification_status": "DUPLICATE",
+    "verified_authors": "John J. Murphy",
+    "verified_year": "1999",
+    "verified_title": "Technical Analysis of the Financial Markets: A Comprehensive Guide to Trading Methods and Applications",
+    "verified_venue": "New York Institute of Finance, New York",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+    "primary_url": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Exact duplicate of R 031. Keep inventory ID; proposed bibliography deduplication does not remove any unique citation.",
+    "proposed_minimal_bibliography_text": "Same verified work as R031; remove duplicate bibliography paragraph if deduplication authorized.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/",
+      "https://search.worldcat.org/title/Technical-analysis-of-the-financial-markets-%3A-a-comprehensive-guide-to-trading-methods-and-applications/oclc/39615008"
+    ],
+    "original_entry": "Murphy, J.J., 1999. Technical Analysis of the Financial Markets. New York: New York Institute of Finance.",
+    "bibliography_body_index_before": 555,
+    "body_citation_contexts": [
+      {
+        "body_index": 233,
+        "text": "Menurut Murphy (1999), analisis teknikal adalah pendekatan evaluasi sekuritas yang didasarkan pada rekam jejak statistik aktivitas pasar masa lalu, terutama variabel harga dan volume transaksi. Dalam pemodelan machine learning, data mentah OHLCV seringkali belum cukup representatif untuk memberikan sinyal prediktif yang memadai. Oleh sebab itu, diperlukan proses rekayasa fitur (feature engineering) dengan mengekstraksi sejumlah indikator teknikal.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 243,
+        "text": "EMA memberikan bobot eksponensial yang lebih besar pada data harga terbaru sehingga lebih responsif terhadap perubahan harga mendadak dibandingkan SMA. Bentuk persamaan matematisnya dirumuskan sebagai berikut: Dengan memberikan penalti atau bobot eksponensial yang menurun (exponentially decreasing weight) pada data historis yang lebih lama, EMA mampu meminimalkan efek kelambatan (lag) yang sering menjadi kelemahan utama pada indikator berbasis moving average (Murphy, 1999).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B233; B243",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R033",
+    "verification_status": "SOURCE_NOT_FOUND",
+    "verified_authors": "",
+    "verified_year": "",
+    "verified_title": "",
+    "verified_venue": "",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119782605",
+    "primary_url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119782605",
+    "claim_support_status": "UNSUPPORTED",
+    "notes": "Exact Myer,P.(2020) Business Forecasting with Machine Learning not established after exact-title/author/publisher searches. Linked Wiley primary page is discovery of different work: Gilliland/Tashman/Sglavo edited Business Forecasting: The Emerging Role of Artificial Intelligence and Machine Learning (2021), not proof of intended source. Do not substitute. B 380 unit-free MAPE follows formula for positive actuals but blanket cross-asset usefulness needs qualification and source; intended source unresolved/supervisor review. Not a fabrication determination.",
+    "proposed_minimal_bibliography_text": "Retain inherited entry marked unresolved pending author/supervisor source identification; no verified replacement metadata.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119782605"
+    ],
+    "original_entry": "Myer, P., 2020. Business Forecasting with Machine Learning. Wiley.",
+    "bibliography_body_index_before": 556,
+    "body_citation_contexts": [
+      {
+        "body_index": 380,
+        "text": "3. Mean Absolute Percentage Error (MAPE) yang dirumuskan sebagai berikut: MAPE menyajikan nilai kesalahan dalam bentuk persentase relatif terhadap nilai aktual. Metrik ini sangat bermanfaat dalam interpretasi bisnis dan evaluasi lintas aset karena skalanya terbebas dari unit pengukuran asli (Myer, 2020).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B380",
+    "cited_in_body": true,
+    "metadata_scope": "Intended work unresolved; linked sources are mismatches/discovery evidence only",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R034",
+    "verification_status": "VERIFIED",
+    "verified_authors": "Charles R. Nelson; Charles I. Plosser",
+    "verified_year": "1982",
+    "verified_title": "Trends and Random Walks in Macroeconomic Time Series: Some Evidence and Implications",
+    "verified_venue": "Journal of Monetary Economics",
+    "verified_volume_issue": "10(2)",
+    "verified_pages": "139–162",
+    "verified_doi": "10.1016/0304-3932(82)90012-5",
+    "primary_metadata_source": "https://www.sciencedirect.com/science/article/pii/0304393282900125",
+    "primary_url": "https://www.sciencedirect.com/science/article/pii/0304393282900125",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Publisher verifies year/venue/pages/DOI and macroeconomic stationarity investigation. Crossref misspells macroeconmic, truncates subtitle and incorrectly gives Plosser Charles R.; manuscript Charles I. retained rather than blindly copying registry typo. No direct body citation found; this paper alone cannot establish NVDA stationarity or necessity of differencing. Author's University of Washington CV confirms coauthor Charles I. Plosser, preventing blind propagation of the Crossref initial error. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Nelson, C.R. dan Plosser, C.I., 1982. Trends and Random Walks in Macroeconomic Time Series: Some Evidence and Implications. Journal of Monetary Economics, 10(2), hlm. 139–162. https://doi.org/10.1016/0304-3932(82)90012-5.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.sciencedirect.com/science/article/pii/0304393282900125",
+      "https://faculty.washington.edu/cnelson/CV.htm",
+      "https://api.crossref.org/works/10.1016/0304-3932(82)90012-5"
+    ],
+    "original_entry": "Nelson, C.R. dan Plosser, C.I., 1982. Trends and Random Walks in Macroeconomic Time Series: Some Evidence and Implications. Journal of Monetary Economics, 10(2), hlm. 139-162.",
+    "bibliography_body_index_before": 557,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R035",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Zhafira Oktaviani; Nughthoh Arfawi Kurdhi; Zailan Siri; Elayaraja Aruchunan",
+    "verified_year": "2025",
+    "verified_title": "Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation",
+    "verified_venue": "2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech)",
+    "verified_volume_issue": "",
+    "verified_pages": "298–303",
+    "verified_doi": "10.1109/ICAITech66481.2025.11387310",
+    "primary_metadata_source": "https://api.crossref.org/works/10.1109/ICAITech66481.2025.11387310",
+    "primary_url": "https://api.crossref.org/works/10.1109/ICAITech66481.2025.11387310",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Live Crossref confirms complete authors/title/year/venue/pages/DOI. Official ICAITech accepted list and author Universiti Malaya CV corroborate work/DOI/pages. Inherited R.Oktaviani/journal/volume/pages wrong. Topic-only B 189/B 402/B 408 confirmed; publisher full text not accessed, no performance percentage/chronology/horizon certified. Exact prior NVDA LSTM/RF study restricts strong general novelty claim; four-model frozen protocol novelty requires scoped wording.",
+    "proposed_minimal_bibliography_text": "Oktaviani, Z., Kurdhi, N.A., Siri, Z. dan Aruchunan, E., 2025. Forecasting NVIDIA Stock Prices Using LSTM and Random Forest: A Comparative Study with XAI-Based KernelSHAP Interpretation. Dalam: 2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech), hlm. 298–303. https://doi.org/10.1109/ICAITech66481.2025.11387310.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1109/ICAITech66481.2025.11387310",
+      "https://umexpert.um.edu.my/elayarajah.html",
+      "https://icaitech.org/paper-accepted",
+      "https://ieeexplore.ieee.org/document/11387310"
+    ],
+    "original_entry": "Oktaviani, R. dkk., 2025. Forecasting NVIDIA stock prices using LSTM and random forest: A comparative study with XAI-based KernelSHAP interpretation. Journal of Computational Finance, 28(1), hlm. 1–24.",
+    "bibliography_body_index_before": 558,
+    "body_citation_contexts": [
+      {
+        "body_index": 189,
+        "text": "Oktaviani dkk. (2025) dibahas sebagai penelitian terdahulu mengenai peramalan deret waktu. Relevansi metodologisnya tidak digunakan sebagai bukti bahwa model tertentu pasti unggul pada NVDA; validasi bibliografi lengkap masih menjadi pekerjaan lanjutan.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 402,
+        "text": "Oktaviani dkk. (2025), sebagaimana tercantum dalam daftar referensi yang diwarisi, digunakan sebagai konteks penelitian peramalan NVDA. Identitas, isi, dan cakupan pembanding sumber ini masih memerlukan verifikasi bibliografi primer; naskah tidak menggunakan hasilnya sebagai bukti kuantitatif eksperimen ini.",
+        "kind": "author citation"
+      },
+      {
+        "body_index": 408,
+        "text": "NoPeneliti (Tahun)Judul PenelitianMetode / AlgoritmaPerbedaan dengan Penelitian Ini1Oktaviani dkk. (2025)Forecasting NVIDIA Stock Prices Using LSTM and RFLSTM, Random ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.2Muncharaz (2020)Comparing Classic Time Series Models and LSTMLSTM, ARIMA, VARIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.3Liu, He & Chen (2024)POY Price Prediction Based on XGBoostXGBoostIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.4He dkk. (2018)Random Forest as Predictive Analytics AlternativeRandom ForestIdentitas/isi sumber perlu verifikasi primer; tanpa klaim hasil kuantitatif.5Penelitian Ini (2026)Perbandingan Deep Learning dan Ensemble Learning untuk Saham NVIDIALSTM, GRU, XGBoost, Random ForestH+1 Close_(t+1), jendela identik 60×25, final holdout kronologis; persistence sebagai reference baseline.",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B189; B402; B408",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R036",
+    "verification_status": "SOURCE_NOT_FOUND",
+    "verified_authors": "",
+    "verified_year": "",
+    "verified_title": "",
+    "verified_venue": "",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://api.crossref.org/works/10.1109/ACCESS.2021.3066150",
+    "primary_url": "https://api.crossref.org/works/10.1109/ACCESS.2021.3066150",
+    "claim_support_status": "UNSUPPORTED",
+    "notes": "Exact Rahman 2021 claimed paper not established. Supplied DOI identifies Lorenzo/Wong/Solgaard 2021 Optical Fiber Photonic Crystal Hydrophone for Cellular Acoustic Sensing, IEEE Access 9,42305–42313, corroborated primary IEEE PDF and Stanford author profile. Exact hybrid LSTM-GRU title exists as Farhadi et al. 2025 DOI 10.1109/ACCESS.2025.3586558, different authors/year/pages: cannot presume intended source or replace. No direct body citation; unresolved/supervisor review, not fabrication judgment. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Retain inherited entry marked unresolved; do not append mismatched DOI or substitute Farhadi2025 without source-identification review.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1109/ACCESS.2021.3066150",
+      "https://ieeexplore.ieee.org/ielaam/6287639/9312710/9380386-aam.pdf",
+      "https://profiles.stanford.edu/olav-solgaard",
+      "https://doi.org/10.1109/ACCESS.2025.3586558"
+    ],
+    "original_entry": "Rahman, A. dkk., 2021. A hybrid LSTM-GRU model for stock price prediction. IEEE Access, 9, hlm. 45671–45683.",
+    "bibliography_body_index_before": 559,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Intended work unresolved; linked sources are mismatches/discovery evidence only",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R037",
+    "verification_status": "VERIFIED",
+    "verified_authors": "Omer Berat Sezer; Mehmet Ugur Gudelek; Ahmet Murat Ozbayoglu",
+    "verified_year": "2020",
+    "verified_title": "Financial time series forecasting with deep learning: A systematic literature review: 2005–2019",
+    "verified_venue": "Applied Soft Computing",
+    "verified_volume_issue": "90",
+    "verified_pages": "106181",
+    "verified_doi": "10.1016/j.asoc.2020.106181",
+    "primary_metadata_source": "https://www.sciencedirect.com/science/article/pii/S1568494620301216",
+    "primary_url": "https://www.sciencedirect.com/science/article/pii/S1568494620301216",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Publisher and Crossref verify authors/year/volume/article ID/DOI. Survey documents varied DL financial forecasting applications/benchmarks; does not verify thesis-specific rankings or universal superiority. No pre-edit direct body citation found. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Sezer, O.B., Gudelek, M.U. dan Ozbayoglu, A.M., 2020. Financial time series forecasting with deep learning: A systematic literature review: 2005–2019. Applied Soft Computing, 90, 106181. https://doi.org/10.1016/j.asoc.2020.106181.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S1568494620301216",
+      "https://api.crossref.org/works/10.1016/j.asoc.2020.106181"
+    ],
+    "original_entry": "Sezer, O.B., Gudelek, M.U. dan Ozbayoglu, A.M., 2020. Financial time series forecasting with deep learning: A systematic literature review 2005–2019. Applied Soft Computing, 90, 106181.",
+    "bibliography_body_index_before": 560,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R038",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Sima Siami-Namini; Akbar Siami Namin",
+    "verified_year": "2018",
+    "verified_title": "Forecasting Economics and Financial Time Series: ARIMA vs. LSTM",
+    "verified_venue": "arXiv",
+    "verified_volume_issue": "arXiv:1803.06386",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://arxiv.org/abs/1803.06386",
+    "primary_url": "https://arxiv.org/abs/1803.06386",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Exact manuscript title/two-author identity verified as ar Xiv preprint 2018, not stated proceedings/pages 1–9. Supplied DOI 10.1109/ICMLA.2018.00227 points to related published A Comparison of ARIMA and LSTM in Forecasting Time Series, THREE authors(Sima Siami-Namini,Neda Tavakoli,Akbar Siami Namin),ICMLA 2018,1394–1401. Minimal proposal cites exact-title preprint, no unearned DOI. Published version choice needs explicit identity/version review. Abstract 84–87% is dataset-specific, no general model superiority or flattening parity proof. No body direct citation found. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Siami-Namini, S. dan Siami Namin, A., 2018. Forecasting Economics and Financial Time Series: ARIMA vs. LSTM. arXiv preprint arXiv:1803.06386. https://arxiv.org/abs/1803.06386.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://arxiv.org/abs/1803.06386",
+      "https://api.crossref.org/works/10.1109/ICMLA.2018.00227"
+    ],
+    "original_entry": "Siami-Namini, S. dan Namin, A.S., 2018. Forecasting economics and financial time series: ARIMA vs. LSTM. Dalam: Proceedings of the IEEE International Conference on Machine Learning and Applications, hlm. 1–9.",
+    "bibliography_body_index_before": 561,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R039",
+    "verification_status": "SOURCE_NOT_FOUND",
+    "verified_authors": "",
+    "verified_year": "",
+    "verified_title": "",
+    "verified_venue": "",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://api.crossref.org/works/10.1016/j.resourpol.2021.102470",
+    "primary_url": "https://api.crossref.org/works/10.1016/j.resourpol.2021.102470",
+    "claim_support_status": "UNSUPPORTED",
+    "notes": "Exact Smith,J.et al. 2022 Forecasting copper price with machine learning algorithms not established. Supplied DOI 10.1016/j.resourpol.2021.102470 identifies Godil/Sarwat/Khan/Ashraf/Sharif/Ozturk 2022 How the price dynamics of energy resources and precious met al.s interact with conventional and Islamic Stocks: Fresh insight from dynamic ARDL approach,Resources Policy 75,102470. Different relevant copper ML paper by Hong Zhang et al. 2021 DOI 10.1016/j.resourpol.2021.102189 exists, not evidence of intended Smith identity. No direct body citation; unresolved/supervisor review, not fabricated determination. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Retain inherited entry marked unresolved; no guessed DOI or replacement authors.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/j.resourpol.2021.102470",
+      "https://www.sciencedirect.com/science/article/pii/S0301420721004785",
+      "https://www.sciencedirect.com/science/article/pii/S0301420721002038"
+    ],
+    "original_entry": "Smith, J. dkk., 2022. Forecasting copper price with machine learning algorithms. Resources Policy, 75, hlm. 102–115.",
+    "bibliography_body_index_before": 562,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Intended work unresolved; linked sources are mismatches/discovery evidence only",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R040",
+    "verification_status": "VERIFIED",
+    "verified_authors": "Sugiyono",
+    "verified_year": "2019",
+    "verified_title": "Metode Penelitian Kuantitatif, Kualitatif, dan R&D",
+    "verified_venue": "Alfabeta, Bandung",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://cvalfabeta.com/product/metode-penelitian-kuantitatif-kualitatif-dan-rd-mpkk-lama/",
+    "primary_url": "https://cvalfabeta.com/product/metode-penelitian-kuantitatif-kualitatif-dan-rd-mpkk-lama/",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Publisher confirms author/title and Cet 28 tahun 2019 for older 344 pp edition; ministry and official university libraries also catalogue different 2019 444 pp edition ISBN 9786022895336. Bibliography has no edition/ISBN, so verify only common core metadata; do not invent edition or page count. No body citation found; primary full text not reviewed. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Sugiyono, 2019. Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Bandung: Alfabeta.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://cvalfabeta.com/product/metode-penelitian-kuantitatif-kualitatif-dan-rd-mpkk-lama/",
+      "https://pustaka.kemendikdasmen.go.id/libdikbud/index.php?id=45626&keywords=&p=show_detail",
+      "https://opac.handayani.ac.id/index.php?id=4514&p=show_detail"
+    ],
+    "original_entry": "Sugiyono, 2019. Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Bandung: Alfabeta.",
+    "bibliography_body_index_before": 563,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R041",
+    "verification_status": "VERIFIED",
+    "verified_authors": "J. Welles Wilder, Jr.",
+    "verified_year": "1978",
+    "verified_title": "New Concepts in Technical Trading Systems",
+    "verified_venue": "Trend Research, Greensboro",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://windsorpublishing.com/product/new-concepts-in-technical-trading-systems/",
+    "primary_url": "https://windsorpublishing.com/product/new-concepts-in-technical-trading-systems/",
+    "claim_support_status": "SOURCE NOT ACCESSIBLE",
+    "notes": "Publisher bookseller confirms 1978,title,author,141 pp and original RSI content; authoritative World Cat/Ci Nii corroborate Trend Research/Greensboro. No exact primary chapter passage for B 25270/30 thresholds accessed; cannot certify threshold passage from description alone. Thresholds should be heuristic indications, not certain market reversal.",
+    "proposed_minimal_bibliography_text": "Wilder, J.W., 1978. New Concepts in Technical Trading Systems. Greensboro: Trend Research.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://windsorpublishing.com/product/new-concepts-in-technical-trading-systems/",
+      "https://search.worldcat.org/title/New-concepts-in-technical-trading-systems/oclc/892038001",
+      "https://cir.nii.ac.jp/crid/1971993809676352016"
+    ],
+    "original_entry": "Wilder, J.W., 1978. New Concepts in Technical Trading Systems. Greensboro: Trend Research.",
+    "bibliography_body_index_before": 564,
+    "body_citation_contexts": [
+      {
+        "body_index": 252,
+        "text": "RSI adalah osilator momentum yang mengukur kecepatan dan besaran perubahan harga, berayun antara nilai 0 hingga 100. Nilai RSI di atas 70 mengindikasikan kondisi overbought, sedangkan di bawah 30 mengindikasikan oversold (Wilder, 1978). Bentuk persamaan matematisnya dirumuskan sebagai berikut:",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B252",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R042",
+    "verification_status": "CLAIM_NEEDS_QUALIFICATION",
+    "verified_authors": "Cort J. Willmott; Kenji Matsuura",
+    "verified_year": "2005",
+    "verified_title": "Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance",
+    "verified_venue": "Climate Research",
+    "verified_volume_issue": "30",
+    "verified_pages": "79–82",
+    "verified_doi": "10.3354/cr030079",
+    "primary_metadata_source": "https://www.int-res.com/articles/cr2005/30/c030p079.pdf",
+    "primary_url": "https://www.int-res.com/articles/cr2005/30/c030p079.pdf",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Publisher-indexed PDF text and Crossref verify metadata/DOI. Abstract supports MAE for average absolute-error magnitude and differing RMSE dependence; B 375 should say linear rather than squared penalty, not immune to outlier distortion. MAE still increases with large errors. Source text retrieval later 401 but primary indexed abstract accessed. Climate-domain argument does not imply one universally superior thesis metric. Issue 1 is inherited but not exposed in retrieved primary metadata; volume 30 and pages verified. Proposed citation omits unverifiable issue number.",
+    "proposed_minimal_bibliography_text": "Willmott, C.J. dan Matsuura, K., 2005. Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance. Climate Research, 30, hlm. 79–82. https://doi.org/10.3354/cr030079.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.int-res.com/articles/cr2005/30/c030p079.pdf",
+      "https://api.crossref.org/works/10.3354/cr030079"
+    ],
+    "original_entry": "Willmott, C.J. dan Matsuura, K., 2005. Advantages of the mean absolute error (MAE) over the root mean square error (RMSE) in assessing average model performance. Climate Research, 30(1), hlm. 79-82.",
+    "bibliography_body_index_before": 565,
+    "body_citation_contexts": [
+      {
+        "body_index": 375,
+        "text": "2. Mean Absolute Error (MAE) yang dirumuskan sebagai berikut: Berbeda dengan RMSE, MAE menghitung rata-rata deviasi absolut secara linear tanpa mengkuadratkannya, sehingga memberikan gambaran yang lebih representatif mengenai kesalahan prediksi rata-rata secara seragam tanpa terdistorsi oleh outlier (Willmott dan Matsuura, 2005).",
+        "kind": "author citation"
+      }
+    ],
+    "citation_locations": "B375",
+    "cited_in_body": true,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": false
+  },
+  {
+    "reference_id": "R043",
+    "verification_status": "REPLACE_SOURCE",
+    "verified_authors": "",
+    "verified_year": "",
+    "verified_title": "",
+    "verified_venue": "",
+    "verified_volume_issue": "",
+    "verified_pages": "",
+    "verified_doi": "",
+    "primary_metadata_source": "https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner/data",
+    "primary_url": "https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner/data",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Live Kaggle first-party page identifies Ansel D'souza notebook NVidia Price Prediction - LSTM using Keras Tuner and input NVidia_stock_history.csv, remote github.com/kalilurrahman/nvidiastockdata, notebook input Version 2. URL does not identify Yahoo Finance authored historical-data page; 2024 year/access-date not independently proven. B 417 carefully calls archived local CSV operational source, support local hashes separately. Do not relabel notebook as exact dataset vendor/version; retained-file match and Yahoo upstream remain provenance audit. Proposed notebook attribution conditional, without inventedyear. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "D’souza, A., tanpa tahun. NVidia Price Prediction – LSTM using Keras Tuner. Kaggle. Tersedia di: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner [Diakses 2 Oktober 2026]. Use as notebook-origin citation only; exact retained dataset citation unresolved.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner/data"
+    ],
+    "original_entry": "Yahoo Finance, 2024. NVIDIA Corporation (NVDA) historical data. [daring] Tersedia di: https://www.kaggle.com/code/anseldsouza/nvidia-price-prediction-lstm-using-keras-tuner [Diakses 28 Agustus 2024].",
+    "bibliography_body_index_before": 566,
+    "body_citation_contexts": [
+      {
+        "body_index": 417,
+        "text": "Sumber operasional adalah berkas lokal NVidia_stock_history.csv yang diarsipkan bersama hash SHA-256. Tautan Kaggle yang dicantumkan pada sumber naskah merupakan keterangan asal, bukan bukti bahwa seluruh semantik penyesuaian vendor telah diperiksa. Tanggal diurutkan secara kronologis dan periode penelitian disaring sebelum rekayasa fitur. Urutan baris mempertahankan hari perdagangan yang tersedia; tidak ada imputasi hari libur menjadi hari perdagangan baru.",
+        "kind": "source mention"
+      }
+    ],
+    "citation_locations": "B417",
+    "cited_in_body": false,
+    "metadata_scope": "Intended work unresolved; linked sources are mismatches/discovery evidence only",
+    "uncited_in_body": true
+  },
+  {
+    "reference_id": "R044",
+    "verification_status": "METADATA_CORRECTED",
+    "verified_authors": "Yifan Zhang",
+    "verified_year": "2022",
+    "verified_title": "Stock Price Prediction Method Based on XGboost Algorithm",
+    "verified_venue": "Proceedings of the 2022 International Conference on Bigdata Blockchain and Economy Management (ICBBEM 2022)",
+    "verified_volume_issue": "Atlantis Highlights in Intelligent Systems, 5",
+    "verified_pages": "595–603",
+    "verified_doi": "10.2991/978-94-6463-030-5_60",
+    "primary_metadata_source": "https://www.atlantis-press.com/proceedings/icbbem-22/125979100",
+    "primary_url": "https://www.atlantis-press.com/proceedings/icbbem-22/125979100",
+    "claim_support_status": "SUPPORTED WITH QUALIFICATION",
+    "notes": "Exact-title publisher page/Crossref identify single author Yifan Zhang, online 20 December 2022, pp 595–603 (not L.Zhang 2020 journal). Publisher PDF lists copyright/book imprint 2023; record both, proposed online 2022 consistent official citation. Same-title identity strongly supported but intended source confirmation advised due inherited author/year mismatch. Primary PDF discusses Grid Search CV and technicalfeatures; no body Zhang citation found. Does not prove current NVDA ranking, generaloverfitting superiority, or chronology-safe evaluation. No formal author-year citation to this inventory entry was found in the pre-edit body; retained for review rather than automatically deleted.",
+    "proposed_minimal_bibliography_text": "Zhang, Y., 2022. Stock Price Prediction Method Based on XGboost Algorithm. Dalam: Proceedings of the 2022 International Conference on Bigdata Blockchain and Economy Management (ICBBEM 2022), hlm. 595–603. https://doi.org/10.2991/978-94-6463-030-5_60.",
+    "verified_on": "2026-10-02",
+    "evidence_urls": [
+      "https://www.atlantis-press.com/proceedings/icbbem-22/125979100",
+      "https://www.atlantis-press.com/article/125979100.pdf",
+      "https://api.crossref.org/works/10.2991/978-94-6463-030-5_60"
+    ],
+    "original_entry": "Zhang, L. dkk., 2020. Stock price prediction method based on XGBoost algorithm. Journal of Finance and Data Science, 6(1), hlm. 1–15.",
+    "bibliography_body_index_before": 567,
+    "body_citation_contexts": [],
+    "citation_locations": "",
+    "cited_in_body": false,
+    "metadata_scope": "Verified work",
+    "uncited_in_body": true
+  }
+]

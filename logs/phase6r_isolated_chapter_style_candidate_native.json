@@ -1,0 +1,55 @@
+﻿{
+    "pages":  62,
+    "headings":  [
+                     {
+                         "text":  "HALAMAN PERNYATAAN",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRACT",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRAK",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "PENDAHULUAN",
+                         "list_type":  4,
+                         "list_string":  "BAB I",
+                         "linked_style":  "Phase6R Chapter Heading"
+                     },
+                     {
+                         "text":  "TINJAUAN PUSTAKA",
+                         "list_type":  4,
+                         "list_string":  "BAB II",
+                         "linked_style":  "Phase6R Chapter Heading"
+                     },
+                     {
+                         "text":  "METODOLOGI PENELITIAN",
+                         "list_type":  4,
+                         "list_string":  "BAB III",
+                         "linked_style":  "Phase6R Chapter Heading"
+                     },
+                     {
+                         "text":  "HASIL DAN PEMBAHASAN",
+                         "list_type":  4,
+                         "list_string":  "BAB IV",
+                         "linked_style":  "Phase6R Chapter Heading"
+                     },
+                     {
+                         "text":  "KESIMPULAN DAN SARAN",
+                         "list_type":  4,
+                         "list_string":  "BAB V",
+                         "linked_style":  "Phase6R Chapter Heading"
+                     }
+                 ],
+    "pdf_export_attempted":  false,
+    "sha256":  "d58ca61e22fc4837a8a037d1e877cc14dffacd394fdd0caa1f75cce0830634a5"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "RECOVERED",
+  "defect": "A text-only reference-renumbering loop reset every run and removed non-text image/field elements.",
+  "failed_working_sha256": "8daeb8260d1043f1e046ff098657f2ca111908d4ecf20968629fac7f3e508393",
+  "failed_checks": 8,
+  "original_and_frozen_source_hashes_unchanged": true,
+  "recovery": "Restore working only from verified Phase5 Git blob, replay evidence-scoped edits, use w:t-node replacement instead of resetting runs.",
+  "parent_sha256": "5b08a58cf6cc068c6d12e624dcff0f5972227842601707ba0f39e6016076ec7e",
+  "final_embedded_figures_and_math_verified_by": "logs/phase6_verification.json"
+}

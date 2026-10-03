@@ -1,0 +1,45 @@
+{
+  "status": "NATIVE_REFRESH_SAVED_PDF_PENDING",
+  "pages": 62,
+  "fields_refreshed": true,
+  "pageTexts": [
+    {
+      "page": 8,
+      "text": "DAFTAR ISI\rLEMBAR PENGESAHAN\tii\rHALAMAN PERNYATAAN\tiii\rMOTTO DAN PERSEMBAHAN\tiv\rMotto:\tiv\rPersembahan:\tiv\rKATA PENGANTAR\tiv\rABSTRACT\tvi\rABSTRAK\tvii\rBAB I PENDAHULUAN\tI-1\r1.1 Latar Belakang Masalah\tI-1\r1.2 Rumusan Masalah\tI-2\r1.3 Tujuan Penelitian\tI-2\r1.4 Manfaat Penelitian\tI-2\r1.5 Batasan Masalah\tI-3\r1.6 Sistematika Penulisan\tI-3\r1.7 Dugaan Penelitian dan Batas Inferensi\tI-4\rBAB II TINJAUAN PUSTAKA\tII-1\r2.1 Landasan Teori\tII-1\r2.1.1 Pasar Modal dan Saham\tII-1\r2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)\tII-1\r2.1.3 Konsep Dasar Machine Learning dan Deep Learning\tII-4\r2.1.4 Algoritma Long Short-Term Memory (LSTM)\tII-5\r2.1.5 Algoritma Gated Recurrent Unit (GRU)\tII-8\r",
+      "lines": 55
+    },
+    {
+      "page": 13,
+      "text": "DAFTAR LAMPIRAN\rLampiran 1. Tautan Dataset dan Kode Sumber\rLampiran 2. Arsip Seleksi Model\rLampiran 3. Cuplikan Kode Program Utama\r\r\f",
+      "lines": 6
+    },
+    {
+      "page": 42,
+      "text": "Tabel 3.5 Ruang pencarian jaringan, bukan konfigurasi final\rParameter\r\u0007Ruang pencarian LSTM dan GRU\r\u0007\r\u0007units_1\r\u000732–256, langkah 32\r\u0007\r\u0007units_2\r\u000716–128, langkah 16\r\u0007\r\u0007dropout\r\u00070.1–0.5, langkah 0.1\r\u0007\r\u0007dense_units\r\u000716–64, langkah 16\r\u0007\r\u0007learning_rate\r\u0007Kontinu logaritmik 0.0001–0.01\r\u0007\r\u0007Setelah konfigurasi dipilih, model seleksi baru digunakan untuk menentukan durasi melalui minimum val_loss dalam pelatihan maksimum 200 epoch. Riwayat yang tersimpan memuat 48 epoch LSTM dan 20 epoch GRU; epoch terpilih adalah 33 dan 5. Ini berbeda dari objective val_mae pada pencarian hiperparameter. Fit akhir memakai jaringan baru dengan durasi tetap tersebut pada seluruh pre-test, tanpa validasi final test dan tanpa callback penghentian dini final test.\r3.7 Seleksi Model Pohon\rXGBoost dan Random Forest menggunakan RandomizedSearchCV pada X_train_flat dan target Close_(t+1) pre-test. TimeSeriesSplit(n_splits=5, gap=0) mempertahankan urutan waktu; scoring adalah neg_root_mean_squared_error. Pencarian XGBoost memiliki 25 kandidat dan Random Forest 20 kandidat. Anggaran delapan trial jaringan, 25 kandidat XGBoost, dan 20 kandidat RF tidak setara; eksperimen ini tidak mengisolasi efek keluarga arsitektur dari pengaruh anggaran pencarian.\r",
+      "lines": 28
+    },
+    {
+      "page": 43,
+      "text": "Tabel 3.6 Ruang pencarian model pohon, bukan konfigurasi final\rModel / parameter\r\u0007Ruang pencarian\r\u0007\r\u0007XGB n_estimators\r\u0007[100, 200, 300, 500]\r\u0007\r\u0007XGB learning_rate\r\u0007[0.01, 0.03, 0.05, 0.1]\r\u0007\r\u0007XGB max_depth\r\u0007[3, 4, 5, 6, 7]\r\u0007\r\u0007XGB subsample\r\u0007[0.7, 0.8, 0.9, 1.0]\r\u0007\r\u0007XGB colsample_bytree\r\u0007[0.6, 0.7, 0.8, 0.9]\r\u0007\r\u0007XGB min_child_weight\r\u0007[1, 3, 5]\r\u0007\r\u0007XGB gamma\r\u0007[0, 0.1, 0.2]\r\u0007\r\u0007RF n_estimators\r\u0007[100, 200, 300]\r\u0007\r\u0007RF max_depth\r\u0007[None, 5, 10, 15, 20]\r\u0007\r\u0007RF min_samples_split\r\u0007randint(2, 15): bilangan bulat 2–14\r\u0007\r\u0007RF min_samples_leaf\r\u0007randint(1, 8): bilangan bulat 1–7\r\u0007\r\u0007RF max_features\r\u0007[sqrt, log2, 0.5, 0.7]\r\u0007\r\u0007Fit akhir XGBoost menggunakan objective reg:squarederror dan tree_method=hist tanpa eval_set. RF memakai bootstrap dengan oob_score=True; OOB merupakan diagnostik bootstrap, bukan kriteria seleksi kronologis. Keduanya memakai n_jobs=-1 dan random_state=42. Parameter terpilih lengkap dilaporkan pada Bab IV.\r3.8 Evaluasi, Persistence, dan Reproduksibilitas\rDengan y_i = Close_(t+1), p_i = Predicted_Close_(t+1), c_i = Close_t, dan n = 465: RMSE = sqrt((1/n) Σ(p_i − y_i)^2); MAE = (1/n) Σ|p_i − y_i|; MAPE = (100/n) Σ|(p_i − y_i)/y_i|; R2 = 1 − Σ(p_i − y_i)^2/Σ(y_i − mean(y))^2. Harga aktual pada himpunan uji tidak nol. RMSE/MAE menggunakan skala Close sumber, MAPE dan DA dilaporkan dalam persen, dan R2 tidak berdimensi.\rDirectional Accuracy = (100/n) Σ I[sign(y_i − c_i) = sign(p_i − c_i)]. Nilai sign adalah −1, 0, atau +1 dan equality memasukkan kasus tidak berubah. Arah tidak dihitung dari selisih antarprediksi bertetangga. Persistence memprediksi p_i = c_i pada tanggal yang sama, sehingga arahnya selalu nol. Nilai DA baseline yang rendah tidak bertentangan dengan galat level harga yang rendah.\r",
+      "lines": 43
+    },
+    {
+      "page": 44,
+      "text": "SEED = 42 diterapkan pada random Python, NumPy, TensorFlow/Keras, KerasTuner, XGBoost, Random Forest, dan pencarian acak yang mendukung seed. Reproduksibilitas bersifat best-effort, bukan jaminan bitwise lintas perangkat. Eksekusi beku menggunakan Colab Tesla T4 dengan versi antara lain NumPy 2.1.3, pandas 2.2.3, scikit-learn 1.6.1, TensorFlow 2.20.0, Keras 3.13.2, KerasTuner 1.4.8, XGBoost 3.4.1, dan ta 0.11.0; rincian lengkap tersimpan dalam environment.json dan run_manifest.json.\rPrediksi per tanggal, metrik, hiperparameter, dan riwayat seleksi ditetapkan sebelum pembahasan hasil. Analisis Bab IV menggunakan prediksi final yang tersimpan, konfigurasi model terpilih, serta perhitungan metrik pada tanggal target yang sama. Pembahasan menggunakan hasil eksperimen tersebut tanpa pelatihan atau optimasi tambahan.\r\f",
+      "lines": 13
+    },
+    {
+      "page": 45,
+      "text": "HASIL DAN PEMBAHASAN\r4.1 Audit Data, Cakupan Uji, dan Skala Harga\rFinal test berisi 465 target dari 2022-10-21 sampai 2024-08-28. Jumlah, target, dan tanggal identik untuk LSTM, GRU, XGBoost, Random Forest, serta persistence. Metrik dihitung ulang dari prediksi final dan diperiksa bersama keselarasan tanggal serta nilai Close_t. Pembahasan berikut menggunakan hasil eksperimen ini.\rDalam periode penelitian, Close minimum adalah 0.4594532549381256 (2015-01-07), Close maksimum 135.5800018310547 (2024-06-18), dan High maksimum 140.75999450683594. Angka ini menggunakan skala harga dalam berkas sumber; interpretasi harga dibatasi pada skala seri yang dievaluasi. Observasi Stock Splits mencatat 4.0 pada 2021-07-20 dan 10.0 pada 2024-06-10. FAQ resmi NVIDIA mengonfirmasi pemecahan 4:1 dan 10:1 serta awal perdagangan yang disesuaikan pada tanggal tersebut (NVIDIA Corporation, 2021; 2024).\rSeri harga di sekitar tanggal split tidak mengalami penurunan mekanis sebesar pembagi 4 atau 10 dan konsisten dengan representasi historis yang telah disesuaikan terhadap split. Konsistensi tersebut bukan sertifikasi semantik penyesuaian vendor. Detail penyesuaian dividen, volume, mata uang, serta ketersediaan point-in-time belum diverifikasi secara menyeluruh. Sumber pemeriksaan peristiwa adalah FAQ NVIDIA Corporation (2021; 2024).\r4.2 Konfigurasi Final yang Terpilih\rTabel 4.1 dan 4.2 menyatakan konfigurasi yang benar-benar dipilih pada wilayah pre-test, berbeda dari ruang pencarian pada Tabel 3.5 dan 3.6. Semua angka disalin dari hyperparameters_final.json; panjang desimal dropout LSTM dipertahankan sesuai representasi floating-point artefak.\r",
+      "lines": 26
+    }
+  ],
+  "targetTOC": {
+    "text": "2.1.2 Analisis Teknikal dan Rekayasa Fitur (Feature Engineering)\tII-1\r",
+    "rightIndent": 36.0
+  },
+  "saved": true,
+  "export_success": false,
+  "pdf": "E:\\Thesis\\logs\\phase6r_manual_word_export_v3.pdf",
+  "closed": false
+}

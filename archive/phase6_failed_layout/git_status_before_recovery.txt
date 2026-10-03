@@ -1,0 +1,240 @@
+ M CLAIM_EVIDENCE_MATRIX.md
+ M DECISIONS.md
+ M FILE_PROVENANCE.md
+ M PAPER_WALKTHROUGH.md
+ M PROJECT_STATE.md
+ M REFERENCES_AUDIT.md
+ M SIDANG_QA.md
+ M working/SKRIPSI_MASTER_WORKING.docx
+?? ADMIN_READINESS_CHECKLIST.md
+?? FACULTY_SOP_AUDIT.md
+?? FINAL_MANUSCRIPT_QA.md
+?? FORMAT_AUDIT.md
+?? REFERENCE_CLAIM_AUDIT.md
+?? REFERENCE_VERIFICATION_REPORT.md
+?? logs/phase6_before_blocks.json
+?? logs/phase6_before_text.txt
+?? logs/phase6_clean_reports.py
+?? logs/phase6_close_audit.py
+?? logs/phase6_files_changed.json
+?? logs/phase6_final_status.py
+?? logs/phase6_git_status_short.txt
+?? logs/phase6_inventory.py
+?? logs/phase6_manuscript_changes.json
+?? logs/phase6_manuscript_text.txt
+?? logs/phase6_preconditions.json
+?? logs/phase6_reference_entries.json
+?? logs/phase6_reference_repair_review.md
+?? logs/phase6_reference_research_a.md
+?? logs/phase6_reference_research_b.md
+?? logs/phase6_reference_summary.json
+?? logs/phase6_release_gate.json
+?? logs/phase6_render_progress.txt
+?? logs/phase6_render_word.ps1
+?? logs/phase6_repair_followup.py
+?? logs/phase6_repair_inline.py
+?? logs/phase6_repair_manuscript.py
+?? logs/phase6_repair_recovery.json
+?? logs/phase6_reports.py
+?? "logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt"
+?? "logs/phase6_sop/01_Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).txt"
+?? "logs/phase6_sop/03_Diagram - SOP Proposal dan Skripsi - rev4.txt"
+?? "logs/phase6_sop/04_Lampiran - SOP KP - 2021-rev2.txt"
+?? "logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt"
+?? "logs/phase6_sop/07_Surat Permohonan Penurunan UKT.txt"
+?? "logs/phase6_sop/08_Topik Penelitian Dosen Teknik Informatika.txt"
+?? "logs/phase6_sop/09_Lampiran - SOP Proposal dan Skripsi - rev4.txt"
+?? "logs/phase6_sop/10_FORM PENGUNDURAN DIRI MAHASISWA.txt"
+?? "logs/phase6_sop/11_Surat Permohonan (2).txt"
+?? "logs/phase6_sop/13_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt"
+?? "logs/phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt"
+?? "logs/phase6_sop/15_Diagram - SOP MBKM - 2021.txt"
+?? "logs/phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt"
+?? "logs/phase6_sop/17_PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt"
+?? "logs/phase6_sop/19_SOP MBKM - 2021.txt"
+?? "logs/phase6_sop/20_Panduan Skripsi 2017-rev2.txt"
+?? "logs/phase6_sop/21_SOP Proposal dan Skripsi - 2021-rev2.txt"
+?? "logs/phase6_sop/22_Diagram - SOP Proposal dan Skripsi - 2021-rev1.txt"
+?? "logs/phase6_sop/23_Syarat Perubahan Data Pokok Mahasiswa di SIMAK.txt"
+?? "logs/phase6_sop/24_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt"
+?? "logs/phase6_sop/25_Diagram - SOP KP - 2021.txt"
+?? "logs/phase6_sop/26_SURAT PERNYATAAN Telat Pembayaran UKT.txt"
+?? "logs/phase6_sop/27_Panduan Skripsi 2017-rev2.txt"
+?? "logs/phase6_sop/28_FORMAT Permohonan pindah kampus dari indralaya ke palembang.txt"
+?? "logs/phase6_sop/29_PENURUNAN UKT..txt"
+?? "logs/phase6_sop/30_Pernyataan komitmen lulus SULIET.txt"
+?? "logs/phase6_sop/31_PINDAH UNIVERSITAS.txt"
+?? "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt"
+?? "logs/phase6_sop/33_SOP KP - 2021-rev2.txt"
+?? "logs/phase6_sop/36_SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt"
+?? "logs/phase6_sop/37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt"
+?? "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt"
+?? "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt"
+?? "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_ansi_derivative.txt"
+?? "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_utf16_derivative.txt"
+?? logs/phase6_sop/archive_manifest.json
+?? logs/phase6_sop/audit_integrity.json
+?? logs/phase6_sop/extract.py
+?? logs/phase6_sop/extract_original_logo.py
+?? "logs/phase6_sop/extracted/SOP Jur TI/ALUR PINDAH KELAS.jpeg"
+?? "logs/phase6_sop/extracted/SOP Jur TI/FORM KONVERSI MATA KULIAH.doc"
+?? "logs/phase6_sop/extracted/SOP Jur TI/FORM PENGUNDURAN DIRI MAHASISWA.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/FORMAT Permohonan pindah kampus dari indralaya ke palembang.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/Form Mahasiswa STOP OUT.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/PENURUNAN UKT..docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/PERMOHONAN PINDAH KAMPUS.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/PINDAH UNIVERSITAS.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/Pernyataan komitmen lulus SULIET.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Diagram - SOP KP - 2021.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/FORM NILAI KERJA PRAKTIK.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Lampiran - SOP KP - 2021-rev2.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/SOP KP - 2021-rev2.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Diagram - SOP MBKM - 2021.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Lampiran - SOP MBKM - 2021.doc"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/SOP MBKM - 2021.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/BERKAS PENURUNAN UKT..docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Surat Permohonan (2).docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Diagram - SOP Proposal dan Skripsi - rev4.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI.doc"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Lampiran - SOP Proposal dan Skripsi - rev4.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/SOP Proposal dan Skripsi - rev4.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Topik Penelitian Dosen Teknik Informatika.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Diagram - SOP Proposal dan Skripsi - 2021-rev1.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Lampiran - SOP Proposal dan Skripsi - 2021-rev2.doc"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/SOP Proposal dan Skripsi - 2021-rev2.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENGUNDURAN DIRI.doc"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERMOHONAN Pembukaan Pembayaran UKT.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN PINDAH KAMPUS 2024.pdf"
+?? "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN Telat Pembayaran UKT.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/Surat Permohonan Penurunan UKT.docx"
+?? "logs/phase6_sop/extracted/SOP Jur TI/Syarat Perubahan Data Pokok Mahasiswa di SIMAK.pdf"
+?? logs/phase6_sop/finalize_audit.py
+?? logs/phase6_sop/guide_media/contact.png
+?? logs/phase6_sop/guide_media/image28.png
+?? logs/phase6_sop/guide_media/image55.png
+?? logs/phase6_sop/inspect_details.py
+?? logs/phase6_sop/legacy_extract.py
+?? logs/phase6_sop/legacy_extract_ansi.py
+?? "logs/phase6_sop/logo_candidates/0_Form Mahasiswa STOP OUT_image2.png"
+?? "logs/phase6_sop/logo_candidates/10_Lampiran - SOP Proposal dan Skripsi - rev4_image2.png"
+?? "logs/phase6_sop/logo_candidates/11_Lampiran - SOP Proposal dan Skripsi - rev4_image1.png"
+?? "logs/phase6_sop/logo_candidates/12_Lampiran - SOP Proposal dan Skripsi - rev4_image4.png"
+?? "logs/phase6_sop/logo_candidates/13_Panduan Skripsi 2017-rev2_p1_Im1.png"
+?? "logs/phase6_sop/logo_candidates/14_Panduan Skripsi 2017-rev2_p2_Im1.png"
+?? "logs/phase6_sop/logo_candidates/15_Panduan Skripsi 2017-rev2_p3_Im1.png"
+?? "logs/phase6_sop/logo_candidates/16_Panduan Skripsi 2017-rev2_p4_Im1.png"
+?? "logs/phase6_sop/logo_candidates/17_Panduan Skripsi 2017-rev2_p5_Im1.png"
+?? "logs/phase6_sop/logo_candidates/18_Panduan Skripsi 2017-rev2_p6_Im1.png"
+?? "logs/phase6_sop/logo_candidates/19_Panduan Skripsi 2017-rev2_p7_Im1.png"
+?? "logs/phase6_sop/logo_candidates/1_Form Mahasiswa STOP OUT_image3.png"
+?? "logs/phase6_sop/logo_candidates/20_Panduan Skripsi 2017-rev2_p8_Im1.png"
+?? "logs/phase6_sop/logo_candidates/21_Panduan Skripsi 2017-rev2_p9_Im1.png"
+?? "logs/phase6_sop/logo_candidates/22_Panduan Skripsi 2017-rev2_p10_Im1.png"
+?? "logs/phase6_sop/logo_candidates/23_Panduan Skripsi 2017-rev2_p11_Im1.png"
+?? "logs/phase6_sop/logo_candidates/24_Panduan Skripsi 2017-rev2_p12_Im1.png"
+?? "logs/phase6_sop/logo_candidates/25_Panduan Skripsi 2017-rev2_p13_Im1.png"
+?? "logs/phase6_sop/logo_candidates/26_Panduan Skripsi 2017-rev2_p14_Im1.png"
+?? "logs/phase6_sop/logo_candidates/27_Panduan Skripsi 2017-rev2_p15_Im1.png"
+?? "logs/phase6_sop/logo_candidates/28_Panduan Skripsi 2017-rev2_p16_Im1.png"
+?? "logs/phase6_sop/logo_candidates/29_Panduan Skripsi 2017-rev2_p17_Im1.png"
+?? "logs/phase6_sop/logo_candidates/2_Form Mahasiswa STOP OUT_image1.png"
+?? "logs/phase6_sop/logo_candidates/30_Panduan Skripsi 2017-rev2_p18_Im1.png"
+?? "logs/phase6_sop/logo_candidates/31_Panduan Skripsi 2017-rev2_p19_Im1.png"
+?? "logs/phase6_sop/logo_candidates/32_Panduan Skripsi 2017-rev2_p19_Im2.jpg"
+?? "logs/phase6_sop/logo_candidates/33_Panduan Skripsi 2017-rev2_p20_Im1.png"
+?? "logs/phase6_sop/logo_candidates/34_Panduan Skripsi 2017-rev2_p21_Im1.png"
+?? "logs/phase6_sop/logo_candidates/35_Panduan Skripsi 2017-rev2_p22_Im1.png"
+?? "logs/phase6_sop/logo_candidates/36_Panduan Skripsi 2017-rev2_p23_Im1.png"
+?? "logs/phase6_sop/logo_candidates/37_Panduan Skripsi 2017-rev2_p24_Im1.png"
+?? "logs/phase6_sop/logo_candidates/38_Panduan Skripsi 2017-rev2_p25_Im1.png"
+?? "logs/phase6_sop/logo_candidates/39_Panduan Skripsi 2017-rev2_p26_Im1.png"
+?? "logs/phase6_sop/logo_candidates/3_PENURUNAN UKT._image1.png"
+?? "logs/phase6_sop/logo_candidates/40_Panduan Skripsi 2017-rev2_p27_Im1.png"
+?? "logs/phase6_sop/logo_candidates/41_Panduan Skripsi 2017-rev2_p28_Im1.png"
+?? "logs/phase6_sop/logo_candidates/42_Panduan Skripsi 2017-rev2_p29_Im1.png"
+?? "logs/phase6_sop/logo_candidates/43_Panduan Skripsi 2017-rev2_p30_Im1.png"
+?? "logs/phase6_sop/logo_candidates/44_Panduan Skripsi 2017-rev2_p31_Im1.png"
+?? "logs/phase6_sop/logo_candidates/45_Panduan Skripsi 2017-rev2_p32_Im1.png"
+?? "logs/phase6_sop/logo_candidates/46_Panduan Skripsi 2017-rev2_p33_Im1.png"
+?? "logs/phase6_sop/logo_candidates/47_Panduan Skripsi 2017-rev2_p34_Im1.png"
+?? "logs/phase6_sop/logo_candidates/48_Panduan Skripsi 2017-rev2_p35_Im1.png"
+?? "logs/phase6_sop/logo_candidates/49_Panduan Skripsi 2017-rev2_p36_Im1.png"
+?? "logs/phase6_sop/logo_candidates/4_FORM NILAI KERJA PRAKTIK_image1.jpg"
+?? "logs/phase6_sop/logo_candidates/50_Panduan Skripsi 2017-rev2_p37_Im1.png"
+?? "logs/phase6_sop/logo_candidates/51_Panduan Skripsi 2017-rev2_p38_Im1.png"
+?? "logs/phase6_sop/logo_candidates/52_Panduan Skripsi 2017-rev2_p39_Im1.png"
+?? "logs/phase6_sop/logo_candidates/53_Panduan Skripsi 2017-rev2_p40_Im1.png"
+?? "logs/phase6_sop/logo_candidates/54_Panduan Skripsi 2017-rev2_p41_Im1.png"
+?? "logs/phase6_sop/logo_candidates/55_Panduan Skripsi 2017-rev2_p42_Im1.png"
+?? "logs/phase6_sop/logo_candidates/56_Panduan Skripsi 2017-rev2_p43_Im1.png"
+?? "logs/phase6_sop/logo_candidates/57_Panduan Skripsi 2017-rev2_p44_Im1.png"
+?? "logs/phase6_sop/logo_candidates/58_Panduan Skripsi 2017-rev2_p45_Im1.png"
+?? "logs/phase6_sop/logo_candidates/59_Panduan Skripsi 2017-rev2_p46_Im1.png"
+?? "logs/phase6_sop/logo_candidates/5_Lampiran - SOP KP - 2021-rev2_image2.png"
+?? "logs/phase6_sop/logo_candidates/60_Panduan Skripsi 2017-rev2_p47_Im1.png"
+?? "logs/phase6_sop/logo_candidates/61_Panduan Skripsi 2017-rev2_p47_Im2.jpg"
+?? "logs/phase6_sop/logo_candidates/62_Panduan Skripsi 2017-rev2_p48_Im1.png"
+?? "logs/phase6_sop/logo_candidates/63_Panduan Skripsi 2017-rev2_p49_Im1.png"
+?? "logs/phase6_sop/logo_candidates/64_Panduan Skripsi 2017-rev2_p50_Im1.png"
+?? "logs/phase6_sop/logo_candidates/65_Panduan Skripsi 2017-rev2_p51_Im1.png"
+?? "logs/phase6_sop/logo_candidates/66_Panduan Skripsi 2017-rev2_p52_Im1.png"
+?? "logs/phase6_sop/logo_candidates/67_Panduan Skripsi 2017-rev2_p53_Im1.png"
+?? "logs/phase6_sop/logo_candidates/68_Panduan Skripsi 2017-rev2_p54_Im1.png"
+?? "logs/phase6_sop/logo_candidates/69_Panduan Skripsi 2017-rev2_p55_Im1.png"
+?? "logs/phase6_sop/logo_candidates/6_Lampiran - SOP KP - 2021-rev2_image1.png"
+?? "logs/phase6_sop/logo_candidates/70_Panduan Skripsi 2017-rev2_p56_Im1.png"
+?? "logs/phase6_sop/logo_candidates/71_Panduan Skripsi 2017-rev2_p57_Im1.png"
+?? "logs/phase6_sop/logo_candidates/72_Panduan Skripsi 2017-rev2_p58_Im1.png"
+?? "logs/phase6_sop/logo_candidates/73_Panduan Skripsi 2017-rev2_p59_Im1.png"
+?? "logs/phase6_sop/logo_candidates/74_Panduan Skripsi 2017-rev2_p60_Im1.png"
+?? "logs/phase6_sop/logo_candidates/75_Panduan Skripsi 2017-rev2_p61_Im1.png"
+?? "logs/phase6_sop/logo_candidates/76_Panduan Skripsi 2017-rev2_p62_Im1.png"
+?? "logs/phase6_sop/logo_candidates/77_Panduan Skripsi 2017-rev2_p63_Im1.png"
+?? "logs/phase6_sop/logo_candidates/78_Panduan Skripsi 2017-rev2_p64_Im1.png"
+?? "logs/phase6_sop/logo_candidates/79_SOP Proposal dan Skripsi - rev4_p1_Im1.png"
+?? "logs/phase6_sop/logo_candidates/7_BERKAS PENURUNAN UKT._image1.png"
+?? "logs/phase6_sop/logo_candidates/80_SOP Proposal dan Skripsi - rev4_p2_Im1.png"
+?? "logs/phase6_sop/logo_candidates/81_SOP Proposal dan Skripsi - rev4_p3_Im1.png"
+?? "logs/phase6_sop/logo_candidates/82_SOP Proposal dan Skripsi - rev4_p4_Im1.png"
+?? "logs/phase6_sop/logo_candidates/83_SOP Proposal dan Skripsi - rev4_p5_Im1.png"
+?? "logs/phase6_sop/logo_candidates/84_SOP Proposal dan Skripsi - rev4_p6_Im1.png"
+?? "logs/phase6_sop/logo_candidates/85_SOP Proposal dan Skripsi - rev4_p7_Im1.png"
+?? "logs/phase6_sop/logo_candidates/86_SOP Proposal dan Skripsi - rev4_p8_Im1.png"
+?? "logs/phase6_sop/logo_candidates/87_SOP Proposal dan Skripsi - rev4_p9_Im1.png"
+?? "logs/phase6_sop/logo_candidates/88_SOP Proposal dan Skripsi - rev4_p10_Im1.png"
+?? "logs/phase6_sop/logo_candidates/89_SOP Proposal dan Skripsi - rev4_p11_Im1.png"
+?? "logs/phase6_sop/logo_candidates/8_Panduan Skripsi 2017-rev2_image55.png"
+?? "logs/phase6_sop/logo_candidates/90_SOP Proposal dan Skripsi - rev4_p12_Im1.png"
+?? "logs/phase6_sop/logo_candidates/91_SOP Proposal dan Skripsi - rev4_p13_Im1.png"
+?? "logs/phase6_sop/logo_candidates/92_SOP Proposal dan Skripsi - rev4_p14_Im1.png"
+?? "logs/phase6_sop/logo_candidates/93_SOP Proposal dan Skripsi - rev4_p15_Im1.png"
+?? "logs/phase6_sop/logo_candidates/9_Panduan Skripsi 2017-rev2_image28.png"
+?? logs/phase6_sop/logo_candidates/UNSRI_cover_Panduan2017_page47_Im2_original.jpg
+?? logs/phase6_sop/logo_candidates/inventory.json
+?? logs/phase6_sop/logo_candidates/selected_logo_provenance.json
+?? logs/phase6_sop/logo_inventory.py
+?? logs/phase6_sop/manuscript_text.txt
+?? logs/phase6_sop/manuscript_word_document.xml
+?? logs/phase6_sop/manuscript_word_settings.xml
+?? logs/phase6_sop/manuscript_word_styles.xml
+?? logs/phase6_sop/manuscript_xml_summary.json
+?? logs/phase6_sop/polish_report.py
+?? logs/phase6_sop/requirements_counts.json
+?? logs/phase6_sop/verify_audit.py
+?? logs/phase6_sop/verify_logo.py
+?? logs/phase6_sop/write_audit.py
+?? logs/phase6_sop_research.md
+?? logs/phase6_verification.json
+?? logs/phase6_verify.py
+?? logs/phase6_word_owned_pid.txt
+?? logs/phase6r_preserve_restore.py
+?? results/phase6/reference_inventory.csv
+?? results/phase6/reference_verified_a.json
+?? results/phase6/reference_verified_b.json
+?? results/phase6/sop_requirements.csv

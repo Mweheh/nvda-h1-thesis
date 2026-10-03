@@ -1,0 +1,317 @@
+P1: Form 1
+P2: 
+P3: FORMULIR USULAN DOSEN PEMBIMBING SKRIPSI
+P4: 
+P5: 
+P6: 	Nama Mahasiswa		: ...............................................................
+P7: NIM				: ...............................................................
+P8: Kelas				: BIL/REG
+P9: Usulan Dosen Pembimbing	: ...............................................................
+P10: Catatan :
+P11: Jurusan dapat menunjuk Dosen Pembimbing Skripsi yang berbeda dengan usulan mahasiswa apabila jumlah bimbingan dosen bersangkutan sudah melebihi kuota.
+P12: 
+P13: 
+P14: Inderalaya, (tgl – bulan – tahun)
+P15: Mengetahui	Mahasiswa,
+P16: Calon Dosen Pembimbing Skripsi,
+P17: 
+P18: 
+P19: 
+P20: Nama Dosen 	Nama Mahasiswa
+P21: NIP	NIM
+P22: Form 2
+P23: FORMULIR PENDAFTARAN JUDUL SKRIPSI
+P24: DATA MAHASISWA
+P25: NIM	: .............................................................................................
+P26: Nama	: ..................................... .......................................................
+P27: Tempat/Tgl Lahir	: .............................................................................................
+P28: Alamat	: .............................................................................................
+P29: Telepon/HP	: .............................................................................................
+P30: Total SKS telah ditempuh	: .............................................................................................
+P31: IPK	: .............................................................................................
+P32: 
+P33: DATA SKRIPSI
+P34: Judul	: …………………………………………………………….
+P35: Deskripsi Singkat	:
+P36: ……………………………………………………………………………………………
+P37: ……………………………………………………………………………………………
+P38: ……………………………………………………………………………………………
+P39: ……………………………………………………………………………………………
+P40: ……………………………………………………………………………………………
+P41: ……………………………………………………………………………………………
+P42: ……………………………………………………………………………………………
+P43: ……………………………………………………………………………………………
+P44: ……………………………………………………………………………………………
+P45: ……………………………………………………………………………………………
+P46: 
+P47: 
+P48: Inderalaya, (tgl – bulan – tahun)
+P49: Mengetahui	Mahasiswa,
+P50: Dosen Pembimbing Skripsi,
+P51: 
+P52: 
+P53: 
+P54: Nama Dosen Pembimbing Skripsi	Nama Mahasiswa
+P55: NIP	NIM
+P56: Form 2-1
+P57: FORMULIR REVISI JUDUL SKRIPSI
+P58: 
+P59: 
+P60: 	Nama Mahasiswa	: ...............................................................
+P61: NIM			: ...............................................................
+P62: Dosen Pembimbing 1	: ...............................................................
+P63: Dosen Pembimbing 2	: ...............................................................
+P64: Judul yang Diajukan	:
+P65: 
+P66: 
+P67: 
+P68: 
+P69: Judul Hasil Revisi	:
+P70: 
+P71: 
+P72: 
+P73: 
+P74: Inderalaya, (tgl – bulan – tahun)
+P75: 
+P76: 
+P77: Form 3
+P78: KARTU KONSULTASI
+P79: 
+P80: 
+P81: 	Nama Mahasiswa	: ...............................................................
+P82: NIM			: ...............................................................
+P83: Program Studi		: ...............................................................
+P84: Judul Skripsi		: ...............................................................
+P85: Dosen Pembimbing 1	: ...............................................................
+P86: Dosen Pembimbing 2	: ...............................................................
+P87: 
+P88: 
+P89: Mengetahui,
+P90: Ketua Jurusan Teknik Informatika 
+P91: 
+P92: 
+P93: 
+P94: Nama Ketua Jurusan
+P95: NIP
+P96: Form 4
+P97: FORMULIR PENERIMAAN PROPOSAL SKRIPSI*
+P98: 
+P99: Nama Mahasiswa	 : ...............................................................
+P100: NIM			 : ...............................................................
+P101: Judul Proposal Skripsi : ...............................................................
+P102: 
+P103: 
+P104: 
+P105: 
+P106: Inderalaya, (tgl – bulan – tahun)
+P107: 	Mahasiswa,
+P108: 
+P109: 
+P110: 
+P111: 
+P112: 
+P113: 	Nama Mahasiswa
+P114: 	NIM
+P115: 
+P116: 
+P117: 
+P118: 
+P119: 
+P120: 
+P121: 
+P122: 
+P123: 
+P124: 
+P125: *Dalam bentuk file pdf yang diupload ke : https://forms.gle/v22Ehho53nvkqDJv5 
+P126: Form 5
+P127: FORM PENDAFTARAN UJIAN KOMPREHENSIF
+P128: 
+P129: Kami yang bertanda tangan di bawah ini, menerangkan bahwa:
+P130: 
+P131: Nama Mahasiswa	: ...............................................................
+P132: NIM			: ...............................................................
+P133: Judul Skripsi		: ...............................................................
+P134: 
+P135: Mahasiswa yang namanya tercantum di atas telah siap penulisan Skripsi dan dinyatakan telah memenuhi persyaratan untuk mengikuti ujian komprehensif.
+P136: 
+P137: Inderalaya, (tgl – bulan – tahun)
+P138: 
+P139: 
+P140: 
+P141: 
+P142: Form 6
+P143: FORM PENYERAHAN LAPORAN SKRIPSI
+P144: 
+P145: 	Nama Mahasiswa	: ...............................................................
+P146: NIM			: ...............................................................
+P147: Judul Skripsi		: ...............................................................
+P148: 
+P149: 
+P150: 
+P151: 
+P152: Inderalaya, (tgl – bulan – tahun)
+P153: 	Mahasiswa,
+P154: 
+P155: 
+P156: 
+P157: 
+P158: 
+P159: 	Nama Mahasiswa
+P160: 	NIM
+P161: 
+P162: 
+P163: Form 7
+P164: FORM PENERIMAAN JILID KERAS LAPORAN SKRIPSI
+P165: 
+P166: Nama Mahasiswa		: ...............................................................
+P167: NIM				: ...............................................................
+P168: Judul Skripsi			: ...............................................................
+P169: Tanggal Sidang Skripsi	: ...............................................................
+P170: 
+P171: 
+P172: 
+P173: 
+P174: Inderalaya, (tgl – bulan – tahun)
+P175: Mengetahui	Mahasiswa,
+P176: Ketua Jurusan Teknik Informatika,
+P177: 
+P178: 
+P179: 
+P180: 
+P181: Nama Ketua Jurusan	Nama Mahasiswa
+P182: NIP	NIM
+P183: 
+P184: 
+P185: *Dapat berubah softcopy (CD) 
+P186: **Dalam bentuk file pdf yang diupload ke : https://forms.gle/1y9noSkb8Zs4Hdwc7 Form 8
+P187: FORM PERUBAHAN PEMBIMBING SKRIPSI
+P188: 
+P189: Nama Mahasiswa	: ...............................................................
+P190: NIM			: ...............................................................
+P191: Nomor Telepon		: ...............................................................
+P192: Status Skripsi *		: Proposal Skripsi / Skripsi
+P193: Judul Skripsi		: ...............................................................
+P194: Nomor SK Pembimbing	: ...............................................................
+P195: 
+P196: Dosen Pembimbing sesuai SK
+P197: Dosen Pembimbing 1	: ...............................................................
+P198: Dosen Pembimbing 2	: ...............................................................
+P199: Usulan Dosen Pembimbing Pengganti
+P200: Dosen Pembimbing 1	: ...............................................................
+P201: Dosen Pembimbing 2	: ...............................................................
+P202: 
+P203: Inderalaya, (tgl – bulan – tahun)
+P204: 
+P205: *coret yang tidak perlu
+T1R1: Dosen Pembimbing 1
+
+
+
+
+(               nama & nip            ) | Dosen Pembimbing 2
+
+
+
+
+(              nama & nip                 )
+T1R2: 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+Nama Ketua Jurusan
+NIP  | 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+Nama Ketua Jurusan
+NIP 
+T2R1: No | Tanggal | Hasil Pembahasan | Pembimbing 1 | Pembimbing 2
+T2R2:  |  |  |  | 
+T3R1: NO | Nama Admin Jurusan TI  | Tanggal Penyerahan | Tanda Tangan | Keterangan
+T3R2: 
+1
+ |  |  |  | 
+T4R1: Pembimbing I
+
+
+
+
+(               nama & nip            ) | Pembimbing II
+
+
+
+
+(              nama & nip                 )
+T4R2: 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+Nama Ketua Jurusan
+NIP  | 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+Nama Ketua Jurusan
+NIP 
+T5R1: NO | Nama Dosen 
+Pembimbing/Penguji | Tanggal Penyerahan | Tanda Tangan | Keterangan
+T5R2: 
+1
+ |  |  |  | 
+T5R3: 
+2
+ |  |  |  | 
+T5R4: 
+3
+ |  |  |  | 
+T5R5: 
+4
+ |  |  |  | 
+T6R1: No | Nama Penerima | Jabatan | Tanggal Penyerahan | Tanda Tangan | Keterangan
+T6R2: 1* |  | Pembimbing I |  |  | 
+T6R3: 2* |  | Pembimbing II |  |  | 
+T6R4: 3** |  | Adm Jurusan TI |  |  | 
+T6R5: 4 |  | Perpustakaan Unsri Inderalaya |  |  | 
+T6R6: 5 |  | Perpustakaan Fasilkom Inderalaya |  |  | 
+T7R1: Calon Pembimbing I
+
+
+
+
+(               nama & nip            ) | Calon Pembimbing II
+
+
+
+
+(              nama & nip                 )
+T7R2: 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+
+Nama Ketua Jurusan
+NIP  | 
+
+Mengetahui,
+Ketua Jurusan Teknik Informatika,
+
+
+
+
+Nama Ketua Jurusan
+NIP 

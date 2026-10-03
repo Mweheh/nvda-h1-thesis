@@ -1,0 +1,586 @@
+ .gitattributes                                     |     7 +
+ .gitignore                                         |     2 +
+ ADMIN_READINESS_CHECKLIST.md                       |    94 +
+ CLAIM_EVIDENCE_MATRIX.md                           |    23 +
+ DECISIONS.md                                       |   209 +
+ FACULTY_SOP_AUDIT.md                               |    89 +
+ FILE_PROVENANCE.md                                 |    46 +
+ FINAL_MANUSCRIPT_QA.md                             |    49 +
+ FINAL_MANUSCRIPT_QA_RECOVERY.md                    |    41 +
+ FORMAT_AUDIT.md                                    |    43 +
+ PAPER_WALKTHROUGH.md                               |    16 +
+ PHASE6_RECOVERY_CHANGESET.md                       |  1801 +
+ PROJECT_STATE.md                                   |    30 +
+ REFERENCES_AUDIT.md                                |    16 +
+ REFERENCE_CLAIM_AUDIT.md                           |    50 +
+ REFERENCE_VERIFICATION_REPORT.md                   |    75 +
+ SIDANG_QA.md                                       |    20 +
+ .../SKRIPSI_MASTER_WORKING_PHASE6_FAILED.docx      |   Bin 0 -> 1254322 bytes
+ archive/phase6_failed_layout/archive_manifest.json |  1447 +
+ .../evidence/ADMIN_READINESS_CHECKLIST.md          |    94 +
+ .../evidence/CLAIM_EVIDENCE_MATRIX.md              |    95 +
+ archive/phase6_failed_layout/evidence/DECISIONS.md |   581 +
+ .../evidence/FACULTY_SOP_AUDIT.md                  |    89 +
+ .../evidence/FILE_PROVENANCE.md                    |   108 +
+ .../evidence/FINAL_MANUSCRIPT_QA.md                |    47 +
+ .../phase6_failed_layout/evidence/FORMAT_AUDIT.md  |    32 +
+ .../evidence/PAPER_WALKTHROUGH.md                  |    28 +
+ .../phase6_failed_layout/evidence/PROJECT_STATE.md |    60 +
+ .../evidence/REFERENCES_AUDIT.md                   |    28 +
+ .../evidence/REFERENCE_CLAIM_AUDIT.md              |    50 +
+ .../evidence/REFERENCE_VERIFICATION_REPORT.md      |    75 +
+ archive/phase6_failed_layout/evidence/SIDANG_QA.md |    37 +
+ .../evidence/logs/phase6_before_blocks.json        |  2897 ++
+ .../evidence/logs/phase6_before_text.txt           |   579 +
+ .../evidence/logs/phase6_clean_reports.py          |    50 +
+ .../evidence/logs/phase6_close_audit.py            |   101 +
+ .../evidence/logs/phase6_files_changed.json        |   268 +
+ .../evidence/logs/phase6_final_status.py           |    24 +
+ .../evidence/logs/phase6_git_status_short.txt      |    44 +
+ .../evidence/logs/phase6_inventory.py              |    44 +
+ .../evidence/logs/phase6_manuscript_changes.json   |   428 +
+ .../evidence/logs/phase6_manuscript_text.txt       |   810 +
+ .../evidence/logs/phase6_preconditions.json        |   134 +
+ .../evidence/logs/phase6_reference_entries.json    |   222 +
+ .../logs/phase6_reference_repair_review.md         |    77 +
+ .../evidence/logs/phase6_reference_research_a.md   |   459 +
+ .../evidence/logs/phase6_reference_research_b.md   |   490 +
+ .../evidence/logs/phase6_reference_summary.json    |    46 +
+ .../evidence/logs/phase6_release_gate.json         |    22 +
+ .../evidence/logs/phase6_render_progress.txt       |     1 +
+ .../evidence/logs/phase6_render_word.ps1           |    58 +
+ .../evidence/logs/phase6_repair_followup.py        |    39 +
+ .../evidence/logs/phase6_repair_inline.py          |    19 +
+ .../evidence/logs/phase6_repair_manuscript.py      |   261 +
+ .../evidence/logs/phase6_repair_recovery.json      |    10 +
+ .../evidence/logs/phase6_reports.py                |    48 +
+ .../logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt |    61 +
+ ...yataan kebenaran dokumen keringanan UKT (3).txt |    23 +
+ ...3_Diagram - SOP Proposal dan Skripsi - rev4.txt |   203 +
+ .../04_Lampiran - SOP KP - 2021-rev2.txt           |   227 +
+ .../logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt   |     4 +
+ .../07_Surat Permohonan Penurunan UKT.txt          |    27 +
+ ...8_Topik Penelitian Dosen Teknik Informatika.txt |    50 +
+ ..._Lampiran - SOP Proposal dan Skripsi - rev4.txt |   317 +
+ .../10_FORM PENGUNDURAN DIRI MAHASISWA.txt         |    74 +
+ .../logs/phase6_sop/11_Surat Permohonan (2).txt    |    22 +
+ ...3_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt |    27 +
+ .../phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt     |   103 +
+ .../phase6_sop/15_Diagram - SOP MBKM - 2021.txt    |    60 +
+ .../phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt     |     5 +
+ ..._PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt |    22 +
+ .../logs/phase6_sop/19_SOP MBKM - 2021.txt         |    82 +
+ .../phase6_sop/20_Panduan Skripsi 2017-rev2.txt    |  1104 +
+ .../21_SOP Proposal dan Skripsi - 2021-rev2.txt    |    95 +
+ ...gram - SOP Proposal dan Skripsi - 2021-rev1.txt |   207 +
+ ...rat Perubahan Data Pokok Mahasiswa di SIMAK.txt |    75 +
+ ...4_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt |     2 +
+ .../logs/phase6_sop/25_Diagram - SOP KP - 2021.txt |    90 +
+ .../26_SURAT PERNYATAAN Telat Pembayaran UKT.txt   |    24 +
+ .../phase6_sop/27_Panduan Skripsi 2017-rev2.txt    |   389 +
+ ...n pindah kampus dari indralaya ke palembang.txt |    79 +
+ .../evidence/logs/phase6_sop/29_PENURUNAN UKT..txt |     1 +
+ .../30_Pernyataan komitmen lulus SULIET.txt        |    29 +
+ .../logs/phase6_sop/31_PINDAH UNIVERSITAS.txt      |    74 +
+ .../32_SOP Proposal dan Skripsi - rev4.txt         |   101 +
+ .../logs/phase6_sop/33_SOP KP - 2021-rev2.txt      |    56 +
+ ...URAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt |    26 +
+ .../37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt     |    44 +
+ ...K PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt |    21 +
+ ... PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt |     3 +
+ ... Skripsi - 2021-rev2_legacy_ansi_derivative.txt |    55 +
+ ...Skripsi - 2021-rev2_legacy_utf16_derivative.txt |     6 +
+ .../evidence/logs/phase6_sop/archive_manifest.json |   195 +
+ .../evidence/logs/phase6_sop/audit_integrity.json  |    14 +
+ .../evidence/logs/phase6_sop/extract.py            |    37 +
+ .../logs/phase6_sop/extract_original_logo.py       |     9 +
+ .../evidence/logs/phase6_sop/finalize_audit.py     |    59 +
+ .../evidence/logs/phase6_sop/inspect_details.py    |    32 +
+ .../evidence/logs/phase6_sop/legacy_extract.py     |    12 +
+ .../logs/phase6_sop/legacy_extract_ansi.py         |     7 +
+ .../evidence/logs/phase6_sop/logo_inventory.py     |    27 +
+ .../evidence/logs/phase6_sop/manuscript_text.txt   |   567 +
+ .../logs/phase6_sop/manuscript_xml_summary.json    |   579 +
+ .../evidence/logs/phase6_sop/polish_report.py      |     9 +
+ .../logs/phase6_sop/requirements_counts.json       |    28 +
+ .../evidence/logs/phase6_sop/verify_audit.py       |    17 +
+ .../evidence/logs/phase6_sop/verify_logo.py        |    11 +
+ .../evidence/logs/phase6_sop/write_audit.py        |   115 +
+ .../evidence/logs/phase6_sop_research.md           |    16 +
+ .../evidence/logs/phase6_verification.json         |  2256 +
+ .../evidence/logs/phase6_verify.py                 |    88 +
+ .../evidence/logs/phase6_word_owned_pid.txt        |     1 +
+ .../evidence/logs/phase6r_preserve_restore.py      |    26 +
+ .../results/phase6/reference_inventory.csv         |    47 +
+ .../results/phase6/reference_verified_a.json       |   834 +
+ .../results/phase6/reference_verified_b.json       |   744 +
+ .../evidence/results/phase6/sop_requirements.csv   |    94 +
+ .../git_diff_before_recovery.patch                 | 46276 +++++++++++++++++++
+ .../git_status_before_recovery.txt                 |   240 +
+ diagram.zip                                        |   Bin 0 -> 286468 bytes
+ diagram/diagram_1062599628056995263.png            |   Bin 0 -> 47099 bytes
+ diagram/diagram_1101167260800339445.png            |   Bin 0 -> 98477 bytes
+ diagram/diagram_8918313694076199459.png            |   Bin 0 -> 79627 bytes
+ diagram/diagram_iterasi_fixed2.png                 |   Bin 0 -> 27372 bytes
+ diagram/diagram_lstm.png                           |   Bin 0 -> 57043 bytes
+ diagram/diagram_lstm1.png                          |   Bin 0 -> 54253 bytes
+ figures/methodology/lstm_cell_verified.png         |   Bin 0 -> 154100 bytes
+ figures/methodology/lstm_cell_verified.svg         |    64 +
+ figures/methodology/random_forest_verified.png     |   Bin 0 -> 243019 bytes
+ figures/methodology/random_forest_verified.svg     |    70 +
+ figures/methodology/research_workflow_h1.png       |   Bin 0 -> 560376 bytes
+ figures/methodology/research_workflow_h1.svg       |    89 +
+ figures/methodology/sliding_window_h1.png          |   Bin 0 -> 256041 bytes
+ figures/methodology/sliding_window_h1.svg          |    29 +
+ logs/github_history_audit.py                       |   102 +
+ logs/github_initial_push.json                      |     7 +
+ logs/github_initial_push_retry.json                |     9 +
+ logs/github_push_audit.json                        |   714 +
+ logs/github_push_audit.md                          |    75 +
+ logs/phase6_before_blocks.json                     |  2897 ++
+ logs/phase6_before_text.txt                        |   579 +
+ logs/phase6_clean_reports.py                       |    50 +
+ logs/phase6_close_audit.py                         |   101 +
+ logs/phase6_files_changed.json                     |   268 +
+ logs/phase6_final_status.py                        |    24 +
+ logs/phase6_git_status_short.txt                   |    44 +
+ logs/phase6_inventory.py                           |    44 +
+ logs/phase6_manuscript_changes.json                |   428 +
+ logs/phase6_manuscript_text.txt                    |   810 +
+ logs/phase6_preconditions.json                     |   134 +
+ logs/phase6_reference_entries.json                 |   222 +
+ logs/phase6_reference_repair_review.md             |    77 +
+ logs/phase6_reference_research_a.md                |   459 +
+ logs/phase6_reference_research_b.md                |   490 +
+ logs/phase6_reference_summary.json                 |    46 +
+ logs/phase6_release_gate.json                      |    22 +
+ logs/phase6_render_progress.txt                    |     1 +
+ logs/phase6_render_word.ps1                        |    58 +
+ logs/phase6_repair_followup.py                     |    39 +
+ logs/phase6_repair_inline.py                       |    19 +
+ logs/phase6_repair_manuscript.py                   |   261 +
+ logs/phase6_repair_recovery.json                   |    10 +
+ logs/phase6_reports.py                             |    48 +
+ logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt     |    61 +
+ ...yataan kebenaran dokumen keringanan UKT (3).txt |    23 +
+ ...3_Diagram - SOP Proposal dan Skripsi - rev4.txt |   203 +
+ .../04_Lampiran - SOP KP - 2021-rev2.txt           |   227 +
+ logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt       |     4 +
+ .../07_Surat Permohonan Penurunan UKT.txt          |    27 +
+ ...8_Topik Penelitian Dosen Teknik Informatika.txt |    50 +
+ ..._Lampiran - SOP Proposal dan Skripsi - rev4.txt |   317 +
+ .../10_FORM PENGUNDURAN DIRI MAHASISWA.txt         |    74 +
+ logs/phase6_sop/11_Surat Permohonan (2).txt        |    22 +
+ ...3_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt |    27 +
+ logs/phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt    |   103 +
+ logs/phase6_sop/15_Diagram - SOP MBKM - 2021.txt   |    60 +
+ logs/phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt    |     5 +
+ ..._PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt |    22 +
+ logs/phase6_sop/19_SOP MBKM - 2021.txt             |    82 +
+ logs/phase6_sop/20_Panduan Skripsi 2017-rev2.txt   |  1104 +
+ .../21_SOP Proposal dan Skripsi - 2021-rev2.txt    |    95 +
+ ...gram - SOP Proposal dan Skripsi - 2021-rev1.txt |   207 +
+ ...rat Perubahan Data Pokok Mahasiswa di SIMAK.txt |    75 +
+ ...4_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt |     2 +
+ logs/phase6_sop/25_Diagram - SOP KP - 2021.txt     |    90 +
+ .../26_SURAT PERNYATAAN Telat Pembayaran UKT.txt   |    24 +
+ logs/phase6_sop/27_Panduan Skripsi 2017-rev2.txt   |   389 +
+ ...n pindah kampus dari indralaya ke palembang.txt |    79 +
+ logs/phase6_sop/29_PENURUNAN UKT..txt              |     1 +
+ .../30_Pernyataan komitmen lulus SULIET.txt        |    29 +
+ logs/phase6_sop/31_PINDAH UNIVERSITAS.txt          |    74 +
+ .../32_SOP Proposal dan Skripsi - rev4.txt         |   101 +
+ logs/phase6_sop/33_SOP KP - 2021-rev2.txt          |    56 +
+ ...URAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt |    26 +
+ .../37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt     |    44 +
+ ...K PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt |    21 +
+ ... PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt |     3 +
+ ... Skripsi - 2021-rev2_legacy_ansi_derivative.txt |    55 +
+ ...Skripsi - 2021-rev2_legacy_utf16_derivative.txt |     6 +
+ logs/phase6_sop/archive_manifest.json              |   195 +
+ logs/phase6_sop/audit_integrity.json               |    14 +
+ logs/phase6_sop/extract.py                         |    37 +
+ logs/phase6_sop/extract_original_logo.py           |     9 +
+ .../extracted/SOP Jur TI/ALUR PINDAH KELAS.jpeg    |   Bin 0 -> 176380 bytes
+ .../SOP Jur TI/FORM KONVERSI MATA KULIAH.doc       |   Bin 0 -> 163419 bytes
+ .../SOP Jur TI/FORM PENGUNDURAN DIRI MAHASISWA.pdf |   Bin 0 -> 479745 bytes
+ ... pindah kampus dari indralaya ke palembang.docx |   Bin 0 -> 10986 bytes
+ .../SOP Jur TI/Form Mahasiswa STOP OUT.docx        |   Bin 0 -> 114444 bytes
+ .../PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.pdf  |   Bin 0 -> 530779 bytes
+ .../extracted/SOP Jur TI/PENURUNAN UKT..docx       |   Bin 0 -> 150046 bytes
+ .../SOP Jur TI/PERMOHONAN PINDAH KAMPUS.pdf        |   Bin 0 -> 372133 bytes
+ ...PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.docx |   Bin 0 -> 2639982 bytes
+ .../extracted/SOP Jur TI/PINDAH UNIVERSITAS.pdf    |   Bin 0 -> 480082 bytes
+ .../Pernyataan komitmen lulus SULIET.docx          |   Bin 0 -> 18421 bytes
+ .../SOP Jur TI/SOP KP/Diagram - SOP KP - 2021.pdf  |   Bin 0 -> 84133 bytes
+ .../SOP KP/FORM NILAI KERJA PRAKTIK.docx           |   Bin 0 -> 26705 bytes
+ .../SOP KP/Lampiran - SOP KP - 2021-rev2.docx      |   Bin 0 -> 93652 bytes
+ .../SOP Jur TI/SOP KP/SOP KP - 2021-rev2.pdf       |   Bin 0 -> 333247 bytes
+ .../SOP MBKM/Diagram - SOP MBKM - 2021.pdf         |   Bin 0 -> 75169 bytes
+ .../SOP MBKM/Lampiran - SOP MBKM - 2021.doc        |   Bin 0 -> 60416 bytes
+ .../SOP Jur TI/SOP MBKM/SOP MBKM - 2021.pdf        |   Bin 0 -> 162444 bytes
+ .../SOP PENURUNAN UKT/BERKAS PENURUNAN UKT..docx   |   Bin 0 -> 121613 bytes
+ ...ataan kebenaran dokumen keringanan UKT (3).docx |   Bin 0 -> 10914 bytes
+ .../SOP PENURUNAN UKT/Surat Permohonan (2).docx    |   Bin 0 -> 11757 bytes
+ .../Diagram - SOP Proposal dan Skripsi - rev4.pdf  |   Bin 0 -> 244710 bytes
+ .../FORM PERPANJANGAN SK PEMBIMBING SKRIPSI.doc    |   Bin 0 -> 64512 bytes
+ ...Lampiran - SOP Proposal dan Skripsi - rev4.docx |   Bin 0 -> 95010 bytes
+ .../SOP Proposal dan Skripsi - rev4.pdf            |   Bin 0 -> 373047 bytes
+ .../Topik Penelitian Dosen Teknik Informatika.pdf  |   Bin 0 -> 153738 bytes
+ ...gram - SOP Proposal dan Skripsi - 2021-rev1.pdf |   Bin 0 -> 104037 bytes
+ ...iran - SOP Proposal dan Skripsi - 2021-rev2.doc |   Bin 0 -> 104960 bytes
+ .../Panduan Skripsi 2017-rev2.docx                 |   Bin 0 -> 618063 bytes
+ .../Panduan Skripsi 2017-rev2.pdf                  |   Bin 0 -> 590210 bytes
+ .../SOP Proposal dan Skripsi - 2021-rev2.pdf       |   Bin 0 -> 359119 bytes
+ .../SOP Jur TI/SURAT PENGUNDURAN DIRI.doc          |   Bin 0 -> 28160 bytes
+ ...RAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.docx |   Bin 0 -> 9901 bytes
+ .../SURAT PERMOHONAN Pembukaan Pembayaran UKT.docx |   Bin 0 -> 16389 bytes
+ .../SURAT PERNYATAAN PINDAH KAMPUS 2024.pdf        |   Bin 0 -> 67990 bytes
+ .../SURAT PERNYATAAN Telat Pembayaran UKT.docx     |   Bin 0 -> 9198 bytes
+ .../SOP Jur TI/Surat Permohonan Penurunan UKT.docx |   Bin 0 -> 14266 bytes
+ ...rat Perubahan Data Pokok Mahasiswa di SIMAK.pdf |   Bin 0 -> 55392 bytes
+ logs/phase6_sop/finalize_audit.py                  |    59 +
+ logs/phase6_sop/guide_media/contact.png            |   Bin 0 -> 5177 bytes
+ logs/phase6_sop/guide_media/image28.png            |   Bin 0 -> 70 bytes
+ logs/phase6_sop/guide_media/image55.png            |   Bin 0 -> 2685 bytes
+ logs/phase6_sop/inspect_details.py                 |    32 +
+ logs/phase6_sop/legacy_extract.py                  |    12 +
+ logs/phase6_sop/legacy_extract_ansi.py             |     7 +
+ .../0_Form Mahasiswa STOP OUT_image2.png           |   Bin 0 -> 70 bytes
+ ...an - SOP Proposal dan Skripsi - rev4_image2.png |   Bin 0 -> 71953 bytes
+ ...an - SOP Proposal dan Skripsi - rev4_image1.png |   Bin 0 -> 126 bytes
+ ...an - SOP Proposal dan Skripsi - rev4_image4.png |   Bin 0 -> 70 bytes
+ .../13_Panduan Skripsi 2017-rev2_p1_Im1.png        |   Bin 0 -> 28224 bytes
+ .../14_Panduan Skripsi 2017-rev2_p2_Im1.png        |   Bin 0 -> 28224 bytes
+ .../15_Panduan Skripsi 2017-rev2_p3_Im1.png        |   Bin 0 -> 28224 bytes
+ .../16_Panduan Skripsi 2017-rev2_p4_Im1.png        |   Bin 0 -> 28224 bytes
+ .../17_Panduan Skripsi 2017-rev2_p5_Im1.png        |   Bin 0 -> 28224 bytes
+ .../18_Panduan Skripsi 2017-rev2_p6_Im1.png        |   Bin 0 -> 28224 bytes
+ .../19_Panduan Skripsi 2017-rev2_p7_Im1.png        |   Bin 0 -> 28224 bytes
+ .../1_Form Mahasiswa STOP OUT_image3.png           |   Bin 0 -> 70 bytes
+ .../20_Panduan Skripsi 2017-rev2_p8_Im1.png        |   Bin 0 -> 28224 bytes
+ .../21_Panduan Skripsi 2017-rev2_p9_Im1.png        |   Bin 0 -> 28224 bytes
+ .../22_Panduan Skripsi 2017-rev2_p10_Im1.png       |   Bin 0 -> 28224 bytes
+ .../23_Panduan Skripsi 2017-rev2_p11_Im1.png       |   Bin 0 -> 28224 bytes
+ .../24_Panduan Skripsi 2017-rev2_p12_Im1.png       |   Bin 0 -> 28224 bytes
+ .../25_Panduan Skripsi 2017-rev2_p13_Im1.png       |   Bin 0 -> 28224 bytes
+ .../26_Panduan Skripsi 2017-rev2_p14_Im1.png       |   Bin 0 -> 28224 bytes
+ .../27_Panduan Skripsi 2017-rev2_p15_Im1.png       |   Bin 0 -> 28224 bytes
+ .../28_Panduan Skripsi 2017-rev2_p16_Im1.png       |   Bin 0 -> 28224 bytes
+ .../29_Panduan Skripsi 2017-rev2_p17_Im1.png       |   Bin 0 -> 28224 bytes
+ .../2_Form Mahasiswa STOP OUT_image1.png           |   Bin 0 -> 118092 bytes
+ .../30_Panduan Skripsi 2017-rev2_p18_Im1.png       |   Bin 0 -> 28224 bytes
+ .../31_Panduan Skripsi 2017-rev2_p19_Im1.png       |   Bin 0 -> 28224 bytes
+ .../32_Panduan Skripsi 2017-rev2_p19_Im2.jpg       |   Bin 0 -> 39034 bytes
+ .../33_Panduan Skripsi 2017-rev2_p20_Im1.png       |   Bin 0 -> 28224 bytes
+ .../34_Panduan Skripsi 2017-rev2_p21_Im1.png       |   Bin 0 -> 28224 bytes
+ .../35_Panduan Skripsi 2017-rev2_p22_Im1.png       |   Bin 0 -> 28224 bytes
+ .../36_Panduan Skripsi 2017-rev2_p23_Im1.png       |   Bin 0 -> 28224 bytes
+ .../37_Panduan Skripsi 2017-rev2_p24_Im1.png       |   Bin 0 -> 28224 bytes
+ .../38_Panduan Skripsi 2017-rev2_p25_Im1.png       |   Bin 0 -> 28224 bytes
+ .../39_Panduan Skripsi 2017-rev2_p26_Im1.png       |   Bin 0 -> 28224 bytes
+ .../logo_candidates/3_PENURUNAN UKT._image1.png    |   Bin 0 -> 138144 bytes
+ .../40_Panduan Skripsi 2017-rev2_p27_Im1.png       |   Bin 0 -> 28224 bytes
+ .../41_Panduan Skripsi 2017-rev2_p28_Im1.png       |   Bin 0 -> 28224 bytes
+ .../42_Panduan Skripsi 2017-rev2_p29_Im1.png       |   Bin 0 -> 28224 bytes
+ .../43_Panduan Skripsi 2017-rev2_p30_Im1.png       |   Bin 0 -> 28224 bytes
+ .../44_Panduan Skripsi 2017-rev2_p31_Im1.png       |   Bin 0 -> 28224 bytes
+ .../45_Panduan Skripsi 2017-rev2_p32_Im1.png       |   Bin 0 -> 28224 bytes
+ .../46_Panduan Skripsi 2017-rev2_p33_Im1.png       |   Bin 0 -> 28224 bytes
+ .../47_Panduan Skripsi 2017-rev2_p34_Im1.png       |   Bin 0 -> 28224 bytes
+ .../48_Panduan Skripsi 2017-rev2_p35_Im1.png       |   Bin 0 -> 28224 bytes
+ .../49_Panduan Skripsi 2017-rev2_p36_Im1.png       |   Bin 0 -> 28224 bytes
+ .../4_FORM NILAI KERJA PRAKTIK_image1.jpg          |   Bin 0 -> 11773 bytes
+ .../50_Panduan Skripsi 2017-rev2_p37_Im1.png       |   Bin 0 -> 28224 bytes
+ .../51_Panduan Skripsi 2017-rev2_p38_Im1.png       |   Bin 0 -> 28224 bytes
+ .../52_Panduan Skripsi 2017-rev2_p39_Im1.png       |   Bin 0 -> 28224 bytes
+ .../53_Panduan Skripsi 2017-rev2_p40_Im1.png       |   Bin 0 -> 28224 bytes
+ .../54_Panduan Skripsi 2017-rev2_p41_Im1.png       |   Bin 0 -> 28224 bytes
+ .../55_Panduan Skripsi 2017-rev2_p42_Im1.png       |   Bin 0 -> 28224 bytes
+ .../56_Panduan Skripsi 2017-rev2_p43_Im1.png       |   Bin 0 -> 28224 bytes
+ .../57_Panduan Skripsi 2017-rev2_p44_Im1.png       |   Bin 0 -> 28224 bytes
+ .../58_Panduan Skripsi 2017-rev2_p45_Im1.png       |   Bin 0 -> 28224 bytes
+ .../59_Panduan Skripsi 2017-rev2_p46_Im1.png       |   Bin 0 -> 28224 bytes
+ .../5_Lampiran - SOP KP - 2021-rev2_image2.png     |   Bin 0 -> 71953 bytes
+ .../60_Panduan Skripsi 2017-rev2_p47_Im1.png       |   Bin 0 -> 28224 bytes
+ .../61_Panduan Skripsi 2017-rev2_p47_Im2.jpg       |   Bin 0 -> 39034 bytes
+ .../62_Panduan Skripsi 2017-rev2_p48_Im1.png       |   Bin 0 -> 28224 bytes
+ .../63_Panduan Skripsi 2017-rev2_p49_Im1.png       |   Bin 0 -> 28224 bytes
+ .../64_Panduan Skripsi 2017-rev2_p50_Im1.png       |   Bin 0 -> 28224 bytes
+ .../65_Panduan Skripsi 2017-rev2_p51_Im1.png       |   Bin 0 -> 28224 bytes
+ .../66_Panduan Skripsi 2017-rev2_p52_Im1.png       |   Bin 0 -> 28224 bytes
+ .../67_Panduan Skripsi 2017-rev2_p53_Im1.png       |   Bin 0 -> 28224 bytes
+ .../68_Panduan Skripsi 2017-rev2_p54_Im1.png       |   Bin 0 -> 28224 bytes
+ .../69_Panduan Skripsi 2017-rev2_p55_Im1.png       |   Bin 0 -> 28224 bytes
+ .../6_Lampiran - SOP KP - 2021-rev2_image1.png     |   Bin 0 -> 126 bytes
+ .../70_Panduan Skripsi 2017-rev2_p56_Im1.png       |   Bin 0 -> 28224 bytes
+ .../71_Panduan Skripsi 2017-rev2_p57_Im1.png       |   Bin 0 -> 28224 bytes
+ .../72_Panduan Skripsi 2017-rev2_p58_Im1.png       |   Bin 0 -> 28224 bytes
+ .../73_Panduan Skripsi 2017-rev2_p59_Im1.png       |   Bin 0 -> 28224 bytes
+ .../74_Panduan Skripsi 2017-rev2_p60_Im1.png       |   Bin 0 -> 28224 bytes
+ .../75_Panduan Skripsi 2017-rev2_p61_Im1.png       |   Bin 0 -> 28224 bytes
+ .../76_Panduan Skripsi 2017-rev2_p62_Im1.png       |   Bin 0 -> 28224 bytes
+ .../77_Panduan Skripsi 2017-rev2_p63_Im1.png       |   Bin 0 -> 28224 bytes
+ .../78_Panduan Skripsi 2017-rev2_p64_Im1.png       |   Bin 0 -> 28224 bytes
+ .../79_SOP Proposal dan Skripsi - rev4_p1_Im1.png  |   Bin 0 -> 51423 bytes
+ .../7_BERKAS PENURUNAN UKT._image1.png             |   Bin 0 -> 123599 bytes
+ .../80_SOP Proposal dan Skripsi - rev4_p2_Im1.png  |   Bin 0 -> 51423 bytes
+ .../81_SOP Proposal dan Skripsi - rev4_p3_Im1.png  |   Bin 0 -> 51423 bytes
+ .../82_SOP Proposal dan Skripsi - rev4_p4_Im1.png  |   Bin 0 -> 51423 bytes
+ .../83_SOP Proposal dan Skripsi - rev4_p5_Im1.png  |   Bin 0 -> 51423 bytes
+ .../84_SOP Proposal dan Skripsi - rev4_p6_Im1.png  |   Bin 0 -> 51423 bytes
+ .../85_SOP Proposal dan Skripsi - rev4_p7_Im1.png  |   Bin 0 -> 51423 bytes
+ .../86_SOP Proposal dan Skripsi - rev4_p8_Im1.png  |   Bin 0 -> 51423 bytes
+ .../87_SOP Proposal dan Skripsi - rev4_p9_Im1.png  |   Bin 0 -> 51423 bytes
+ .../88_SOP Proposal dan Skripsi - rev4_p10_Im1.png |   Bin 0 -> 51423 bytes
+ .../89_SOP Proposal dan Skripsi - rev4_p11_Im1.png |   Bin 0 -> 51423 bytes
+ .../8_Panduan Skripsi 2017-rev2_image55.png        |   Bin 0 -> 2685 bytes
+ .../90_SOP Proposal dan Skripsi - rev4_p12_Im1.png |   Bin 0 -> 51423 bytes
+ .../91_SOP Proposal dan Skripsi - rev4_p13_Im1.png |   Bin 0 -> 51423 bytes
+ .../92_SOP Proposal dan Skripsi - rev4_p14_Im1.png |   Bin 0 -> 51423 bytes
+ .../93_SOP Proposal dan Skripsi - rev4_p15_Im1.png |   Bin 0 -> 51423 bytes
+ .../9_Panduan Skripsi 2017-rev2_image28.png        |   Bin 0 -> 70 bytes
+ ...UNSRI_cover_Panduan2017_page47_Im2_original.jpg |   Bin 0 -> 39269 bytes
+ logs/phase6_sop/logo_candidates/inventory.json     |   754 +
+ .../logo_candidates/selected_logo_provenance.json  |    15 +
+ logs/phase6_sop/logo_inventory.py                  |    27 +
+ logs/phase6_sop/manuscript_text.txt                |   567 +
+ logs/phase6_sop/manuscript_word_document.xml       |     2 +
+ logs/phase6_sop/manuscript_word_settings.xml       |     2 +
+ logs/phase6_sop/manuscript_word_styles.xml         |     2 +
+ logs/phase6_sop/manuscript_xml_summary.json        |   579 +
+ logs/phase6_sop/polish_report.py                   |     9 +
+ logs/phase6_sop/requirements_counts.json           |    28 +
+ logs/phase6_sop/verify_audit.py                    |    17 +
+ logs/phase6_sop/verify_logo.py                     |    11 +
+ logs/phase6_sop/write_audit.py                     |   115 +
+ logs/phase6_sop_research.md                        |    16 +
+ logs/phase6_verification.json                      |  2256 +
+ logs/phase6_verify.py                              |    88 +
+ logs/phase6_word_owned_pid.txt                     |     1 +
+ logs/phase6r_add_appendix_list.py                  |    49 +
+ logs/phase6r_added_sources.json                    |    12 +
+ logs/phase6r_after_manual_review_state.json        |    19 +
+ logs/phase6r_appendix_list.json                    |    13 +
+ logs/phase6r_appendix_locale_fix.json              |    12 +
+ logs/phase6r_apply_content.py                      |   158 +
+ logs/phase6r_apply_visual_repairs.py               |    96 +
+ logs/phase6r_audit_batch_transition.json           |     6 +
+ logs/phase6r_audit_immutable_history_reuse.json    |     5 +
+ logs/phase6r_baseline.docx                         |   Bin 0 -> 1330088 bytes
+ logs/phase6r_baseline_blocks.json                  |  2897 ++
+ logs/phase6r_baseline_text.txt                     |   579 +
+ logs/phase6r_before_appendix_locale_fix.docx       |   Bin 0 -> 2443353 bytes
+ logs/phase6r_before_outline_recognition.docx       |   Bin 0 -> 2469961 bytes
+ logs/phase6r_before_visual_repairs.docx            |   Bin 0 -> 2444017 bytes
+ logs/phase6r_bibliography_space_repair.docx        |   Bin 0 -> 1323104 bytes
+ logs/phase6r_bibliography_space_repair.json        |    12 +
+ logs/phase6r_build_canonical_diagrams.py           |    67 +
+ logs/phase6r_changes.json                          |  1129 +
+ logs/phase6r_chapter_link_candidate.docx           |   Bin 0 -> 2471478 bytes
+ logs/phase6r_chapter_link_candidate_native.json    |    55 +
+ logs/phase6r_chapter_link_ordered_candidate.docx   |   Bin 0 -> 2471489 bytes
+ ...se6r_chapter_link_ordered_candidate_native.json |    55 +
+ logs/phase6r_close_current_status_docs.py          |    41 +
+ logs/phase6r_continuation_added_input.json         |     6 +
+ logs/phase6r_continuation_before.docx              |   Bin 0 -> 1323104 bytes
+ logs/phase6r_continuation_graph_query.json         |   148 +
+ logs/phase6r_continuation_list_snapshot.json       |   126 +
+ .../phase6r_continuation_post_word_validation.json |  1952 +
+ logs/phase6r_continuation_post_word_validation.py  |    42 +
+ logs/phase6r_continuation_preflight.json           |  1134 +
+ logs/phase6r_continuation_preflight.py             |    16 +
+ logs/phase6r_continuation_primary_review.md        |   206 +
+ logs/phase6r_continuation_static_validation.json   |    19 +
+ logs/phase6r_continuation_static_validation.py     |    29 +
+ logs/phase6r_continue_word_cleanup.json            |     9 +
+ logs/phase6r_continue_word_error.json              |    33 +
+ logs/phase6r_continue_word_export.ps1              |    38 +
+ logs/phase6r_continue_word_hash_lock_error.json    |    33 +
+ logs/phase6r_continue_word_owned_process.json      |     4 +
+ logs/phase6r_continue_word_progress.txt            |     1 +
+ logs/phase6r_continue_word_render.json             |    14 +
+ logs/phase6r_correct_crlf_check.py                 |     6 +
+ logs/phase6r_correct_empty_list_guard.py           |    16 +
+ logs/phase6r_crlf_whitespace_note.md               |     2 +
+ logs/phase6r_diagram_archive_integrity.json        |     5 +
+ logs/phase6r_diagram_content_independent.md        |    57 +
+ logs/phase6r_diagram_insertion.json                |    63 +
+ logs/phase6r_diagram_validation.json               |   392 +
+ logs/phase6r_diagram_validation.md                 |    61 +
+ logs/phase6r_diff_after_manual_review.patch        | 24343 ++++++++++
+ logs/phase6r_drive_cache_note.md                   |     2 +
+ logs/phase6r_figure_audit.json                     |    53 +
+ logs/phase6r_final_diagram_hashes.json             |    38 +
+ logs/phase6r_final_diagram_hashes.py               |    12 +
+ logs/phase6r_final_git_diff.patch                  |  3649 ++
+ logs/phase6r_final_state.json                      |    27 +
+ logs/phase6r_finalize_blocked.py                   |   135 +
+ logs/phase6r_finalize_v2_audit.py                  |   151 +
+ logs/phase6r_fit_diagram_labels.py                 |     2 +
+ logs/phase6r_fix_appendix_locale.py                |    15 +
+ logs/phase6r_gate_and_stage.py                     |    47 +
+ logs/phase6r_git_byte_preservation.md              |     2 +
+ logs/phase6r_git_status_after_manual_review.txt    |   168 +
+ logs/phase6r_git_status_final.txt                  |    90 +
+ logs/phase6r_git_status_two_versions.txt           |   175 +
+ logs/phase6r_git_status_v2_final.txt               |   190 +
+ logs/phase6r_git_status_v3_pending.txt             |   218 +
+ logs/phase6r_github_live_metadata.json             |    10 +
+ logs/phase6r_github_precommit_audit.json           |   422 +
+ logs/phase6r_github_precommit_audit.md             |    52 +
+ logs/phase6r_github_precommit_audit.py             |    43 +
+ ..._github_precommit_audit_initial_candidates.json |   422 +
+ logs/phase6r_graph_query.json                      |   109 +
+ logs/phase6r_heading1_candidate_validation.json    |  1107 +
+ logs/phase6r_heading1_numbering_candidate.docx     |   Bin 0 -> 2471491 bytes
+ ...hase6r_heading1_numbering_candidate_native.json |    55 +
+ ...phase6r_historical_whitespace_preservation.json |    45 +
+ logs/phase6r_insert_canonical_diagrams.py          |   116 +
+ logs/phase6r_inspect_final_diff.py                 |     6 +
+ logs/phase6r_isolated_chapter_style_candidate.docx |   Bin 0 -> 2471545 bytes
+ ...6r_isolated_chapter_style_candidate_native.json |    55 +
+ logs/phase6r_manual_pdf_qa.json                    |   642 +
+ logs/phase6r_manual_pdf_text.txt                   |  1519 +
+ logs/phase6r_manual_word_export.pdf                |   Bin 0 -> 1609176 bytes
+ logs/phase6r_manual_word_export_v2.pdf             |   Bin 0 -> 1618714 bytes
+ logs/phase6r_manual_word_export_v3.pdf             |   Bin 0 -> 1617672 bytes
+ logs/phase6r_manuscript_text.txt                   |   889 +
+ logs/phase6r_manuscript_variants.json              |   600 +
+ logs/phase6r_manuscript_variants.md                |    18 +
+ logs/phase6r_native_pagination.json                |    13 +
+ logs/phase6r_native_pagination_owned.json          |     4 +
+ logs/phase6r_native_pagination_progress.txt        |     1 +
+ logs/phase6r_native_pagination_v2.json             |    13 +
+ logs/phase6r_native_pagination_v2_owned.json       |     4 +
+ logs/phase6r_native_pagination_v2_progress.txt     |     1 +
+ logs/phase6r_optimize_audit_batch.py               |    11 +
+ logs/phase6r_outline_native_readback.json          |    37 +
+ logs/phase6r_outline_recognition_fix.json          |     6 +
+ logs/phase6r_page_number_native_api.json           |    67 +
+ logs/phase6r_partial_post_word_verification.json   |  1348 +
+ logs/phase6r_pre_word_verification.json            |  1963 +
+ logs/phase6r_precommit_delta_audit.json            |    72 +
+ logs/phase6r_preconditions.json                    |     6 +
+ logs/phase6r_prepare_v3_local_repairs.py           |    82 +
+ logs/phase6r_preserve_hash_bound_git_bytes.py      |    15 +
+ logs/phase6r_preserve_historical_eof_evidence.py   |     5 +
+ logs/phase6r_preserve_restore.py                   |    26 +
+ logs/phase6r_preserve_two_versions.py              |    63 +
+ logs/phase6r_previous_recovery_report.md           |    37 +
+ logs/phase6r_proposed_files.json                   |  4082 ++
+ logs/phase6r_record_continuation_state.py          |    69 +
+ logs/phase6r_recovery_report_before_pdf_review.md  |    38 +
+ logs/phase6r_recovery_report_before_v2_qa.md       |    52 +
+ logs/phase6r_recovery_report_before_v3_final_qa.md |    59 +
+ logs/phase6r_recovery_report_before_v3_repairs.md  |   164 +
+ logs/phase6r_reference_review.md                   |   122 +
+ logs/phase6r_refresh_export_word.ps1               |    37 +
+ logs/phase6r_refresh_native_pagination.ps1         |    33 +
+ logs/phase6r_refresh_native_pagination_v2.ps1      |    51 +
+ logs/phase6r_release_hashes.json                   |     5 +
+ logs/phase6r_release_verification.json             |    42 +
+ .../phase6r_release_verification_initial_crlf.json |    42 +
+ logs/phase6r_render_manual_pdf.py                  |    21 +
+ logs/phase6r_render_pages.py                       |    20 +
+ logs/phase6r_render_v2_pdf.py                      |    26 +
+ logs/phase6r_repair_boundary_space.py              |    27 +
+ logs/phase6r_resolve_secret_false_positives.py     |     9 +
+ logs/phase6r_reuse_verified_history_audit.py       |    30 +
+ logs/phase6r_review_secret_candidates.py           |     6 +
+ logs/phase6r_secret_candidate_review_redacted.json |    18 +
+ logs/phase6r_secret_false_positive_review.json     |    19 +
+ logs/phase6r_staged_whitespace_applicable.txt      |     8 +
+ logs/phase6r_staged_whitespace_full.txt            | 20354 ++++++++
+ ...6r_staged_whitespace_initial_historical_eof.txt |     8 +
+ logs/phase6r_status_before_commit.txt              |   564 +
+ logs/phase6r_style_diff.json                       |   121 +
+ logs/phase6r_test_chapter_style_link.ps1           |    27 +
+ logs/phase6r_test_chapter_style_link.py            |    16 +
+ logs/phase6r_test_chapter_style_link_ordered.ps1   |    28 +
+ logs/phase6r_test_chapter_style_link_ordered.py    |    17 +
+ logs/phase6r_test_heading1_numbering.ps1           |    28 +
+ logs/phase6r_test_heading1_numbering.py            |    20 +
+ logs/phase6r_test_isolated_chapter_style.ps1       |    28 +
+ logs/phase6r_test_isolated_chapter_style.py        |    25 +
+ logs/phase6r_tracked_text_diff_before_commit.patch |   452 +
+ logs/phase6r_update_after_manual_review.py         |    96 +
+ logs/phase6r_update_progress.py                    |    71 +
+ logs/phase6r_v2_final_diff.patch                   |   286 +
+ logs/phase6r_v2_final_diff_stat.txt                |     9 +
+ logs/phase6r_v2_git_verification.json              |    44 +
+ logs/phase6r_v2_local_numbering_review.md          |    67 +
+ logs/phase6r_v2_pdf_qa.json                        |   663 +
+ logs/phase6r_v2_pdf_text.txt                       |  1647 +
+ logs/phase6r_v2_validation.json                    |   265 +
+ logs/phase6r_v3_appendix_entry_verification.json   |    47 +
+ logs/phase6r_v3_appendix_local_review.md           |    72 +
+ logs/phase6r_v3_before_local_repairs.docx          |   Bin 0 -> 2471296 bytes
+ logs/phase6r_v3_correct_manual_save_checker.py     |    35 +
+ logs/phase6r_v3_docs_diff.patch                    |   319 +
+ logs/phase6r_v3_export_blocked.json                |    10 +
+ logs/phase6r_v3_extra_space.json                   |     9 +
+ logs/phase6r_v3_final_native.json                  |    45 +
+ logs/phase6r_v3_final_native_error.json            |     5 +
+ logs/phase6r_v3_final_native_refresh.ps1           |    42 +
+ logs/phase6r_v3_final_word_owned_process.json      |     4 +
+ logs/phase6r_v3_final_word_progress.txt            |     1 +
+ logs/phase6r_v3_finalize_release.py                |    95 +
+ logs/phase6r_v3_finish_candidate.py                |    40 +
+ logs/phase6r_v3_git_verification.json              |    29 +
+ logs/phase6r_v3_graph_query.json                   |     5 +
+ logs/phase6r_v3_local_candidate.docx               |   Bin 0 -> 2471927 bytes
+ logs/phase6r_v3_local_repairs.json                 |   125 +
+ logs/phase6r_v3_manual_save_field_diff.json        |    54 +
+ logs/phase6r_v3_manual_save_field_diff.py          |    12 +
+ logs/phase6r_v3_manual_save_integrity.json         |   682 +
+ logs/phase6r_v3_manual_save_integrity.py           |    40 +
+ ...anual_save_integrity_initial_serialization.json |   682 +
+ logs/phase6r_v3_manual_save_normalization_note.md  |     2 +
+ logs/phase6r_v3_native_candidate.json              |   330 +
+ logs/phase6r_v3_native_field_normalization.json    |   116 +
+ logs/phase6r_v3_native_field_normalization.py      |    10 +
+ logs/phase6r_v3_native_refresh.ps1                 |    49 +
+ logs/phase6r_v3_pdf_qa.json                        |  1012 +
+ logs/phase6r_v3_pdf_text.txt                       |  1647 +
+ logs/phase6r_v3_prepare_visual_pairs.py            |    13 +
+ logs/phase6r_v3_record_pending.py                  |   110 +
+ logs/phase6r_v3_render_and_compare.py              |    21 +
+ logs/phase6r_v3_scope_validation.json              |   193 +
+ ..._v3_scope_validation_initial_serialization.json |   191 +
+ logs/phase6r_v3_status_before_release.txt          |   870 +
+ logs/phase6r_v3_validate_and_apply.py              |    54 +
+ logs/phase6r_v3_validation_serialization_note.md   |     1 +
+ logs/phase6r_v3_visual_pairs.json                  |   169 +
+ logs/phase6r_v3_word_owned_process.json            |     4 +
+ logs/phase6r_v3_word_progress.txt                  |     1 +
+ logs/phase6r_validate_heading1_candidate.py        |    34 +
+ logs/phase6r_validate_v2.py                        |    57 +
+ logs/phase6r_verification.json                     |  1963 +
+ logs/phase6r_verify.py                             |    92 +
+ logs/phase6r_verify_partial.py                     |    15 +
+ logs/phase6r_verify_post_word.py                   |    53 +
+ logs/phase6r_verify_release.py                     |    14 +
+ logs/phase6r_verify_v2_final_state.py              |    41 +
+ logs/phase6r_verify_visual_repairs.py              |    50 +
+ logs/phase6r_visual_repairs.json                   |    73 +
+ logs/phase6r_visual_repairs_validation.json        |  2211 +
+ logs/phase6r_word_activation_diagnostic.json       |     7 +
+ logs/phase6r_word_error.json                       |    33 +
+ logs/phase6r_word_export_blocked.json              |     9 +
+ logs/phase6r_word_interrupted_attempt.json         |    33 +
+ logs/phase6r_word_owned_process.json               |     4 +
+ logs/phase6r_word_progress.txt                     |     1 +
+ logs/phase6r_word_serialization_diagnostic.json    |    29 +
+ logs/phase6r_word_serialization_diagnostic.py      |    16 +
+ release/RELEASE_MANIFEST.json                      |   100 +
+ release/SKRIPSI_SIDANG_CANDIDATE.docx              |   Bin 0 -> 2471363 bytes
+ release/SKRIPSI_SIDANG_CANDIDATE.pdf               |   Bin 0 -> 1617672 bytes
+ results/phase6/reference_inventory.csv             |    47 +
+ results/phase6/reference_verified_a.json           |   834 +
+ results/phase6/reference_verified_b.json           |   744 +
+ results/phase6/sop_requirements.csv                |    94 +
+ semua_gambar_skripsi.zip                           |   Bin 0 -> 1848346 bytes
+ working/SKRIPSI_MASTER_NUMBERED_WORKING.docx       |   Bin 0 -> 2471363 bytes
+ working/SKRIPSI_MASTER_WORKING.docx                |   Bin 1330088 -> 2471100 bytes
+ 585 files changed, 177907 insertions(+)

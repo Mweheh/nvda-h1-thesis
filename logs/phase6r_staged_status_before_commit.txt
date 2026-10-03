@@ -1,0 +1,585 @@
+M  .gitattributes
+M  .gitignore
+A  ADMIN_READINESS_CHECKLIST.md
+M  CLAIM_EVIDENCE_MATRIX.md
+M  DECISIONS.md
+A  FACULTY_SOP_AUDIT.md
+M  FILE_PROVENANCE.md
+A  FINAL_MANUSCRIPT_QA.md
+A  FINAL_MANUSCRIPT_QA_RECOVERY.md
+A  FORMAT_AUDIT.md
+M  PAPER_WALKTHROUGH.md
+A  PHASE6_RECOVERY_CHANGESET.md
+M  PROJECT_STATE.md
+M  REFERENCES_AUDIT.md
+A  REFERENCE_CLAIM_AUDIT.md
+A  REFERENCE_VERIFICATION_REPORT.md
+M  SIDANG_QA.md
+A  archive/phase6_failed_layout/SKRIPSI_MASTER_WORKING_PHASE6_FAILED.docx
+A  archive/phase6_failed_layout/archive_manifest.json
+A  archive/phase6_failed_layout/evidence/ADMIN_READINESS_CHECKLIST.md
+A  archive/phase6_failed_layout/evidence/CLAIM_EVIDENCE_MATRIX.md
+A  archive/phase6_failed_layout/evidence/DECISIONS.md
+A  archive/phase6_failed_layout/evidence/FACULTY_SOP_AUDIT.md
+A  archive/phase6_failed_layout/evidence/FILE_PROVENANCE.md
+A  archive/phase6_failed_layout/evidence/FINAL_MANUSCRIPT_QA.md
+A  archive/phase6_failed_layout/evidence/FORMAT_AUDIT.md
+A  archive/phase6_failed_layout/evidence/PAPER_WALKTHROUGH.md
+A  archive/phase6_failed_layout/evidence/PROJECT_STATE.md
+A  archive/phase6_failed_layout/evidence/REFERENCES_AUDIT.md
+A  archive/phase6_failed_layout/evidence/REFERENCE_CLAIM_AUDIT.md
+A  archive/phase6_failed_layout/evidence/REFERENCE_VERIFICATION_REPORT.md
+A  archive/phase6_failed_layout/evidence/SIDANG_QA.md
+A  archive/phase6_failed_layout/evidence/logs/phase6_before_blocks.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_before_text.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6_clean_reports.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_close_audit.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_files_changed.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_final_status.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_git_status_short.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6_inventory.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_manuscript_changes.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_manuscript_text.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6_preconditions.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_reference_entries.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_reference_repair_review.md
+A  archive/phase6_failed_layout/evidence/logs/phase6_reference_research_a.md
+A  archive/phase6_failed_layout/evidence/logs/phase6_reference_research_b.md
+A  archive/phase6_failed_layout/evidence/logs/phase6_reference_summary.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_release_gate.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_render_progress.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6_render_word.ps1
+A  archive/phase6_failed_layout/evidence/logs/phase6_repair_followup.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_repair_inline.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_repair_manuscript.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_repair_recovery.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_reports.py
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/01_Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/03_Diagram - SOP Proposal dan Skripsi - rev4.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/04_Lampiran - SOP KP - 2021-rev2.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/07_Surat Permohonan Penurunan UKT.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/08_Topik Penelitian Dosen Teknik Informatika.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/09_Lampiran - SOP Proposal dan Skripsi - rev4.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/10_FORM PENGUNDURAN DIRI MAHASISWA.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/11_Surat Permohonan (2).txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/13_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/15_Diagram - SOP MBKM - 2021.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/17_PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/19_SOP MBKM - 2021.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/20_Panduan Skripsi 2017-rev2.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/21_SOP Proposal dan Skripsi - 2021-rev2.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/22_Diagram - SOP Proposal dan Skripsi - 2021-rev1.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/23_Syarat Perubahan Data Pokok Mahasiswa di SIMAK.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/24_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/25_Diagram - SOP KP - 2021.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/26_SURAT PERNYATAAN Telat Pembayaran UKT.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/27_Panduan Skripsi 2017-rev2.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/28_FORMAT Permohonan pindah kampus dari indralaya ke palembang.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/29_PENURUNAN UKT..txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/30_Pernyataan komitmen lulus SULIET.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/31_PINDAH UNIVERSITAS.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/33_SOP KP - 2021-rev2.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/36_SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_ansi_derivative.txt"
+A  "archive/phase6_failed_layout/evidence/logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_utf16_derivative.txt"
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/archive_manifest.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/audit_integrity.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/extract.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/extract_original_logo.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/finalize_audit.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/inspect_details.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/legacy_extract.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/legacy_extract_ansi.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/logo_inventory.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/manuscript_text.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/manuscript_xml_summary.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/polish_report.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/requirements_counts.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/verify_audit.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/verify_logo.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop/write_audit.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_sop_research.md
+A  archive/phase6_failed_layout/evidence/logs/phase6_verification.json
+A  archive/phase6_failed_layout/evidence/logs/phase6_verify.py
+A  archive/phase6_failed_layout/evidence/logs/phase6_word_owned_pid.txt
+A  archive/phase6_failed_layout/evidence/logs/phase6r_preserve_restore.py
+A  archive/phase6_failed_layout/evidence/results/phase6/reference_inventory.csv
+A  archive/phase6_failed_layout/evidence/results/phase6/reference_verified_a.json
+A  archive/phase6_failed_layout/evidence/results/phase6/reference_verified_b.json
+A  archive/phase6_failed_layout/evidence/results/phase6/sop_requirements.csv
+A  archive/phase6_failed_layout/git_diff_before_recovery.patch
+A  archive/phase6_failed_layout/git_status_before_recovery.txt
+A  diagram.zip
+A  diagram/diagram_1062599628056995263.png
+A  diagram/diagram_1101167260800339445.png
+A  diagram/diagram_8918313694076199459.png
+A  diagram/diagram_iterasi_fixed2.png
+A  diagram/diagram_lstm.png
+A  diagram/diagram_lstm1.png
+A  figures/methodology/lstm_cell_verified.png
+A  figures/methodology/lstm_cell_verified.svg
+A  figures/methodology/random_forest_verified.png
+A  figures/methodology/random_forest_verified.svg
+A  figures/methodology/research_workflow_h1.png
+A  figures/methodology/research_workflow_h1.svg
+A  figures/methodology/sliding_window_h1.png
+A  figures/methodology/sliding_window_h1.svg
+A  logs/github_history_audit.py
+A  logs/github_initial_push.json
+A  logs/github_initial_push_retry.json
+A  logs/github_push_audit.json
+A  logs/github_push_audit.md
+A  logs/phase6_before_blocks.json
+A  logs/phase6_before_text.txt
+A  logs/phase6_clean_reports.py
+A  logs/phase6_close_audit.py
+A  logs/phase6_files_changed.json
+A  logs/phase6_final_status.py
+A  logs/phase6_git_status_short.txt
+A  logs/phase6_inventory.py
+A  logs/phase6_manuscript_changes.json
+A  logs/phase6_manuscript_text.txt
+A  logs/phase6_preconditions.json
+A  logs/phase6_reference_entries.json
+A  logs/phase6_reference_repair_review.md
+A  logs/phase6_reference_research_a.md
+A  logs/phase6_reference_research_b.md
+A  logs/phase6_reference_summary.json
+A  logs/phase6_release_gate.json
+A  logs/phase6_render_progress.txt
+A  logs/phase6_render_word.ps1
+A  logs/phase6_repair_followup.py
+A  logs/phase6_repair_inline.py
+A  logs/phase6_repair_manuscript.py
+A  logs/phase6_repair_recovery.json
+A  logs/phase6_reports.py
+A  "logs/phase6_sop/00_Form Mahasiswa STOP OUT.txt"
+A  "logs/phase6_sop/01_Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).txt"
+A  "logs/phase6_sop/03_Diagram - SOP Proposal dan Skripsi - rev4.txt"
+A  "logs/phase6_sop/04_Lampiran - SOP KP - 2021-rev2.txt"
+A  "logs/phase6_sop/05_BERKAS PENURUNAN UKT..txt"
+A  "logs/phase6_sop/07_Surat Permohonan Penurunan UKT.txt"
+A  "logs/phase6_sop/08_Topik Penelitian Dosen Teknik Informatika.txt"
+A  "logs/phase6_sop/09_Lampiran - SOP Proposal dan Skripsi - rev4.txt"
+A  "logs/phase6_sop/10_FORM PENGUNDURAN DIRI MAHASISWA.txt"
+A  "logs/phase6_sop/11_Surat Permohonan (2).txt"
+A  "logs/phase6_sop/13_SURAT PERMOHONAN Pembukaan Pembayaran UKT.txt"
+A  "logs/phase6_sop/14_FORM NILAI KERJA PRAKTIK.txt"
+A  "logs/phase6_sop/15_Diagram - SOP MBKM - 2021.txt"
+A  "logs/phase6_sop/16_PERMOHONAN PINDAH KAMPUS.txt"
+A  "logs/phase6_sop/17_PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.txt"
+A  "logs/phase6_sop/19_SOP MBKM - 2021.txt"
+A  "logs/phase6_sop/20_Panduan Skripsi 2017-rev2.txt"
+A  "logs/phase6_sop/21_SOP Proposal dan Skripsi - 2021-rev2.txt"
+A  "logs/phase6_sop/22_Diagram - SOP Proposal dan Skripsi - 2021-rev1.txt"
+A  "logs/phase6_sop/23_Syarat Perubahan Data Pokok Mahasiswa di SIMAK.txt"
+A  "logs/phase6_sop/24_PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.txt"
+A  "logs/phase6_sop/25_Diagram - SOP KP - 2021.txt"
+A  "logs/phase6_sop/26_SURAT PERNYATAAN Telat Pembayaran UKT.txt"
+A  "logs/phase6_sop/27_Panduan Skripsi 2017-rev2.txt"
+A  "logs/phase6_sop/28_FORMAT Permohonan pindah kampus dari indralaya ke palembang.txt"
+A  "logs/phase6_sop/29_PENURUNAN UKT..txt"
+A  "logs/phase6_sop/30_Pernyataan komitmen lulus SULIET.txt"
+A  "logs/phase6_sop/31_PINDAH UNIVERSITAS.txt"
+A  "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt"
+A  "logs/phase6_sop/33_SOP KP - 2021-rev2.txt"
+A  "logs/phase6_sop/36_SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.txt"
+A  "logs/phase6_sop/37_SURAT PERNYATAAN PINDAH KAMPUS 2024.txt"
+A  "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_ansi_derivative.txt"
+A  "logs/phase6_sop/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI_legacy_utf16_derivative.txt"
+A  "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_ansi_derivative.txt"
+A  "logs/phase6_sop/Lampiran - SOP Proposal dan Skripsi - 2021-rev2_legacy_utf16_derivative.txt"
+A  logs/phase6_sop/archive_manifest.json
+A  logs/phase6_sop/audit_integrity.json
+A  logs/phase6_sop/extract.py
+A  logs/phase6_sop/extract_original_logo.py
+A  "logs/phase6_sop/extracted/SOP Jur TI/ALUR PINDAH KELAS.jpeg"
+A  "logs/phase6_sop/extracted/SOP Jur TI/FORM KONVERSI MATA KULIAH.doc"
+A  "logs/phase6_sop/extracted/SOP Jur TI/FORM PENGUNDURAN DIRI MAHASISWA.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/FORMAT Permohonan pindah kampus dari indralaya ke palembang.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/Form Mahasiswa STOP OUT.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/PENGUMUMAN PERSYARATAN PINDAH KAMPUS 2024.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/PENURUNAN UKT..docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/PERMOHONAN PINDAH KAMPUS.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/PINDAH UNIVERSITAS.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/Pernyataan komitmen lulus SULIET.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Diagram - SOP KP - 2021.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/FORM NILAI KERJA PRAKTIK.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/Lampiran - SOP KP - 2021-rev2.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP KP/SOP KP - 2021-rev2.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Diagram - SOP MBKM - 2021.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/Lampiran - SOP MBKM - 2021.doc"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP MBKM/SOP MBKM - 2021.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/BERKAS PENURUNAN UKT..docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Draft Surat Pernyataan kebenaran dokumen keringanan UKT (3).docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP PENURUNAN UKT/Surat Permohonan (2).docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Diagram - SOP Proposal dan Skripsi - rev4.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/FORM PERPANJANGAN SK PEMBIMBING SKRIPSI.doc"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Lampiran - SOP Proposal dan Skripsi - rev4.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/SOP Proposal dan Skripsi - rev4.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/Topik Penelitian Dosen Teknik Informatika.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Diagram - SOP Proposal dan Skripsi - 2021-rev1.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Lampiran - SOP Proposal dan Skripsi - 2021-rev2.doc"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/SOP Proposal dan Skripsi - 2021-rev2.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENGUNDURAN DIRI.doc"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SURAT PENYATAAN PINDAH DAN MENGUNDURKAN DIRI.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERMOHONAN Pembukaan Pembayaran UKT.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN PINDAH KAMPUS 2024.pdf"
+A  "logs/phase6_sop/extracted/SOP Jur TI/SURAT PERNYATAAN Telat Pembayaran UKT.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/Surat Permohonan Penurunan UKT.docx"
+A  "logs/phase6_sop/extracted/SOP Jur TI/Syarat Perubahan Data Pokok Mahasiswa di SIMAK.pdf"
+A  logs/phase6_sop/finalize_audit.py
+A  logs/phase6_sop/guide_media/contact.png
+A  logs/phase6_sop/guide_media/image28.png
+A  logs/phase6_sop/guide_media/image55.png
+A  logs/phase6_sop/inspect_details.py
+A  logs/phase6_sop/legacy_extract.py
+A  logs/phase6_sop/legacy_extract_ansi.py
+A  "logs/phase6_sop/logo_candidates/0_Form Mahasiswa STOP OUT_image2.png"
+A  "logs/phase6_sop/logo_candidates/10_Lampiran - SOP Proposal dan Skripsi - rev4_image2.png"
+A  "logs/phase6_sop/logo_candidates/11_Lampiran - SOP Proposal dan Skripsi - rev4_image1.png"
+A  "logs/phase6_sop/logo_candidates/12_Lampiran - SOP Proposal dan Skripsi - rev4_image4.png"
+A  "logs/phase6_sop/logo_candidates/13_Panduan Skripsi 2017-rev2_p1_Im1.png"
+A  "logs/phase6_sop/logo_candidates/14_Panduan Skripsi 2017-rev2_p2_Im1.png"
+A  "logs/phase6_sop/logo_candidates/15_Panduan Skripsi 2017-rev2_p3_Im1.png"
+A  "logs/phase6_sop/logo_candidates/16_Panduan Skripsi 2017-rev2_p4_Im1.png"
+A  "logs/phase6_sop/logo_candidates/17_Panduan Skripsi 2017-rev2_p5_Im1.png"
+A  "logs/phase6_sop/logo_candidates/18_Panduan Skripsi 2017-rev2_p6_Im1.png"
+A  "logs/phase6_sop/logo_candidates/19_Panduan Skripsi 2017-rev2_p7_Im1.png"
+A  "logs/phase6_sop/logo_candidates/1_Form Mahasiswa STOP OUT_image3.png"
+A  "logs/phase6_sop/logo_candidates/20_Panduan Skripsi 2017-rev2_p8_Im1.png"
+A  "logs/phase6_sop/logo_candidates/21_Panduan Skripsi 2017-rev2_p9_Im1.png"
+A  "logs/phase6_sop/logo_candidates/22_Panduan Skripsi 2017-rev2_p10_Im1.png"
+A  "logs/phase6_sop/logo_candidates/23_Panduan Skripsi 2017-rev2_p11_Im1.png"
+A  "logs/phase6_sop/logo_candidates/24_Panduan Skripsi 2017-rev2_p12_Im1.png"
+A  "logs/phase6_sop/logo_candidates/25_Panduan Skripsi 2017-rev2_p13_Im1.png"
+A  "logs/phase6_sop/logo_candidates/26_Panduan Skripsi 2017-rev2_p14_Im1.png"
+A  "logs/phase6_sop/logo_candidates/27_Panduan Skripsi 2017-rev2_p15_Im1.png"
+A  "logs/phase6_sop/logo_candidates/28_Panduan Skripsi 2017-rev2_p16_Im1.png"
+A  "logs/phase6_sop/logo_candidates/29_Panduan Skripsi 2017-rev2_p17_Im1.png"
+A  "logs/phase6_sop/logo_candidates/2_Form Mahasiswa STOP OUT_image1.png"
+A  "logs/phase6_sop/logo_candidates/30_Panduan Skripsi 2017-rev2_p18_Im1.png"
+A  "logs/phase6_sop/logo_candidates/31_Panduan Skripsi 2017-rev2_p19_Im1.png"
+A  "logs/phase6_sop/logo_candidates/32_Panduan Skripsi 2017-rev2_p19_Im2.jpg"
+A  "logs/phase6_sop/logo_candidates/33_Panduan Skripsi 2017-rev2_p20_Im1.png"
+A  "logs/phase6_sop/logo_candidates/34_Panduan Skripsi 2017-rev2_p21_Im1.png"
+A  "logs/phase6_sop/logo_candidates/35_Panduan Skripsi 2017-rev2_p22_Im1.png"
+A  "logs/phase6_sop/logo_candidates/36_Panduan Skripsi 2017-rev2_p23_Im1.png"
+A  "logs/phase6_sop/logo_candidates/37_Panduan Skripsi 2017-rev2_p24_Im1.png"
+A  "logs/phase6_sop/logo_candidates/38_Panduan Skripsi 2017-rev2_p25_Im1.png"
+A  "logs/phase6_sop/logo_candidates/39_Panduan Skripsi 2017-rev2_p26_Im1.png"
+A  "logs/phase6_sop/logo_candidates/3_PENURUNAN UKT._image1.png"
+A  "logs/phase6_sop/logo_candidates/40_Panduan Skripsi 2017-rev2_p27_Im1.png"
+A  "logs/phase6_sop/logo_candidates/41_Panduan Skripsi 2017-rev2_p28_Im1.png"
+A  "logs/phase6_sop/logo_candidates/42_Panduan Skripsi 2017-rev2_p29_Im1.png"
+A  "logs/phase6_sop/logo_candidates/43_Panduan Skripsi 2017-rev2_p30_Im1.png"
+A  "logs/phase6_sop/logo_candidates/44_Panduan Skripsi 2017-rev2_p31_Im1.png"
+A  "logs/phase6_sop/logo_candidates/45_Panduan Skripsi 2017-rev2_p32_Im1.png"
+A  "logs/phase6_sop/logo_candidates/46_Panduan Skripsi 2017-rev2_p33_Im1.png"
+A  "logs/phase6_sop/logo_candidates/47_Panduan Skripsi 2017-rev2_p34_Im1.png"
+A  "logs/phase6_sop/logo_candidates/48_Panduan Skripsi 2017-rev2_p35_Im1.png"
+A  "logs/phase6_sop/logo_candidates/49_Panduan Skripsi 2017-rev2_p36_Im1.png"
+A  "logs/phase6_sop/logo_candidates/4_FORM NILAI KERJA PRAKTIK_image1.jpg"
+A  "logs/phase6_sop/logo_candidates/50_Panduan Skripsi 2017-rev2_p37_Im1.png"
+A  "logs/phase6_sop/logo_candidates/51_Panduan Skripsi 2017-rev2_p38_Im1.png"
+A  "logs/phase6_sop/logo_candidates/52_Panduan Skripsi 2017-rev2_p39_Im1.png"
+A  "logs/phase6_sop/logo_candidates/53_Panduan Skripsi 2017-rev2_p40_Im1.png"
+A  "logs/phase6_sop/logo_candidates/54_Panduan Skripsi 2017-rev2_p41_Im1.png"
+A  "logs/phase6_sop/logo_candidates/55_Panduan Skripsi 2017-rev2_p42_Im1.png"
+A  "logs/phase6_sop/logo_candidates/56_Panduan Skripsi 2017-rev2_p43_Im1.png"
+A  "logs/phase6_sop/logo_candidates/57_Panduan Skripsi 2017-rev2_p44_Im1.png"
+A  "logs/phase6_sop/logo_candidates/58_Panduan Skripsi 2017-rev2_p45_Im1.png"
+A  "logs/phase6_sop/logo_candidates/59_Panduan Skripsi 2017-rev2_p46_Im1.png"
+A  "logs/phase6_sop/logo_candidates/5_Lampiran - SOP KP - 2021-rev2_image2.png"
+A  "logs/phase6_sop/logo_candidates/60_Panduan Skripsi 2017-rev2_p47_Im1.png"
+A  "logs/phase6_sop/logo_candidates/61_Panduan Skripsi 2017-rev2_p47_Im2.jpg"
+A  "logs/phase6_sop/logo_candidates/62_Panduan Skripsi 2017-rev2_p48_Im1.png"
+A  "logs/phase6_sop/logo_candidates/63_Panduan Skripsi 2017-rev2_p49_Im1.png"
+A  "logs/phase6_sop/logo_candidates/64_Panduan Skripsi 2017-rev2_p50_Im1.png"
+A  "logs/phase6_sop/logo_candidates/65_Panduan Skripsi 2017-rev2_p51_Im1.png"
+A  "logs/phase6_sop/logo_candidates/66_Panduan Skripsi 2017-rev2_p52_Im1.png"
+A  "logs/phase6_sop/logo_candidates/67_Panduan Skripsi 2017-rev2_p53_Im1.png"
+A  "logs/phase6_sop/logo_candidates/68_Panduan Skripsi 2017-rev2_p54_Im1.png"
+A  "logs/phase6_sop/logo_candidates/69_Panduan Skripsi 2017-rev2_p55_Im1.png"
+A  "logs/phase6_sop/logo_candidates/6_Lampiran - SOP KP - 2021-rev2_image1.png"
+A  "logs/phase6_sop/logo_candidates/70_Panduan Skripsi 2017-rev2_p56_Im1.png"
+A  "logs/phase6_sop/logo_candidates/71_Panduan Skripsi 2017-rev2_p57_Im1.png"
+A  "logs/phase6_sop/logo_candidates/72_Panduan Skripsi 2017-rev2_p58_Im1.png"
+A  "logs/phase6_sop/logo_candidates/73_Panduan Skripsi 2017-rev2_p59_Im1.png"
+A  "logs/phase6_sop/logo_candidates/74_Panduan Skripsi 2017-rev2_p60_Im1.png"
+A  "logs/phase6_sop/logo_candidates/75_Panduan Skripsi 2017-rev2_p61_Im1.png"
+A  "logs/phase6_sop/logo_candidates/76_Panduan Skripsi 2017-rev2_p62_Im1.png"
+A  "logs/phase6_sop/logo_candidates/77_Panduan Skripsi 2017-rev2_p63_Im1.png"
+A  "logs/phase6_sop/logo_candidates/78_Panduan Skripsi 2017-rev2_p64_Im1.png"
+A  "logs/phase6_sop/logo_candidates/79_SOP Proposal dan Skripsi - rev4_p1_Im1.png"
+A  "logs/phase6_sop/logo_candidates/7_BERKAS PENURUNAN UKT._image1.png"
+A  "logs/phase6_sop/logo_candidates/80_SOP Proposal dan Skripsi - rev4_p2_Im1.png"
+A  "logs/phase6_sop/logo_candidates/81_SOP Proposal dan Skripsi - rev4_p3_Im1.png"
+A  "logs/phase6_sop/logo_candidates/82_SOP Proposal dan Skripsi - rev4_p4_Im1.png"
+A  "logs/phase6_sop/logo_candidates/83_SOP Proposal dan Skripsi - rev4_p5_Im1.png"
+A  "logs/phase6_sop/logo_candidates/84_SOP Proposal dan Skripsi - rev4_p6_Im1.png"
+A  "logs/phase6_sop/logo_candidates/85_SOP Proposal dan Skripsi - rev4_p7_Im1.png"
+A  "logs/phase6_sop/logo_candidates/86_SOP Proposal dan Skripsi - rev4_p8_Im1.png"
+A  "logs/phase6_sop/logo_candidates/87_SOP Proposal dan Skripsi - rev4_p9_Im1.png"
+A  "logs/phase6_sop/logo_candidates/88_SOP Proposal dan Skripsi - rev4_p10_Im1.png"
+A  "logs/phase6_sop/logo_candidates/89_SOP Proposal dan Skripsi - rev4_p11_Im1.png"
+A  "logs/phase6_sop/logo_candidates/8_Panduan Skripsi 2017-rev2_image55.png"
+A  "logs/phase6_sop/logo_candidates/90_SOP Proposal dan Skripsi - rev4_p12_Im1.png"
+A  "logs/phase6_sop/logo_candidates/91_SOP Proposal dan Skripsi - rev4_p13_Im1.png"
+A  "logs/phase6_sop/logo_candidates/92_SOP Proposal dan Skripsi - rev4_p14_Im1.png"
+A  "logs/phase6_sop/logo_candidates/93_SOP Proposal dan Skripsi - rev4_p15_Im1.png"
+A  "logs/phase6_sop/logo_candidates/9_Panduan Skripsi 2017-rev2_image28.png"
+A  logs/phase6_sop/logo_candidates/UNSRI_cover_Panduan2017_page47_Im2_original.jpg
+A  logs/phase6_sop/logo_candidates/inventory.json
+A  logs/phase6_sop/logo_candidates/selected_logo_provenance.json
+A  logs/phase6_sop/logo_inventory.py
+A  logs/phase6_sop/manuscript_text.txt
+A  logs/phase6_sop/manuscript_word_document.xml
+A  logs/phase6_sop/manuscript_word_settings.xml
+A  logs/phase6_sop/manuscript_word_styles.xml
+A  logs/phase6_sop/manuscript_xml_summary.json
+A  logs/phase6_sop/polish_report.py
+A  logs/phase6_sop/requirements_counts.json
+A  logs/phase6_sop/verify_audit.py
+A  logs/phase6_sop/verify_logo.py
+A  logs/phase6_sop/write_audit.py
+A  logs/phase6_sop_research.md
+A  logs/phase6_verification.json
+A  logs/phase6_verify.py
+A  logs/phase6_word_owned_pid.txt
+A  logs/phase6r_add_appendix_list.py
+A  logs/phase6r_added_sources.json
+A  logs/phase6r_after_manual_review_state.json
+A  logs/phase6r_appendix_list.json
+A  logs/phase6r_appendix_locale_fix.json
+A  logs/phase6r_apply_content.py
+A  logs/phase6r_apply_visual_repairs.py
+A  logs/phase6r_audit_batch_transition.json
+A  logs/phase6r_audit_immutable_history_reuse.json
+A  logs/phase6r_baseline.docx
+A  logs/phase6r_baseline_blocks.json
+A  logs/phase6r_baseline_text.txt
+A  logs/phase6r_before_appendix_locale_fix.docx
+A  logs/phase6r_before_outline_recognition.docx
+A  logs/phase6r_before_visual_repairs.docx
+A  logs/phase6r_bibliography_space_repair.docx
+A  logs/phase6r_bibliography_space_repair.json
+A  logs/phase6r_build_canonical_diagrams.py
+A  logs/phase6r_changes.json
+A  logs/phase6r_chapter_link_candidate.docx
+A  logs/phase6r_chapter_link_candidate_native.json
+A  logs/phase6r_chapter_link_ordered_candidate.docx
+A  logs/phase6r_chapter_link_ordered_candidate_native.json
+A  logs/phase6r_close_current_status_docs.py
+A  logs/phase6r_continuation_added_input.json
+A  logs/phase6r_continuation_before.docx
+A  logs/phase6r_continuation_graph_query.json
+A  logs/phase6r_continuation_list_snapshot.json
+A  logs/phase6r_continuation_post_word_validation.json
+A  logs/phase6r_continuation_post_word_validation.py
+A  logs/phase6r_continuation_preflight.json
+A  logs/phase6r_continuation_preflight.py
+A  logs/phase6r_continuation_primary_review.md
+A  logs/phase6r_continuation_static_validation.json
+A  logs/phase6r_continuation_static_validation.py
+A  logs/phase6r_continue_word_cleanup.json
+A  logs/phase6r_continue_word_error.json
+A  logs/phase6r_continue_word_export.ps1
+A  logs/phase6r_continue_word_hash_lock_error.json
+A  logs/phase6r_continue_word_owned_process.json
+A  logs/phase6r_continue_word_progress.txt
+A  logs/phase6r_continue_word_render.json
+A  logs/phase6r_correct_crlf_check.py
+A  logs/phase6r_correct_empty_list_guard.py
+A  logs/phase6r_crlf_whitespace_note.md
+A  logs/phase6r_diagram_archive_integrity.json
+A  logs/phase6r_diagram_content_independent.md
+A  logs/phase6r_diagram_insertion.json
+A  logs/phase6r_diagram_validation.json
+A  logs/phase6r_diagram_validation.md
+A  logs/phase6r_diff_after_manual_review.patch
+A  logs/phase6r_drive_cache_note.md
+A  logs/phase6r_figure_audit.json
+A  logs/phase6r_final_diagram_hashes.json
+A  logs/phase6r_final_diagram_hashes.py
+A  logs/phase6r_final_git_diff.patch
+A  logs/phase6r_final_state.json
+A  logs/phase6r_finalize_blocked.py
+A  logs/phase6r_finalize_v2_audit.py
+A  logs/phase6r_fit_diagram_labels.py
+A  logs/phase6r_fix_appendix_locale.py
+A  logs/phase6r_gate_and_stage.py
+A  logs/phase6r_git_byte_preservation.md
+A  logs/phase6r_git_status_after_manual_review.txt
+A  logs/phase6r_git_status_final.txt
+A  logs/phase6r_git_status_two_versions.txt
+A  logs/phase6r_git_status_v2_final.txt
+A  logs/phase6r_git_status_v3_pending.txt
+A  logs/phase6r_github_live_metadata.json
+A  logs/phase6r_github_precommit_audit.json
+A  logs/phase6r_github_precommit_audit.md
+A  logs/phase6r_github_precommit_audit.py
+A  logs/phase6r_github_precommit_audit_initial_candidates.json
+A  logs/phase6r_graph_query.json
+A  logs/phase6r_heading1_candidate_validation.json
+A  logs/phase6r_heading1_numbering_candidate.docx
+A  logs/phase6r_heading1_numbering_candidate_native.json
+A  logs/phase6r_historical_whitespace_preservation.json
+A  logs/phase6r_insert_canonical_diagrams.py
+A  logs/phase6r_inspect_final_diff.py
+A  logs/phase6r_isolated_chapter_style_candidate.docx
+A  logs/phase6r_isolated_chapter_style_candidate_native.json
+A  logs/phase6r_manual_pdf_qa.json
+A  logs/phase6r_manual_pdf_text.txt
+A  logs/phase6r_manual_word_export.pdf
+A  logs/phase6r_manual_word_export_v2.pdf
+A  logs/phase6r_manual_word_export_v3.pdf
+A  logs/phase6r_manuscript_text.txt
+A  logs/phase6r_manuscript_variants.json
+A  logs/phase6r_manuscript_variants.md
+A  logs/phase6r_native_pagination.json
+A  logs/phase6r_native_pagination_owned.json
+A  logs/phase6r_native_pagination_progress.txt
+A  logs/phase6r_native_pagination_v2.json
+A  logs/phase6r_native_pagination_v2_owned.json
+A  logs/phase6r_native_pagination_v2_progress.txt
+A  logs/phase6r_optimize_audit_batch.py
+A  logs/phase6r_outline_native_readback.json
+A  logs/phase6r_outline_recognition_fix.json
+A  logs/phase6r_page_number_native_api.json
+A  logs/phase6r_partial_post_word_verification.json
+A  logs/phase6r_pre_word_verification.json
+A  logs/phase6r_precommit_delta_audit.json
+A  logs/phase6r_preconditions.json
+A  logs/phase6r_prepare_v3_local_repairs.py
+A  logs/phase6r_preserve_hash_bound_git_bytes.py
+A  logs/phase6r_preserve_historical_eof_evidence.py
+A  logs/phase6r_preserve_restore.py
+A  logs/phase6r_preserve_two_versions.py
+A  logs/phase6r_previous_recovery_report.md
+A  logs/phase6r_proposed_files.json
+A  logs/phase6r_record_continuation_state.py
+A  logs/phase6r_recovery_report_before_pdf_review.md
+A  logs/phase6r_recovery_report_before_v2_qa.md
+A  logs/phase6r_recovery_report_before_v3_final_qa.md
+A  logs/phase6r_recovery_report_before_v3_repairs.md
+A  logs/phase6r_reference_review.md
+A  logs/phase6r_refresh_export_word.ps1
+A  logs/phase6r_refresh_native_pagination.ps1
+A  logs/phase6r_refresh_native_pagination_v2.ps1
+A  logs/phase6r_release_hashes.json
+A  logs/phase6r_release_verification.json
+A  logs/phase6r_release_verification_initial_crlf.json
+A  logs/phase6r_render_manual_pdf.py
+A  logs/phase6r_render_pages.py
+A  logs/phase6r_render_v2_pdf.py
+A  logs/phase6r_repair_boundary_space.py
+A  logs/phase6r_resolve_secret_false_positives.py
+A  logs/phase6r_reuse_verified_history_audit.py
+A  logs/phase6r_review_secret_candidates.py
+A  logs/phase6r_secret_candidate_review_redacted.json
+A  logs/phase6r_secret_false_positive_review.json
+AM logs/phase6r_staged_whitespace_applicable.txt
+AM logs/phase6r_staged_whitespace_full.txt
+A  logs/phase6r_staged_whitespace_initial_historical_eof.txt
+A  logs/phase6r_status_before_commit.txt
+A  logs/phase6r_style_diff.json
+A  logs/phase6r_test_chapter_style_link.ps1
+A  logs/phase6r_test_chapter_style_link.py
+A  logs/phase6r_test_chapter_style_link_ordered.ps1
+A  logs/phase6r_test_chapter_style_link_ordered.py
+A  logs/phase6r_test_heading1_numbering.ps1
+A  logs/phase6r_test_heading1_numbering.py
+A  logs/phase6r_test_isolated_chapter_style.ps1
+A  logs/phase6r_test_isolated_chapter_style.py
+A  logs/phase6r_tracked_text_diff_before_commit.patch
+A  logs/phase6r_update_after_manual_review.py
+A  logs/phase6r_update_progress.py
+A  logs/phase6r_v2_final_diff.patch
+A  logs/phase6r_v2_final_diff_stat.txt
+A  logs/phase6r_v2_git_verification.json
+A  logs/phase6r_v2_local_numbering_review.md
+A  logs/phase6r_v2_pdf_qa.json
+A  logs/phase6r_v2_pdf_text.txt
+A  logs/phase6r_v2_validation.json
+A  logs/phase6r_v3_appendix_entry_verification.json
+A  logs/phase6r_v3_appendix_local_review.md
+A  logs/phase6r_v3_before_local_repairs.docx
+A  logs/phase6r_v3_correct_manual_save_checker.py
+A  logs/phase6r_v3_docs_diff.patch
+A  logs/phase6r_v3_export_blocked.json
+A  logs/phase6r_v3_extra_space.json
+A  logs/phase6r_v3_final_native.json
+A  logs/phase6r_v3_final_native_error.json
+A  logs/phase6r_v3_final_native_refresh.ps1
+A  logs/phase6r_v3_final_word_owned_process.json
+A  logs/phase6r_v3_final_word_progress.txt
+A  logs/phase6r_v3_finalize_release.py
+A  logs/phase6r_v3_finish_candidate.py
+A  logs/phase6r_v3_git_verification.json
+A  logs/phase6r_v3_graph_query.json
+A  logs/phase6r_v3_local_candidate.docx
+A  logs/phase6r_v3_local_repairs.json
+A  logs/phase6r_v3_manual_save_field_diff.json
+A  logs/phase6r_v3_manual_save_field_diff.py
+A  logs/phase6r_v3_manual_save_integrity.json
+A  logs/phase6r_v3_manual_save_integrity.py
+A  logs/phase6r_v3_manual_save_integrity_initial_serialization.json
+A  logs/phase6r_v3_manual_save_normalization_note.md
+A  logs/phase6r_v3_native_candidate.json
+A  logs/phase6r_v3_native_field_normalization.json
+A  logs/phase6r_v3_native_field_normalization.py
+A  logs/phase6r_v3_native_refresh.ps1
+A  logs/phase6r_v3_pdf_qa.json
+A  logs/phase6r_v3_pdf_text.txt
+A  logs/phase6r_v3_prepare_visual_pairs.py
+A  logs/phase6r_v3_record_pending.py
+A  logs/phase6r_v3_render_and_compare.py
+A  logs/phase6r_v3_scope_validation.json
+A  logs/phase6r_v3_scope_validation_initial_serialization.json
+A  logs/phase6r_v3_status_before_release.txt
+A  logs/phase6r_v3_validate_and_apply.py
+A  logs/phase6r_v3_validation_serialization_note.md
+A  logs/phase6r_v3_visual_pairs.json
+A  logs/phase6r_v3_word_owned_process.json
+A  logs/phase6r_v3_word_progress.txt
+A  logs/phase6r_validate_heading1_candidate.py
+A  logs/phase6r_validate_v2.py
+A  logs/phase6r_verification.json
+A  logs/phase6r_verify.py
+A  logs/phase6r_verify_partial.py
+A  logs/phase6r_verify_post_word.py
+A  logs/phase6r_verify_release.py
+A  logs/phase6r_verify_v2_final_state.py
+A  logs/phase6r_verify_visual_repairs.py
+A  logs/phase6r_visual_repairs.json
+A  logs/phase6r_visual_repairs_validation.json
+A  logs/phase6r_word_activation_diagnostic.json
+A  logs/phase6r_word_error.json
+A  logs/phase6r_word_export_blocked.json
+A  logs/phase6r_word_interrupted_attempt.json
+A  logs/phase6r_word_owned_process.json
+A  logs/phase6r_word_progress.txt
+A  logs/phase6r_word_serialization_diagnostic.json
+A  logs/phase6r_word_serialization_diagnostic.py
+A  release/RELEASE_MANIFEST.json
+A  release/SKRIPSI_SIDANG_CANDIDATE.docx
+A  release/SKRIPSI_SIDANG_CANDIDATE.pdf
+A  results/phase6/reference_inventory.csv
+A  results/phase6/reference_verified_a.json
+A  results/phase6/reference_verified_b.json
+A  results/phase6/sop_requirements.csv
+A  semua_gambar_skripsi.zip
+A  working/SKRIPSI_MASTER_NUMBERED_WORKING.docx
+M  working/SKRIPSI_MASTER_WORKING.docx

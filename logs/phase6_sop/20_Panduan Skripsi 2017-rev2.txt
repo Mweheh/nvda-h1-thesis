@@ -1,0 +1,1104 @@
+P1:  PANDUAN PENULISAN SKRIPSI 
+P2:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P3:   
+P4: BAB I 
+P5: PENDAHULUAN 
+P6: Setiap mahasiswa dituntut mampu untuk menyusun karya ilmiah hasil penelitian dengan benar dalam bentuk skripsi. Untuk maksud tersebut mahasiswa  perlu mendapatkan petunjuk cara penyusunan karya ilmiah dengan benar,  sehingga dapat menghasilkan tulisan ilmiah yang baik, efektif, dan efisien. 
+P7: Skripsi merupakan kegiatan belajar yang mengarahkan mahasiswa dalam  meningkatkan kemampuan mengintegrasikan pengalaman belajar dan  keterampilan yang diperoleh untuk menyelesaikan permasalahan secara  mendalam. Penulisan skripsi ditujukan juga untuk memberikan peluang kepada  mahasiswa dalam melatih diri, mengemukakan pendapat dan memecahkan  masalah secara mandiri dan ilmiah. 
+P8: Pada jurusan Teknik Informatika di Fakultas Ilmu Komputer, skripsi  merupakan salah satu syarat yang harus diselesaikan oleh mahasiswa untuk  memperoleh gelar sarjana. Untuk menyelesaikan skripsi ini, mahasiswa dibantu  oleh dosen pembimbing. 
+P9: Untuk memudahkan dalam membimbing dan membantu mahasiswa  menyelesaikan skripsi, serta agar adanya keseragaman format penulisan dalam  menyelesaikan skripsi tersebut maka diterbitkanlah pedoman penyusunan usulan  penelitian dan skripsi yang berlaku di jurusan Teknik Informatika Fakultas Ilmu  Komputer .  
+P10: Penerbitan pedoman penyusunan usulan penelitian dan skripsi ini selain  diperuntukkan bagi mahasiswa jurusan Teknik Informatika juga diperuntukkan  bagi dosen pembimbing, sehingga diharapkan dapat mencegah timbulnya  perbedaan pendapat dalam membimbing dan mengarahkan mahasiswa  menyelesaikan skripsi . 
+P11: Secara garis besar isi buku pedoman format penyusunan skripsi antara lain  sebagai berikut : 
+P12: 1. Pendahuluan 
+P13: 2. Ketentuan penyusunan Skripsi 
+P14: 3. Tata cara penulisan
+P15: 1 
+P16: Fakultas Ilmu Komputer U N S R I    
+P17:  PANDUAN PENULISAN SKRIPSI 
+P18:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P19:   
+P20: 4. Usulan penelitian 
+P21: 5. Kerangka skripsi dan  
+P22: 6. Lampiran – lampiran yang memuat contoh-contoh.  
+P23: Selain hal tersebut di atas dalam buku pedoman ini, dicantumkan juga  semua ketentuan-ketentuan yang harus dipatuhi oleh mahasiswa yang akan  menyelesaikan skripsi, mulai dari ketentuan akademik maupun ketentuan  administrasi, ketentuan pembuatan usulan penelitian, laporan skripsi, ketentuan  penulisan, ketentuan pembimbing dan ketentuan ujian komprehensif. 
+P24: 2 
+P25: Fakultas Ilmu Komputer U N S R I    
+P26:  PANDUAN PENULISAN SKRIPSI 
+P27:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P28:   
+P29: BAB II 
+P30: KETENTUAN PENYUSUNAN  
+P31: SKRIPSI 
+P32: 2.1 Pengertian Skripsi 
+P33: Skripsi adalah tulisan ilmiah yang disusun dengan seksama oleh  mahasiswa program sarjana (S1) sebagai hasil penelitian yang berkaitan  dengan masalah bidang ilmu yang relevan dengan jurusan atau program studi  masing-masing, dan telah diujikan dan direvisi sesuai dengan saran-saran yang  diberikan pada saat ujian skripsi berlangsung. Skripsi merupakan bentuk karya  ilmiah mahasiswa sebagai salah satu syarat untuk penyelesaian perkuliahan di  Fakultas Ilmu Komputer Universitas Sriwijaya. Jurusan Teknik Informatika  pada khususnya, mensyaratkan hasil akhir dari skripsi adalah sebuah  produk perangkat lunak yang merupakan implementasi dari teori yang telah  dibahas pada skripsi.  
+P34: Mahasiswa yang akan menyusun skripsi mengajukan permohonan  apabila telah memenuhi persyaratan akademik dan persyaratan administrasi. 
+P35: 2.1 Persyaratan Akademik 
+P36: a. Jumlah SKS yang telah ditempuh minimum 120 sks 
+P37: b. Tidak memiliki nilai E. 
+P38: 2.2 Persyaratan Administratif 
+P39: a. Memiliki kartu hasil studi (dari semester satu sampai terakhir) yang sudah  disahkan oleh Dekan Fakultas Ilmu Komputer atau Daftar Kumpulan  Nilai. 
+P40: b. Terdaftar sebagai mahasiswa yang aktif dibuktikan dengan tercatatnya  mata kuliah Proposal Skripsi pada KRS (Kartu Rencana Studi) yang sudah  disahkan oleh dosen PA (Pembimbing Akademik).
+P41: 3 
+P42: Fakultas Ilmu Komputer U N S R I    
+P43:  PANDUAN PENULISAN SKRIPSI 
+P44:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P45:   
+P46: 2.3 Pembimbing Skripsi dan Batas Waktu 
+P47: a. Bagi pembimbing utama dan pembimbing pendamping memiliki jabatan  akademik minimal Asisten Ahli. 
+P48: b. Dalam pelaksanaan bimbingan, pembimbing pendamping selalu  berkonsultasi dengan pembimbing utama.  
+P49: c. Jangka waktu penyusunan skripsi maksimum 2 (dua) semester, jika  dalam jangka waktu tersebut skripsi belum dapat diselesaikan, maka  mahasiswa wajib mengajukan permohonan perpanjangan skripsi maksimum 1 kali kepada jurusan dengan diketahui dosen pembimbing,  selanjutnya mahasiswa melanjutkannya pada semester berikutnya dengan  mencatatkan mata kuliah skripsi pada KRS. 
+P50: d. Jika ternyata dalam waktu 3 (Tiga) semester, penyusunan skripsi belum  juga selesai, maka mahasiswa harus mengajukan ulang judul skripsi dan objek penelitian yang baru disertai dengan kartu konsultasi  skripsi yang terdahulu kepada jurusan. 
+P51: 2.4 Tanggung Jawab Pembimbing 
+P52: Tanggung Jawab Pembimbing Utama adalah : 
+P53: a. Mengarahkan mahasiswa dalam membangun kerangka dasar permasalahan  yang dijadikan dasar pembuatan skripsi. 
+P54: b. Membimbing mahasiswa dalam pelaksanaan skripsi 
+P55: c. Membimbing mahasiswa dalam penulisan skripsi 
+P56: Tanggung jawab pembimbing pendamping adalah :  
+P57: membantu pembimbing utama dalam melaksanakan bimbingan skripsi 
+P58: 2.5 Penetapan Pembimbing. 
+P59: a. Pembimbing utama adalah dosen tetap atau dosen luar biasa yang diangkat  berdasarkan Surat Keputusan (SK) Dekan Fakultas Ilmu Komputer  berdasarkan rekomendasi jurusan Teknik Informatika. 
+P60: b. Pembimbing pendamping adalah dosen tetap atau dosen luar biasa yang  diangkat berdasarkan Surat Keputusan (SK) Dekan Fakultas Ilmu  Komputer berdasarkan rekomendasi jurusan Teknik Informatika. 
+P61: 4 
+P62: Fakultas Ilmu Komputer U N S R I    
+P63:  PANDUAN PENULISAN SKRIPSI 
+P64:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P65:   
+P66: c. Mahasiswa tidak diizinkan mengganti dosen pembimbing kecuali atas  pertimbangan tertentu dan disetujui oleh ketua jurusan. 
+P67: 2.6 Ujian Proposal 
+P68: Tujuan diselenggarakannya ujian Proposal Skripsi adalah untuk mengoreksi  adanya kekeliruan, salah persepsi, kurang lengkap, dan konsistensi materi usulan  penelitian sekaligus menguji kesiapan mahasiswa untuk membuat implementasi  dari hasil penelitiannya. Ketentuan – ketentuan yang berlaku dalam ujian Proposal  Skripsi adalah sebagai berikut : 
+P69: a. Ujian Proposal Skripsi dihadiri oleh : 
+P70: 1. Pembimbing skripsi mahasiswa. 
+P71: 2. 2 (dua) orang penguji pendamping, yaitu ketua dan sekretaris penguji. 3. Mahasiswa bersangkutan sebagai peserta ujian. 
+P72: b. Usulan penelitian yang diajukan dalam ujian harus digandakan 4 rangkap dan diserahkan kepada pembimbing dan penguji lambat 1 (satu) minggu  sebelum pelaksanaan ujian atau diumumkan lebih lanjut. Bukti penyerah  berupa formulir penyerahan proposal skripsi (Lampiran x). 
+P73: c. Usulan penelitian yang sudah diuji dan mendapatkan catatan revisi, harus  direvisi dan mendapat persetujuan dari ketua penguji, sekretaris penguji,  dan pembimbing skripsi serta diketahui oleh Ketua Jurusan. Dengan  demikian usulan penelitian tersebut telah sah sebagai acuan penelitian dan  penyusunan Skripsi 
+P74: d. Persetujuan revisi Proposal Skripsi akan dilampirkan sebagai salah satu syarat mengikuti ujian Skripsi. 
+P75: e. Peserta ujian harus menggunakan kemeja putih lengan panjang, celana  panjang berwarna hitam (bagi laki-laki), rok dibawah lutut berwarna hitam  (bagi wanita), memakai dasi, dan menggunakan sepatu tertutup pada saat  penyajian usulan skripsi.  
+P76: f. Peserta menyediakan sendiri kelengkapan ujian (cpu, monitor, mouse,  keyboard, spidol, pena, dan lain-lain) 
+P77: g. Materi penilaian ujian adalah sebagai berikut : 
+P78: a. Sikap dan etika
+P79: 5 
+P80: Fakultas Ilmu Komputer U N S R I    
+P81:  PANDUAN PENULISAN SKRIPSI 
+P82:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P83:   
+P84: b. Materi Proposal Skripsi 
+P85: c. Format penulisan 
+P86: h. Materi Proposal Skripsi diseminarkan dalam waktu 1 jam.  
+P87: 2.9 Prosedur Penyusunan Skripsi 
+P88: a. Lulus seminar Proposal Skripsi 
+P89: b. Menyerahkan revisi  
+P90: c. Mahasiswa berkonsultasi untuk meneruskan pembuatan bab IV (empat) dan bab V (lima) 
+P91: d. Bimbingan dilaksanakan dalam bentuk tatap muka minimal 10 kali. e. Bimbingan terus dilaksanakan hingga selesai dalam bentuk laporan skripsi yang sudah ditandatangani oleh pembimbing dan selanjutnya mahasiswa  berhak untuk mengikuti ujian Komprehensif 
+P92: 2.10 Ketentuan Ujian Komprehensif 
+P93: a. Sudah menyelesaikan penulisan skripsi dan disetujui oleh pembimbing. b. Sudah menyelesaikan semua mata kuliah program S1, kecuali Skripsi. c. Sudah menyelesaikan kewajiban administrasi keuangan dengan  melampirkan bukti pembayaran. 
+P94: d. Sudah bebas dari pinjaman buku perpustakaan dengan melampirkan bukti  bebas pinjaman perpustakaan. 
+P95: e. Memiliki bukti lulus TOEFL dengan score >= 500 dari penyelenggara  yang diakui. 
+P96: f. Melampirkan bukti persetujuan revisi proposal skripsi 
+P97: g. Memiliki persentase hasil pengecekan plagiatn <= 20%. 
+P98: h. Peserta ujian harus menggunakan kemeja putih lengan panjang, celana  panjang berwarna hitam (bagi laki-laki), rok selutut/lebih berwarna hitam  (bagi wanita), memakai dasi, dan menggunakan sepatu tertutup pada saat  penyajian laporan. 
+P99: i. Skripsi yang akan diajukan dalam sidang harus digandakan (4 rangkap  jilid lakban) dan diserahkan ke penguji dan pembimbing paling lambat 3 (hari) hari sebelum pelaksanaan ujian.
+P100: 6 
+P101: Fakultas Ilmu Komputer U N S R I    
+P102:  PANDUAN PENULISAN SKRIPSI 
+P103:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P104:   
+P105: j. Peserta menyediakan sendiri kelengkapan ujian Skripsi (cpu, mouse,  keyboard, dan lain-lain) 
+P106: k. Mengikuti jadwal ujian komprehensif sesuai dengan jadwal yang telah  ditentukan jurusan. 
+P107: 7 
+P108: Fakultas Ilmu Komputer U N S R I    
+P109:  PANDUAN PENULISAN SKRIPSI 
+P110:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P111:   
+P112: BAB III 
+P113: TATA CARA PENULISAN 
+P114: 3.1 Sampul 
+P115: Sampul dibuat dari kertas Bufalo atau yang sejenis, dengan warna silver (disesuaikan dengan contoh) dan diperkuat dengan karton serta dilapisi plastik (hardcover). Sampul depan hard cover diantaranya berisikan judul skripsi, nama,  NIM, serta logo Universitas Sriwijaya yang ditulis dengan huruf timbul berwarna  hitam. Penulisan judul diatur sedemikian rupa sehingga berbentuk kerucut terbalik  (contoh pada lampiran 1). Sedangkan untuk punggung skripsi dituliskan nama,  NIM, judul skripsi, dan logo Universitas Sriwijaya (contoh pada lampiran 2). 
+P116: 3.2 Pengetikan  
+P117: Pengetikkan naskah skripsi harus menggunakan komputer dan dianjurkan  menggunakan aplikasi pengolah kata versi terakhir. 
+P118: 3.2.1 Pengetikan Naskah  
+P119: Naskah skripsi ditulis pada kertas HVS ukuran A4 80 gram hanya pada  salah satu sisi halaman saja (tidak bolak-balik). Untuk seluruh naskah digunakan  huruf yang sama kecuali untuk keperluan tertentu (misalnya untuk halaman motto  dan persembahan ). 
+P120: 3.2.2 Jenis Huruf Pengetikan  
+P121: Jenis huruf (font) yang digunakan adalah Times New Roman dengan  ukuran 12, kecuali untuk judul skripsi. 
+P122: 3.2.3 Pengetikan Kata Penting  
+P123: Penulisan kata tertentu yang dianggap penting harus dinyatakan dengan  pemberian garis bawah atau cetak tebal atau dengan cetak miring dan  penggunaannya harus konsisten. Untuk istilah-istilah asing harus menggunakan  cetak miring.
+P124: 8 
+P125: Fakultas Ilmu Komputer U N S R I    
+P126:  PANDUAN PENULISAN SKRIPSI 
+P127:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P128:   
+P129: 3.2.4 Pengetikan Bilangan 
+P130: a. Pengetikan bilangan pada pertengahan dan akhir kalimat dapat dinyatakan  dengan angka atau kata atau kalimat. Khusus bilangan pada awal kalimat  harus dinyatakan dengan kata atau kalimat yang menyatakan bilangan yang  dimaksud. 
+P131:  Contoh bilangan di tengah dan di akhir kalimat : Sektor industri meningkat  sebesar 2,5 % setahun, sedangkan sektor pertanian turun sebesar 1,6 %.  Contoh bilangan di awal kalimat: Sepuluh ton bahan baku.....................  b. Bilangan desimal ditandai dengan koma, bukan dengan titik. Misalnya 3,5 ton  tidak boleh ditulis 3.5 ton.  
+P132: c. Satuan dinyatakan dengan singkatan resmi yang berlaku tanpa titik di  belakangnya, misalnya : kg, gr, m, cm, cm3 dan lainnya. 
+P133: 3.2.5 Jarak Baris (Spasi) 
+P134: Spasi pengetikkan secara umum 2 spasi ; kecuali sampul (cover), halaman  pengesahan, abstrak, daftar isi, daftar tabel, daftar gambar, judul tabel, judul  gambar, daftar pustaka, dan catatan kaki (foot note) menggunakan jarak 1 spasi  atau menyesuaikan (dapat dilihat pada contoh lampiran). 
+P135: 3.2.6 Batas Tepi  
+P136: Batas-batas pengetikan diukur dari tepi kertas sebelah atas, bawah, kanan,  dan kiri sebagai berikut : 
+P137: a. Dari batas atas : 4 cm 
+P138: b. Dari batas bawah : 3 cm  
+P139: c. Dari batas kiri : 4 cm  
+P140: d. Dari batas kanan : 3 cm 
+P141: 9 
+P142: Fakultas Ilmu Komputer U N S R I    
+P143:  PANDUAN PENULISAN SKRIPSI 
+P144:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P145:   
+P146: 3.2.7 Pengisian Ruang Baris  
+P147: Ruangan dalam setiap baris yang terdapat pada halaman naskah harus diisi  penuh dengan menggunakan full justified (rata kiri-kanan). Pengetikkan dimulai  dari batas kiri sampai batas kanan pengetikan. Jangan sampai terdapat ruangan  kosong, kecuali jika akan mulai dengan alenia baru, penulisan persamaan,  gambar, judul sub bab, sub dari sub bab dan seterusnya. 
+P148: 3.2.8 Alenia Baru, Nomor, dan Judul  
+P149: Pengetikkan alenia baru dimulai dari ketikkan ke-7 dari batas tepi kiri.  Sedangkan untuk pengetikkan nomor bab, sub bab, sub sub bab dan seterusnya  disesuaikan dengan urutan babnya. 
+P150: 3.3 Penomoran Halaman  
+P151: a. Nomor halaman bagian muka skripsi (halaman judul dalam, halaman  pengesahan, halaman persembahan, halaman daftar isi, halaman daftar tabel,  dst) ditulis dengan angka huruf i, ii, iii, dan seterusnya yang ditulis di tengah  (center) di bagian bawah (1,5 cm dari batas bawah).  
+P152: b. Untuk penomoran halaman pada BAB I dan seterusnya menggunakan  penomoran menggunakan angka Romawi dan Arab yang ditulis di sudut  kanan atas (3 cm dari batas kanan dan 1,5 cm dari batas atas) dengan  penomoran baru pada setiap awal bab. Contoh : Untuk bab I ; I-1, I-2, I 
+P153: 3,…untuk bab II; II-1,II-2,II-3,…untuk bab III, III-1,III-2,III-3, dan  seterusnya.  
+P154: c. Pada setiap awal bab nomor halaman diletakkan di bagian bawah dan berada  di tengah-tengah (1,5 cm dari batas bawah). 
+P155: 3.4 Pembuatan Rujukan 
+P156: a. Untuk penulisan di awal kalimat, tahun terbit ditulis dalam tanda kurung  seperti berikut : Menurut Ahmad (1993) …………………; sementara itu,  untuk penulisan di akhir kalimat, nama penulis dan tahun terbit keduanya  ditulis di dalam tanda kurung dan dipisahkan dengan tanda koma seperti  berikut ………….(Ahmad, 1993)
+P157: 10 
+P158: Fakultas Ilmu Komputer U N S R I    
+P159:  PANDUAN PENULISAN SKRIPSI 
+P160:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P161:   
+P162: b. Untuk rujukan yang dipublikasikan oleh lebih dari satu orang, ditulis seperti  berikut : Menurut Ahmad, Budi, dan Yati (1994) …………..………………  atau ………………(Ahmad, Budi, dan Yati 1994). Untuk publikasi dalam  bahasa Inggris kata “dan” diganti dengan “and”. 
+P163: c. Untuk rujukan yang dipublikasikan oleh lebih dari tiga orang, cukup ditulis  nama akhir penulis pertama diikuti dengan kata “et al”, seperti berikut :  menurut Ahmad et al.(1992) atau ……..(Ahmad et al.,1992). 
+P164: d. Untuk rujukan dari beberapa publikasi yang ditulis oleh satu orang yang sama  pada tahun yang berbeda dapat dituliskan seperti berikut : Menurut Ahmad  (2000 dan 2002) atau ……………..(Ahmad, 2000 dan 2002). Apabila  diterbitkan pada tahun yang sama maka tahun terbitnya dibedakan dengan  menggunakan huruf a dan b seperti berikut : menurut Ahmad (2000a dan  2000b) atau ……….. (Ahmad, 2000a dan 2000b) 
+P165: e. Apabila rujukan merupakan kutipan langsung (menggunakan kata/kalimat  yang persis sama dengan yang tercantum pada publikasinya) maka bagian  tersebut harus ditempatkan/diintegrasikan dalam paragraf biasa seperti berikut:  Ahmad(2000) menyatakan bahwa “……………………….” atau  “……………………”(Ahmad, 2000). Bila kutipan langsung tersebut berisi  lebih dari 40 kata, maka penyajiannya harus pada paragraf khusus seperti  berikut: Ahmad(2000) menyatakan bahwa: 
+P166: “……………………………………………………………………………..  ………………………………………………………………………………  ……………………………………………….”  
+P167: 3.5 Pembuatan Catatan Kaki  
+P168: a. Catatan kaki atau foot notes digunakan sebagai pengganti penulisan sumber  rujukan yang bersifat non ilmiah, seperti surat kabar, majalah populer, berita  radio, TV dan lain-lain 
+P169: b. Pada tubuh tulisan penulisannya dilakukan dengan menggunakan “nomor dan  tanda kurung superscript seperti 1), 2) dan seterusnya. Sementara itu sumber  rujukan tersebut dibuat pada bagian bawah halaman dimana rujukan tersebut 
+P170: 11 
+P171: Fakultas Ilmu Komputer U N S R I    
+P172:  PANDUAN PENULISAN SKRIPSI 
+P173:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P174:   
+P175: dikutip dengan membuat garis mendatar sebagai pembatasnya, seperti contoh  berikut :  
+P176: ………………………………………………………………………………  ………………………………………………………. 1).  
+P177: ………………………………………………………………………………… …… ………………………………….. 2). 
+P178: 1) Surat kabar “Sumatera Ekspres”, 22 November 2002 
+P179: 2) Majalah “Info Komputer” Nomor 10, Volume XII, Desember 2000,   halaman 20-22. 
+P180: 3.6 Penyajian dan Pembuatan Algoritma 
+P181: a. Algoritma merupakan tahapan singkat suatu proses pemrograman yang ditulis  menurut aturan pembuatan algoritma yang baik dan benar. 
+P182: b. Algoritma ditulis menggunakan jarak 1 (satu) spasi.  
+P183: c. Judul algoritma diawali dengan kata “Algoritma” dan diikuti dengan nomor  bab dan nomor algoritmanya (diakhiri tanda titik setelah nomor algoritma).  Contohnya sebagai berikut Algoritma II-1. yang berarti Algoritma ke-1 yang  berada di bab II. Algoritma II-2. yang berarti Algoritma ke-2 yang berada di  bab II, Algoritma III-1. yang berarti Algoritma ke-1 yang berada di bab III dan  seterusnya. Nomor dan judul algoritma dituliskan pada sisi kiri dan apabila  judul algoritma melebihi satu baris, maka penulisannya pada baris kedua  dengan jarak 1 spasi dan seterusnya, Nomor dan Judul algoritma diletakkan di  bawah algoritma yang dimaksud dengan pengetikkan dimulai dari kiri.  
+P184: d. Penulisan judul algoritma, secara umum menggunakan huruf kecil dan  menggunakan huruf kapital pada setiap huruf awal kata (kecuali kata tugas  seperti : dan, untuk, terhadap dll.)  
+P185: e. Sangat dianjurkan bahwa suatu algoritma hanya dimuat/disajikan pada satu  halaman. Namun demikian, apabila tidak memungkinkan, dapat dibuat dalam  beberapa halaman secara berurutan dengan menuliskan : “ Lanjutan algoritma  …………….” Pada halaman selanjutnya. 
+P186: 12 
+P187: Fakultas Ilmu Komputer U N S R I    
+P188:  PANDUAN PENULISAN SKRIPSI 
+P189:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P190:   
+P191: 3.7 Penyajian dan Pembuatan Tabel 
+P192: a. Tabel merupakan bagian skripsi yang berisikan data atau ringkasan data baik  yang bersifat kualitatif maupun kuantitatif. 
+P193: b. Judul tabel diawali dengan kata “Tabel” dan diikuti dengan nomor bab dan  nomor tabel (diakhiri tanda titik setelah nomor tabel). Contohnya sebagai  berikut Tabel II-1. yang berarti Tabel ke-1 yang berada di bab II. Tabel II-2.  yang berarti Tabel ke-2 yang berada di bab II, Tabel III-1. yang berarti tabel  ke-1 yang berada di bab III dan seterusnya. Nomor dan judul tabel dituliskan  pada sisi kiri dan apabila judul tabel melebihi satu baris, maka penulisannya  pada baris kedua dengan jarak 1 spasi dan seterusnya, Judul tabel diletakkan di  atas tabel dimaksud. Contoh pada lampiran 15. 
+P194: c. Penulisan judul tabel, secara umum menggunakan huruf kecil dan  menggunakan huruf kapital pada setiap huruf awal kata (kecuali kata tugas  seperti: dan, untuk, terhadap dll.)  
+P195: d. Pada prinsipnya, pembuatan tabel dan judul tabel dilakukan sedemikian rupa  sehingga mudah dibaca dan dipahami secara utuh, tanpa harus mencari  tambahan informasi bagian lain. Untuk itu, apabila  diperlukan, keterangan symbol, dan satuan dapat diberikan di bawah tabel  tersebut.Begitu pula dengan sumber data, untuk tabel yang memuat data  sekunder. 
+P196: e. Sangat dianjurkan bahwa suatu tabel hanya dimuat/disajikan pada satu  halaman. Namun demikian, apabila tidak memungkinkan, dapat dibuat dalam  beberapa halaman secara berurutan dengan menuliskan : “ Lanjutan tabel  …………….” Pada halaman selanjutnya dan tetap dituliskan di atas. 
+P197: f. Penyajian sebuah tabel dapat dibuat dalam posisi vertikal (portrait) atau  horizontal (landscape) dan apabila diperlukan dapat dilipat sedemikian rupa  sehingga sama dengan ukuran standar.  
+P198: 3.8 Penyajian dan Pembuatan Gambar, Grafik, dan Foto 
+P199: a. Pada dasarnya penyajian dan pembuatan gambar, grafik dan foto adalah sama  dengan pembuatan tabel. Namun demikian perbedaannya adalah bahwa judul  gambar, grafik, atau foto ditempatkan di bawah bersama dengan keterangan 
+P200: 13 
+P201: Fakultas Ilmu Komputer U N S R I    
+P202:  PANDUAN PENULISAN SKRIPSI 
+P203:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P204:   
+P205: dan sumber apabila gambar, grafik, atau foto tersebut merupakan data  sekunder. Keterangan Gambar atau grafik yang dapat dibuat dengan komputer,  dapat juga disajikan dalam bentuk “legend”. 
+P206: b. Tidak seperti halnya penyajian tabel, penyajian gambar, grafik atau foto harus  dibuat dalam satu halaman yang sama. Disamping itu, apabila diperlukan,  gambar, grafik, atau foto masing-masing dapat disajikan secara bersama dalam  satu halaman dan satu judul (composite) dengan cara menuliskan “(a), (b),  (c), (d), ……dst” pada masing-masing gambar, grafik atau fotonya. Contoh  pada lampiran 16. 
+P207: 3.9 Bahasa 
+P208: Bahasa yang dipakai adalah bahasa Indonesia yang baku dan menurut  tatanan bahasa yang baik dan benar kecuali untuk halaman Abstract yang  menggunakan bahasa Inggris. 
+P209: 3.9.1 Susunan dan Bentuk Kalimat  
+P210: Kalimat disusun menurut hukum diterangkan dan menerangkan (DM),  yaitu ada subjek dan predikat serta dilengkapi dengan objek dan keterangan.  Bentuk kalimat tidak menampilkan kata orang pertama (aku, saya, kami, penulis,  dan lainnya) atau kata orang kedua (kamu, kau, anda, dan lainnya, tetapi harus  diganti dengan bentuk kalimat pasif. 
+P211: Contoh salah : “………dari beberapa defenisi di atas, kami dapat menyimpulkan  …….” 
+P212: Contoh benar : “………dari beberapa defenisi di atas, dapat disimpulkan ……” Pemakaian kata penulis/penyusun hanya dapat ditampilkan pada penyajian ucapan  terima kasih pada kata pengantar ( prakata ). 
+P213: 3.9.2 Istilah  
+P214: a. Istilah yang dipakai adalah istilah bahasa Indonesia yang telah dibakukan. b. Jika terpaksa harus menggunakan istilah asing, maka harus dicetak miring dan  penggunaannya harus konsisten.
+P215: 14 
+P216: Fakultas Ilmu Komputer U N S R I    
+P217:  PANDUAN PENULISAN SKRIPSI 
+P218:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P219:   
+P220: 3.9.3 Kata Hubung dan Kata Depan 
+P221: a. Kata penghubung seperti sehingga, sedangkan dan lainnya tidak boleh  digunakan untuk memulai suatu kalimat. 
+P222: b. Kata depan seperti kata pada tidak boleh diletakkan di depan subyek. c. Pemakaian kata dimana dan dari tidak boleh diperlakukan tepat seperti  where dan of pada bahasa Inggris. 
+P223: Contoh : “…… pemakaian disket dimana untuk pertama kalinya dipakai .....” Seharusnya : “ …… pemakaian disket untuk pertama kalinya dipakai ..........” Contoh : Perkembangan dari produksi tersebut menunjukkan........... Seharusnya : Perkembangan produksi tersebut menunjukkan...........
+P224: 15 
+P225: Fakultas Ilmu Komputer U N S R I    
+P226:  PANDUAN PENULISAN SKRIPSI 
+P227:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P228:   
+P229: BAB IV 
+P230: TATA PENULISAN 
+P231: PROPOSAL SKRIPSI 
+P232: 1. Pengertian Skripsi 
+P233: Skripsi adalah tulisan ilmiah yang disusun dengan seksama oleh  mahasiswa program sarjana (S1) sebagai hasil penelitian yang berkaitan  dengan masalah bidang ilmu yang relevan dengan jurusan atau program studi  masing-masing, dan telah diujikan dan direvisi sesuai dengan saran-saran yang  diberikan pada saat ujian skripsi berlangsung. Skripsi merupakan bentuk karya  ilmiah mahasiswa sebagai salah satu syarat untuk penyelesaian perkuliahan di  Fakultas Ilmu Komputer Universitas Sriwijaya. Jurusan Teknik Informatika  pada khususnya, mensyaratkan hasil akhir dari Skripsi adalah sebuah produk  perangkat lunak yang merupakan implementasi dari teori yang telah dibahas  pada Skripsi, 
+P234: 2. Pengertian Proposal Skripsi 
+P235: Proposal skripsi adalah rencana tindakan skripsi. Berisikan kerangka  dasar pemikiran yang melandasi identifikasi masalah, perumusan  masalah/permasalahan, perumusan hipotesis, dan metodologi penelitian,  dalam rangka penyusunan skripsi . 
+P236: Kerangka proposal skripsi meliputi bagian awal, bagian utama, dan  bagian akhir. Bagian awal terdiri dari halaman sampul depan, halaman  pengesahan seminar. Bagian utama usulan penelitian adalah merupakan inti  usulan penelitian dalam penyusunan skripsi. Bagian utama ini terdiri dari  Pendahuluan, Kajian Literatur, Metodologi Penelitian dan Bagian akhir usulan 
+P237: penelitian terdiri dari Daftar Pusaka dan Lampiran.  
+P238: 3. Bagian Awal 
+P239: Bagian awal dari usulan skripsi merupakan halaman awal dari proposal  usulan skripsi yang terdiri dari :
+P240: 16 
+P241: Fakultas Ilmu Komputer U N S R I    
+P242:  PANDUAN PENULISAN SKRIPSI 
+P243:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P244:   
+P245: Halaman Sampul Depan 
+P246: Halaman sampul depan memuat judul penelitian yang diusulkan,  maksud penulisan, lambang, nama peneliti, nama lembaga, waktu  pengajuan dari usulan penelitian  
+P247: Judul Penelitian 
+P248: Disusun dengan singkat tetapi jelas serta dapat menunjukan  
+P249: dengan tepat permasalahan yang hendak diteliti. Penulisan judul  penelitian hendaknya tidak membuka peluang penafsiran yang  beraneka ragam yang justru dapat mengaburkan tujuan  penelitian. Sebuah judul penelitian akan lebih mudah dipahami  jika disusun sedemikian rupa sehingga dapat memperlihatkan  “hubungan” antar konsep/variabel yang akan diteliti.  
+P250: Maksud Penyusunan Usulan Penelitian 
+P251: Kalimat maksud penyusunan usulan penelitian adalah :  
+P252: Diajukan Untuk Menyusun Skripsi di Jurusan Teknik  Informatika Fakultas Ilmu Komputer UNSRI  
+P253: Lambang 
+P254: Lambang yang dicantumkan pada sampul depan usulan  
+P255: skripsi adalah lambang : UNSRI (Universitas Sriwijaya) dengan  ukuran 5 x 7 cm dan disusun secara simetris. 
+P256: Nama Peserta Skripsi 
+P257: Sebagai nama peserta skripsi adalah : nama mahasiswa 
+P258: bersangkutan, yang ditulis dengan lengkap, tanpa gelar  akademis, dan tidak boleh disingkat. Di bawah nama mahasiswa  dicantumkan NIM. Untuk nama yang pendek aturlah sedemikian  rupa hingga panjangnya sama dengan NIM-nya.  
+P259: Nama Lembaga dan Waktu Pengajuan
+P260: 17 
+P261: Fakultas Ilmu Komputer U N S R I    
+P262:  PANDUAN PENULISAN SKRIPSI 
+P263:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P264:   
+P265: Nama lembaga ialah Jurusan Teknik Informatika  
+P266: Fakultas Ilmu Komputer UNIVERSITAS SRIWIJAYA tanpa  singkatan apapun. Sedangkan waktu pengajuan adalah : tahun  pengajuan usulan skripsi yang diletakkan di bawah nama  lembaga. 
+P267: Halaman Pengesahan 
+P268: Halaman pengesahan memuat pengesahan Pembimbing Utama dan Pembimbing Pendamping, diketahui oleh Ketua Jurusan lengkap  dengan tanggal persetujuan, tanda tangan, dan stempel 
+P269: 4. Bagian Utama 
+P270: Bagian utama dari usulan penelitian merupakan halaman isi dari proposal  usulan penelitian yang terdiri dari 3 bab (terlampir).  
+P271: 5. Bagian Akhir 
+P272: Bagian akhir dari usulan penelitian merupakan halaman akhir dari  proposal usulan penelitian yang berupa daftar pustaka.
+P273: 18 
+P274: Fakultas Ilmu Komputer U N S R I    
+P275:  PANDUAN PENULISAN SKRIPSI 
+P276:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P277:   
+P278: 
+P279: 
+P280: 19 
+P281: Fakultas Ilmu Komputer U N S R I    
+P282:  PANDUAN PENULISAN SKRIPSI 
+P283:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P284:   
+P285: 
+P286: 
+P287: 20 
+P288: Fakultas Ilmu Komputer U N S R I    
+P289:  PANDUAN PENULISAN SKRIPSI 
+P290:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P291:   
+P292: 
+P293: 
+P294: 21 
+P295: Fakultas Ilmu Komputer U N S R I    
+P296:  PANDUAN PENULISAN SKRIPSI 
+P297:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P298:   
+P299: 
+P300: 
+P301: 22 
+P302: Fakultas Ilmu Komputer U N S R I    
+P303:  PANDUAN PENULISAN SKRIPSI 
+P304:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P305:   
+P306: 
+P307: 
+P308: 23 
+P309: Fakultas Ilmu Komputer U N S R I    
+P310:  PANDUAN PENULISAN SKRIPSI 
+P311:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P312:   
+P313: 
+P314: 
+P315: 24 
+P316: Fakultas Ilmu Komputer U N S R I    
+P317:  PANDUAN PENULISAN SKRIPSI 
+P318:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P319:   
+P320: 
+P321: 
+P322: 25 
+P323: Fakultas Ilmu Komputer U N S R I    
+P324:  PANDUAN PENULISAN SKRIPSI 
+P325:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P326:   
+P327: 
+P328: 
+P329: 26 
+P330: Fakultas Ilmu Komputer U N S R I    
+P331:  PANDUAN PENULISAN SKRIPSI 
+P332:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P333:   
+P334: BAB V 
+P335: KERANGKA SKRIPSI 
+P336: Kerangka skripsi terdiri dari beberapa bagian dimulai dari halaman depan  sampai dengan halaman belakang dari skripsi. 
+P337: 5.1 Bagian Depan Skripsi 
+P338: 5.1.1 Sampul Depan (judul luar)  
+P339: a. Hard Cover berwarna silver dibungkus dengan plastik transparan  b. Tulisan dengan menggunakan huruf timbul berwarna hitam  
+P340: c. Penulisan judul sedemikian rupa sehingga berbentuk kerucut terbalik  dengan menggunakan huruf kapital menggunakan jenis huruf Times New  Roman dengan ukuran 14. Bila ada sub judul dibuat dengan ukuran huruf  ukuran 12. (contoh pada lampiran 1) 
+P341: 5.1.2 Punggung Skripsi 
+P342: Pada punggung skripsi ditulis logo UNSRI, judul skripsi, nama, dan NIM  dengan ukuran menyesuaikan dengan ketebalan skripsi. (contoh pada lampiran  2) 
+P343: 5.1.3 Sampul Dalam (judul dalam) 
+P344: Sama dengan halaman sampul depan (judul luar).  
+P345: 5.1.4 Halaman Pengesahan  
+P346: a. Halaman pengesahan dibuat sebagai halaman baru dan diberi judul  “HALAMAN PENGESAHAN” ditulis di tengah-tengah (center)  menggunakan jenis huruf Times New Roman dengan ukuran 12. 
+P347: b. Halaman ini berisi judul skripsi, nama, NIM, Jurusan, dan tanda tangan  pengesahan oleh pembimbing I, pembimbing II, dan mengetahui Dekan  Fakultas Ilmu Komputer yang selanjutnya distempel/cap FAKULTAS  ILMU KOMPUTER .
+P348: 27 
+P349: Fakultas Ilmu Komputer U N S R I    
+P350:  PANDUAN PENULISAN SKRIPSI 
+P351:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P352:   
+P353: c. Nama-nama yang menandatangani tersebut di atas, harus ditulis lengkap  dengan gelar akademiknya. Di atas namanya dituliskan jabatan  (pembimbing I/II/Dekan Fakultas Ilmu Komputer) dan di bawah namanya  ditulis NIP. Juga mengisikan tanggal pengesahannya. Contoh pada  lampiran 3.  
+P354: 5.1.5 Halaman Persetujuan Komisi Penguji  
+P355: a. Halaman ini dibuat sebagai halaman baru dan diberi judul “HALAMAN  PERSETUJUAN KOMISI PENGUJI” yang ditulis di tengah-tengah  (center) dan ditulis menggunakan huruf Times New Roman dengan ukuran  12.  
+P356: b. Halaman ini berisikan pernyataan dari dewan penguji tentang kelulusan  mahasiswa dan ditandatangani oleh semua dewan penguji yang diketahui  ketua jurusan beserta tanggal kelulusannya.  
+P357: c. Nama-nama yang menandatangani tersebut di atas, harus ditulis lengkap  dengan gelar akademiknya. Di atas namanya dituliskan jabatan (Ketua Penguji /Sekretaris Penguji /Pembimbing) dan di bawah namanya ditulis  NIP. Contoh pada lampiran 4. 
+P358: 5.1.6 Halaman Motto dan Persembahan  
+P359: a. Halaman ini dibuat sebagai halaman baru tanpa judul dengan  menggunakan jenis dan ukuran font bebas (menurut persetujuan  pembimbing) dan tidak boleh lebih dari satu halaman. 
+P360: b. Kalimat-kalimat moto dituliskan dimulai dari sudut kiri atas sedangkan  persembahan dituliskan pada sudut kanan bawah. Contoh pada lampiran 5 
+P361: 5.1.7 Abstract 
+P362: a. Halaman ini adalah halaman ringkasan skripsi yang berisi latar belakang,  tujuan, metodologi penelitian serta kesimpulan yang ditulis dalam bahasa  Inggris, dibuat dalam satu paragraf dengan jarak satu spasi dan tidak  melebihi satu halaman.
+P363: 28 
+P364: Fakultas Ilmu Komputer U N S R I    
+P365:  PANDUAN PENULISAN SKRIPSI 
+P366:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P367:   
+P368: b. Halaman ini dibuat sebagai halaman baru dan diberi judul “ABSTRACT”  yang ditulis di tengah-tengah (center) dan ditulis menggunakan huruf  Times New Roman dengan ukuran 12. Contoh pada lampiran 6 
+P369: 5.1.8 Abstrak 
+P370: a. Halaman ini adalah halaman ringkasan skripsi yang berisi latar belakang,  tujuan, metodologi penelitian serta kesimpulan yang ditulis dalam bahasa  Indonesia, dibuat dalam satu paragraf dengan jarak satu spasi dan tidak  melebihi satu halaman. 
+P371: b. Halaman ini dibuat sebagai halaman baru dan diberi judul “ABSTRAK”  yang ditulis di tengah-tengah (center) dan ditulis menggunakan huruf  Times New Roman dengan ukuran 12. Contoh pada lampiran 7. 
+P372: 5.1.9 Kata Pengantar  
+P373: a. Halaman ini adalah bagian dari skripsi yang dibuat oleh penulis sebagai  ucapan syukur dan terima kasih kepada orang-orang dan pejabat pada  lembaga-lembaga yang dianggap penulis memiliki peranan penting dalam  penyusunan skripsi dan diusahakan hanya satu halaman. 
+P374: b. Halaman ini dibuat sebagai halaman baru dan diberi judul “KATA  PENGANTAR” yang ditulis di tengah-tengah (center) dan ditulis  menggunakan huruf Times New Roman dengan ukuran 12. Contoh pada  lampiran 8 
+P375: 5.1.10 Daftar Isi  
+P376: a. Halaman daftar isi memuat daftar, nomor bab, nomor sub bab, judul bab,  judul sub bab secara lengkap (sama dengan yang tertulis pada isi skripsi),  dan nomor halaman dimana bagian tersebut dimuat.  
+P377: b. Judul bab ditulis dengan huruf kapital ukuran 12, sedangkan sub bab dan  seterusnya ditulis dengan huruf kecil, kecuali huruf pertamanya ditulis  dengan huruf kapital. Untuk kata tugas seperti dan, untuk, terhadap dan  lain-lain ditulis dengan huruf kecil. Penulisan bab, sub bab dan seterusnya  tidak diakhiri oleh tanda titik
+P378: 29 
+P379: Fakultas Ilmu Komputer U N S R I    
+P380:  PANDUAN PENULISAN SKRIPSI 
+P381:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P382:   
+P383: c. Halaman daftar isi dibuat pada halaman baru dan diberi judul “DAFTAR  ISI” yang ditulis di tengah-tengah (center) dan ditulis menggunakan huruf  Times New Roman dengan ukuran 12. Contoh pada lampiran 9. 
+P384: 5.1.11 Daftar Tabel  
+P385: a. Daftar tabel merupakan bagian skripsi yang memuat nomor dan judul  tabel, serta nomor halaman tempat tabel tersebut dibuat. Judul dan nomor  tabel harus sama dengan yang tertulis pada tabel yang dimaksud. 
+P386: b. Halaman daftar tabel dibuat pada halaman baru dan diberi judul  “DAFTAR TABEL” yang ditulis di tengah-tengah (center) dan ditulis  menggunakan huruf Times New Roman dengan ukuran 12. Contoh pada  lampiran 10. 
+P387: 5.1.12 Daftar Gambar  
+P388: a. Daftar gambar merupakan bagian skripsi yang memuat nomor dan judul  gambar (termasuk bagan, diagram, dan foto) serta nomor halaman tempat  gambar tersebut dibuat. Judul dan nomor gambar harus sama dengan yang  tertulis pada gambar yang dimaksud. 
+P389: b. Halaman daftar gambar dibuat pada halaman baru dan diberi judul  “DAFTAR GAMBAR” yang ditulis di tengah-tengah (center) dan ditulis  menggunakan huruf Times New Roman dengan ukuran 12. Contoh pada  lampiran 11. 
+P390: 5.1.13 Daftar Algoritma 
+P391: a. Daftar algoritma merupakan bagian skripsi yang memuat nomor, judul  algoritma, serta nomor halaman tempat algoritma tersebut berada. 
+P392: b. Yang termasuk dalam daftar algoritma ini adalah procedure dan function c. Halaman daftar algoritma dibuat pada halaman baru dan diberi judul  “DAFTAR ALGORITMA” yang ditulis di tengah-tengah (center) dan  ditulis menggunakan huruf Times New Roman dengan ukuran 12. Contoh  pada lampiran 12.
+P393: 30 
+P394: Fakultas Ilmu Komputer U N S R I    
+P395:  PANDUAN PENULISAN SKRIPSI 
+P396:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P397:   
+P398: 5.1.14 Daftar Lampiran 
+P399: a. Daftar lampiran merupakan bagian dari skripsi yang memuat nomor, judul  lampiran, serta nomor halaman tempat lampiran tersebut dibuat.Judul  lampiran dan nomor halaman sama dengan yang tertulis pada lampiran  yang dimaksud. 
+P400: b. Halaman daftar gambar dibuat pada halaman baru dan diberi judul  “DAFTAR LAMPIRAN” yang ditulis di tengah-tengah (center) dan  ditulis menggunakan huruf Times New Roman dengan ukuran 12. Contoh  pada lampiran 13. 
+P401: 5.1.15 Daftar Istilah, Singkatan, dan Lambang  
+P402: a. Daftar lampiran merupakan bagian skripsi yang memuat istilah dan  singkatan yang dipergunakan / tercantum dalam skripsi. Daftar istilah dan  singkatan bukan keharusan. Urutan penyusunan dibuat menurut urutan  abjad dimulai dengan huruf A. 
+P403: b. Halaman daftar gambar dibuat pada halaman baru dan diberi judul  “DAFTAR LAMPIRAN” yang ditulis di tengah-tengah (center) dan  ditulis menggunakan huruf Times New Roman dengan ukuran 12. Contoh  pada lampiran 14.  
+P404: 5.2 Bagian Isi Skripsi 
+P405: 5.2.1 Isi Skripsi 
+P406: a. Secara umum isi sebuah skripsi terbagi dalam beberapa bab yang di  antaranya adalah meliputi BAB I PENDAHULUAN, BAB II KAJIAN  LITERATUR, BAB III METODOLOGI PENELITIAN, BAB IV  PENGEMBANGAN PERANGKAT LUNAK, BAB V HASIL DAN  ANALISI PENELITIAN dan BAB VI KESIMPULAN DAN SARAN. 
+P407: Dengan petunjuk dari pembimbing penulis dapat menambah jumlah bab  bila diperlukan. (Kerangka utama lihat bab VI) 
+P408: b. Awal penulisan bab dibuat sebagai halaman baru dan ditulis dengan huruf  kapital menggunakan jenis huruf Times New Roman dengan ukuran 12 
+P409: 31 
+P410: Fakultas Ilmu Komputer U N S R I    
+P411:  PANDUAN PENULISAN SKRIPSI 
+P412:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P413:   
+P414: dan ditulis di tengah-tengah. Menggunakan baris terpisah antara nomor  bab dengan judul bab. 
+P415: c. Apabila penulisan judul bab, sub bab, dan sub dari sub bab memerlukan  lebih dari satu baris, maka dituliskan dengan jarak satu spasi. 
+P416: 5.2.2 Penomoran dan Penulisan Judul (Bab, Sub bab, Sub sub bab dan  seterusnya) 
+P417: a. Nomor bab dimulai dari bab I sampai dengan bab V atau lebih (sesuai  dengan saran pembimbing) 
+P418: b. Untuk nomor sub bab, sub sub bab dan seterusnya mengikuti nomor bab  sebelumnya dengan urutan menaik. 
+P419: c. Penulisan Nomor dan judul bab menggunakan huruf kapital 
+P420: d. Untuk sub bab dan sub sub bab Menggunakan huruf kapital untuk awal  katanya, kecuali untuk kata hubung. 
+P421: e. Untuk nomor dan judul bab, sub bab, sub sub bab dan seterusnya harus  dicetak tebal dan tidak diakhiri oleh tanda titik. 
+P422: 5.3 Bagian Penutup  
+P423: 5.3.1. Daftar Pustaka 
+P424: a. Daftar pustaka merupakan bagian skripsi yang memuat semua sumber  rujukan yang digunakan dan tercantum pada pembuatan skripsi. Sumber  rujukan yang dibaca tetapi tidak tercantum dan dikutip dalam penyusunan  skripsi tidak perlu dimasukkan dalam daftar Pustaka. 
+P425: b. Pada dasarnya, unsur yang ditulis dalam daftar pustaka haruslah selengkap  mungkin sedemikian rupa sehingga dapat membantu pembaca mencari / menemukan / menelusuri sumber rujukan tersebut. 
+P426: c. Secara umum unsur yang harus ada dalam daftar Pustaka adalah (1) Nama  penulis dengan urutan nama akhir, singkatan (huruf awal) nama depan,  dan singkatan (huruf awal) nama tengah, tanpa gelar akademik apapun (2)  tahun penerbit (3) judul, termasuk anak judul (sub-judul) yang dipisahkan  dengan menggunakan tanda”:”, (4) Nama penerbit, (5) kota dan negara 
+P427: 32 
+P428: Fakultas Ilmu Komputer U N S R I    
+P429:  PANDUAN PENULISAN SKRIPSI 
+P430:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P431:   
+P432: tempat penerbitan. Variasi dan perbedaan diantaranya terjadi tergantung  dari jenis sumber rujukan (lihat masing-masing contoh) 
+P433: d. Apabila penulis lebih dari satu, penulisan nama penulis kedua dan  seterusnya dilakukan dengan singkatan (Huruf awal) nama pertama,  singkatan nama tengah, dan nama akhir. Semua nama penulis, tanpa  kecuali harus dicantumkan dalam penulisan Daftar Pustaka.  
+P434: e. Urutan penyajian sumber-sumber rujukan dalam Daftar Pustaka dilakukan  sesuai urutan huruf (alphabetical order), yaitu dimulai dengan sumber  rujukan yang diawali dengan huruf A, B, C dst. Apabila penulisan sebuah  sumber rujukan memerlukan lebih dari satu baris, maka penulisan baris  kedua dan selanjutnya dilakukan dengan jarak 1 spasi dan mulai dituliskan  5 spasi dari sisi kiri. 
+P435: f. Secara umum contoh penulisan Daftar Pustaka untuk beberapa jenis  sumber rujukan adalah sbb: 
+P436: ❑ Rujukan dari buku atau Textbook (urutan penulisan : Nama penulis Tahun terbit-Judul : Anak Judul (bila ada). Penerbit-Kota-Negara  tempat terbit) seperti contoh berikut : 
+P437: Pressman, R.S. 2001. Software Engineering: A Practitioner’s  Approach (5th Edition). Mc Graw-Hill Book Company, New York,  USA. 
+P438: Stell, R.G.D. and J.H. Torrie. 1983. Principle and procedures of  statistics: A Biometrical Approach ( 2nd Edition). Mc Graw-Hill  Book Company, New York, USA. 
+P439: (Untuk penulisan buku yang ditulis dalam bahasa indonesia, kata  “and” pada penulisan nama penulis diganti dengan kata “dan”)
+P440: 33 
+P441: Fakultas Ilmu Komputer U N S R I    
+P442:  PANDUAN PENULISAN SKRIPSI 
+P443:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P444:   
+P445: ❑ Rujukan dari Buku yang berisi Kumpulan Artikel/Tulisan dengan  Editor  
+P446: (Urutan Penulisan : Nama penulis – tahun terbit-judul artikel – in nama editor-judul buku. Halaman Penerbit-kota-Negara tempat terbit) seperti contoh berikut : 
+P447: Hallauer,A.R. 1987. Maize Breeding. In W.R. Fehr (editor). Principles  of Cultivar Development, Volume 2 (page 110-125). Mcmilan  Publishing Company, New York, USA. 
+P448: (Jika bukunya dalam bahasa Indonesia gunakan kata dalam sebagai  pengganti In. Kata Publishing dapat disingkat Pub. Dan Company  disingkat Co.) 
+P449: ❑ Rujukan dari buku atau Textbook terjemahan (urutan penulisan: Nama  penulis-Tahun terbit-Judul:Anak judul (bila ada). Terjemahan oleh:  Nama penerjemah-Penerbit-Kota-Negara tempat terbit) Seperti contoh  berikut : 
+P450: Steel,R.G.D. and J.H. Torrie.1983. Prinsip dan Prosedur Statistika :  Pendekatan Biometrik (edisi ke-2). Terjemahan oleh : M.Badaraja  dan R.Korawl. Gramedia, Jakarta, Indonesia.  
+P451: ❑ Rujukan dari jurnal, majalah ilmiah (urutan penulisan: Nama penulis Tahun terbit-Judul:Anak judul(bila ada). Nama Jurnal-Volume/Tahun Nomor-halaman) seperti contoh berikut : 
+P452: Fowler,D.J., and C.H. Rorke. 1983. The Risk Measurement when  Shares are Subjet to Infrequent Trading. Journal of Financial  Economics 3(12):293-299.
+P453: 34 
+P454: Fakultas Ilmu Komputer U N S R I    
+P455:  PANDUAN PENULISAN SKRIPSI 
+P456:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P457:   
+P458: (Kata jurnal dapat disingkat J., Sciences disingkat Sci, Economics  disingkat Econ. Dsb. Sesuai dengan kelaziman) 
+P459: ❑ Rujukan Prosiding, Risalah, Kumpulan Makalah Seminar Tanpa Editor  (urutan penulisan: Nama penulis-Tahun terbit-Judul:Anak judul(bila  ada). Nama Jurnal-Volume/Tahun-Nomor-halaman) seperti contoh  berikut : 
+P460: Rhue,D.R. and C.O. Grogan. 1976. Screenig Corn for Aluminium  Tolerance. Proceeding of Workshop in Plant Adaptation to Mineral  Stress in Problem Soils. Departemen of Agronomy, Cornell  University. Beltville, November 22-23, 1976. 
+P461: ❑ Rujukan Prosiding, Risalah, Kumpulan Makalah Seminar Bereditor  (urutan penulisan: Nama penulis-Tahun terbit-Judul:Anak judul(bila  ada). Dalam Nama Editor. Prosiding/Risalah Nama Seminar-Lembaga  Pelaksana Seminar-Tempat dan Tanggal, Bulan, Tahun Pelaksanaan)  Seperti contoh berikut :  
+P462: Ahmad,M dan Saragih. 1995. Pemanfaatan E-Goverment pada  Otonomi Daerah. Dalam Subandi dan M.Syamsudin(Editor).  FAKULTAS ILMU KOMPUTER . Palembang, 28-29 Maret  1995. 
+P463: ❑ Rujukan Makalah Seminar (Urutan penulisan : Nama penulis-Tahun  terbit-Judul:Anak judul (bila ada)-Makalah Seminar ……………- Lembaga Pelaksana Seminar-, Tempat dan waktu pelaksanaan  seminar) seperti contoh berikut : 
+P464: Ahmadi dan Arif.1986. Ruang Lingkup Penegakkan Hukum Hak Cipta  Software. Makalah Seminar Kriminologi, FAKULTAS ILMU  KOMPUTER , Palembang 11-13 November 1987.
+P465: 35 
+P466: Fakultas Ilmu Komputer U N S R I    
+P467:  PANDUAN PENULISAN SKRIPSI 
+P468:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P469:   
+P470: ❑ Rujukan dari Skripsi, Skripsi, Disertasi, Laporan Penelitian yang tidak  dipublikasikan (Urutan penulisan; Nama penulis-Tahun terbit Judul:Anak Judul (bila ada)-Jenis penerbitan, Lembaga penerbit  diakhiri dengan “tidak dipublikasikan” dalam tanda kurung seperti  contoh berikut : 
+P471: Budi,A. 2001. Transfer Data Antara Aplikasi Dengan Metode Linking  dan Embedding. Skripsi Program Teknik Informatika  FAKULTAS ILMU KOMPUTER Palembang (tidak  dipublikasikan). 
+P472: ❑ Rujukan dari Laporan, Publikasi suatu Lembaga/Instansi yang  dianggap sebagai Pengarang (urutan penulisan : Nama lembaga  pengarang. Tahun terbit.–Judul: Anak Judul (bila ada)-Nama dan  tempat Penerbit.) seperti contoh berikut : 
+P473: Biro Pusat Statistik. 1991. Statistik Impor Indonesia Tahun 1980-1990.  Biro Pusat Statistik, Jakarta.  
+P474: ❑ Rujukan dari Dokumentasi Resmi Lembaga Pemerintah, Tanpa  Pengarang, (Urutan penulisan: Nama Dokumen, Tahun terbit. Nama  dan tempat Penerbit.) seperti contoh berikut : 
+P475: Undang-undang Republik Indonesia Nomor 2, Tahun 1989 tentang  Sistem Pendidikan Nasional. 1990. PT.Armas Duta Djaya,  Jakarta. 
+P476: ❑ Rujukan dari Artikel Koran dan Majalah ada Nama Penulis (Urutan  Penulisannya : Nama Penulis. Tahun terbit Judul/Anak judul artikel.  Nama koran/majalah, Tanggal, bulan, tahun terbit, halaman) seperti  contoh berikut :
+P477: 36 
+P478: Fakultas Ilmu Komputer U N S R I    
+P479:  PANDUAN PENULISAN SKRIPSI 
+P480:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P481:   
+P482: Malaranggeng,A. 1999. Otonomi Daerah: Harapan dan Cita-cita.  Kompas (koran), 18 Juli 2000, Halaman V. 
+P483: ❑ Rujukan dari Artikel Koran dan Majalah tanpa Nama Penulis (Urutan  Penulisannya : Nama Penulis. Tahun terbit Judul/Anak judul artikel.  Nama koran/majalah, Tanggal, bulan, tahun terbit, halaman) seperti  contoh berikut : 
+P484: Intisari. 1990. Otonomi Daerah: Harapan dan Cita-cita. Intisari  (Majalah), 26 April 1998, Halaman 89-90. 
+P485: ❑ Rujukan dari Artikel Jurnal dalam CD ROM (Urutan Penulisannya :  sama dengan rujukan penulisan sebuah jurnal dan diakhiri dengan  ….(CD-ROM: Nama Jurnal. Penerbit dan Tahun dikeluarkannya CD ROM tersebut). Seperti contoh berikut : 
+P486: Fowler,D.J., and C.H.Rorke. 1983. The Risk Measurement when  Shares are Subject to Infrequent Trading. Journal of Financial  Economics 3 (12): 298-299. (CD-ROM: Journal of Financial  Economics, PF Book CD-ROM Company, 2001) 
+P487: ❑ Rujukan dari Artikel Jurnal yang diakses dari Internet (urutan  penulisannya: sama dengan rujukan sari sebuah jurnal dan diakhiri  dengan ….(alamat lengkap e-mail, tanggal, bulan, dan tahun diakses)  seperti contoh berikut : 
+P488: Goldman, G. 1998. Coording Family and School. Journal of Education  Volume 5 Number 27, (http://www.Jour.Educat.ac.id/ejtk/,  diakses 10 Juli 1999).
+P489: 37 
+P490: Fakultas Ilmu Komputer U N S R I    
+P491:  PANDUAN PENULISAN SKRIPSI 
+P492:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P493:   
+P494: 5.4 Lampiran 
+P495: 1. Secara umum, lampiran merupakan bagian skripsi yang berisi materi / bahan / informasi tambahan yang diperlukan dalam penyusunan skripsi. 2. Lampiran juga dapat merupakan suatu bagian penting dari sebuah skripsi 
+P496: (misalnya gambar, design, foto, contoh perhitungan dan lain-lain) yang  karena dianggap terlalu besar dan memerlukan terlalu banyak halaman  untuk dimuat pada tubuh tulisan, maka bagian tersebut ditempatkan pada  lampiran. 
+P497: 3. Setiap lampiran dibuat sebagai halaman baru dengan menuliskan kata  “Lampiran” diikuti dengan nomor dan judul lampiran seperti contoh  berikut  
+P498: Lampiran 1. Daftar Pertanyaan (kuisioner) yang Digunakan dalam  Penelitian  
+P499: 4. Apabila sebuah lampiran memerlukan lebih dari satu halaman, maka pada  halaman berikutnya dituliskan “Lampiran 1. Lanjutan”. 
+P500: 5. Lampiran tidak diberi nomor halaman. 
+P501: 38 
+P502: Fakultas Ilmu Komputer U N S R I    
+P503:  PANDUAN PENULISAN SKRIPSI 
+P504:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P505:   
+P506: BAB VI  
+P507: KERANGKA UTAMA SKRIPSI 
+P508: Kerangka utama berisi isi skripsi dari bab satu sampai dengan bab lima.  Penambahan bab bisa dilakukan dengan persetujuan pembimbing. Berikut adalah  susunan dan isi dari kerangka utama :  
+P509:  
+P510: 
+P511: 
+P512: 39 
+P513: Fakultas Ilmu Komputer U N S R I    
+P514:  PANDUAN PENULISAN SKRIPSI 
+P515:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P516:   
+P517: 
+P518: 
+P519: 40 
+P520: Fakultas Ilmu Komputer U N S R I    
+P521:  PANDUAN PENULISAN SKRIPSI 
+P522:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P523:   
+P524: 
+P525: 
+P526: 41 
+P527: Fakultas Ilmu Komputer U N S R I    
+P528:  PANDUAN PENULISAN SKRIPSI 
+P529:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P530:   
+P531: 
+P532: 
+P533: 42 
+P534: Fakultas Ilmu Komputer U N S R I    
+P535:  PANDUAN PENULISAN SKRIPSI 
+P536:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P537:   
+P538: 
+P539: 
+P540: 43 
+P541: Fakultas Ilmu Komputer U N S R I    
+P542:  PANDUAN PENULISAN SKRIPSI 
+P543:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P544:   
+P545: 
+P546: 
+P547: 44 
+P548: Fakultas Ilmu Komputer U N S R I    
+P549:  PANDUAN PENULISAN SKRIPSI 
+P550:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P551:   
+P552: 
+P553: 
+P554: 45 
+P555: Fakultas Ilmu Komputer U N S R I    
+P556:  PANDUAN PENULISAN SKRIPSI 
+P557:  JURUSAN TEKNIK INFORMATIKA [S1] 
+P558:   
+P559: 
+P560: 
+P561: 46 
+P562: Fakultas Ilmu Komputer U N S R I    
+P563:  PANDUAN PENULISAN SKRIPSI 
+P564:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P565:   
+P566: Contoh Halaman Judul Luar dan Judul Dalam (Lampiran 1) 
+P567: J U D U L SKRIPSI 
+P568: (Times New Roman, 14) 
+P569: <<4 spasi>> 
+P570: Diajukan Sebagai Syarat Untuk Menyelesaikan 
+P571: Pendidikan Program Strata-1 Pada 
+P572: Jurusan Teknik Informatika 
+P573: (Times New Roman, 12, satu spasi) 
+P574: <<6 spasi>> 
+P575: 
+P576: << 6 spasi>> 
+P577: Oleh : 
+P578: <<2 spasi>> 
+P579: ……………………………………………. 
+P580: NIM : ………………………….. 
+P581: (Times New Roman, 12, satu spasi) 
+P582: <<6 spasi>> 
+P583: Jurusan Teknik Informatika  
+P584: FAKULTAS ILMU KOMPUTER UNIVERSITAS SRIWIJAYA 
+P585: Tahun Pembuatan 
+P586: (Times New Roman, 12, satu spasi)
+P587: 47 
+P588: Fakultas Ilmu Komputer U N S R I    
+P589:  PANDUAN PENULISAN SKRIPSI 
+P590:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P591:   
+P592: Contoh Punggung Skripsi( Lampiran 2 )
+P593: 
+P594: 
+P595: 48 
+P596: Fakultas Ilmu Komputer U N S R I    
+P597:  PANDUAN PENULISAN SKRIPSI 
+P598:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P599:   
+P600: Contoh Halaman Pengesahan dengan 1 Pembimbing ( Lampiran 3 ) 
+P601: LEMBAR PENGESAHAN SKRIPSI 
+P602: (Times New Roman, 14) 
+P603: <<4 spasi>>  
+P604: J U D U L  
+P605: (Times New Roman, 14) 
+P606: <<6 spasi>> 
+P607: (Semua teks di bawah ini menggunakan font Times New Roman, 12) Oleh : 
+P608: <<2 spasi>>  
+P609: …………………………………….. 
+P610: NIM : …………………. 
+P611: (Times New Roman, 12, ditulis satu spasi) 
+P612: <<4 spasi>>  
+P613: Indralaya, (tanggal-bulan-tahun) 
+P614: <<1 spasi>> 
+P615: Mengetahui, 
+P616: Ketua Jurusan Teknik Informatika Pembimbing, <<4 spasi>> 
+P617: Nama Ketua Jurusan Nama Pembimbing NIP NIP
+P618: 49 
+P619: Fakultas Ilmu Komputer U N S R I    
+P620:  PANDUAN PENULISAN SKRIPSI 
+P621:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P622:   
+P623: Contoh Halaman Pengesahan dengan 2 Pembimbing ( Lampiran 3 ) 
+P624: LEMBAR PENGESAHAN SKRIPSI 
+P625: (Times New Roman, 14) 
+P626: <<4 spasi>>  
+P627: J U D U L  
+P628: (Times New Roman, 14) 
+P629: <<6 spasi>> 
+P630: (Semua teks di bawah ini menggunakan font Times New Roman, 12) Oleh : 
+P631: <<2 spasi>>  
+P632: …………………………………….. 
+P633: NIM : …………………. 
+P634: (Times New Roman, 12, ditulis satu spasi) 
+P635: <<4 spasi>>  
+P636: Indralaya, (tanggal-bulan-tahun) 
+P637: <<1 spasi>> 
+P638: Pembimbing I Pembimbing II, <<4 spasi>> 
+P639: Nama Pembimbing I Nama Pembimbing II NIP NIP 
+P640: <<2 spasi>> 
+P641: Mengetahui, 
+P642: Ketua Jurusan Teknik Informatika 
+P643: <<4 spasi>> 
+P644: Nama Ketua Jurusan 
+P645:  NIP
+P646: 50 
+P647: Fakultas Ilmu Komputer U N S R I    
+P648:  PANDUAN PENULISAN SKRIPSI 
+P649:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P650:   
+P651: Contoh Halaman Tanda Lulus Ujian Komprehensif Skripsi (lampiran 4) TANDA LULUS UJIAN KOMPREHENSIF SKRIPSI 
+P652: (Semua teks pada halaman ini menggunakan font Times New Roman, 12) <<2 spasi>> 
+P653: Pada hari ………………… tanggal ……………………… telah dilaksanakan  ujian komprehensif skripsi oleh Jurusan Teknik Informatika Fakultas Ilmu  Komputer Universitas Sriwijaya (ditulis 1,5 spasi) 
+P654: <<1 spasi>> 
+P655: N a m a : ……………………………………… 
+P656: N I M : ……………………………………… 
+P657: Judul : ……………………………………… (ditulis 1 spasi) <<1 spasi>> 
+P658: dan dinyatakan LULUS. 
+P659: <<1 spasi>> 
+P660: 1. Ketua  
+P661: <<1 spasi>> 
+P662: Nama Ketua Penguji ………………………….  NIP 
+P663: <<1 spasi>> 
+P664: 2. Penguji I 
+P665: <<1 spasi>> 
+P666: Nama Penguji I ………………………….  NIP 
+P667: <<1 spasi>> 
+P668: 3. Penguji II 
+P669: <<1 spasi>> 
+P670: Nama Penguji II ………………………….  NIP 
+P671: <<1 spasi>> 
+P672: 4. Pembimbing I 
+P673: <<1 spasi>> 
+P674: Nama Pembimbing I ………………………….  NIP 
+P675: <<1 spasi>> 
+P676: 5. Pembimbing II 
+P677: <<1 spasi>> 
+P678: Nama Pembimbing II ………………………….  NIP 
+P679: <<1 spasi>> 
+P680:  Mengetahui,  
+P681:  Ketua Jurusan Teknik Informatika  
+P682: <2 spasi>> 
+P683:  Nama Ketua Jurusan 
+P684:  NIP
+P685: 51 
+P686: Fakultas Ilmu Komputer U N S R I    
+P687:  PANDUAN PENULISAN SKRIPSI 
+P688:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P689:   
+P690: Contoh Halaman Motto dan Persembahan (lampiran 5) 
+P691: Motto : 
+P692: ❑ ………………………………………………………………………………. ❑ ………………………………………………………………………………. ❑ ………………………………………………………………………………. ❑ ………………………………………………………………………………. 
+P693: Kupersembahkan karya tulis ini kepada : 
+P694: ❑ ……………………………………………… 
+P695: ❑ ……………………………………………… 
+P696: ❑ ……………………………………………… 
+P697: ❑ ………………………………………………
+P698: 52 
+P699: Fakultas Ilmu Komputer U N S R I    
+P700:  PANDUAN PENULISAN SKRIPSI 
+P701:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P702:   
+P703: Contoh Halaman Abstract (lampiran 6) 
+P704: ABSTRACT 
+P705: (Times New Roman, 12) 
+P706: <<2 spasi>> 
+P707: (Maksimum jumlah kata pada abstract adalah 250 kata) 
+P708: ……………………………………………………………………………… ………..………..…………………………………………………………………… …………………………..………………………………………………………… ……………………………………..……………………………………………… ……………………………………………..……………………………………… ……………………………………………………………………………………… ………………………………………………………….………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ………………………………………….. . (Times New Roman, 12, satu spasi) 
+P709: Key Word : ……………………………….. 
+P710: (Jumlah kata kunci adalah 3 sampai 6 kata kunci)
+P711: 53 
+P712: Fakultas Ilmu Komputer U N S R I    
+P713:  PANDUAN PENULISAN SKRIPSI 
+P714:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P715:   
+P716: Contoh Halaman Abstraksi (lampiran 7) 
+P717: ABSTRAK 
+P718: (Times New Roman, 12) 
+P719: <<2 spasi>> 
+P720: (Maksimum jumlah kata pada abstract adalah 250 kata) 
+P721: ……………………………………………………………………………… ………………..…………………………………………………………………… …………………………..………………………………………………………… ……………………………………..……………………………………………… ……………………………………………..……………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ……………………………………….. . (Times New Roman, 12, satu spasi) 
+P722: Kata Kunci : ……………………………….. 
+P723: (Jumlah kata kunci adalah 3 sampai 6 kata kunci)
+P724: 54 
+P725: Fakultas Ilmu Komputer U N S R I    
+P726:  PANDUAN PENULISAN SKRIPSI 
+P727:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P728:   
+P729: Contoh Halaman Kata Pengantar (lampiran 8) 
+P730: KATA PENGANTAR 
+P731: (Times New Roman, 12) 
+P732: <<2 spasi>> 
+P733: ……………………………………………………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ……………………………………………………………………………………… ………………………………………………………………………………………  
+P734: Untuk selanjutnya penyusun mengucapkan banyak terima kasih kepada  pihak-pihak yang telah membantu dalam penyelesaian skripsi ini, yaitu : 1. Dekan……………………………………………………………….………… ………….. ……… .…………...………………….. . 
+P735: 2. Ketua Jurusan…………………………………………………………………...  …………………………………………………. 
+P736: 3. ………………………………………………………………………………… ………………………………………………………. .  
+P737: (Times New Roman,12, satu spasi)  
+P738: <<4 spasi>> 
+P739: Palembang, Bulan dan tahun  
+P740: <<2 spasi>> 
+P741:  Penyusun, 
+P742: 55 
+P743: Fakultas Ilmu Komputer U N S R I    
+P744:  PANDUAN PENULISAN SKRIPSI 
+P745:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P746:   
+P747: Contoh Halaman Daftar Isi (lampiran 9) 
+P748: DAFTAR ISI  
+P749: (Times New Roman, 12) 
+P750: <<2 spasi>> 
+P751: Halaman  
+P752: <<2 spasi>> 
+P753: HALAMAN JUDUL ………………………………………………………. i HALAMAN PENGESAHAN ……………………………………………… ii HALAMAN PERSETUJUAN KOMISI PENGUJI ……………………….. iii HALAMAN MOTTO DAN PERSEMBAHAN …………………………… iv ABSTRACT ………………………………………………………………… v ABSTRAKSI ……………………………………………………………….. vi 
+P754: KATA PENGANTAR …………………………………………………….… vii DAFTAR TABEL …………………………………………………………… viii DAFTAR GAMBAR ………………………………………………………... ix DAFTAR ALGORITMA …………………………………………………. x DAFTAR LAMPIRAN ……………………………………………………… xi DAFTAR ISTILAH, SINGKATAN DAN LAMBANG ................................. xii … (Times New Roman, 12, 1 spasi) 
+P755: <<2 spasi>> 
+P756: BAB I PENDAHULUAN  
+P757: 1.1 Latar Belakang ……………. ……………………………………. 1 1.2 Tujuan …………………………………………………………….  2 
+P758: 1.3 ……………. 
+P759: 1.4 ……………. 
+P760: 1.5 …………… 
+P761: <<2 spasi>> 
+P762: BAB II TINJAUAN PUSTAKA  
+P763: 2.1 ………………………………………………………………………  2.2 ……………………………………………………………………… 2.3 ………………………………………………………………………
+P764: 56 
+P765: Fakultas Ilmu Komputer U N S R I    
+P766:  PANDUAN PENULISAN SKRIPSI 
+P767:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P768:   
+P769: 2.4 ……………………………………………………………………… 2.5 ……………………………………………………………………… <<2 spasi>> 
+P770: BAB III METODOLOGI PENELITIAN 
+P771: 3.1 .................................................................................................………. 3.2 ………………………………………………................................... 3.3 ................................................……………………………………….. 3.4 ..............................................................................................................  <<2 spasi>> 
+P772: BAB IV PENGEMBANGAN PERANGKAT LUNAK 
+P773: 4.1 ........................................................................................................... 4.2 ..............................................................................................................  
+P774: BAB V HASIL DAN ANALISIS PENELITIAN 
+P775: 5.1 ............................................................................................................... 5.2 ............................................................................................................... 
+P776: BAB VI KESIMPULAN DAN SARAN  
+P777: 6.1 ............................................................................................................... 6.2 ............................................................................................................... 
+P778: DAFTAR PUSTAKA  
+P779: LAMPIRAN 
+P780: (isi dari daftar isi disesuaikan dengan isi skripsi)
+P781: 57 
+P782: Fakultas Ilmu Komputer U N S R I    
+P783:  PANDUAN PENULISAN SKRIPSI 
+P784:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P785:   
+P786: Contoh Halaman Daftar Tabel (lampiran 10) 
+P787: DAFTAR TABEL 
+P788: (Times New Roman, 12) 
+P789: <<2 spasi>> 
+P790: Halaman  
+P791: <<2 spasi>> 
+P792: III-1. Tabel Mahasiswa.MDB…………………………………………………. 12 III-2. Tabel …………………………………………………………………… 13 III-3. Tabel …………………………………….……………………………… 14  III-4. Tabel ……………………….…………………………………………… 15 III-5. Tabel ……………………….…………………………………………… 16 dst 
+P793: (Times New Roman,12, 1 spasi) 
+P794: (isi dari daftar tabel disesuaikan dengan isi skripsi)
+P795: 58 
+P796: Fakultas Ilmu Komputer U N S R I    
+P797:  PANDUAN PENULISAN SKRIPSI 
+P798:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P799:   
+P800: Contoh Halaman Daftar Gambar (lampiran 11) 
+P801: DAFTAR GAMBAR 
+P802: (Times New Roman, 12) 
+P803: <<2 spasi>> 
+P804: Halaman  
+P805: <<2 spasi>> 
+P806: III-1. Gambar Konteks Diagram Sistem Penjualan ……………………………. 16 III-2. Gambar ……………………………………………………………………17 III-3. Gambar ……………………………………………………………………18 IV-1. Gambar ……………………………………………………………………19 IV-2. Gambar…………………………………………………………………… 20 
+P807: dst 
+P808: (Times New Roman,12, 1 spasi) 
+P809: (isi dari daftar gambar disesuaikan dengan isi skripsi)
+P810: 59 
+P811: Fakultas Ilmu Komputer U N S R I    
+P812:  PANDUAN PENULISAN SKRIPSI 
+P813:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P814:   
+P815: Contoh Halaman Daftar Algoritma (Lampiran 12) 
+P816: DAFTAR ALGORITMA 
+P817: (Times New Roman, 12) 
+P818: <<2 spasi>> 
+P819: Halaman  
+P820: <<2 spasi>> 
+P821: III-1. Algoritma Penambahan Data Baru ………………………………….. 40 III-2. Algoritma .……………………………………………………………..  41 
+P822: III-3. …………….……..…………………………………………………….  45 
+P823: III-4. …………………….……..…………………………………………….  46 
+P824: III-5. …………………………………..……………………………………..  47 
+P825: dst  
+P826: (Times New Roman,12, 1 spasi) 
+P827: (isi dari daftar algoritma disesuaikan dengan isi skripsi)
+P828: 60 
+P829: Fakultas Ilmu Komputer U N S R I    
+P830:  PANDUAN PENULISAN SKRIPSI 
+P831:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P832:   
+P833: Contoh Halaman Daftar Lampiran (lampiran 13) 
+P834: DAFTAR LAMPIRAN 
+P835: (Times New Roman, 12) 
+P836: <<2 spasi>> 
+P837: 1. Biodata penulis  
+P838: 2. Surat persetujuan revisi praskripsi 
+P839: 3. ….………………………… 
+P840: 4. ………….………………… 
+P841: 5. …………………………… 
+P842: dst 
+P843: (Times New Roman,12, 1 spasi) 
+P844: (isi dari daftar lampiran disesuaikan dengan lampiran pada skripsi)61 
+P845: Fakultas Ilmu Komputer U N S R I    
+P846:  PANDUAN PENULISAN SKRIPSI 
+P847:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P848:   
+P849: Contoh Halaman Daftar Istilah, Singkatan, dan Lambang (lampiran 14) 
+P850: DAFTAR ISTILAH, SINGKATAN DAN LAMBANG 
+P851: (Times New Roman, 12) 
+P852: <<2 spasi>> 
+P853: ALU : Aritmetich Logical Unit  
+P854: CPU : Central Processing Unit 
+P855: CU : Control Unit 
+P856: dst  
+P857: (Times New Roman,12, 1 spasi)
+P858: 62 
+P859: Fakultas Ilmu Komputer U N S R I    
+P860:  PANDUAN PENULISAN SKRIPSI 
+P861:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P862:   
+P863: ❑ Contoh Penulisan Tabel (Lampiran 15) 
+P864: Tabel II-1. …Judul Tabel….( II menunjukkan nomor bab, 1 menunjukkan nomor  tabel) 
+P865: 
+P866: 
+P867:  Sumber* : …………………jika mengambil dari instansi/lembaga tertentu  Keterangan* : …………………jika diperlukan 
+P868:  * optional  
+P869: ❑ Contoh jika judul tabel lebih dari satu baris 
+P870: Tabel III-1. …………………………………………………………………….  …………………………………………………………………….  (III menunjukkan nomor bab, 1 menunjukkan nomor tabel) 
+P871: 
+P872: 
+P873:  Sumber* : …………………jika mengambil dari instansi/lembaga tertentu  Keterangan* : …………………jika diperlukan 
+P874:  * optional
+P875: 63 
+P876: Fakultas Ilmu Komputer U N S R I    
+P877:  PANDUAN PENULISAN SKRIPSI 
+P878:  JURUSAN TEKNIK INFORMATIKA [S1]  
+P879:   
+P880: ❑ Contoh penulisan gambar (Lampiran 16) 
+P881: Gambar III-1. Judul Gambar ( III menunjukkan nomor bab, 1 menunjukkan  nomor gambar) 
+P882: ❑ Contoh jika judul gambar lebih dari satu baris 
+P883: Gambar III-2. …..………………………………………………… 
+P884:  ………………………………………… 
+P885:  ( III menunjukkan nomor bab, 2 menunjukkan nomor gambar)64 
+P886: Fakultas Ilmu Komputer U N S R I    
+T1R1: J U D U L SKRIPSI 
+(Times New Roman, 14) 
+<<6 spasi>>  
+Diajukan Untuk Menyusun Skripsi 
+di Jurusan Teknik Informatika Fakultas Ilmu Komputer UNSRI 
+(Times New Roman, 10, satu spasi) 
+<<4 spasi>> 
+
+<< 6 spasi>>  
+Oleh : 
+<<2 spasi>>  
+……………………………………………. 
+NIM : ………………………….. 
+(Times New Roman, 12, satu spasi) 
+<<6 spasi>>  
+Jurusan Teknik Informatika  
+FAKULTAS ILMU KOMPUTER UNIVERSITAS SRIWIJAYA Tahun Pembuatan 
+(Times New Roman, 12, satu spasi)
+T2R1: LEMBAR PENGESAHAN PROPOSAL SKRIPSI 
+(Times New Roman, 14) 
+<<4 spasi>>  
+J U D U L  
+(Times New Roman, 14) 
+<<6 spasi>> 
+(Semua teks di bawah ini menggunakan font Times New Roman, 12) Oleh : 
+<<2 spasi>>  
+…………………………………….. 
+NIM : …………………. 
+(Times New Roman, 12, ditulis satu spasi) 
+<<4 spasi>>  
+Palembang, (tanggal-bulan-tahun) 
+<<2 spasi>> 
+Pembimbing I Pembimbing II, <<4 spasi>> 
+Nama Pembimbing I Nama Pembimbing II NIP NIP <<2 spasi>> 
+Mengetahui, 
+Ketua Jurusan Teknik Informatika 
+<<4 spasi>> 
+Nama Ketua Jurusan 
+ NIP
+T3R1: BAB I 
+PENDAHULUAN 
+Dalam bab pendahuluan ini diuraikan tentang pokok-pokok pikiran yang  melandasi rencana skripsi. Pokok-pokok pikiran dimaksud antara lain latar  belakang masalah penelitian, perumusan masalah/permasalahan penelitian, tujuan  penelitian dan manfaat penelitian. 
+1.1 Pendahuluan 
+ Memuat uraian sekilas mengenai isi dari Bab pendahuluan. 
+1.2 Latar Belakang Masalah 
+Memuat uraian mengenai landasan pemikiran tentang timbulnya masalah yang  mendorong minat untuk melakukan penelitian.Termasuk di dalamnya adalah  identifikasi masalah atau pernyataan tentang terjadinya masalah (masalahnya apa)  yang disertai dengan bukti-bukti yang menguatkan. Bukti bukti analisis diurai  dalam kalimat tanpa tabel. Angka angka tersebut merupakan argumentasi kuat  yang memperlihatkan bahwa masalah dimaksud memang ada atau betul-betul  terjadi pada obyek penelitian skripsi. Termasuk memuat hasil penelitian terdahulu  yang terkait (state of the art review ). 
+1.3 Rumusan Masalah 
+Perumusan masalah atau dapat juga disebut dengan “permasalahan  penelitian“, adalah suatu statemen yang mencerminkan keadaan, fenomena, atau  konsep yang memerlukan penjelasan atau pemecahan. Penjelasan atau pemecahan yang dihasilkan merupakan jawaban permasalahan (problem statement) yang  diperoleh melalui penelitian dan pemikiran yang mendalam dengan menggunakan  ilmu pengetahuan dan alat analisis yang relevan. Perumusan masalah lazimnya  dinyatakan dalam bentuk kalimat tanya (pertanyaan penelitian).
+T4R1: 1.4 Tujuan Penelitian  
+Berisikan pernyataan tentang apa yang hendak dicapai atau apa yang  diharapkan melalui proses penelitian. Materi pernyataannya harus sesuai dengan  perumusan masalah atau pernyataan penelitian yang telah ditetapkan, apabila  perumusan masalahnya dua maka sebaiknya tujuan penelitian juga dua.  Disamping itu juga harus dihindari tujuan yang bersifat subyektif, misalnya (a)  untuk mencapai gelar sarjana (b) untuk mencapai cita-cita dan sebagainya. 
+1.5 Manfaat Penelitian  
+Berisikan pernyataan kontributif yang dapat diberikan oleh hasil penelitian.  Kontribusi tersebut meliputi kemajuan ilmu pengetahuan dan teknologi, teknologi  tepat guna yang dapat menyelesaikan masalah tertentu. Manfaat ini harus  dinyatakan dengan jelas.  
+1.6 Batasan Masalah  
+Berisi tentang hal-hal yang membatasi penelitian sehingga ruang lingkup dari  permasalahan yang akan diangkat dalam penelitian jelas.  
+1.7 Sistematika Penulisan 
+Sistematika penulisan skripsi adalah uraian singkat bab perbab.  Contoh :  
+Sistematika penulisan skripsi ini adalah sebagai berikut :  
+BAB I. PENDAHULUAN 
+Pada bab ini diuraikan mengenai latar belakang, perumusan masalah,  tujuan dan manfaat penelitian, batasan masalah/ruang lingkup, metodologi  penelitian, dan sistematika penulisan. 
+BAB II. KAJIAN LITERATUR
+T5R1: Pada bab ini akan dibahas dasar-dasar teori yang  
+digunakan dalam penelitian, seperti definisi-definisi sistem, informasi, sistem  informasi, Geographical Information System (GIS), penyakit demam berdarah,  software, jenis-jenis pengembangan perangkat lunak, desain model, bahasa  pemrograman Visual Basic 6.0, SQL Server 2000. 
+BAB III. METODOLOGI PENELITIAN 
+Pada bab ini akan dibahas mengenai tahapan yang akan dilaksanakan pada  penelitian ini. Masing-masing rencana tahapan penelitian dideskripsikan dengan  rinci dengan mengacu pada suatu kerangka kerja. Di akhir bab ini berisi  perancangan manajemen proyek pada pelaksanaan penelitian. 
+1.8 Kesimpulan 
+ Berisi Kesimpulan dari bab Pendahuluan.
+T6R1: BAB II  
+KAJIAN LITERATUR 
+Kajian Literatur memuat bahasan mengenai hasil penelitian terdahulu yang  sejenis (jika ada atau diperoleh), landasan teori relevan dengan permasalahan  penelitian, dan hipotesis penelitian. 
+2.1 Pendahuluan 
+Pendahuluan dari Bab Kajian Literatur. Berisi penjelasan dari Struktur  Penulisan pada Bab terkait. 
+2.2 Landasan Teori  
+Keberadaan landasan teori menjadi bagian penting dalam penelitian ilmiah.  Dalam landasan teori yang perlu dikemukakan adalah tentang teori-teori atau  konsep-konsep yang erat kaitannya dengan permasalahan penelitian. Fungsi teori  atau konsep di sini adalah sebagai landasan berpikir atau argumentasi dalam  pemecahan masalah penelitian, dan perumusan hipotesis penelitian. Bentuk  sajiannya dapat berupa deskripsi secara kualitatif, model matematis maupun  persamaan yang berhubungan dengan bidang ilmu yang diteliti. Teori yang  diambil dapat berasal dari penelitian terdahulu yang termuat di dalam buku  literatur atau jurnal ilmiah. 
+2.3 Penelitian Lain yang Relevan 
+Merupakan penelitian-penelitian lain yang relevan terhadap skripsi. Berisi  implementasi dari teori, cara pengujian, serta hasil dari masing-masing penelitian. 
+2.4 Kesimpulan 
+Kesimpulan dari Landasan teori dan penelitian lain yang relevan. Berisi  penekanan atau justifikasi dari penggunaan suatu algoritma atau metode untuk  menyelesaikan permasalahan yang telah dikemukakan pada latar belakang.
+T7R1: BAB III 
+METODOLOGI PENELITIAN 
+Dalam bab metodologi penelitian rencana proses penelitian diuraikan  secara jelas tentang unit penelitian, teknik pengumpulan data serta teknik analisis  dan uji hipotesis. 
+3.1 Pendahuluan 
+Pendahuluan dari Bab Metodologi Penelitian. Berisi penjelasan dari Struktur  Penulisan pada Bab terkait. 
+3.2 Unit Penelitian 
+Dalam unit penelitian ini jika ada maka sebutkan apa, siapa dan dimana yang  menjadi unit penelitiannya, jika unit penelitiannya perusahaan maka disebutkan  nama perusahaan tesebut dan alamatnya. Sub-bab ini bersifat opsional.  
+3.3 Pengumpulan Data 
+Berisi tentang metode akuisisi data yang meliputi: 
+• Jenis data (data primer atau data sekunder), 
+• Sumber data (perseorangan, kelompok, lembaga, atau lainnya) • Metode Pengumpulan data (observasi, wawancara dengan  individu atau kelompok, kuesioner, dokumentasi, atau lainnya ). 
+3.4 Tahapan Penelitian 
+Berisi penjelasan dari masing-masing tahapan yang akan dilalui selama  melaksanakan skripsi, meliputi: 
+• Kerangka Kerja yang mencakup: 
+o Kriteria Pengujian  
+o Format Data Pengujian 
+o Alat yang Digunakan dalam Pelaksanaan Penelitian
+T8R1: o Pengujian Penelitian 
+o Analisis Hasil Pengujian dan Membuat Kesimpulan 
+3.5 Metode Pengembangan Perangkat Lunak  
+Pernyataan akan metode pengembangan perangkat lunak yang digunakan dan  justifikasinya. 
+3.6 Manajemen Proyek Penelitian 
+Mendefinisikan penjadwalan waktu penelitian, mulai dari tahapan  spesifikasi kebutuhan sampai implementasi disertai rencana waktu seminar  skripsi. Selain penjadwalan, seluruh sumber daya terkait yang akan digunakan  pada skripsi dicantumkan pada sub-bab ini. 
+Daftar Pustaka 
+Berisi daftar buku, majalah ilmiah, jurnal dll yang dipakai pada penulisan  usulan skripsi. Rujukan yang diperbolehkan meliputi jurnal ilmiah, prosiding  (internasional/terakreditasi nasional), textbook, majalah ilmiah.  
+Lampiran  
+Lampiran terdiri dari materi teknis yang jika dimaksudkan dalam teks  dapat mengakibatkan menjemukan pembaca, atau dapat menghilangkan  kontinyuitas penulisan usulan penelitian maupun laporan penelitian. Tabel-tabel  yang tidak langsung berguna dalam teks tetapi dianggap perlu diketahui oleh  pembaca, dan perlu dilaporkan lebih rinci, dapt dicantumkan sebagai lampiran.  
+Lampiran dapat berupa tabel, bagan, gambar, peta, definisi istilah  teknis (glossary) dan singkatan umum. Jika terdapat lampiran maka lampiran  tersebut harus diletakkan pada bagian akhir usulan penelitian. Lampiran diberi  nomor urut dan judul, tanpa nomor halaman.
+T9R1: BAB I 
+PENDAHULUAN 
+Dalam bab pendahuluan ini diuraikan tentang pokok-pokok pikiran yang melandasi  pelaksanaan skripsi. Pokok-pokok pikiran dimaksud antara lain latar belakang  masalah penelitian, perumusan masalah/permasalahan penelitian, tujuan penelitian  dan manfaat penelitian. 
+1.1 Pendahuluan 
+Memuat uraian sekilas mengenai isi dari Bab pendahuluan. 
+1.2 Latar Belakang Masalah 
+Memuat uraian mengenai landasan pemikiran tentang timbulnya masalah yang  mendorong minat untuk melakukan penelitian.Termasuk di dalamnya adalah  identifikasi masalah atau pernyataan tentang terjadinya masalah (masalahnya apa)  yang disertai dengan bukti-bukti yang menguatkan. Bukti bukti analisis diurai dalam  kalimat tanpa tabel. Angka angka tersebut merupakan argumentasi kuat yang  memperlihatkan bahwa masalah dimaksud memang ada atau betul-betul terjadi pada  obyek penelitian skripsi. Termasuk memuat hasil penelitian terdahulu yang terkait  (state of the art review ). 
+1.3 Rumusan Masalah 
+Perumusan masalah atau dapat juga disebut dengan “permasalahan penelitian“,  adalah suatu statemen yang mencerminkan keadaan, fenomena, atau konsep yang 
+T10R1: memerlukan penjelasan atau pemecahan. Penjelasan atau pemecahan yang  dihasilkan merupakan jawaban permasalahan (problem statement) yang diperoleh  melalui penelitian dan pemikiran yang mendalam dengan menggunakan ilmu  pengetahuan dan alat analisis yang relevan. Perumusan masalah lazimnya  dinyatakan dalam bentuk kalimat tanya (pertanyaan penelitian). 
+1.4 Tujuan Penelitian  
+Berisikan pernyataan tentang apa yang hendak dicapai atau apa yang diharapkan  melalui proses penelitian. Materi pernyataannya harus sesuai dengan perumusan  masalah atau pernyataan penelitian yang telah ditetapkan, apabila perumusan  masalahnya dua maka sebaiknya tujuan penelitian juga dua. Disamping itu juga  harus dihindari tujuan yang bersifat subyektif, misalnya (a) untuk mencapai gelar  sarjana (b) untuk mencapai cita-cita dan sebagainya. 
+1.5 Manfaat Penelitian  
+Berisikan pernyataan kontributif yang dapat diberikan oleh hasil penelitian.  Kontribusi tersebut meliputi kemajuan ilmu pengetahuan dan teknologi, teknologi  tepat guna yang dapat menyelesaikan masalah tertentu. Manfaat ini harus  dinyatakan dengan jelas.  
+1.6 Batasan Masalah  
+Berisi tentang hal-hal yang membatasi penelitian sehingga ruang lingkup dari  permasalahan yang akan diangkat dalam penelitian jelas.  
+1.7 Sistematika Penulisan 
+Sistematika penulisan skripsi adalah uraian singkat bab perbab.  
+Contoh :  
+Sistematika penulisan skripsi ini adalah sebagai berikut :  
+BAB I. PENDAHULUAN
+T11R1: Pada bab ini diuraikan mengenai latar belakang, perumusan masalah, tujuan  dan manfaat penelitian, batasan masalah/ruang lingkup, metodologi penelitian, dan  sistematika penulisan. 
+BAB II. KAJIAN LITERATUR 
+Pada bab ini akan dibahas dasar-dasar teori yang digunakan dalam  penelitian, seperti definisi-definisi sistem, informasi, sistem informasi,  Geographical Information System (GIS), penyakit demam berdarah, software, jenis jenis pengembangan perangkat lunak, desain model, bahasa pemrograman Visual  Basic 6.0, SQL Server 2000. 
+BAB III. METODOLOGI PENELITIAN 
+Pada bab ini akan dibahas mengenai tahapan yang akan dilaksanakan pada  penelitian ini. Masing-masing rencana tahapan penelitian dideskripsikan dengan  rinci dengan mengacu pada suatu kerangka kerja. Di akhir bab ini berisi  perancangan manajemen proyek pada pelaksanaan penelitian. 
+BAB IV. PENGEMBANGAN PERANGKAT LUNAK 
+Pada bab ini akan dibahas mengenai perancangan dan lingkungan implementasi GIS demam berdarah, implementasi program hasil pemfaktoran, hasil  eksekusi, dan hasil pengujian. 
+BAB V. HASIL DAN ANALISIS PENELITIAN 
+Pada bab ini, hasil pengujian berdasarkan langkah-langkah yang telah  direncanakan disajikan. Analisis diberikan sebagai basis dari kesimpulan yang  diambil dalam penelitian ini. 
+BAB VI. KESIMPULAN DAN SARAN 
+Pada bab ini berisi kesimpulan dari semua uraian-uraian pada bab-bab  sebelumnya dan juga berisi saran-saran yang diharapkan berguna dalam penerapan  GIS demam berdarah ini.
+T12R1: 1.8 Kesimpulan 
+ Berisi Kesimpulan dari bab Pendahuluan. 
+BAB II  
+KAJIAN LITERATUR 
+Kajian Literatur memuat bahasan mengenai hasil penelitian terdahulu yang  sejenis (jika ada atau diperoleh), landasan teori relevan dengan permasalahan  penelitian, dan hipotesis penelitian. 
+2.1 Pendahuluan 
+Pendahuluan dari Bab Kajian Literatur. Berisi penjelasan dari Struktur Penulisan  pada Bab terkait. 
+2.2 Landasan Teori  
+Keberadaan landasan teori menjadi bagian penting dalam penelitian ilmiah. Dalam  landasan teori yang perlu dikemukakan adalah tentang teori-teori atau konsep konsep yang erat kaitannya dengan permasalahan penelitian. Fungsi teori atau konsep di sini adalah sebagai landasan berpikir atau argumentasi dalam pemecahan  masalah penelitian, dan perumusan hipotesis penelitian. Bentuk sajiannya dapat  berupa deskripsi secara kualitatif, model matematis maupun persamaan yang  berhubungan dengan bidang ilmu yang diteliti. Teori yang diambil dapat berasal dari  penelitian terdahulu yang termuat di dalam buku literatur atau jurnal ilmiah. 
+2.3 Penelitian Lain yang Relevan 
+Merupakan penelitian-penelitian lain yang relevan terhadap skripsi. Berisi  implementasi dari teori, cara pengujian, serta hasil dari masing-masing penelitian. 
+2.4 Kesimpulan 
+Kesimpulan dari Landasan teori dan penelitian lain yang relevan. Berisi penekanan  atau justifikasi dari penggunaan suatu algoritma atau metode untuk menyelesaikan 
+T13R1: permasalahan yang telah dikemukakan pada latar belakang. 
+BAB III 
+METODOLOGI PENELITIAN 
+Dalam bab metodologi penelitian rencana proses penelitian diuraikan  secara jelas tentang unit penelitian, teknik pengumpulan data serta teknik analisis  dan uji hipotesis. 
+3.1 Pendahuluan 
+Pendahuluan dari Bab Metodologi Penelitian. Berisi penjelasan dari Struktur  Penulisan pada Bab terkait. 
+3.2 Unit Penelitian 
+Dalam unit penelitian ini jika ada maka sebutkan apa, siapa dan dimana yang  menjadi unit penelitiannya, jika unit penelitiannya perusahaan maka disebutkan  nama perusahaan tesebut dan alamatnya. Sub-bab ini bersifat opsional.  
+3.3 Pengumpulan Data 
+Berisi tentang metode akuisisi data yang meliputi: 
+• Jenis data (data primer atau data sekunder), 
+• Sumber data (perseorangan, kelompok, lembaga, atau lainnya) • Metode Pengumpulan data (observasi, wawancara dengan individu atau  kelompok, kuesioner, dokumentasi, atau lainnya ). 
+3.4 Tahapan Penelitian 
+Berisi penjelasan dari masing-masing tahapan yang akan dilalui selama  melaksanakan skripsi, meliputi: 
+• Kerangka Kerja, yang mencakup: 
+o Analisis Masalah  
+o Kriteria Pengujian 
+T14R1: o Format Data Pengujian 
+o Alat yang Digunakan dalam Pelaksanaan Penelitian 
+o Pengujian Penelitian 
+o Analisis Hasil Pengujian dan Membuat Kesimpulan 
+3.5 Metode Pengembangan Perangkat Lunak  
+Pernyataan akan metode pengembangan perangkat lunak yang digunakan dan  justifikasinya. 
+3.6 Manajemen Proyek Penelitian 
+Mendefinisikan penjadwalan waktu penelitian, mulai dari tahapan spesifikasi  kebutuhan sampai implementasi disertai rencana waktu seminar skripsi. Selain  penjadwalan, seluruh sumber daya terkait yang akan digunakan pada skripsi  dicantumkan pada sub-bab ini. 
+BAB IV 
+PENGEMBANGAN PERANGKAT LUNAK 
+4.1 Pendahuluan 
+Pendahuluan dari Bab Pengembangan Perangkat Lunak. Berisi penjelasan dari  Struktur Penulisan pada Bab terkait. 
+4.2 Rational Unified Process/Xtreme Programming/metode lain yang relevan Definisi dan artifak dari metode pengembangan perangkat lunak yang digunakan  pada pelaksanaan skripsi. Meliputi, tetapi tidak terbatas pada: 
+• Analisis Kebutuhan (Requirement Analysis) 
+• Perancangan Perangkat Lunak (Software Design) 
+• Implementasi Perangkat Lunak (Software Implementation) • Pengujian Perangkat Lunak (Software Testing) 
+4.3 Kesimpulan
+T15R1: Kesimpulan dari pelaksanaan perancangan, implementasi, dan pengujian perangkat  lunak.  
+BAB V 
+HASIL DAN ANALISIS PENELITIAN 
+5.1 Pendahuluan 
+Pendahuluan dari Bab Hasil dan Analisis Penelitian. Berisi penjelasan dari Struktur  Penulisan pada Bab terkait. 
+5.2 Data Hasil Percobaan/Penelitian 
+5.2.1 Konfigurasi Percobaan 
+…. 
+5.2.2 Data Hasil Konfigurasi I 
+... 
+5.2.3 Data Hasil Konfigurasi II 
+….. 
+5.3 Analisis Hasil Penelitian 
+Analisis dari data-data yang dihasilkan berdasarkan percobaan yang telah  dilaksanakan. Analisis dapat diperkuat dengan tambahan berupa visualisasi data  hasil percobaan  
+5.4 Kesimpulan 
+Kesimpulan yang dari pelaksanaan percobaan dan analisis. 
+BAB V 
+KESIMPULAN DAN SARAN 
+5.1 Kesimpulan  
+Kesimpulan mengenai keseluruhan isi objek penelitian yang dibangun.
+T16R1: 5.2 Saran 
+Saran–saran tentang pengembangan objek-objek penelitian yang dibangun. 
+Daftar Pustaka 
+Berisi daftar buku, majalah ilmiah, jurnal dll yang dipakai pada penulisan usulan  skripsi. Rujukan yang diperbolehkan meliputi jurnal ilmiah, prosiding  (internasional/terakreditasi nasional), textbook, majalah ilmiah.  
+Lampiran  
+Lampiran terdiri dari materi teknis yang jika dimaksudkan dalam teks dapat  mengakibatkan menjemukan pembaca, atau dapat menghilangkan kontinyuitas  penulisan usulan penelitian maupun laporan penelitian. Tabel-tabel yang tidak  langsung berguna dalam teks tetapi dianggap perlu diketahui oleh pembaca, dan  perlu dilaporkan lebih rinci, dapat dicantumkan sebagai lampiran. Lampiran dapat  berupa tabel, bagan, gambar, peta, definisi istilah teknis (glossary) dan  singkatan umum. Jika terdapat lampiran maka lampiran tersebut harus diletakkan  pada bagian akhir usulan penelitian. Lampiran diberi nomor urut dan judul, tanpa  nomor halaman.
+T17R1: LOGO FAKULTAS ILMU KOMPUTER  
+JUDUL SKRIPSI Nama  NIM 
+T18R1:  |  |  | 
+T18R2:  |  |  | 
+T18R3:  |  |  | 
+T19R1:  |  |  | 
+T19R2:  |  |  | 
+T19R3:  |  |  | 

@@ -1,0 +1,56 @@
+
+=== PAGE 1 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+  STANDARD OPERATIONAL PROCEDURE (SOP) KERJA PRAKTIK JURUSAN TEKNIK INFORMATIKA  1. Mahasiswa menentukan/mencari atau disalurkan oleh jurusan Teknik Informatika ke tempat Kerja Praktik (KP). 2. Mahasiswa melakukan observasi/komunikasi ke tempat pelaksanaan KP sebelum membuat proposal.  3. Perusahaan memberikan informasi lowongan KP. 4. Mahasiswa membentuk kelompok KP, maksimal 3 mahasiswa (jika ingin melaksanakan KP secara berkelompok) dan mencari Dosen Pembimbing KP. 5. Masing-masing mahasiswa mengisi Form Kesediaan Dosen Pembimbing (Form 1) dan meminta tanda tangan Dosen Pembimbing KP. 6. Mahasiswa membuat Proposal KP dan konsultasi kepada Dosen Pembimbing KP. 7. Masing-masing mahasiswa membuat Permohonan Kerja Praktek (Form 2) dan meminta tanda tangan Dosen Pembimbing KP. 8. Dosen Pembimbing KP menanda tangani Form Kesediaan Dosen Pembimbing, Proposal KP, dan Permohonan Kerja Praktek. 9. Mahasiswa membuat Surat Permohonan Pengantar KP (Form 3) kepada Ketua Jurusan untuk dibuatkan Surat Pengantar KP dari Fakultas. 10. Mahasiswa menyerahkan dokumen KP kepada admin, yang terdiri atas a. Proposal yang telah disetujui/ditandatangani Dosen Pembimbing b. Form Kesediaan Dosen Pembimbing c. Permohonan Kerja Praktek d. Surat Permohonan Pengantar KP 11. Admin verifikasi dokumen dan membuatkan Surat Pengantar KP dari Fakultas. 12. Setelah Surat Pengantar KP selesai, admin memberikan Surat Pengantar KP kepada mahasiswa. 13. Mahasiswa menyerahkan Proposal KP dan Surat Pengantar KP ke perusahaan yang dituju. 
+
+=== PAGE 2 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+  14. Perusahaan menerima Proposal KP dan memberi keputusan resmi mengenai diterima tidaknya mahasiswa untuk melaksanakan KP di perusahaan. 15. Jika tidak diterima oleh perusahaan, maka mahasiswa mencari tempat KP lainnya dan kembali ke Langkah 2. 16. Jika diterima oleh perusahaan, mahasiswa melaksanakan KP, mengisi Form Kegiatan Harian (Form 4) dan memberikan Form Penilaian KP (Form 5) kepada Pembimbing Lapangan.  17. Setelah pelaksanaan KP selesai, mahasiswa meminta nilai dari Pembimbing Lapangan.  18. Pembimbing Lapangan mengisi dan menanda tangani Form Penilaian KP. 19. Mahasiswa mengambil Mata Kuliah Kerja Praktik pada KRS semester berjalan. 20. Mahasiswa membuat Laporan KP dengan berkonsultasi dengan Dosen Pembimbing KP. Pada 1 kelompok KP, judul Laporan KP sama, namun subjudul Laporan KP berbeda untuk tiap mahasiswa sesuai dengan bidang/jobdesc yang dikerjakan saat KP. Form Kegiatan Harian dilampirkan pada Laporan KP masing-masing mahasiswa. 21. Mahasiswa mengisi Form Pembuatan SK Dosen Pembimbing KP (Form 6). 22. Dosen Pembimbing KP menanda tangani Form Pembuatan SK. 23. Mahasiswa mendaftar penilaian KP kepada admin, sebelum semester berjalan berakhir, dengan menyerahkan dokumen  a. Nilai dari Pembimbing Lapangan b. Form Pembuatan SK Dosen Pembimbing KP c. Laporan KP yang telah ditanda tangani Dosen Pembimbing KP d. Fotocopy KRS semester berjalan. 24. Admin verifikasi dokumen, memastikan apakah ada MK KP di KRS semester berjalan, kemudian membuatkan SK Pembimbing KP, serta membuat form penilaian & menyerahkan ke Dosen Pembimbing. 25. Mekanisme penilaian (ada sidang atau tidak) diserahkan ke Dosen Pembimbing KP. Dosen Pembimbing KP mengirimkan nilai ke admin. 26. Admin menerima nilai KP dan input nilai ke Simak. 
+
+=== PAGE 3 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+  27. Masing-masing mahasiswa mengupload softcopy Laporan KP lengkap dari cover hingga lampiran, yang telah ditanda tangani via form (https://forms.gle/vCJKv7huaE5NHm8c9), kemudian mengisi Form Penerimaan Laporan KP (Form 7), dan meminta tanda tangan admin. 
+
+=== PAGE 4 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+  Form 1 FORMULIR KESEDIAAN DOSEN PEMBIMBING KP  Yang bertanda tangan di bawah ini :  Nama : ............................................................................................. NIP : ..................................... ....................................................... Jabatan : .............................................................................................  Dengan ini menyatakan bersedia untuk membimbing Kerja Praktik mahasiswa berikut :  Nama : ............................................................................................. NIM : ............................................................................................. Program Studi : .............................................................................................  Demikianlah pernyataan ini dibuat agar dimaklumi.    Inderalaya, (tgl – bulan – tahun)   Dosen Pembimbing,       Nama Dosen  NIP 
+
+=== PAGE 5 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 2 PERMOHONAN KERJA PRAKTIK  Saya yang bertanda tangan di bawah ini:  Nama Mahasiswa :  NIM      Program Studi :  Semester :  Tahun Akademik   Memohon untuk melakukan Kerja Praktik pada: Nama Perusahaan :  Alamat Perusahaan :  Jenis Usaha / Jasa :    Dengan perincian sebagai berikut: Lama Kerja Praktik :  Mulai Tanggal :  Selesai Tanggal :   Dan menyatakan bersedia: 1. Menaati semua peraturan Kerja Praktik yang telah ditetapkan oleh Program dan Perusahaan untuk pelaksanaan Kerja Praktik. 2. Tidak akan melakukan hal-hal yang dapat merugikan pihak lain serta mencemarkan nama baik diri sendiri, keluarga, pihak Program serta Perusahaan tempat melaksanakan Kerja Praktik. 3. Tidak akan menuntut atau meminta ganti rugi kepada pihak Program dan Perusahaan apabila terjadi hal-hal yang tidak diinginkan saat Kerja Praktik yang disebabkan oleh kecerobohan saya sendiri.   Inderalaya, (tgl – bulan – tahun) Mengetahui Pemohon, Dosen Pembimbing Kerja Praktik,     Nama Dosen Nama Mahasiswa NIP NIM  
+
+=== PAGE 6 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 3 Palembang, ......................  Hal : Program Kerja Praktik (KP) Lampiran : 1 buah proposal   Kepada Yth.  Ketua Jurusan Teknik Informatika  Universitas Sriwijaya  di Palembang  Dengan Hormat, Dalam rangka Program Kerja Praktik (KP) di instansi/lembaga di luar lingkungan Universitas Sriwijaya, maka dengan ini kami mohon untuk dibuatkan surat kepada instansi/lembaga yang dituju, yaitu <<Nama Perusahaan/Instansi>>. Adapun nama mahasiswa yang akan melaksanakan Kerja Praktek pada instansi/lembaga tersebut adalah: ......................................... ......................................... ......................................... Adapun kegiatan yang akan kami laksanakan tersebut terlampir pada proposal yang telah kami buat. Demikian atas bantuan dan kebijakan yang ibu berikan, atas perhatiannya kami ucapkan terima kasih.   Hormat Saya,  Ketua Kelompok               Nama Mahasiswa NIM   
+
+=== PAGE 7 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 4 KEGIATAN HARIAN KERJA PRAKTIK  Nama Mahasiswa  : ………………………………………………. NIM    : ………………………………………………. Program Studi   : ………………………………………………. Nama Perusahaan  : ………………………………………………. Unit/Bagian   : ………………………………………………. Tanggal Pelaksanaan KP : ……………………………………………….  Hari, Tanggal Uraian Kegiatan Harian Absen Paraf Pembimbing                                                                                    Palembang, (tanggal-bulan-tahun) Mengetahui, Pembimbing Lapangan,    Nama Pembimbing NIP     
+
+=== PAGE 8 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 5 FORMULIR PENILAIAN KERJA PRAKTIK  Nama Mahasiswa  : ………………………………………………. NIM    : ………………………………………………. Program Studi   : ………………………………………………. Nama Perusahaan  : ………………………………………………. Unit/Bagian   : ………………………………………………. Tanggal Pelaksanaan KP : ……………………………………………….   No. Penilaian Bobot (B) Nilai (N) BxN 1. Kehadiran 20 %   2. Kerjasama 20 %   3. Komunikasi 10 %   4. Sikap, Etika dan Tingkah laku 20 %   5. Prestasi Kerja 20 %   6. Kreatifitas 10 %   Rata-rata    Palembang, (tanggal-bulan-tahun) Pembimbing Lapangan,    Nama Pembimbing NIP 
+
+=== PAGE 9 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 6 FORMULIR PEMBUATAN SK PEMBIMBING KP PRAKTIK  Nama Mahasiswa  : ………………………………………………. NIM    : ……………………………………………….  Nama Perusahaan  : ………………………………………………. Unit/Bagian   : ………………………………………………. Judul Laporan KP  : ………………………………………………. Tanggal Pelaksaaan KP : ……………………………………………….  Nama Dosen Pembimbing : ………………………………………………. NIP Dosen Pembimbing : ……………………………………………….    Inderalaya, (tgl – bulan – tahun) Mengetahui Pemohon, Dosen Pembimbing Kerja Praktik,     Nama Dosen Nama Mahasiswa NIP NIM    
+
+=== PAGE 10 ===
+UNIVERSITAS SRIWIJAYA FAKULTAS ILMU KOMPUTER JURUSAN TEKNIK INFORMATIKA Jl. Palembang – Prabumulih Km. 32 Inderalaya Ogan Ilir Kode Pos 30662  Telp. (0711)7072729, 379249, Fax. (0711) 379248, email : ilkom@unsri.ac.id 
+ 
+ 
+Form 7 FORMULIR PENERIMAAN LAPORAN KP   Nama Mahasiswa  : ............................................................... NIM    : ............................................................... Tempat Pelaksanaan KP : ............................................................... Waktu Pelaksanaan KP : ............................................................... Judul Laporan KP  : ...............................................................   Nama Penerima Laporan Instansi / Jabatan Tanggal Penyerahan Tanda Tangan Keterangan     Pembimbing Lapangan    
+   Dosen Pembimbing KP     
+  Perpustakaan Fasilkom     
+  Admin Jurusan*     
+  Inderalaya, (tgl – bulan – tahun) Mengetahui Mahasiswa, Ketua Jurusan Teknik Informatika,     Nama Ketua Jurusan Nama Mahasiswa NIP NIM     *Dalam bentuk file pdf yang diupload ke : https://forms.gle/vCJKv7huaE5NHm8c9  

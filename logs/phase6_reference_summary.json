@@ -1,0 +1,46 @@
+{
+  "original_entries": 44,
+  "inventory_entries": 46,
+  "final_entries": 26,
+  "status_counts_original": {
+    "VERIFIED": 16,
+    "METADATA_CORRECTED": 12,
+    "CLAIM_NEEDS_QUALIFICATION": 9,
+    "DUPLICATE": 3,
+    "SOURCE_NOT_FOUND": 3,
+    "REPLACE_SOURCE": 1
+  },
+  "confirmed_duplicates_removed": [
+    "R010",
+    "R024",
+    "R032"
+  ],
+  "unused_removed": [
+    "R003",
+    "R006",
+    "R009",
+    "R012",
+    "R017",
+    "R019",
+    "R020",
+    "R025",
+    "R029",
+    "R033",
+    "R034",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040",
+    "R044"
+  ],
+  "unresolved_unused": [
+    "R033",
+    "R036",
+    "R039"
+  ],
+  "added": [
+    "R045",
+    "R046"
+  ]
+}

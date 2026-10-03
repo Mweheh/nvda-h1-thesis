@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1050" viewBox="0 0 1000 1050"><rect width="100%" height="100%" fill="white"/>
+<rect x="250" y="20" width="500" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="52.019999999999996" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Training data (X, y)</text>
+<text x="500.0" y="87.97999999999999" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Pre-test samples only</text>
+<rect x="25" y="200" width="280" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="165.0" y="234.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Bootstrap sample 1</text>
+<text x="165.0" y="265.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">(with replacement)</text>
+<polyline points="500.0,120.0 500.0,155.0 165.0,155.0 165.0,200.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="165.000,200.000 170.000,187.000 160.000,187.000" fill="#333"/>
+<rect x="25" y="355" width="280" height="230" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="165.0" y="405.52" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Decision tree 1</text>
+<text x="165.0" y="437.76" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Random subset of</text>
+<text x="165.0" y="470.0" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">candidate features</text>
+<text x="165.0" y="502.24" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">considered at</text>
+<text x="165.0" y="534.48" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">EACH split</text>
+<polyline points="165.0,300.0 165.0,355.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="165.000,355.000 170.000,342.000 160.000,342.000" fill="#333"/>
+<rect x="25" y="640" width="280" height="85" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="165.0" y="682.5" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Prediction: y_hat_1</text>
+<polyline points="165.0,585.0 165.0,640.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="165.000,640.000 170.000,627.000 160.000,627.000" fill="#333"/>
+<polyline points="165.0,725.0 165.0,775.0 500.0,775.0 500.0,800.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,800.000 505.000,787.000 495.000,787.000" fill="#333"/>
+<rect x="360" y="200" width="280" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="234.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Bootstrap sample 2</text>
+<text x="500.0" y="265.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">(with replacement)</text>
+<polyline points="500.0,120.0 500.0,155.0 500.0,155.0 500.0,200.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,200.000 505.000,187.000 495.000,187.000" fill="#333"/>
+<rect x="360" y="355" width="280" height="230" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="405.52" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Decision tree 2</text>
+<text x="500.0" y="437.76" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Random subset of</text>
+<text x="500.0" y="470.0" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">candidate features</text>
+<text x="500.0" y="502.24" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">considered at</text>
+<text x="500.0" y="534.48" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">EACH split</text>
+<polyline points="500.0,300.0 500.0,355.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,355.000 505.000,342.000 495.000,342.000" fill="#333"/>
+<rect x="360" y="640" width="280" height="85" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="682.5" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Prediction: y_hat_2</text>
+<polyline points="500.0,585.0 500.0,640.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,640.000 505.000,627.000 495.000,627.000" fill="#333"/>
+<polyline points="500.0,725.0 500.0,775.0 500.0,775.0 500.0,800.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,800.000 505.000,787.000 495.000,787.000" fill="#333"/>
+<rect x="695" y="200" width="280" height="100" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="835.0" y="234.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Bootstrap sample B</text>
+<text x="835.0" y="265.5" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">(with replacement)</text>
+<polyline points="500.0,120.0 500.0,155.0 835.0,155.0 835.0,200.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="835.000,200.000 840.000,187.000 830.000,187.000" fill="#333"/>
+<rect x="695" y="355" width="280" height="230" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="835.0" y="405.52" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Decision tree B</text>
+<text x="835.0" y="437.76" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Random subset of</text>
+<text x="835.0" y="470.0" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">candidate features</text>
+<text x="835.0" y="502.24" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">considered at</text>
+<text x="835.0" y="534.48" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">EACH split</text>
+<polyline points="835.0,300.0 835.0,355.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="835.000,355.000 840.000,342.000 830.000,342.000" fill="#333"/>
+<rect x="695" y="640" width="280" height="85" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="835.0" y="682.5" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" dominant-baseline="central" fill="#111">Prediction: y_hat_B</text>
+<polyline points="835.0,585.0 835.0,640.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="835.000,640.000 840.000,627.000 830.000,627.000" fill="#333"/>
+<polyline points="835.0,725.0 835.0,775.0 500.0,775.0 500.0,800.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,800.000 505.000,787.000 495.000,787.000" fill="#333"/>
+<rect x="150" y="800" width="700" height="95" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="830.76" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Arithmetic mean: (1/B) sum_b y_hat_b</text>
+<text x="500.0" y="864.24" font-family="Arial, sans-serif" font-size="27" text-anchor="middle" dominant-baseline="central" fill="#111">Same forecasting sample for every tree</text>
+<rect x="225" y="935" width="550" height="75" rx="8" fill="#f6f6f6" stroke="#333" stroke-width="2"/>
+<text x="500.0" y="972.5" font-family="Arial, sans-serif" font-size="29" text-anchor="middle" dominant-baseline="central" fill="#111">Final prediction: Close_(t+1)</text>
+<polyline points="500.0,895.0 500.0,935.0" fill="none" stroke="#333" stroke-width="2"/>
+<polygon points="500.000,935.000 505.000,922.000 495.000,922.000" fill="#333"/>
+<text x="500" y="1030.0" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="central" fill="#111">Frozen RF: B = 300; max_features = 0.7</text>
+</svg>

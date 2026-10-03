@@ -1,0 +1,21 @@
+REKOMENDASI PERPANJANGAN MASAPENYELESAIAN SKRIPSISaya yang bertanda tangan di bawah ini:	Nama (dengan gelar)	: ______________________________	NIP				: ______________________________selaku Pembimbing Tesis mahasiswa	Nama				: ______________________________	NIM				: ______________________________	Jurusan			: 	Program Studi		: Teknik Informatikadengan judul Skripsi ________________________________________ ____________ __________________________________________________________________________________________________________________________________________________________________________________merekomendasikan perpanjangan masa penyelesaian Skripsi dengan alasan ___________________________________________________________________________________________________________________________________.Demikianlah surat rekomendasi ini saya buat dengan sebenarnya untuk dipergunakan sebagaimana mestinya.Palembang, ____________________						Pembimbing I,__________________NIP.REKOMENDASI PERPANJANGAN MASAPENYELESAIAN SKRIPSISaya yang bertanda tangan di bawah ini:	Nama (dengan gelar)	: 	NIP				: selaku Pembimbing Tesis mahasiswa	Nama				:	NIM				: Jurusan/			: Teknik Informatika	Program Studi		:dengan judul Skripsi ________________________________________ ____________ __________________________________________________________________________________________________________________________________________________________________________________merekomendasikan perpanjangan masa penyelesaian Skripsi dengan alasan ___________________________________________________________________________________________________________________________________.Demikianlah surat rekomendasi ini saya buat dengan sebenarnya untuk dipergunakan sebagaimana mestinya.Palembang, ____________________						Pembimbing II,												__________________NIP.
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGIUNIVERSITAS SRIWIJAYAFAKULTAS ILMU KOMPUTER
+JURUSAN TEKNIK INFORMATIKAJalan Palembang 
+ Prabumulih Km. 32 Indralaya Ogan Ilir Kode Pos 30662Pos-el 
+HYPERLINK "mailto:humas@ilkom.unsri.ac.id"
+humas@ilkom.unsri.ac.id
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+theme/theme/themeManager.xml
+theme/theme/theme1.xml
+theme/theme/_rels/themeManager.xml.rels
+[Content_Types].xmlPK
+theme/theme/themeManager.xmlPK
+theme/theme/theme1.xmlPK
+theme/theme/_rels/themeManager.xml.relsPK
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+[Content_Types].xmlPK
+[Content_Types].xmlPK
+Microsoft Office Word
+Microsoft Word 97-2003 Document

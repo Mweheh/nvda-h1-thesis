@@ -1,3 +1,11 @@
+<!-- PHASE6R CURRENT -->
+# Phase 6R current manuscript checkpoint — technical PASS
+
+Use working/SKRIPSI_MASTER_NUMBERED_WORKING.docx or its exact release/SKRIPSI_SIDANG_CANDIDATE.docx/PDF copies. Word/PDF and complete visual QA are 62/62. All six local defects are resolved; all four methodology diagrams have verified content and credits, and all eight frozen result figures are preserved. The final bibliography has 28 entries (26 retained audit identities plus the two methodology implementation sources). Earlier rendering failures, missing illustrations and 26-entry counts below are historical. No reference research or scientific experiment was rerun for final closure.
+
+The manuscript still reports descriptive frozen results and documented evidence limits. Technical release does not establish administrative sidang readiness or supervisor approval of five chapters, inherited headings/spacing or software-product applicability. See FINAL_MANUSCRIPT_QA_RECOVERY.md and ADMIN_READINESS_CHECKLIST.md. Phase 7 has not started.
+<!-- END PHASE6R CURRENT -->
+
 # Claim evidence matrix — Phase 4 findings and Phase 5 manuscript resolution
 
 Every classification is exactly one of six requested labels. P locators identify paragraphs in logs/SKRIPSI_FINAL_v5_text.txt, not pages. Original v5 claims remain immutable; the working manuscript is synchronized in Phase 5. Result evidence is frozen at 1d77c6fef9452340c32034a178a58eeafa2825df; Phase 4 derivatives trace to it. Historical classifications below describe the original claims. The resolution map identifies current working-manuscript locations.
@@ -78,3 +86,18 @@ All sample counts/shape values: Tables3.1–3.4 ← run_manifest.json; search sp
 |---|---|---|
 | Working master matches frozen H+1 methods, selected HPs and metrics | SUPPORTED WITH QUALIFICATION | Abstracts,3.1–3.8,4.1–4.7,5.1–5.3; logs/phase5_verification.json and FILE_PROVENANCE.md. Bibliography/SOP remain later work. |
 | Original sources and frozen Phase3/4 evidence unchanged | SUPPORTED | Independent SHA gate in logs/phase5_verification.json; only working DOCX and authorized docs/logs changed. |
+
+## Phase 6 reference/claim resolution
+
+| Claim | Current evidence/status | Action |
+|---|---|---|
+| Old source identities and duplicatebibliography |44records independentlyaudited;metadata corrections recorded |26finalusedentries;originalauditretained |
+| NVDAprofitable/nonlinear claim attributed toGers;Malkielmischaracterization |UNSUPPORTED / QUALIFIED |CorrectedtoLSTMmechanism and qualifiedmarketframework;FischercontextnotNVDAproof |
+| Allensemblesreducebias/variance;GRUguaranteedequivalence;XGBuniversaloverfitadvantage |UNSUPPORTEDuniversalwording |Conditionalmechanisms;canonicalprimarysources |
+| MAEoutlierimmunity;MAPEuniversalbusinesscomparison/Myer |UNSUPPORTED |Linearvsquaredpenalties;MAPEzero/small-actualscope;unidentifiedsource removed |
+| MuncharazARIMA/VAR;Oktaviani/He/Liuwrongscope |METADATA_CORRECTED / QUALIFIED |ETS/ARIMA;NVDAtopic-only;institutionalRF;POYtopic-only |
+| NVIDIA4:1/10:1dates |SUPPORTEDbyofficialFAQs |Necessarycorporate-authorreferences added;vendorsemanticsstillUNKNOWN |
+| FormalH0/H1headingobligation |Noexplicitmandatefound inlocalguide/SOP |Descriptivequestions/dugaanretained;genericmethodology andfive-chapterapprovalreviewpending |
+| Format/all-page visualrelease |UNVERIFIED / BLOCKED |PHASE 6FAIL,nocandidate/manifest/commit;NOTsidang-ready |
+
+Frozen Phase 3/4metrics,HPs,25features,60daywindows,1500flatdimensions andmatched465testdates unchanged. No newsignificancetest or experimentaloptimization.

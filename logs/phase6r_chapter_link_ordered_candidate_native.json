@@ -1,0 +1,55 @@
+﻿{
+    "pages":  62,
+    "headings":  [
+                     {
+                         "text":  "HALAMAN PERNYATAAN",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRACT",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "ABSTRAK",
+                         "list_type":  0,
+                         "list_string":  "",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "PENDAHULUAN",
+                         "list_type":  4,
+                         "list_string":  "BAB I",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "TINJAUAN PUSTAKA",
+                         "list_type":  4,
+                         "list_string":  "BAB II",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "METODOLOGI PENELITIAN",
+                         "list_type":  4,
+                         "list_string":  "BAB III",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "HASIL DAN PEMBAHASAN",
+                         "list_type":  4,
+                         "list_string":  "BAB IV",
+                         "linked_style":  ""
+                     },
+                     {
+                         "text":  "KESIMPULAN DAN SARAN",
+                         "list_type":  4,
+                         "list_string":  "BAB V",
+                         "linked_style":  ""
+                     }
+                 ],
+    "pdf_export_attempted":  false,
+    "sha256":  "f2959a82f4dff43eb201c6c6ba38d0293de96ffd1dcd9eb56acacb85da115fd5"
+}

@@ -1,0 +1,600 @@
+{
+  "status": "PASS_TWO_WORKING_VERSIONS; FINAL_PDF_PENDING",
+  "passed": 143,
+  "total": 143,
+  "checks": [
+    {
+      "name": "unchanged_current_manuscript",
+      "pass": true
+    },
+    {
+      "name": "numbered_copy_matches_validated_candidate",
+      "pass": true
+    },
+    {
+      "name": "prior217_scope_checks_all_pass",
+      "pass": true
+    },
+    {
+      "name": "protected:results/predictions_final.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/metrics_final.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:DAFTAR_REFERENSI_LENGKAP.md",
+      "pass": true
+    },
+    {
+      "name": "protected:ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+      "pass": true
+    },
+    {
+      "name": "protected:NVidia_stock_history.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:Panduan_Lengkap_ML_NVDA.html",
+      "pass": true
+    },
+    {
+      "name": "protected:Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "pass": true
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v4.docx",
+      "pass": true
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v5.docx",
+      "pass": true
+    },
+    {
+      "name": "protected:SKRIPSI_FINAL_v6.docx",
+      "pass": true
+    },
+    {
+      "name": "protected:SOP Jur TI-20260916T171732Z-1-001.zip",
+      "pass": true
+    },
+    {
+      "name": "protected:working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/FINAL_TEST_EXPOSED.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/INFERENCE_STARTED.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/bootstrap_failure.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/bootstrap_import_failures.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/bootstrap_resolution.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/final_GRU.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/final_LSTM.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/final_Random_Forest.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/final_XGBoost.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_GRU.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_LSTM.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_Random_Forest.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/checkpoints/selection_XGBoost.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/colab_verification.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/phase3_model_selection_freeze.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/phase3_model_selection_freeze.sha256",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/preparation.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/baseline_metrics.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/environment.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb",
+      "pass": true
+    },
+    {
+      "name": "protected:results/hyperparameters_final.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/gru_final_history.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/gru_history.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/gru_trials.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/lstm_final_history.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/lstm_history.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/lstm_trials.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/random_forest_cv_results.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/oracle.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_0/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_1/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_2/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_3/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_4/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_5/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_6/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/trial_7/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_gru/gru_nvda/tuner0.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/oracle.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_3/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/build_config.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/trial.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/tuners/kt_lstm/lstm_nvda/tuner0.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/model_selection/xgboost_cv_results.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/gru.keras",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/gru_scalers.joblib",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/lstm.keras",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/lstm_scalers.joblib",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/random_forest.joblib",
+      "pass": true
+    },
+    {
+      "name": "protected:results/models/xgboost.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/requirements_frozen.txt",
+      "pass": true
+    },
+    {
+      "name": "protected:results/run_manifest.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/phase3_local_final_verification.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/sha256_manifest.json",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/phase2_validation.json",
+      "pass": true
+    },
+    {
+      "name": "protected:ERROR_ANALYSIS.md",
+      "pass": true
+    },
+    {
+      "name": "protected:STATISTICAL_CLAIMS_DECISION.md",
+      "pass": true
+    },
+    {
+      "name": "protected:SCIENTIFIC_AUDIT.md",
+      "pass": true
+    },
+    {
+      "name": "protected:EVALUATION.md",
+      "pass": true
+    },
+    {
+      "name": "protected:RESULTS_INTERPRETATION.md",
+      "pass": true
+    },
+    {
+      "name": "protected:logs/phase4_verification.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/data_split_audit.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/baseline_comparison.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/largest_errors.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/metrics_by_year.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/analysis_summary.json",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/diagnostic_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:results/phase4/per_date_errors.csv",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/absolute_error_distribution.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/actual_vs_predictions_all_models.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/directional_accuracy_comparison.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/error_over_time.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/mape_comparison.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/r2_comparison.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/rmse_mae_comparison.png",
+      "pass": true
+    },
+    {
+      "name": "protected:figures/phase4/yearly_error_summary.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_1062599628056995263.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_1101167260800339445.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_8918313694076199459.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_iterasi_fixed2.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_lstm.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:diagram/diagram_lstm1.png",
+      "pass": true
+    },
+    {
+      "name": "added_source:semua_gambar_skripsi.zip",
+      "pass": true
+    },
+    {
+      "name": "additional_diagram_zip",
+      "pass": true
+    },
+    {
+      "name": "valid_DOCX_zip",
+      "pass": true
+    },
+    {
+      "name": "Heading1_numbering_link",
+      "pass": true
+    },
+    {
+      "name": "native_TOC_prefix:I",
+      "pass": true
+    },
+    {
+      "name": "native_TOC_prefix:II",
+      "pass": true
+    },
+    {
+      "name": "native_TOC_prefix:III",
+      "pass": true
+    },
+    {
+      "name": "native_TOC_prefix:IV",
+      "pass": true
+    },
+    {
+      "name": "native_TOC_prefix:V",
+      "pass": true
+    }
+  ],
+  "authorization": "User requested two versions: one changed, one keeping current manuscript. Numbering exception applied only to separate numbered copy.",
+  "variants": [
+    {
+      "path": "E:\\Thesis\\working\\SKRIPSI_MASTER_WORKING.docx",
+      "role": "UNCHANGED current working manuscript",
+      "sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b"
+    },
+    {
+      "path": "E:\\Thesis\\working\\SKRIPSI_MASTER_NUMBERED_WORKING.docx",
+      "role": "NUMBERED working variant; Heading1 numbering association only",
+      "sha256": "79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23"
+    }
+  ],
+  "numbered_Word_pages": 62,
+  "Word_count_basis": "Native Word candidate refresh; byte-identical numbered copy",
+  "PDF_status": "New numbered PDF not yet exported/reviewed; existing59page PDF preserved as historical failed QA",
+  "final_PDF_path_expected": "E:/Thesis/logs/phase6r_manual_word_export_v2.pdf",
+  "Phase6R": "FAIL / FINAL_PDF_GATES_PENDING",
+  "release_created": false,
+  "commit_created": false,
+  "Phase7_started": false
+}

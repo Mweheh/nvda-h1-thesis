@@ -1,0 +1,33 @@
+﻿{
+    "status":  "FAIL",
+    "stage":  {
+                  "value":  "updating_fields\r\n",
+                  "PSPath":  "E:\\Thesis\\logs\\phase6r_word_progress.txt",
+                  "PSParentPath":  "E:\\Thesis\\logs",
+                  "PSChildName":  "phase6r_word_progress.txt",
+                  "PSDrive":  {
+                                  "CurrentLocation":  "Thesis",
+                                  "Name":  "E",
+                                  "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                  "Root":  "E:\\",
+                                  "Description":  "New Volume",
+                                  "MaximumSize":  null,
+                                  "Credential":  "System.Management.Automation.PSCredential",
+                                  "DisplayRoot":  null
+                              },
+                  "PSProvider":  {
+                                     "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                     "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                     "Name":  "FileSystem",
+                                     "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                     "ModuleName":  "Microsoft.PowerShell.Core",
+                                     "Module":  null,
+                                     "Description":  "",
+                                     "Capabilities":  52,
+                                     "Home":  "C:\\Users\\fathu",
+                                     "Drives":  "C E F G"
+                                 },
+                  "ReadCount":  1
+              },
+    "error":  "The RPC server is unavailable. (Exception from HRESULT: 0x800706BA)"
+}

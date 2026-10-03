@@ -1,0 +1,67 @@
+﻿[
+    {
+        "section":  2,
+        "before":  {
+                       "include_chapter":  true,
+                       "heading_level_for_chapter":  0,
+                       "separator":  0
+                   },
+        "after":  {
+                      "include_chapter":  true,
+                      "heading_level_for_chapter":  0,
+                      "separator":  0
+                  }
+    },
+    {
+        "section":  3,
+        "before":  {
+                       "include_chapter":  true,
+                       "heading_level_for_chapter":  0,
+                       "separator":  0
+                   },
+        "after":  {
+                      "include_chapter":  true,
+                      "heading_level_for_chapter":  0,
+                      "separator":  0
+                  }
+    },
+    {
+        "section":  4,
+        "before":  {
+                       "include_chapter":  true,
+                       "heading_level_for_chapter":  0,
+                       "separator":  0
+                   },
+        "after":  {
+                      "include_chapter":  true,
+                      "heading_level_for_chapter":  0,
+                      "separator":  0
+                  }
+    },
+    {
+        "section":  5,
+        "before":  {
+                       "include_chapter":  true,
+                       "heading_level_for_chapter":  0,
+                       "separator":  0
+                   },
+        "after":  {
+                      "include_chapter":  true,
+                      "heading_level_for_chapter":  0,
+                      "separator":  0
+                  }
+    },
+    {
+        "section":  6,
+        "before":  {
+                       "include_chapter":  true,
+                       "heading_level_for_chapter":  0,
+                       "separator":  0
+                   },
+        "after":  {
+                      "include_chapter":  true,
+                      "heading_level_for_chapter":  0,
+                      "separator":  0
+                  }
+    }
+]

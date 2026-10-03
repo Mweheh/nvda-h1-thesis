@@ -1,0 +1,422 @@
+{
+  "status": "PASS",
+  "head_before_commit": "fb972a16de9e606f6fceae062527b62a5d56460c",
+  "branch": "master",
+  "remote": "https://github.com/Mweheh/nvda-h1-thesis.git",
+  "verified_immutable_history_reuse": {
+    "basis": "All refs still resolve to the identical audited Phase5 commit/ancestors; immutable Git Merkle root, commit count and full largest30/path inventory match",
+    "cached_audit_sha256": "7e71416461ee8f1c8659e1e51302b62c63f84b9acd31ac024091c68445807e83",
+    "cached_audit_path": "logs/github_push_audit.json",
+    "history_blobs_covered": 255,
+    "cached_scan_counts": {
+      "raw_blobs_or_members": 273,
+      "archive_members": 534
+    }
+  },
+  "new_unique_payloads_scanned": 393,
+  "old_exact_blob_reuses": 240,
+  "new_duplicate_payload_reuses": 183,
+  "commit_count": 7,
+  "committed_blobs": 255,
+  "largest30_committed_blobs": [
+    {
+      "oid": "40b935106c1c9521a3fa086914f1794fc057333b",
+      "bytes": 50491030,
+      "paths": [
+        "results/models/random_forest.joblib"
+      ]
+    },
+    {
+      "oid": "a81d03e0bb2873caaed97a47fa03a34798bae0e6",
+      "bytes": 44413965,
+      "paths": [
+        "phase3_output_bundle.zip"
+      ]
+    },
+    {
+      "oid": "4d11ec8ad143e93ae8c0a9397998c2a7ced52536",
+      "bytes": 8371565,
+      "paths": [
+        "SOP Jur TI-20260916T171732Z-1-001.zip"
+      ]
+    },
+    {
+      "oid": "fb199f0b1fbd5f7faafae379863752ffc5f9200f",
+      "bytes": 5892720,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "7db50d416c192913162e6192ede07f507bd242b5",
+      "bytes": 4512368,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "86e9071cf7d2b5567fbcefc03eb516bf4ba9f192",
+      "bytes": 4448880,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "c50835458cba2b91151da72cc4ce11382d8e284e",
+      "bytes": 3412592,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "76b460f63605e64df010a301b7ff9ff85c9de1d9",
+      "bytes": 3133040,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "34ccd1a05af49b23a84c65f1ad0d8ccdc5f53a4f",
+      "bytes": 2859632,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "e08aa6faf756c50bda377ab77ef6e97cd775f0b9",
+      "bytes": 2371568,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "d6c22c21579d0b6046f0af1a4cc15698e4b94cdb",
+      "bytes": 2357842,
+      "paths": [
+        "SKRIPSI_FINAL_v4.docx"
+      ]
+    },
+    {
+      "oid": "7e57912fa29991f8338af8165c99296683ebdaa1",
+      "bytes": 2195821,
+      "paths": [
+        "SKRIPSI_FINAL_v5.docx",
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ]
+    },
+    {
+      "oid": "254a9c19ddfa5d2dd315539f54690c25651f9cd0",
+      "bytes": 2170736,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "e768b1e4bb8cae6dd15c12e7a12382ad69b2125c",
+      "bytes": 2101887,
+      "paths": [
+        "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb"
+      ]
+    },
+    {
+      "oid": "f7c76aaf3db6ecfea6f975356b42791363324d40",
+      "bytes": 1995824,
+      "paths": [
+        "SKRIPSI_FINAL_v6.docx"
+      ]
+    },
+    {
+      "oid": "377caebf2a3adc1d20ef3f3bcd678f1a0f56556d",
+      "bytes": 1330088,
+      "paths": [
+        "working/SKRIPSI_MASTER_WORKING.docx"
+      ]
+    },
+    {
+      "oid": "7b825c73c9f57b4a5f1e99a13c5eb13ac873498e",
+      "bytes": 949872,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_6/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "a06c971b0abd3a2d88f7870145c4b0a33ae38828",
+      "bytes": 795760,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_5/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "628ddcce4c15b46a1e01bbefb83fd3f6162d6c9d",
+      "bytes": 776541,
+      "paths": [
+        "NVidia_stock_history.csv",
+        "colab/input/NVidia_stock_history.csv"
+      ]
+    },
+    {
+      "oid": "e6415f094922c20607b616139ef00759ef3e1745",
+      "bytes": 742328,
+      "paths": [
+        "results/models/gru.keras"
+      ]
+    },
+    {
+      "oid": "dd26992478ee44f37f96a321f24ba88f994029a2",
+      "bytes": 737648,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_6/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "ce07aa536864e9da41764914f560389f96c44b95",
+      "bytes": 697828,
+      "paths": [
+        "results/models/lstm.keras"
+      ]
+    },
+    {
+      "oid": "84c91656f0cda007fe66c83d9b9179d0a485b26f",
+      "bytes": 693104,
+      "paths": [
+        "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_1/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "82b89a67a0c3830cf5727afa9aeded4bd59d7e24",
+      "bytes": 629744,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_5/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "55049cd146c1c4837a33d168271b8e9e37556132",
+      "bytes": 533232,
+      "paths": [
+        "results/model_selection/tuners/kt_gru/gru_nvda/trial_1/checkpoint.weights.h5"
+      ]
+    },
+    {
+      "oid": "ed4ca3e15c951faf6352c9f65f693719429f6c41",
+      "bytes": 407597,
+      "paths": [
+        "results/phase4/per_date_errors.csv"
+      ]
+    },
+    {
+      "oid": "7ac12de407ba08f38d754ef091da12c5b09949cd",
+      "bytes": 379860,
+      "paths": [
+        "results/executed/ML_Algoritma_Prediksi_NVDA_H1_PHASE3_EXECUTED.ipynb"
+      ]
+    },
+    {
+      "oid": "719f5d6ca879899f4c7d1e4db49fa73aa13c5dfa",
+      "bytes": 304396,
+      "paths": [
+        "colab/phase3_input_bundle.zip"
+      ]
+    },
+    {
+      "oid": "ead09d527911d30a5011e62cf5d0f02e390d2918",
+      "bytes": 291269,
+      "paths": [
+        "figures/phase4/error_over_time.png"
+      ]
+    },
+    {
+      "oid": "52c5a3bb406bf6161253dde6d1cb7d2b92bedf56",
+      "bytes": 248121,
+      "paths": [
+        "ML_Algoritma_Prediksi_NVDA_Fixed.ipynb",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb"
+      ]
+    }
+  ],
+  "proposed_working_file_count": 816,
+  "largest30_proposed_files": [
+    {
+      "path": "results/models/random_forest.joblib",
+      "bytes": 50491030,
+      "sha256": "af57b6232864b874718696d056c7c74bbd8205837f736e1e27ccf7cdb95fdb38"
+    },
+    {
+      "path": "phase3_output_bundle.zip",
+      "bytes": 44413965,
+      "sha256": "60631f76fdccac6322d2d327c1bcdd4364ba4925dd730ed6a6e47ba56b07b8e4"
+    },
+    {
+      "path": "SOP Jur TI-20260916T171732Z-1-001.zip",
+      "bytes": 8371565,
+      "sha256": "2ab4536958b9b39d6191c19e3df2bceb703c0b1ad6c30a666f75ddcd33a43f98"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_2/checkpoint.weights.h5",
+      "bytes": 5892720,
+      "sha256": "91b66f782bdb0839ce4b3864cf8eb1ec009a11eb72137e173606cfdfd3fed543"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_4/checkpoint.weights.h5",
+      "bytes": 4512368,
+      "sha256": "5801a00db21447507f51f184860c4a0931d42c9bda8e7d4f0742e5ebb79f4170"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_2/checkpoint.weights.h5",
+      "bytes": 4448880,
+      "sha256": "fbc25dfd0b9e74dac2370e2e09e9456bc10cf7276773b89a31be2977a0d5463d"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_4/checkpoint.weights.h5",
+      "bytes": 3412592,
+      "sha256": "731681f8a610776fe7e2c2798b4ea06d7fd0d5ddc76994f51a2c448e8a50340d"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_7/checkpoint.weights.h5",
+      "bytes": 3133040,
+      "sha256": "7fc0e2bed94d2e07e3b50f669abc2fac0647b313ec818ae2cf11f8170260ef94"
+    },
+    {
+      "path": "archive/phase6_failed_layout/git_diff_before_recovery.patch",
+      "bytes": 3102773,
+      "sha256": "47b38aa5c865ca6b89e17692b931bd4f3170bb0497a65089a66d8012e52d213e"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_lstm/lstm_nvda/trial_0/checkpoint.weights.h5",
+      "bytes": 2859632,
+      "sha256": "b217b758645870449f65dbb2ae1a16931dc96fd98fe047c2f5addd94128bc5a4"
+    },
+    {
+      "path": "logs/phase6_sop/extracted/SOP Jur TI/PERNYATAAN KEBENARAN DOKUMEN PENURUNAN UKT.docx",
+      "bytes": 2639982,
+      "sha256": "357c83d0266b221fe2d58c2d2b7fdef25edeb52d8d5fa46e89829596fa571c97"
+    },
+    {
+      "path": "logs/phase6r_v3_local_candidate.docx",
+      "bytes": 2471927,
+      "sha256": "6e6fd48b8fa65f285ecd2ea340dff012fe5516b1f9dec1eb14483bd003cc3ac8"
+    },
+    {
+      "path": "logs/phase6r_isolated_chapter_style_candidate.docx",
+      "bytes": 2471545,
+      "sha256": "d58ca61e22fc4837a8a037d1e877cc14dffacd394fdd0caa1f75cce0830634a5"
+    },
+    {
+      "path": "logs/phase6r_heading1_numbering_candidate.docx",
+      "bytes": 2471491,
+      "sha256": "79beacda74e5df8146ab066f3698878163ec0611db0768f2c61a371781d82c23"
+    },
+    {
+      "path": "logs/phase6r_chapter_link_ordered_candidate.docx",
+      "bytes": 2471489,
+      "sha256": "f2959a82f4dff43eb201c6c6ba38d0293de96ffd1dcd9eb56acacb85da115fd5"
+    },
+    {
+      "path": "logs/phase6r_chapter_link_candidate.docx",
+      "bytes": 2471478,
+      "sha256": "7232380cd2e8890187babdc6afc6cff6f625963fad346fcedc4f66351dda4d4f"
+    },
+    {
+      "path": "release/SKRIPSI_SIDANG_CANDIDATE.docx",
+      "bytes": 2471363,
+      "sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4"
+    },
+    {
+      "path": "working/SKRIPSI_MASTER_NUMBERED_WORKING.docx",
+      "bytes": 2471363,
+      "sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4"
+    },
+    {
+      "path": "logs/phase6r_v3_before_local_repairs.docx",
+      "bytes": 2471296,
+      "sha256": "cbec22e8a07eee6cbf0cf89b075ba608872e86510a14aa1d2f0d4e0c5c640fb2"
+    },
+    {
+      "path": "working/SKRIPSI_MASTER_WORKING.docx",
+      "bytes": 2471100,
+      "sha256": "23df49166bd52e9f427b85ecb876baac235bad8797d95c4f6b92a6fc647d6f2b"
+    },
+    {
+      "path": "logs/phase6r_before_outline_recognition.docx",
+      "bytes": 2469961,
+      "sha256": "ed1477858f3a5e0599437b89fadf2a07f96b5cabf9f807ef3afd16718382e3bd"
+    },
+    {
+      "path": "logs/phase6r_before_visual_repairs.docx",
+      "bytes": 2444017,
+      "sha256": "9ceb2b7f136fecdf0b38eb6f4e92268e4399c41f809ee5cfc8cd1a5fc1dd8425"
+    },
+    {
+      "path": "logs/phase6r_before_appendix_locale_fix.docx",
+      "bytes": 2443353,
+      "sha256": "ae8d4e52a66b20d446ef741ce026d96914e77d40e4b672fff4a8941cadef2604"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_7/checkpoint.weights.h5",
+      "bytes": 2371568,
+      "sha256": "22e9d62ff0043f9dcfa699ab1552f6ccce03c7e5b54b20297e7d6f4c448baaec"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v4.docx",
+      "bytes": 2357842,
+      "sha256": "f7c99a29ffc55d803d4068282ccbc68d70562a750071e991dae06902943f106a"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v5.docx",
+      "bytes": 2195821,
+      "sha256": "163e7da203c54848c45ebded507c2239fddb85eea04f68ebd053a45d0fc6f708"
+    },
+    {
+      "path": "results/model_selection/tuners/kt_gru/gru_nvda/trial_0/checkpoint.weights.h5",
+      "bytes": 2170736,
+      "sha256": "d9ac335b99c034d81ded979ba96c36025d341690bdea12bf4a7dc5408111de9e"
+    },
+    {
+      "path": "Salinan_dari_ML_Algoritma_Prediksi_NVDA(1).ipynb",
+      "bytes": 2101887,
+      "sha256": "2e2efac000fa7a2bd188a384f137be6c11c4efedf6c626b9676cd0df1dbac0ce"
+    },
+    {
+      "path": "SKRIPSI_FINAL_v6.docx",
+      "bytes": 1995824,
+      "sha256": "ea0785e562b44666fa05475beae6eba09e96f4332bd5b23970f819409dfa6175"
+    },
+    {
+      "path": "semua_gambar_skripsi.zip",
+      "bytes": 1848346,
+      "sha256": "673c85ea1f990d1b3a419956322841926f3678f41745d52994e8e59d904e9d8e"
+    }
+  ],
+  "committed_ge100MB": [],
+  "proposed_ge100MB": [],
+  "reviewed_false_positives": [
+    {
+      "oid": "2688dd3e000bf4f66891011216d7e0d0216950365beb300cd967144fbbfc9c4e",
+      "location": "logs/phase6r_manuscript_variants.json",
+      "rule": "generic_literal_credential",
+      "offset": 15829,
+      "value_fingerprint_sha256": "9b81638631ad906d1dd64f8d3f067d17a7f53ada646ca7a433edd80682c418cd",
+      "status": "BLOCKER_REQUIRES_REVIEW",
+      "value": "REDACTED"
+    },
+    {
+      "oid": "c4bb3bbf97fd29938b56f5064afa9c4ec455d94d58b980d51fa393cbf794b7b8",
+      "location": "logs/phase6r_preserve_two_versions.py",
+      "rule": "generic_literal_credential",
+      "offset": 2199,
+      "value_fingerprint_sha256": "9b81638631ad906d1dd64f8d3f067d17a7f53ada646ca7a433edd80682c418cd",
+      "status": "BLOCKER_REQUIRES_REVIEW",
+      "value": "REDACTED"
+    }
+  ],
+  "false_positive_review_path": "logs/phase6r_secret_false_positive_review.json",
+  "secret_candidates_redacted": [],
+  "sensitive_config_paths": [],
+  "unreadable": [],
+  "scan_counts": {
+    "raw_blobs_or_members": 393,
+    "archive_members": 982,
+    "pdfs": 19
+  },
+  "limitations": "Offline pattern scan cannot prove absence of all unknown secret formats; raw model binaries scanned without unpickling. Archives/OOXML/XML joined text/PDF extracted text scanned. Exact transient Drive-upload cache excluded; no history rewrite or Drive removal.",
+  "blockers": []
+}
