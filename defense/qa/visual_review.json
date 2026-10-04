@@ -1,0 +1,155 @@
+{
+  "pdf_sha256": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f",
+  "pptx_sha256": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7",
+  "reviewed_slides": 21,
+  "pass": true,
+  "slides": [
+    {
+      "slide": 1,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Exact thesis title and author identity fit; cover hierarchy and institutional line readable.",
+      "render_sha256": "f69b911e079fd5ea6967d099d680d5a6359e021edeb1cd48a5d9f8f35b2993c4"
+    },
+    {
+      "slide": 2,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Background is legible with three distinct research motivations.",
+      "render_sha256": "d69889604b79afb2f5b6eb49f7cf00a486f06a6271d076ac68dd1df37ad496f3"
+    },
+    {
+      "slide": 3,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Three research questions are legible and bounded to the declared comparison.",
+      "render_sha256": "9b554d7165f2d3c7f986da9bc192af2ae1f70519a10c04f6011930edc64f3e0b"
+    },
+    {
+      "slide": 4,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Validated 60-day sliding-window image and canonical counts are legible; contract boxes fit.",
+      "render_sha256": "4365ed14d402188da42a40d098ce5a6cd9a94d860734ee5a79eb42ea65fd9088"
+    },
+    {
+      "slide": 5,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Native faithful pre-test workflow excerpt retains complete labels; explicit final-test isolation and target dates are readable. Crop-edge connector is part of the declared excerpt, not missing text.",
+      "render_sha256": "bb263f8a5deac8cfa7a62041235edcf0ffa6026079f7ea520649b8b97581b50c"
+    },
+    {
+      "slide": 6,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Four models share information; sequence and flattened representations are clearly separated.",
+      "render_sha256": "4e4cff289352591aa014d7b57031502f0ffd631008df5d1a7772bb7f58d88dd2"
+    },
+    {
+      "slide": 7,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Internal chronological neural validation and pre-test-only tree CV are readable; selection budgets remain explicit.",
+      "render_sha256": "738789693232d9e93ca788da6dd28fd8075c5203a94655b098f1c74c4c8a1c5d"
+    },
+    {
+      "slide": 8,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Four-model native editable table fits; GRU level-metric and RF direction highlights match frozen values.",
+      "render_sha256": "9ec1b0949aecf6cc162592c83f29af5c3182cf68c4e9a639e70f1a978ccd5bc9"
+    },
+    {
+      "slide": 9,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Editable five-row RMSE chart, separate baseline block and level-versus-direction qualifier are readable; one actual tie is explained.",
+      "render_sha256": "09f96a0af4b2768b9f7dbf184cefb56888273f4d7d28e14e0152a9cc4d7318c4"
+    },
+    {
+      "slide": 10,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Six frozen prediction series, dates, legend and diagnostic values fit. Native axis precision is verbose but readable; chart values are display-only.",
+      "render_sha256": "b819bcd9cded2f8584c18ff07ea9cc92f15294527ae2a3e30a6ee474cbb5f3f6"
+    },
+    {
+      "slide": 11,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Descriptive findings, variation between subperiods and unsupported claims are clearly separated.",
+      "render_sha256": "cf526384f69a6916fb1f57dac068f741e8fb5dcd0f87eb229a4da5ef25b15ef6"
+    },
+    {
+      "slide": 12,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Conclusions preserve model-specific and metric-specific scope.",
+      "render_sha256": "ba798ce2819174cf517258b365cd3dc0f8ad3411d0c902b9b9378aa017485e30"
+    },
+    {
+      "slide": 13,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "Future studies are presented as proposals; closing slide fits.",
+      "render_sha256": "c639f849b705e95a2d9a766be2798309083a9f9b97a629d1860a2db30732eb3f"
+    },
+    {
+      "slide": 14,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B1 exact selected hyperparameters and training durations fit in the editable table.",
+      "render_sha256": "c1395b6a84df5f3399cb26db7aca09b9061095dae96ad1f708ab1f812039016a"
+    },
+    {
+      "slide": 15,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B2 all 25 ordered feature names are readable; Target_Diff remains diagnostic only.",
+      "render_sha256": "174ea7e37b59f6a96b4d2839755e0bf9609cd3c9471833c299d68d52fd051754"
+    },
+    {
+      "slide": 16,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B3 counts, sequence/flat shapes and common target-date ranges fit in the editable table.",
+      "render_sha256": "b65b9ae731b8d7180dfe6a9eca21bce5d512379719b5825f7f7692874e139c49"
+    },
+    {
+      "slide": 17,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B4 formulas and mathematical glyphs render; DA uses aligned Close_t and persistence is explicit.",
+      "render_sha256": "32a2b50b3e91af526c36a95a2d10d7dfacfa031546ec93f0f2c447ba9e99296d"
+    },
+    {
+      "slide": 18,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B5 leakage controls and legacy-result exposure remain visible without claiming a fully blind test.",
+      "render_sha256": "d0d6b86296d417943f5b6e9b622d7ca33befe70f943caeba8c5c46de262b2b25"
+    },
+    {
+      "slide": 19,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B6 corporate splits and full-precision price ranges fit; vendor-semantic limits are explicit.",
+      "render_sha256": "d5bc0d84de07c394b5fa7bd53ebd1fef16bcf4e887a8b9c8255b3a36a6bb1848"
+    },
+    {
+      "slide": 20,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B7 all 25 exact metric strings fit in the editable table; persistence is labelled reference baseline.",
+      "render_sha256": "454da30a6df5295c351eb1f55042133577e44e471587f5cdccb44b394ff66a16"
+    },
+    {
+      "slide": 21,
+      "status": "PASS",
+      "method": "Individual direct image inspection of final native PowerPoint PDF rendered at 120 dpi, 1600x900",
+      "note": "B8 limitations are readable without confirmatory statistics or investment-profit claims.",
+      "render_sha256": "4273ccee68b5d45900f6b071361b630021344c888994bbd1d9d144f4fc68302f"
+    }
+  ]
+}

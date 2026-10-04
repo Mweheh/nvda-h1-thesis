@@ -1,3 +1,17 @@
+# Phase 7B current state — final defense slide deck PASS
+
+Phase 7A parent checkpoint: `e420b810911aaab44ea6f9c6eebe3048f9818392` (Prepare thesis defense evidence pack). **Phase 7B PASS:** defense/SKRIPSI_DEFENSE_FINAL.pptx and defense/SKRIPSI_DEFENSE_FINAL.pdf contain 13 main slides + 8 backup slides, 16:9; planned main delivery 11 minutes 25 seconds. All 21 exported PDF slides directly inspected; 42 deterministic checks and independent scientific/coverage review PASS. Five editable tables and two native editable charts passed native PowerPoint edit/save/reopen checks. See defense/SLIDE_QA.md, defense/SLIDE_CONTENT_MAP.md and defense/qa/phase7b_validation.json.
+
+Exact frozen numbers, common test dates, source title/identity and bounded conclusions retained. Zero prohibited asserted claims. Notebook, released thesis DOCX/PDF/bibliography, source files, results, predictions, models and figures unchanged. No training, tuning, inference or new scientific metrics. Phase 7C NOT STARTED.
+
+Remaining research limits: one equity/period/H+1/main seed, unequal selection budgets, dependent windows, prior legacy-result exposure, unresolved vendor semantics, no prespecified confirmatory significance test or investment-utility evaluation. **NOT administratively sidang-ready:** 0 verified / 11 unknown / 29 user action / 9 conditional; supervisor/institutional approval remains unresolved.
+
+GitHub backup: existing private origin Mweheh/nvda-h1-thesis on main. Successful acceptance authorizes exactly one commit, subject Create final thesis defense slide deck, then standard origin/main push without history rewrite. The final execution report supplies the resulting local/live remote identities; synchronization is backup, not scientific validation.
+
+---
+
+# Earlier Phase 7A checkpoint — historical
+
 # Phase 7A current state — defense evidence preparation
 
 Phase6R PASS release checkpoint: `21dc29fa8e7128ccfeb062bc39b0ba2ce7f3f5d6`. Phase7A prepares DEFENSE_SOURCE_OF_TRUTH.md, DEFENSE_NUMBER_SHEET.md and expanded examiner/code/paper walkthroughs. No scientific experiment, notebook/DOCX/PDF/bibliography/figure/frozen-result change. Phase7B NOT STARTED.

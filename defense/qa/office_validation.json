@@ -1,0 +1,1763 @@
+{
+  "engine": "Microsoft PowerPoint native Office",
+  "version": "16.0",
+  "slides": 21,
+  "width_pt": 960.0,
+  "height_pt": 540.0,
+  "slide_details": [
+    {
+      "number": 1,
+      "shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "SIDANG SKRIPSI · UNIVERSITAS SRIWIJAYA",
+          "shape": "Rectangle 1",
+          "width_pt": 825.0,
+          "height_pt": 18.75,
+          "bound_width_pt": 241.12505,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST",
+          "shape": "Rectangle 2",
+          "width_pt": 864.0,
+          "height_pt": 217.5,
+          "bound_width_pt": 782.96,
+          "size_pt": 28.0,
+          "bound_height_pt": 134.4
+        },
+        {
+          "text": "Sumber: release/SKRIPSI_SIDANG_CANDIDATE.pdf, hlm. 1",
+          "shape": "Rectangle 4",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 289.0,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 5",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "Fathur Achmad Hanafi",
+          "shape": "Rectangle 6",
+          "width_pt": 787.5,
+          "height_pt": 33.75,
+          "bound_width_pt": 272.69504,
+          "size_pt": 25.0,
+          "bound_height_pt": 30.0
+        },
+        {
+          "text": "NIM 09021282025069",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 27.75,
+          "bound_width_pt": 213.0,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Program Studi Teknik Informatika\rFakultas Ilmu Komputer · Universitas Sriwijaya\r2026",
+          "shape": "Rectangle 8",
+          "width_pt": 825.0,
+          "height_pt": 82.5,
+          "bound_width_pt": 399.0,
+          "size_pt": 19.0,
+          "bound_height_pt": 68.4
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "shapes": 10,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Latar belakang dan fokus perbandingan",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 577.0,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 339.87503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 31.87504,
+          "size_pt": 23.0,
+          "bound_height_pt": 27.6
+        },
+        {
+          "text": "Harga penutupan harian sebagai masalah regresi deret waktu.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 84.75,
+          "bound_width_pt": 641.5,
+          "size_pt": 23.0,
+          "bound_height_pt": 27.6
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 31.87504,
+          "size_pt": 23.0,
+          "bound_height_pt": 27.6
+        },
+        {
+          "text": "LSTM dan GRU mempertahankan tensor sekuens; XGBoost dan Random Forest memakai representasi tabular.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 84.75,
+          "bound_width_pt": 759.12506,
+          "size_pt": 23.0,
+          "bound_height_pt": 55.2
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 31.87504,
+          "size_pt": 23.0,
+          "bound_height_pt": 27.6
+        },
+        {
+          "text": "Perbandingan memakai target H+1, jendela informasi, dan periode uji yang sama.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 84.75,
+          "bound_width_pt": 768.5,
+          "size_pt": 23.0,
+          "bound_height_pt": 55.2
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "shapes": 10,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Pertanyaan penelitian",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 318.37503,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 339.87503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 33.37504,
+          "size_pt": 24.0,
+          "bound_height_pt": 28.8
+        },
+        {
+          "text": "Bagaimana menerapkan empat model pada kontrak prediksi Close_(t+1) yang sama?",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 82.5,
+          "bound_width_pt": 649.0,
+          "size_pt": 24.0,
+          "bound_height_pt": 57.6
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 33.37504,
+          "size_pt": 24.0,
+          "bound_height_pt": 28.8
+        },
+        {
+          "text": "Bagaimana kinerja pada RMSE, MAE, MAPE, R², dan Directional Accuracy?",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 82.5,
+          "bound_width_pt": 700.62506,
+          "size_pt": 24.0,
+          "bound_height_pt": 57.6
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 33.37504,
+          "size_pt": 24.0,
+          "bound_height_pt": 28.8
+        },
+        {
+          "text": "Bagaimana hasil empat model dibandingkan dengan acuan persistence?",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 82.5,
+          "bound_width_pt": 638.62506,
+          "size_pt": 24.0,
+          "bound_height_pt": 57.6
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "shapes": 8,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Data dan kontrak forecast H+1",
+          "shape": "Rectangle 8",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 440.62503,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json; figures/methodology/sliding_window_h1.png",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 375.25,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "04",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "NVDA · data harian",
+          "shape": "Rectangle 5",
+          "width_pt": 232.5,
+          "height_pt": 30.0,
+          "bound_width_pt": 204.81,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "Origin: setelah hari t ditutup\rTarget: Close_(t+1)\rHorizon: satu hari perdagangan",
+          "shape": "Rectangle 6",
+          "width_pt": 232.5,
+          "height_pt": 130.5,
+          "bound_width_pt": 184.25,
+          "size_pt": 20.0,
+          "bound_height_pt": 120.0
+        },
+        {
+          "text": "6.442 raw\r2.430 periode penelitian\r2.380 baris fitur lengkap\r2.321 sampel",
+          "shape": "Rectangle 7",
+          "width_pt": 232.5,
+          "height_pt": 156.0,
+          "bound_width_pt": 153.0,
+          "size_pt": 20.0,
+          "bound_height_pt": 144.0
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Pembagian kronologis dan isolasi final test",
+          "shape": "Rectangle 9",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 625.5,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json; figures/methodology/research_workflow_h1.png",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 392.0,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "05",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "2.321 sampel · FINAL TEST TIDAK DIGUNAKAN UNTUK SELEKSI MODEL",
+          "shape": "Rectangle 4",
+          "width_pt": 840.0,
+          "height_pt": 27.75,
+          "bound_width_pt": 631.67505,
+          "size_pt": 18.0,
+          "bound_height_pt": 21.6
+        },
+        {
+          "text": "FINAL TEST",
+          "shape": "Rectangle 6",
+          "width_pt": 355.5,
+          "height_pt": 35.25,
+          "bound_width_pt": 150.8,
+          "size_pt": 25.0,
+          "bound_height_pt": 30.0
+        },
+        {
+          "text": "465 sampel\r\rTanggal target:\r2022-10-21 — 2024-08-28\r\rClose_(t+1) yang sama untuk\rempat model dan persistence",
+          "shape": "Rectangle 7",
+          "width_pt": 355.5,
+          "height_pt": 219.75,
+          "bound_width_pt": 280.75,
+          "size_pt": 21.0,
+          "bound_height_pt": 176.4
+        },
+        {
+          "text": "Setelah konfigurasi dibekukan: refit pada 1.856 sampel pre-test → evaluasi final test",
+          "shape": "Rectangle 8",
+          "width_pt": 840.0,
+          "height_pt": 21.75,
+          "bound_width_pt": 705.12506,
+          "size_pt": 17.5,
+          "bound_height_pt": 21.0
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "shapes": 13,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Informasi sama, representasi berbeda",
+          "shape": "Rectangle 13",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 548.12506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json; CODE_WALKTHROUGH.md §5–9",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 331.25,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "06",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "LSTM / GRU",
+          "shape": "Rectangle 6",
+          "width_pt": 412.5,
+          "height_pt": 35.25,
+          "bound_width_pt": 163.5,
+          "size_pt": 27.0,
+          "bound_height_pt": 32.4
+        },
+        {
+          "text": "(n, 60, 25)",
+          "shape": "Rectangle 7",
+          "width_pt": 412.5,
+          "height_pt": 46.5,
+          "bound_width_pt": 161.25,
+          "size_pt": 33.0,
+          "bound_height_pt": 39.6
+        },
+        {
+          "text": "Tensor sekuens kanonik\rScaling fitur/target fit pada train\rTarget: Close_(t+1)",
+          "shape": "Rectangle 8",
+          "width_pt": 412.5,
+          "height_pt": 114.75,
+          "bound_width_pt": 311.0,
+          "size_pt": 22.0,
+          "bound_height_pt": 79.2
+        },
+        {
+          "text": "XGBoost / Random Forest",
+          "shape": "Rectangle 9",
+          "width_pt": 413.25,
+          "height_pt": 35.25,
+          "bound_width_pt": 318.12503,
+          "size_pt": 25.0,
+          "bound_height_pt": 30.0
+        },
+        {
+          "text": "(n, 1.500)",
+          "shape": "Rectangle 10",
+          "width_pt": 413.25,
+          "height_pt": 46.5,
+          "bound_width_pt": 152.12505,
+          "size_pt": 33.0,
+          "bound_height_pt": 39.6
+        },
+        {
+          "text": "Flatten jendela 60 × 25 yang sama\rNilai fitur mentah; tanpa MinMax\rTarget: Close_(t+1)",
+          "shape": "Rectangle 11",
+          "width_pt": 413.25,
+          "height_pt": 114.75,
+          "bound_width_pt": 344.75,
+          "size_pt": 22.0,
+          "bound_height_pt": 79.2
+        },
+        {
+          "text": "Posisi lag tetap menjadi kolom terpisah; flattening tidak menghapus urutan lag.",
+          "shape": "Rectangle 12",
+          "width_pt": 864.0,
+          "height_pt": 45.0,
+          "bound_width_pt": 760.25,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "shapes": 10,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Seleksi model dan protokol evaluasi",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 525.25,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json; results/hyperparameters_final.json; EVALUATION.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 419.0,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "07",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Neural: KerasTuner dan validasi internal kronologis; preprocessing seleksi fit hanya pada train internal.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 778.34503,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Tree: RandomizedSearchCV + TimeSeriesSplit(5), hanya pre-test; tanpa MinMax global atau eval_set final test.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 757.31,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Evaluasi: 465 tanggal identik; RMSE, MAE, MAPE, R² dan DA. Acuan: prediksi Close_(t+1) = Close_t.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 736.84,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "shapes": 7,
+      "tables": 1,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Hasil utama pada 465 target yang sama",
+          "shape": "Rectangle 7",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 568.12506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/metrics_final.csv; DEFENSE_NUMBER_SHEET.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 322.37503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "08",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "GRU: galat level harga terendah dan R² tertinggi di antara empat model.",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 30.0,
+          "bound_width_pt": 684.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "Random Forest: DA tertinggi di antara empat model (45.376%).",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 28.5,
+          "bound_width_pt": 598.635,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "shapes": 11,
+      "tables": 0,
+      "charts": 1,
+      "text": [
+        {
+          "text": "Persistence sebagai reference baseline",
+          "shape": "Rectangle 11",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 568.0,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/metrics_final.csv; results/baseline_metrics.csv",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 294.5,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "09",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "RMSE · unit Close (lebih kecil lebih baik)",
+          "shape": "Rectangle 4",
+          "width_pt": 570.0,
+          "height_pt": 29.25,
+          "bound_width_pt": 390.5,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "REFERENCE BASELINE",
+          "shape": "Rectangle 6",
+          "width_pt": 274.5,
+          "height_pt": 28.5,
+          "bound_width_pt": 223.62505,
+          "size_pt": 19.0,
+          "bound_height_pt": 22.8
+        },
+        {
+          "text": "Prediksi = Close_t",
+          "shape": "Rectangle 7",
+          "width_pt": 274.5,
+          "height_pt": 30.75,
+          "bound_width_pt": 196.5,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "RMSE  2.2457\rMAE    1.3670\rMAPE  2.3847%\rR²        0.9958\rDA       0.2151%",
+          "shape": "Rectangle 8",
+          "width_pt": 274.5,
+          "height_pt": 183.75,
+          "bound_width_pt": 167.5,
+          "size_pt": 22.0,
+          "bound_height_pt": 132.0
+        },
+        {
+          "text": "Perubahan prediksi = 0;\rDA cocok pada 1 tanggal tetap.",
+          "shape": "Rectangle 9",
+          "width_pt": 274.5,
+          "height_pt": 45.75,
+          "bound_width_pt": 226.86504,
+          "size_pt": 16.0,
+          "bound_height_pt": 38.4
+        },
+        {
+          "text": "Akurasi level yang baik ≠ prediksi arah yang berguna",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 25.5,
+          "bound_width_pt": 458.87503,
+          "size_pt": 18.0,
+          "bound_height_pt": 21.6
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "shapes": 7,
+      "tables": 0,
+      "charts": 1,
+      "text": [
+        {
+          "text": "Diagnostik: harga uji melampaui rentang pre-test",
+          "shape": "Rectangle 7",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 706.87506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/phase4/data_split_audit.json; results/predictions_final.csv",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 347.5,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "10",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "Maks. pre-test: 33.32     Maks. aktual test: 135.58     317 / 465 di atas maks. pre-test",
+          "shape": "Rectangle 4",
+          "width_pt": 864.0,
+          "height_pt": 33.75,
+          "bound_width_pt": 782.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "Underprediction terlihat pada level tinggi; penyebab tunggal belum diuji.",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 30.0,
+          "bound_width_pt": 693.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "shapes": 9,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Kekuatan bukti dan batas interpretasi",
+          "shape": "Rectangle 9",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 543.37506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md §9–16,19; results/phase4/metrics_by_year.csv; BAB IV–V",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 497.62503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "11",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "DIDUKUNG",
+          "shape": "Rectangle 4",
+          "width_pt": 414.0,
+          "height_pt": 33.75,
+          "bound_width_pt": 136.12505,
+          "size_pt": 24.0,
+          "bound_height_pt": 28.8
+        },
+        {
+          "text": "BELUM DITETAPKAN",
+          "shape": "Rectangle 5",
+          "width_pt": 414.0,
+          "height_pt": 33.75,
+          "bound_width_pt": 251.59505,
+          "size_pt": 24.0,
+          "bound_height_pt": 28.8
+        },
+        {
+          "text": "GRU terbaik pada metrik level primer\r\rRF tertinggi pada DA primer\r\rPersistence unggul pada metrik level\r\rKinerja berubah antar-subperiode",
+          "shape": "Rectangle 6",
+          "width_pt": 414.0,
+          "height_pt": 219.75,
+          "bound_width_pt": 334.25,
+          "size_pt": 20.0,
+          "bound_height_pt": 168.0
+        },
+        {
+          "text": "Signifikansi statistik formal\r\rPenyebab arsitektur tertentu\r\rKeunggulan universal atau\rkeuntungan investasi",
+          "shape": "Rectangle 7",
+          "width_pt": 414.0,
+          "height_pt": 219.75,
+          "bound_width_pt": 256.37503,
+          "size_pt": 20.0,
+          "bound_height_pt": 144.0
+        },
+        {
+          "text": "Batas: satu saham · H+1 · satu seed · budget berbeda · eksposur hasil lama",
+          "shape": "Rectangle 8",
+          "width_pt": 864.0,
+          "height_pt": 42.75,
+          "bound_width_pt": 667.62506,
+          "size_pt": 18.5,
+          "bound_height_pt": 22.2
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "shapes": 10,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Kesimpulan",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 178.37505,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md; release PDF BAB V",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 323.37503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "12",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 30.62504,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "Empat model dievaluasi dengan target Close_(t+1), jendela 60 × 25, dan 465 tanggal uji yang sama.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 758.0,
+          "size_pt": 22.0,
+          "bound_height_pt": 52.8
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 30.62504,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "GRU memimpin metrik level harga di antara empat model; Random Forest memimpin Directional Accuracy.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 732.25,
+          "size_pt": 22.0,
+          "bound_height_pt": 52.8
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 30.62504,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "Persistence lebih akurat pada level harga. Kesimpulan bergantung pada metrik dan periode; tidak menetapkan pemenang universal.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 92.25,
+          "bound_width_pt": 776.25,
+          "size_pt": 22.0,
+          "bound_height_pt": 52.8
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "shapes": 11,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "Penelitian lanjutan dan diskusi",
+          "shape": "Rectangle 11",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 447.12503,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md §16,19; release PDF BAB V",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 358.5,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "13",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 15.25,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Uji lebih banyak saham, horizon, dan seed dengan anggaran seleksi yang sebanding.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 691.62506,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Gunakan holdout baru yang dipraregistrasi serta uji statistik yang ditetapkan sebelum melihat hasil.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 710.62506,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Jika utilitas ekonomi diteliti: backtest dengan biaya, aturan eksekusi, dan evaluasi risiko.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 761.87506,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "Terima kasih · Diskusi dan pertanyaan",
+          "shape": "Rectangle 10",
+          "width_pt": 864.0,
+          "height_pt": 36.75,
+          "bound_width_pt": 534.1,
+          "size_pt": 29.0,
+          "bound_height_pt": 34.8
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "shapes": 6,
+      "tables": 1,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B1 · Hyperparameter terpilih",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 411.5,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/hyperparameters_final.json; DEFENSE_NUMBER_SHEET.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 371.75,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B1",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "Seed 42 · Neural: Adam / Huber · XGBoost: reg:squarederror / hist",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 26.25,
+          "bound_width_pt": 507.81,
+          "size_pt": 17.0,
+          "bound_height_pt": 20.4
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "shapes": 30,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B2 · 25 fitur kanonik dalam urutan asli",
+          "shape": "Rectangle 30",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 550.25,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json → feature_columns",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 256.62503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B2",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01  Open",
+          "shape": "Rectangle 4",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 89.87504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "02  High",
+          "shape": "Rectangle 5",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 83.25,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "03  Low",
+          "shape": "Rectangle 6",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 78.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "04  Close",
+          "shape": "Rectangle 7",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 93.25,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "05  Volume",
+          "shape": "Rectangle 8",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 109.51504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "06  MA7",
+          "shape": "Rectangle 9",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 79.87504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "07  MA20",
+          "shape": "Rectangle 10",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 91.0,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "08  MA50",
+          "shape": "Rectangle 11",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 91.0,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "09  RSI",
+          "shape": "Rectangle 12",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 72.12504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "10  MACD",
+          "shape": "Rectangle 13",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 97.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "11  MACD_signal",
+          "shape": "Rectangle 14",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 159.76505,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "12  MACD_diff",
+          "shape": "Rectangle 15",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 135.14,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "13  BB_upper",
+          "shape": "Rectangle 16",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 127.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "14  BB_lower",
+          "shape": "Rectangle 17",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 124.5,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "15  BB_width",
+          "shape": "Rectangle 18",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 123.37504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "16  Volume_MA10",
+          "shape": "Rectangle 19",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 168.89503,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "17  Daily_Return",
+          "shape": "Rectangle 20",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 154.5,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "18  Volatility_10d",
+          "shape": "Rectangle 21",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 156.77,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "19  HL_range",
+          "shape": "Rectangle 22",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 126.62504,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "20  Lag_Close_1",
+          "shape": "Rectangle 23",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 156.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "21  Lag_Close_2",
+          "shape": "Rectangle 24",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 156.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "22  Lag_Close_3",
+          "shape": "Rectangle 25",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 156.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "23  Lag_Close_5",
+          "shape": "Rectangle 26",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 156.75,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "24  Lag_Return_1",
+          "shape": "Rectangle 27",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 165.5,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "25  Lag_Return_2",
+          "shape": "Rectangle 28",
+          "width_pt": 279.75,
+          "height_pt": 29.25,
+          "bound_width_pt": 165.5,
+          "size_pt": 20.0,
+          "bound_height_pt": 24.0
+        },
+        {
+          "text": "Target_Close = Close.shift(-1) · Target_Diff: diagnostik, bukan target primer",
+          "shape": "Rectangle 29",
+          "width_pt": 864.0,
+          "height_pt": 25.5,
+          "bound_width_pt": 647.83,
+          "size_pt": 18.0,
+          "bound_height_pt": 21.6
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "shapes": 5,
+      "tables": 1,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B3 · Jumlah sampel dan rentang tanggal",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 585.25,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/run_manifest.json; DEFENSE_NUMBER_SHEET.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 327.75,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B3",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "shapes": 7,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B4 · Rumus evaluasi dan alignment arah",
+          "shape": "Rectangle 7",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 585.12506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: EVALUATION.md; results/predictions_final.csv",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 264.0,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B4",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "eᵢ = ŷᵢ − yᵢ;  yᵢ = Close_(t+1);  cᵢ = Close_t",
+          "shape": "Rectangle 4",
+          "width_pt": 864.0,
+          "height_pt": 34.5,
+          "bound_width_pt": 421.87503,
+          "size_pt": 22.0,
+          "bound_height_pt": 26.4
+        },
+        {
+          "text": "RMSE = √[(1/n) Σ eᵢ²]                 MAE = (1/n) Σ |eᵢ|\r\rMAPE = (100/n) Σ |eᵢ / yᵢ|\r\rR² = 1 − Σ eᵢ² / Σ (yᵢ − ȳ)²\r\rDA = (100/n) Σ 1[sign(yᵢ − cᵢ) = sign(ŷᵢ − cᵢ)]",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 226.5,
+          "bound_width_pt": 509.37503,
+          "size_pt": 23.0,
+          "bound_height_pt": 193.2
+        },
+        {
+          "text": "sign(0) = 0 · DA memakai Close_t setiap sampel, bukan prediksi yang berdekatan.",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 33.75,
+          "bound_width_pt": 701.83,
+          "size_pt": 18.0,
+          "bound_height_pt": 21.6
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "shapes": 12,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B5 · Kontrol leakage dan eksposur historis",
+          "shape": "Rectangle 12",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 618.5,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: LEAKAGE_CHECKLIST.md; CODE_WALKTHROUGH.md; DEFENSE_SOURCE_OF_TRUTH.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 504.87503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B5",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Fitur memakai informasi ≤ t; target baris t+1 berada di luar jendela.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 624.0,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Scaler seleksi neural fit hanya train internal; refit final memakai seluruh pre-test.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 744.62506,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Tuning, early stopping, dan pemilihan durasi tidak memakai final test.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 646.97,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "04",
+          "shape": "Rectangle 10",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Baseline dan hasil lama pernah terlihat: ini bukan holdout baru yang sepenuhnya blind.",
+          "shape": "Rectangle 11",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 755.62506,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "shapes": 6,
+      "tables": 1,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B6 · Split saham dan skala harga",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 476.75,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/phase4/data_split_audit.json; DEFENSE_SOURCE_OF_TRUTH.md §17",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 419.12503,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B6",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "Rentang ini konsisten dengan histori harga tersesuaikan split.\rSemantik vendor, dividen, volume, dan point-in-time belum lengkap.",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 65.25,
+          "bound_width_pt": 685.715,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "shapes": 6,
+      "tables": 1,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B7 · Metrik persis dari CSV beku",
+          "shape": "Rectangle 6",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 470.0,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: results/metrics_final.csv; results/baseline_metrics.csv",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 294.5,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B7",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "Persistence = REFERENCE BASELINE; empat model primer tetap LSTM, GRU, XGBoost, Random Forest.",
+          "shape": "Rectangle 5",
+          "width_pt": 864.0,
+          "height_pt": 49.5,
+          "bound_width_pt": 837.5,
+          "size_pt": 18.0,
+          "bound_height_pt": 43.2
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "shapes": 12,
+      "tables": 0,
+      "charts": 0,
+      "text": [
+        {
+          "text": "B8 · Batas studi dan jawaban defensif",
+          "shape": "Rectangle 12",
+          "width_pt": 864.0,
+          "height_pt": 60.0,
+          "bound_width_pt": 546.87506,
+          "size_pt": 30.0,
+          "bound_height_pt": 36.0
+        },
+        {
+          "text": "Sumber: DEFENSE_SOURCE_OF_TRUTH.md §14–19; SIDANG_QA.md",
+          "shape": "Rectangle 2",
+          "width_pt": 810.0,
+          "height_pt": 21.0,
+          "bound_width_pt": 348.0,
+          "size_pt": 10.5,
+          "bound_height_pt": 12.6
+        },
+        {
+          "text": "B8",
+          "shape": "Rectangle 3",
+          "width_pt": 43.5,
+          "height_pt": 21.75,
+          "bound_width_pt": 17.12504,
+          "size_pt": 11.0,
+          "bound_height_pt": 13.2
+        },
+        {
+          "text": "01",
+          "shape": "Rectangle 4",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Generalisasi: satu NVDA, satu periode, H+1, dan satu seed 42.",
+          "shape": "Rectangle 5",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 593.87506,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "02",
+          "shape": "Rectangle 6",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Fairness informasi sudah dijaga; budget dan preprocessing numerik tetap berbeda.",
+          "shape": "Rectangle 7",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 776.87506,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "03",
+          "shape": "Rectangle 8",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Jendela tumpang tindih dan eksposur hasil lama membatasi inferensi serta blindness.",
+          "shape": "Rectangle 9",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 700.0,
+          "size_pt": 21.0,
+          "bound_height_pt": 50.4
+        },
+        {
+          "text": "04",
+          "shape": "Rectangle 10",
+          "width_pt": 45.0,
+          "height_pt": 37.5,
+          "bound_width_pt": 29.12504,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        },
+        {
+          "text": "Tidak ada uji statistik konfirmatori atau evaluasi keuntungan investasi.",
+          "shape": "Rectangle 11",
+          "width_pt": 787.5,
+          "height_pt": 71.25,
+          "bound_width_pt": 652.84503,
+          "size_pt": 21.0,
+          "bound_height_pt": 25.2
+        }
+      ]
+    }
+  ],
+  "overflow": [],
+  "offslide": [],
+  "editable_test": {
+    "tables_slide8": 1,
+    "native_chart_resize": true,
+    "native_table_edit": true,
+    "native_series_name_edit": true,
+    "save_copy_and_reopen": true,
+    "charts_slides9_10": 2
+  },
+  "pdf_path": "E:\\Thesis\\defense\\SKRIPSI_DEFENSE_FINAL.pdf"
+}

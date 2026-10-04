@@ -1,0 +1,366 @@
+{
+  "phase": "7B",
+  "parent": "e420b810911aaab44ea6f9c6eebe3048f9818392",
+  "mainSlides": 13,
+  "backupSlides": 8,
+  "mainSeconds": 685,
+  "records": [
+    {
+      "number": 1,
+      "role": "main",
+      "title": "PERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST",
+      "source": "release/SKRIPSI_SIDANG_CANDIDATE.pdf, hlm. 1",
+      "claims": "Judul dan identitas persis pada naskah rilis.",
+      "risk": "Tidak mengubah judul atau menambah keluarga model.",
+      "seconds": 25,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Penelitian membandingkan LSTM, GRU, XGBoost, dan Random Forest untuk Close satu hari perdagangan ke depan. Judul dan identitas mengikuti naskah rilis."
+    },
+    {
+      "number": 2,
+      "role": "main",
+      "title": "Latar belakang dan fokus perbandingan",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I",
+      "claims": "Regresi deret waktu; empat model; fairness target, informasi dan periode.",
+      "risk": "Bukan klaim penelitian pertama atau keuntungan investasi.",
+      "seconds": 45,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Fokusnya regresi deret waktu dengan target, periode, dan informasi asal yang sama. Ini merupakan perbandingan empiris, bukan studi keuntungan perdagangan."
+    },
+    {
+      "number": 3,
+      "role": "main",
+      "title": "Pertanyaan penelitian",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I",
+      "claims": "Implementasi kontrak, lima metrik, pembandingan persistence.",
+      "risk": "Hasil deskriptif; tidak menguji signifikansi formal.",
+      "seconds": 40,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Tiga pertanyaan mencakup implementasi, kinerja lima metrik, dan posisi hasil terhadap acuan persistence. Galat level harga dan prediksi arah menjawab pertanyaan yang berbeda."
+    },
+    {
+      "number": 4,
+      "role": "main",
+      "title": "Data dan kontrak forecast H+1",
+      "source": "results/run_manifest.json; figures/methodology/sliding_window_h1.png",
+      "claims": "NVDA harian; after-close t; 60×25; future trading row outside window; counts6442/2430/2380/2321.",
+      "risk": "Indikator rolling dapat merangkum riwayat sebelum 60 baris fitur.",
+      "seconds": 60,
+      "artifacts": [
+        {
+          "path": "figures/methodology/sliding_window_h1.png",
+          "sha256": "8f8f742f877ac2cd64bf017a6d0236372921656b8598e93a0ea812f21d055d2a",
+          "crop": null
+        }
+      ],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Input mencakup fitur hari t-59 sampai t; target Close pada baris perdagangan berikutnya berada di luar jendela. Close_t legal karena origin setelah penutupan. Periode penelitian 2015-01-02 sampai 2024-08-28. Indikator rolling dapat merangkum riwayat mentah sebelum 60 baris fitur ini."
+    },
+    {
+      "number": 5,
+      "role": "main",
+      "title": "Pembagian kronologis dan isolasi final test",
+      "source": "results/run_manifest.json; figures/methodology/research_workflow_h1.png",
+      "claims": "2321→1856/465; internal1670/186; dates2022-10-21..2024-08-28.",
+      "risk": "Diagram menampilkan cuplikan pembagian dan seleksi; bukan seluruh alur.",
+      "seconds": 60,
+      "artifacts": [
+        {
+          "path": "figures/methodology/research_workflow_h1.png",
+          "sha256": "a42f3c1a141e81041e69824e0e20a983b398a647fdf74ba6b65d23d0d4a45815",
+          "crop": {
+            "left": 0,
+            "top": 0.33,
+            "right": 0.3,
+            "bottom": 0.33
+          }
+        }
+      ],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Diagram tervalidasi ditampilkan sebagai cuplikan bagian pre-test dan seleksi; ringkasan final test ditulis terpisah supaya seluruh label terbaca. Semua sampel dibangun sebelum split 80/20. Internal neural: 1670 train dan 186 validasi kronologis. Seleksi hanya memakai pre-test, kemudian konfigurasi dibekukan dan final refit memakai seluruh 1856 sampel pre-test. Final test: 465 target 2022-10-21 sampai 2024-08-28. Eksposur baseline dan hasil lama membatasi klaim blindness."
+    },
+    {
+      "number": 6,
+      "role": "main",
+      "title": "Informasi sama, representasi berbeda",
+      "source": "results/run_manifest.json; CODE_WALKTHROUGH.md §5–9",
+      "claims": "Neural60×25; trees1500; same canonical information/targets/dates.",
+      "risk": "Flattening menghilangkan struktur tensor rekuren; lag tetap terkode.",
+      "seconds": 55,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Fairness berlaku untuk informasi, target, dan tanggal. Scaling neural hanya transformasi numerik. Tree memakai seluruh 60×25 jendela mentah menjadi 1500 kolom. Posisi lag tetap terkode; flattening tidak menghapus urutan lag."
+    },
+    {
+      "number": 7,
+      "role": "main",
+      "title": "Seleksi model dan protokol evaluasi",
+      "source": "results/run_manifest.json; results/hyperparameters_final.json; EVALUATION.md",
+      "claims": "KerasTuner chronologicalinternal; TSS5 rawtrees; common465; 5metrics; persistence.",
+      "risk": "Budget tuning berbeda; tidak ada final-test early stopping.",
+      "seconds": 55,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "LSTM dan GRU masing-masing memakai 8 trial. XGBoost memakai 25 kandidat dan RF 20 kandidat dengan 5 fold TimeSeriesSplit, gap 0. Budget tidak setara. Early stopping dan ReduceLR hanya internal. Epoch final: LSTM 33, GRU 5. DA memakai Close_t setiap sampel."
+    },
+    {
+      "number": 8,
+      "role": "main",
+      "title": "Hasil utama pada 465 target yang sama",
+      "source": "results/metrics_final.csv; DEFENSE_NUMBER_SHEET.md",
+      "claims": "Rounded four-primary frozen metrics; GRUlevelleader/RFDAleader.",
+      "risk": "Peringkat per metrik pada periode ini; tidak ada skor komposit.",
+      "seconds": 65,
+      "artifacts": [],
+      "rounding": "RMSE/MAE/MAPE2; R²4; DA3 decimals, follows authoritative Phase7A sheet.",
+      "notes": "RMSE dan MAE memakai unit Close CSV; MAPE dan DA persen, R² tanpa satuan. GRU memimpin metrik level harga di antara empat model; RF memimpin DA. Tidak ada skor komposit atau pemenang universal. DA primer di bawah 50% tidak otomatis berarti lebih buruk dari chance karena kelas arah tiga nilai tidak seimbang."
+    },
+    {
+      "number": 9,
+      "role": "main",
+      "title": "Persistence sebagai reference baseline",
+      "source": "results/metrics_final.csv; results/baseline_metrics.csv",
+      "claims": "Exact baseline fourdecimals; smaller levelerrors; predicts nochange.",
+      "risk": "Galat level rendah tidak membuktikan prediksi arah atau utilitas trading.",
+      "seconds": 65,
+      "artifacts": [],
+      "rounding": "Chartlabels2; baselineblock4 decimals as explicitly requested.",
+      "derivedChart": {
+        "kind": "native editable RMSE horizontal bar",
+        "reason": "Frozen two-panel RMSE/MAE figure becomes unreadable beside the required persistence explanation; single-metric chart uses exact frozen CSV values.",
+        "data": [
+          {
+            "model": "LSTM",
+            "sourceRMSE": "36.751169942166783",
+            "plottedRMSE": 36.75
+          },
+          {
+            "model": "GRU",
+            "sourceRMSE": "32.969095097845752",
+            "plottedRMSE": 32.97
+          },
+          {
+            "model": "XGBoost",
+            "sourceRMSE": "43.169711987919094",
+            "plottedRMSE": 43.17
+          },
+          {
+            "model": "Random Forest",
+            "sourceRMSE": "43.109409457460195",
+            "plottedRMSE": 43.11
+          },
+          {
+            "model": "Persistence",
+            "sourceRMSE": "2.2456766405558195",
+            "plottedRMSE": 2.25
+          }
+        ],
+        "rounding": "RMSE rounded to2 decimal display units for editable Excel snapshot; full frozen string retained here and on B7.",
+        "sources": [
+          "results/metrics_final.csv",
+          "results/baseline_metrics.csv"
+        ],
+        "sourceHashes": {
+          "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+          "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc"
+        }
+      },
+      "notes": "Persistence merupakan reference baseline. Prediksi persis Close_t menghasilkan perubahan 0; DA cocok hanya pada 1 hari tetap dari 465. Seluruh metrik level persistence lebih baik daripada empat model primer. Ini tidak membuktikan keuntungan investasi. Grafik native memakai RMSE CSV beku dengan pembulatan tampilan dua desimal."
+    },
+    {
+      "number": 10,
+      "role": "main",
+      "title": "Diagnostik: harga uji melampaui rentang pre-test",
+      "source": "results/phase4/data_split_audit.json; results/predictions_final.csv",
+      "claims": "Premax33.32,testmax135.58,317/465above; frozen predictions undertrack.",
+      "risk": "Konsisten dengan kesulitan mengikuti level tinggi; bukan bukti sebab arsitektur.",
+      "seconds": 65,
+      "artifacts": [],
+      "rounding": "Pre-test/test maxima2 decimals; count317/465exact.",
+      "derivedChart": {
+        "kind": "Native editable actual versus frozen forecasts",
+        "reason": "Original frozen figure legend and axes are too small at widescreen presentation size; replot only stored CSV values, no new inference.",
+        "sources": [
+          "results/predictions_final.csv"
+        ],
+        "rows": 465,
+        "firstTargetDate": "2022-10-21",
+        "lastTargetDate": "2024-08-28",
+        "seriesMapping": [
+          {
+            "label": "Aktual",
+            "csvColumnIndex": 3,
+            "color": "#111111"
+          },
+          {
+            "label": "LSTM",
+            "csvColumnIndex": 4,
+            "color": "#2570FF"
+          },
+          {
+            "label": "GRU",
+            "csvColumnIndex": 5,
+            "color": "#E5398A"
+          },
+          {
+            "label": "XGBoost",
+            "csvColumnIndex": 6,
+            "color": "#F68C28"
+          },
+          {
+            "label": "Random Forest",
+            "csvColumnIndex": 7,
+            "color": "#8040FF"
+          },
+          {
+            "label": "Persistence (acuan)",
+            "csvColumnIndex": 8,
+            "color": "#246D63"
+          }
+        ],
+        "rounding": "Series values rounded6 decimals for Excel numeric snapshot; no metric or directional calculation uses rounded values.",
+        "originalFigure": "figures/phase4/actual_vs_predictions_all_models.png",
+        "originalFigureSha256": "77a93bad04689bb0a68f3e0d2a6bf81d1f032de0d692e4600c66bc6288a9e97d",
+        "sourceHashes": {
+          "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a"
+        }
+      },
+      "notes": "Grafik menampilkan nilai prediksi beku yang sama dengan naskah; label diperbesar untuk presentasi. Maksimum target pre-test 33.32164764404297, maksimum aktual test 135.5800018310547; 317 target melampaui maksimum pre-test. Underprediction konsisten dengan kesulitan mengikuti level harga tinggi; pengaruh arsitektur, scaling, budget, dan data belum dipisahkan."
+    },
+    {
+      "number": 11,
+      "role": "main",
+      "title": "Kekuatan bukti dan batas interpretasi",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §9–16,19; results/phase4/metrics_by_year.csv; BAB IV–V",
+      "claims": "Supporteddescriptive result vs unsupportedcausal/significant/profit; limitations.",
+      "risk": "Tidak menerima H1 atau menyatakan causal/universal superiority.",
+      "seconds": 55,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Kesimpulan mengikuti PathA deskriptif. Tidak ada uji statistik formal, penetapan penyebab tunggal arsitektur, atau backtest. Studi terbatas satu NVDA, satu periode, H+1, satu seed, budget berbeda, dan jendela tumpang tindih. Eksposur hasil lama tetap diakui."
+    },
+    {
+      "number": 12,
+      "role": "main",
+      "title": "Kesimpulan",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md; release PDF BAB V",
+      "claims": "Three descriptive conclusionssamecontract; GRUlevel/RFDA; persistence.",
+      "risk": "Terbatas pada periode dan protokol eksperimen ini.",
+      "seconds": 55,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Kontrak sama menjaga keterbandingan. GRU memimpin metrik level harga primer; Random Forest memimpin DA primer. Persistence lebih akurat pada level harga. Kesimpulan dibatasi metrik, periode, dan protokol studi ini."
+    },
+    {
+      "number": 13,
+      "role": "main",
+      "title": "Penelitian lanjutan dan diskusi",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §16,19; release PDF BAB V",
+      "claims": "Futureproposal multiassets,horizons,seeds,budgetfreshholdoutprespecifiedtesteconomicifutility.",
+      "risk": "Usulan penelitian baru; bukan bukti atau eksperimen yang sudah dilakukan.",
+      "seconds": 40,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Usulan penelitian lanjutan belum dijalankan. Gunakan lebih banyak saham, horizon, seed, anggaran sebanding, holdout baru dan uji yang dipraregistrasi. Evaluasi ekonomi membutuhkan biaya dan aturan eksekusi. Terima kasih; diskusi dan pertanyaan."
+    },
+    {
+      "number": 14,
+      "role": "backup",
+      "title": "B1 · Hyperparameter terpilih",
+      "source": "results/hyperparameters_final.json; DEFENSE_NUMBER_SHEET.md",
+      "claims": "Exact selectedHP and frozenfinalepochs.",
+      "risk": "Nilai terpilih, bukan bukti optimum universal.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Hyperparameter persis disalin dari hasil beku. Epoch 33 dan 5 adalah durasi final LSTM dan GRU, bukan panjang history seleksi 48 dan 20. OOB RF hanya diagnostik, bukan skor final. Seed 42 tidak menjamin determinisme bitwise lintas hardware."
+    },
+    {
+      "number": 15,
+      "role": "backup",
+      "title": "B2 · 25 fitur kanonik dalam urutan asli",
+      "source": "results/run_manifest.json → feature_columns",
+      "claims": "Exactordered25names.",
+      "risk": "Tidak menambah fitur; Target_Diff diagnostic-only.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Urutan 25 fitur sesuai FEATURE_COLS kanonik. Setiap sampel memuat 60 baris. Target_Close menggunakan shift(-1) hanya untuk target; Target_Diff tetap diagnostik dan tidak menjadi target supervised empat model primer."
+    },
+    {
+      "number": 16,
+      "role": "backup",
+      "title": "B3 · Jumlah sampel dan rentang tanggal",
+      "source": "results/run_manifest.json; DEFENSE_NUMBER_SHEET.md",
+      "claims": "Exactcounts/shapes/targetdates.",
+      "risk": "Tanggal target berbeda dari forecast origin; tradingrow bukan calendarday.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Jumlah dan bentuk array berasal dari manifest aktual. Target train dan test tidak tumpang tindih. Target test 2022/2023/2024 berjumlah 49/250/166; tahun pertama dan terakhir hanya parsial. Rolling H+1 menggunakan informasi yang sudah tersedia setiap origin."
+    },
+    {
+      "number": 17,
+      "role": "backup",
+      "title": "B4 · Rumus evaluasi dan alignment arah",
+      "source": "EVALUATION.md; results/predictions_final.csv",
+      "claims": "Exactmetric definitions including DA origin, ties,commonactual.",
+      "risk": "MAPE membutuhkan aktual nonzero; 50% chance baseline tidak diasumsikan.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Arah aktual adalah sign(Close_(t+1)-Close_t); arah prediksi sign(Predicted_Close_(t+1)-Close_t). sign(0)=0; tie cocok jika keduanya 0. Aktual 260 naik, 204 turun, 1 tetap. R² negatif berarti SSE>SST terhadap mean aktual test; mean ini pembanding matematis, bukan baseline forecast yang tersedia sebelumnya."
+    },
+    {
+      "number": 18,
+      "role": "backup",
+      "title": "B5 · Kontrol leakage dan eksposur historis",
+      "source": "LEAKAGE_CHECKLIST.md; CODE_WALKTHROUGH.md; DEFENSE_SOURCE_OF_TRUTH.md",
+      "claims": "Futuretargetexcluded; trainonlyscaling; selectionpretest; legacyack.",
+      "risk": "Kontrol selection leakage tidak membuktikan fresh blind holdout.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Fitur tidak menggunakan masa depan dan target berada di luar jendela. Scaler seleksi hanya internal train; refit final memakai pre-test. Final test tidak masuk tuning, early stopping atau pemilihan durasi. Kontrol ini tidak menghapus eksposur hasil lama atau ketergantungan jendela."
+    },
+    {
+      "number": 19,
+      "role": "backup",
+      "title": "B6 · Split saham dan skala harga",
+      "source": "results/phase4/data_split_audit.json; DEFENSE_SOURCE_OF_TRUTH.md §17",
+      "claims": "Split dates2021-07-20/2024-06-10 and observed price ranges.",
+      "risk": "Sesuai histori tersesuaikan; semantics vendor/dividend/volume/PIT belum tersertifikasi.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Angka evaluasi menggunakan skala Close CSV beku. Tanggal adjusted trading split 4:1 adalah 2021-07-20; 10:1 adalah 2024-06-10. Rentang konsisten dengan histori tersesuaikan, tetapi semantik vendor, dividen, volume, serta point-in-time belum tersertifikasi lengkap."
+    },
+    {
+      "number": 20,
+      "role": "backup",
+      "title": "B7 · Metrik persis dari CSV beku",
+      "source": "results/metrics_final.csv; results/baseline_metrics.csv",
+      "claims": "All25fullprecisionmetricstrings.",
+      "risk": "Angka persis untuk audit; pembulatan utama tidak mengubah peringkat.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "No rounding: exact decimal strings copied byte-for-byte from frozen CSV cells.",
+      "notes": "Seluruh 25 nilai metrik disalin sebagai string desimal persis dari CSV beku. Tabel presisi tinggi disediakan untuk audit, sedangkan slide utama memakai pembulatan yang konsisten. Persistence merupakan reference baseline."
+    },
+    {
+      "number": 21,
+      "role": "backup",
+      "title": "B8 · Batas studi dan jawaban defensif",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §14–19; SIDANG_QA.md",
+      "claims": "Scope/budget/seed/holdout/formaltest/utility limitations.",
+      "risk": "Tidak menjadikan keterbatasan sebagai sebab tunggal yang sudah terbukti.",
+      "seconds": 0,
+      "artifacts": [],
+      "rounding": "Tidak ada pembulatan metrik pada slide ini.",
+      "notes": "Jawaban defensif mengacu pada fakta: underprediction, rentang harga uji dan keunggulan baseline level. Keterbatasan bukan bukti penyebab tunggal. Signifikansi statistik atau utilitas investasi membutuhkan rancangan studi baru."
+    }
+  ]
+}

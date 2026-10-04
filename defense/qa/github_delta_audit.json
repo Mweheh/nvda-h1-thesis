@@ -1,0 +1,81 @@
+{
+  "phase": "7B",
+  "pass": true,
+  "scope": "New defense artifacts and permitted PROJECT_STATE.md only; prior committed history unchanged from audited Phase7A parent.",
+  "secret_scan": "Recognizable token/private-key/assigned-credential patterns and private configuration filenames; values are not logged. Does not guarantee recognition of arbitrary secret formats.",
+  "findings": [],
+  "github100MiB_blockers": [],
+  "largest_addition_bytes": 843701,
+  "files": [
+    {
+      "path": "defense/build_deck.mjs",
+      "bytes": 35250,
+      "sha256": "df563833d87a4e2d0bc92b799e0638d65d60b086a7e58fa0efe403dd182d7358"
+    },
+    {
+      "path": "defense/export_and_inspect.ps1",
+      "bytes": 3999,
+      "sha256": "449f63110f5b1bccbcee502013fdd0e9c5f6c329d8fe39b35a35dd14b9faa4b6"
+    },
+    {
+      "path": "defense/native_layout_patch.py",
+      "bytes": 1769,
+      "sha256": "df7c2d5277bfcc05f6b11eb9348be270d2cabd121203033ecdd45ccbd3a271d8"
+    },
+    {
+      "path": "defense/SKRIPSI_DEFENSE_FINAL.pdf",
+      "bytes": 522924,
+      "sha256": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f"
+    },
+    {
+      "path": "defense/SKRIPSI_DEFENSE_FINAL.pptx",
+      "bytes": 843701,
+      "sha256": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7"
+    },
+    {
+      "path": "defense/SLIDE_CONTENT_MAP.md",
+      "bytes": 30601,
+      "sha256": "2c8683a16fb39a6cb42a59a67b4edf2d239effe3e2f5a63d2872123e43d0e709"
+    },
+    {
+      "path": "defense/SLIDE_QA.md",
+      "bytes": 6712,
+      "sha256": "bb9c30c5865599559962a3775eec06e8af5d4ec14c3394f3b9a057c2c9554e9e"
+    },
+    {
+      "path": "defense/verify_phase7b.py",
+      "bytes": 11603,
+      "sha256": "fad301bbef191ed8f15b458a16eb1195672caba9452b444f2effdf91be7fefed"
+    },
+    {
+      "path": "defense/qa/office_validation.json",
+      "bytes": 52685,
+      "sha256": "f9e1b585e5250fefdfff807891955a7c8dfe6db7bf0739453412806a210a0aed"
+    },
+    {
+      "path": "defense/qa/phase7b_validation.json",
+      "bytes": 15285,
+      "sha256": "e325fea64535a8a44a8d885dc1157304b0fefa0f7f4ad0a4ec1ab583af3515e2"
+    },
+    {
+      "path": "defense/qa/pptx_validation.json",
+      "bytes": 7147,
+      "sha256": "752c85df39dff9558e64be2e39945b130a22f5a512ee2de5bd50e4899d3e8187"
+    },
+    {
+      "path": "defense/qa/slide_manifest.json",
+      "bytes": 19519,
+      "sha256": "15dabe0c4f00547e41e089b687249cb387aa4f25098801b9148f9ffb23c95730"
+    },
+    {
+      "path": "defense/qa/visual_review.json",
+      "bytes": 8295,
+      "sha256": "625cb5fbcc32549e5fc617125288f82623d871afe1257d509dedb375889d1ba7"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 12424,
+      "sha256": "d9e1414085b8c1880d677ca4d36f7c47a0b45b33ab90236bad3568dcfc1da8b8"
+    }
+  ]
+}

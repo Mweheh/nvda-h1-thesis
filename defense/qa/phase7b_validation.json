@@ -1,0 +1,153 @@
+{
+  "phase": "7B",
+  "parent": "e420b810911aaab44ea6f9c6eebe3048f9818392",
+  "pass": true,
+  "checks": {
+    "unique_package_entries": true,
+    "21_slides": true,
+    "native_tables": true,
+    "native_charts_slides9_10": true,
+    "chart_has_two_embedded_workbooks": true,
+    "16_9": true,
+    "relationships_resolve": true,
+    "no_editable_text_below_10pt": true,
+    "no_placeholder_or_TODO": true,
+    "backup_all_25_exact_metric_strings": true,
+    "main_four_model_rounded_metrics": true,
+    "persistence_four_decimal": true,
+    "main_table_four_primary_only": true,
+    "slide5_explicit_isolation": true,
+    "slide9_explicit_level_direction": true,
+    "slide11_support_subperiods": true,
+    "ordered_25_features": true,
+    "unchanged_exact_title": true,
+    "identity": true,
+    "prohibited_asserted_phrases_zero": true,
+    "chart_source_hashes": true,
+    "chart_display_rounding": true,
+    "all_chart_source_hashes": true,
+    "six_frozen_prediction_series": true,
+    "all_2790_plotted_values_frozen_csv_round6": true,
+    "chart465_target_dates_match": true,
+    "native_workflow_crop": true,
+    "source_images_original_bytes_embedded": true,
+    "native_office_open_export": true,
+    "strict_receipt_matches_final_pptx": true,
+    "first_party_import_pass": true,
+    "native_editability": true,
+    "native_no_text_overflow": true,
+    "native_no_offslide": true,
+    "release62pages": true,
+    "release_identity": true,
+    "release_metric_consistency": true,
+    "pdf21pages": true,
+    "pdf_slide_dimensions": true,
+    "13_main_8_backup": true,
+    "main_10_to_12_minutes": true,
+    "all_previous_tracked_except_project_state_unchanged": true
+  },
+  "details": {
+    "relationship_failures": [],
+    "literal_scan": {
+      "universal winner": 0,
+      "statistically significant": 0,
+      "proven investment profit": 0,
+      "deep learning proven superior": 0,
+      "flattening destroys chronology": 0,
+      "fully blind test": 0,
+      "\\$\\s*8\\d\\d": 0,
+      "menerima H1": 0,
+      "menolak H0": 0
+    },
+    "slide_text": [
+      "SIDANG SKRIPSI · UNIVERSITAS SRIWIJAYA\nPERBANDINGAN ALGORITMA DEEP LEARNING DAN ENSEMBLE LEARNING UNTUK PREDIKSI HARGA SAHAM NVIDIA CORPORATION: STUDI KOMPARATIF LSTM, GRU, XGBOOST, DAN RANDOM FOREST\nSumber: release/SKRIPSI_SIDANG_CANDIDATE.pdf, hlm. 1\n01\nFathur Achmad Hanafi\nNIM 09021282025069\nProgram Studi Teknik Informatika\nFakultas Ilmu Komputer · Universitas Sriwijaya\n2026",
+      "Latar belakang dan fokus perbandingan\nSumber: DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I\n02\n01\nHarga penutupan harian sebagai masalah regresi deret waktu.\n02\nLSTM dan GRU mempertahankan tensor sekuens; XGBoost dan Random Forest memakai representasi tabular.\n03\nPerbandingan memakai target H+1, jendela informasi, dan periode uji yang sama.",
+      "Pertanyaan penelitian\nSumber: DEFENSE_SOURCE_OF_TRUTH.md §1–3; naskah rilis BAB I\n03\n01\nBagaimana menerapkan empat model pada kontrak prediksi Close_(t+1) yang sama?\n02\nBagaimana kinerja pada RMSE, MAE, MAPE, R², dan Directional Accuracy?\n03\nBagaimana hasil empat model dibandingkan dengan acuan persistence?",
+      "Data dan kontrak forecast H+1\nSumber: results/run_manifest.json; figures/methodology/sliding_window_h1.png\n04\nNVDA · data harian\nOrigin: setelah hari t ditutup\nTarget: Close_(t+1)\nHorizon: satu hari perdagangan\n6.442 raw\n2.430 periode penelitian\n2.380 baris fitur lengkap\n2.321 sampel",
+      "Pembagian kronologis dan isolasi final test\nSumber: results/run_manifest.json; figures/methodology/research_workflow_h1.png\n05\n2.321 sampel · FINAL TEST TIDAK DIGUNAKAN UNTUK SELEKSI MODEL\nFINAL TEST\n465 sampel\n\nTanggal target:\n2022-10-21 — 2024-08-28\n\nClose_(t+1) yang sama untuk\nempat model dan persistence\nSetelah konfigurasi dibekukan: refit pada 1.856 sampel pre-test → evaluasi final test",
+      "Informasi sama, representasi berbeda\nSumber: results/run_manifest.json; CODE_WALKTHROUGH.md §5–9\n06\nLSTM / GRU\n(n, 60, 25)\nTensor sekuens kanonik\nScaling fitur/target fit pada train\nTarget: Close_(t+1)\nXGBoost / Random Forest\n(n, 1.500)\nFlatten jendela 60 × 25 yang sama\nNilai fitur mentah; tanpa MinMax\nTarget: Close_(t+1)\nPosisi lag tetap menjadi kolom terpisah; flattening tidak menghapus urutan lag.",
+      "Seleksi model dan protokol evaluasi\nSumber: results/run_manifest.json; results/hyperparameters_final.json; EVALUATION.md\n07\n01\nNeural: KerasTuner dan validasi internal kronologis; preprocessing seleksi fit hanya pada train internal.\n02\nTree: RandomizedSearchCV + TimeSeriesSplit(5), hanya pre-test; tanpa MinMax global atau eval_set final test.\n03\nEvaluasi: 465 tanggal identik; RMSE, MAE, MAPE, R² dan DA. Acuan: prediksi Close_(t+1) = Close_t.",
+      "Hasil utama pada 465 target yang sama\nSumber: results/metrics_final.csv; DEFENSE_NUMBER_SHEET.md\n08\nModel\nRMSE ↓\nMAE ↓\nMAPE (%) ↓\nR² ↑\nDA (%) ↑\nLSTM\n36.75\n25.12\n34.49\n-0.1349\n43.871\nGRU\n32.97\n22.12\n28.82\n0.0867\n44.731\nXGBoost\n43.17\n29.18\n36.77\n-0.5659\n44.516\nRandom Forest\n43.11\n29.03\n36.46\n-0.5615\n45.376\nGRU: galat level harga terendah dan R² tertinggi di antara empat model.\nRandom Forest: DA tertinggi di antara empat model (45.376%).",
+      "Persistence sebagai reference baseline\nSumber: results/metrics_final.csv; results/baseline_metrics.csv\n09\nRMSE · unit Close (lebih kecil lebih baik)\nREFERENCE BASELINE\nPrediksi = Close_t\nRMSE  2.2457\nMAE    1.3670\nMAPE  2.3847%\nR²        0.9958\nDA       0.2151%\nPerubahan prediksi = 0;\nDA cocok pada 1 tanggal tetap.\nAkurasi level yang baik ≠ prediksi arah yang berguna",
+      "Diagnostik: harga uji melampaui rentang pre-test\nSumber: results/phase4/data_split_audit.json; results/predictions_final.csv\n10\nMaks. pre-test: 33.32     Maks. aktual test: 135.58     317 / 465 di atas maks. pre-test\nUnderprediction terlihat pada level tinggi; penyebab tunggal belum diuji.",
+      "Kekuatan bukti dan batas interpretasi\nSumber: DEFENSE_SOURCE_OF_TRUTH.md §9–16,19; results/phase4/metrics_by_year.csv; BAB IV–V\n11\nDIDUKUNG\nBELUM DITETAPKAN\nGRU terbaik pada metrik level primer\n\nRF tertinggi pada DA primer\n\nPersistence unggul pada metrik level\n\nKinerja berubah antar-subperiode\nSignifikansi statistik formal\n\nPenyebab arsitektur tertentu\n\nKeunggulan universal atau\nkeuntungan investasi\nBatas: satu saham · H+1 · satu seed · budget berbeda · eksposur hasil lama",
+      "Kesimpulan\nSumber: DEFENSE_SOURCE_OF_TRUTH.md; release PDF BAB V\n12\n01\nEmpat model dievaluasi dengan target Close_(t+1), jendela 60 × 25, dan 465 tanggal uji yang sama.\n02\nGRU memimpin metrik level harga di antara empat model; Random Forest memimpin Directional Accuracy.\n03\nPersistence lebih akurat pada level harga. Kesimpulan bergantung pada metrik dan periode; tidak menetapkan pemenang universal.",
+      "Penelitian lanjutan dan diskusi\nSumber: DEFENSE_SOURCE_OF_TRUTH.md §16,19; release PDF BAB V\n13\n01\nUji lebih banyak saham, horizon, dan seed dengan anggaran seleksi yang sebanding.\n02\nGunakan holdout baru yang dipraregistrasi serta uji statistik yang ditetapkan sebelum melihat hasil.\n03\nJika utilitas ekonomi diteliti: backtest dengan biaya, aturan eksekusi, dan evaluasi risiko.\nTerima kasih · Diskusi dan pertanyaan",
+      "B1 · Hyperparameter terpilih\nSumber: results/hyperparameters_final.json; DEFENSE_NUMBER_SHEET.md\nB1\nModel\nKonfigurasi terpilih\nLSTM\nunits_1=96; dropout=0.30000000000000004; units_2=16\ndense_units=32; learning_rate=0.0003069273045576997; epochs=33\nGRU\nunits_1=32; dropout=0.2; units_2=112\ndense_units=32; learning_rate=0.0005509513888645584; epochs=5\nXGBoost\nsubsample=0.8; n_estimators=100; min_child_weight=1; max_depth=4\nlearning_rate=0.1; gamma=0; colsample_bytree=0.6\nRandom Forest\nmax_depth=20; max_features=0.7; min_samples_leaf=1\nmin_samples_split=2; n_estimators=300\nSeed 42 · Neural: Adam / Huber · XGBoost: reg:squarederror / hist",
+      "B2 · 25 fitur kanonik dalam urutan asli\nSumber: results/run_manifest.json → feature_columns\nB2\n01  Open\n02  High\n03  Low\n04  Close\n05  Volume\n06  MA7\n07  MA20\n08  MA50\n09  RSI\n10  MACD\n11  MACD_signal\n12  MACD_diff\n13  BB_upper\n14  BB_lower\n15  BB_width\n16  Volume_MA10\n17  Daily_Return\n18  Volatility_10d\n19  HL_range\n20  Lag_Close_1\n21  Lag_Close_2\n22  Lag_Close_3\n23  Lag_Close_5\n24  Lag_Return_1\n25  Lag_Return_2\nTarget_Close = Close.shift(-1) · Target_Diff: diagnostik, bukan target primer",
+      "B3 · Jumlah sampel dan rentang tanggal\nSumber: results/run_manifest.json; DEFENSE_NUMBER_SHEET.md\nB3\nTahap\nJumlah / bentuk\nCSV raw / periode / engineered\n6.442 / 2.430 / 2.380 baris\nKanonik / pre-test / final test\n2.321 / 1.856 / 465 sampel\nInternal train / validation\n1.670 / 186 sampel\nX_seq pre-test / test\n(1856, 60, 25) / (465, 60, 25)\nX_flat pre-test / test\n(1856, 1500) / (465, 1500)\nTarget pre-test\n2015-06-10 — 2022-10-20\nTarget final test\n2022-10-21 — 2024-08-28",
+      "B4 · Rumus evaluasi dan alignment arah\nSumber: EVALUATION.md; results/predictions_final.csv\nB4\neᵢ = ŷᵢ − yᵢ;  yᵢ = Close_(t+1);  cᵢ = Close_t\nRMSE = √[(1/n) Σ eᵢ²]                 MAE = (1/n) Σ |eᵢ|\n\nMAPE = (100/n) Σ |eᵢ / yᵢ|\n\nR² = 1 − Σ eᵢ² / Σ (yᵢ − ȳ)²\n\nDA = (100/n) Σ 1[sign(yᵢ − cᵢ) = sign(ŷᵢ − cᵢ)]\nsign(0) = 0 · DA memakai Close_t setiap sampel, bukan prediksi yang berdekatan.",
+      "B5 · Kontrol leakage dan eksposur historis\nSumber: LEAKAGE_CHECKLIST.md; CODE_WALKTHROUGH.md; DEFENSE_SOURCE_OF_TRUTH.md\nB5\n01\nFitur memakai informasi ≤ t; target baris t+1 berada di luar jendela.\n02\nScaler seleksi neural fit hanya train internal; refit final memakai seluruh pre-test.\n03\nTuning, early stopping, dan pemilihan durasi tidak memakai final test.\n04\nBaseline dan hasil lama pernah terlihat: ini bukan holdout baru yang sepenuhnya blind.",
+      "B6 · Split saham dan skala harga\nSumber: results/phase4/data_split_audit.json; DEFENSE_SOURCE_OF_TRUTH.md §17\nB6\nBukti / konteks\nNilai\nSplit-adjusted trading 4:1 / 10:1\n2021-07-20 / 2024-06-10\nClose periode penelitian, min / max\n0.4594532549381256 / 135.5800018310547\nMaks. target pre-test / aktual test\n33.32164764404297 / 135.5800018310547\nTarget test di atas maks. pre-test\n317 / 465\nRentang ini konsisten dengan histori harga tersesuaikan split.\nSemantik vendor, dividen, volume, dan point-in-time belum lengkap.",
+      "B7 · Metrik persis dari CSV beku\nSumber: results/metrics_final.csv; results/baseline_metrics.csv\nB7\nModel / acuan\nRMSE\nMAE\nMAPE (%)\nR²\nDA (%)\nLSTM\n36.751169942166783\n25.119533428069083\n34.493620116096047\n-0.13485835530015611\n43.870967741935488\nGRU\n32.969095097845752\n22.117786850467805\n28.824069710587651\n0.086700172003245202\n44.731182795698928\nXGBoost\n43.169711987919094\n29.175598331164288\n36.76924854190554\n-0.56587692317170823\n44.516129032258064\nRandom Forest\n43.109409457460195\n29.027957930513612\n36.460080514308487\n-0.56150532161182487\n45.376344086021504\nPersistence\n2.2456766405558195\n1.3670465079686975\n2.3847026994850262\n0.99576265559352262\n0.21505376344086022\nPersistence = REFERENCE BASELINE; empat model primer tetap LSTM, GRU, XGBoost, Random Forest.",
+      "B8 · Batas studi dan jawaban defensif\nSumber: DEFENSE_SOURCE_OF_TRUTH.md §14–19; SIDANG_QA.md\nB8\n01\nGeneralisasi: satu NVDA, satu periode, H+1, dan satu seed 42.\n02\nFairness informasi sudah dijaga; budget dan preprocessing numerik tetap berbeda.\n03\nJendela tumpang tindih dan eksposur hasil lama membatasi inferensi serta blindness.\n04\nTidak ada uji statistik konfirmatori atau evaluasi keuntungan investasi."
+    ],
+    "chart_data": {
+      "kind": "native editable RMSE horizontal bar",
+      "reason": "Frozen two-panel RMSE/MAE figure becomes unreadable beside the required persistence explanation; single-metric chart uses exact frozen CSV values.",
+      "data": [
+        {
+          "model": "LSTM",
+          "sourceRMSE": "36.751169942166783",
+          "plottedRMSE": 36.75
+        },
+        {
+          "model": "GRU",
+          "sourceRMSE": "32.969095097845752",
+          "plottedRMSE": 32.97
+        },
+        {
+          "model": "XGBoost",
+          "sourceRMSE": "43.169711987919094",
+          "plottedRMSE": 43.17
+        },
+        {
+          "model": "Random Forest",
+          "sourceRMSE": "43.109409457460195",
+          "plottedRMSE": 43.11
+        },
+        {
+          "model": "Persistence",
+          "sourceRMSE": "2.2456766405558195",
+          "plottedRMSE": 2.25
+        }
+      ],
+      "rounding": "RMSE rounded to2 decimal display units for editable Excel snapshot; full frozen string retained here and on B7.",
+      "sources": [
+        "results/metrics_final.csv",
+        "results/baseline_metrics.csv"
+      ],
+      "sourceHashes": {
+        "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+        "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc"
+      }
+    },
+    "release_metric_locators": {
+      "primary_table": "PDF page 47 / IV-3 / Table 4.3",
+      "persistence_table": "PDF page 50 / IV-6 / Table 4.4",
+      "comparison": "All 25 exact frozen CSV strings; not assumed two-decimal manuscript formatting."
+    },
+    "tracked_count": 833,
+    "tracked_changes": {
+      "PROJECT_STATE.md": {
+        "before": "67defa607e7a6116d2a93ee57e0fb188549ae42999beca4bff6c03507b21f1be",
+        "after": "d9e1414085b8c1880d677ca4d36f7c47a0b45b33ab90236bad3568dcfc1da8b8"
+      }
+    },
+    "frozen_hashes": {
+      "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+      "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+      "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+      "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+      "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+      "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+      "release/SKRIPSI_SIDANG_CANDIDATE.docx": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+      "release/SKRIPSI_SIDANG_CANDIDATE.pdf": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+      "DEFENSE_SOURCE_OF_TRUTH.md": "464a2783e0b859cf5da792cb5666d322e929d4dfc6601832fc2aa243597c38a4",
+      "DEFENSE_NUMBER_SHEET.md": "eb8c1dff45a32b26d04f4cc409601aa69f3dfb4b7147bba4db1c188841af4795"
+    },
+    "pptx_sha256": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7",
+    "pdf_sha256": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f"
+  },
+  "visual_qa": "Requires recorded individual review in SLIDE_QA.md; programmatic checks alone do not imply visual PASS."
+}
