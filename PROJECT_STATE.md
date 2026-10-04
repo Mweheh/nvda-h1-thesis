@@ -1,3 +1,19 @@
+# Phase 7D current state — adversarial examiner preparation PASS
+
+Authoritative Phase 7C parent: `8ad98b26247590cac5436c281e696f01cd20d339` (Prepare thesis defense presenter scripts). **Phase 7D PASS:** seven defense drill documents plus two QA records prepare 80 master questions across 20 categories, 32 hard questions, 60 rapid-fire pairs, 15 six-turn chains, 20 traps, 12 whiteboard topics, and a 25-question / five-round / planned 36-minute mock session. Questions precede the separate mock answer key. Contribution responses cover 15/45/120-second targets, with uncertainty policies and seven examiner communication styles.
+
+All 1,038 deterministic content/number/source/preservation checks passed. Forbidden asserted claims: 0. Evidence-limited responses: 49 entries across formats, including 16 individual follow-up student turns; 18 unique master topics. Full definitions, IDs, numerical evidence, final hashes, and review provenance: defense/qa/examiner_validation.json and defense/qa/EXAMINER_EVIDENCE_REVIEW.md. Completed independent review findings were consolidated by the primary agent because the background reviewer hit its usage limit while writing the report; final acceptance and hash binding are the primary agent's responsibility.
+
+All 855 prior tracked files were unchanged before this permitted status update; the remaining 854 are preserved. Released DOCX/PDF, final deck PPTX/PDF, presenter scripts, canonical/executed notebooks, existing Q&A/walkthroughs, original sources, bibliography, frozen results/predictions/models/figures remain unchanged. No training, tuning, inference, new scientific experiment, or modification of scientific evidence. **Phase 7E NOT STARTED.**
+
+This is preparation PASS, not a completed mock examination or measured rehearsal. Remaining limitations: one equity/period/H+1/main seed; no window/feature ablation or seed robustness; unequal tuning; dependent temporal windows; prior legacy/baseline exposure; incomplete vendor semantics; no confirmatory inference or investment-utility evaluation. Exact GRU formula/variant correspondence and selected-model parameter counts are explicitly limited rather than guessed. Supervisor/institutional approvals remain unresolved: **NOT administratively sidang-ready**, 0 verified / 11 unknown / 29 user actions / 9 conditional.
+
+GitHub backup uses the existing private origin Mweheh/nvda-h1-thesis on main. The accepted files are prepared for exactly one commit, subject Prepare adversarial thesis defense examiner drill, followed by a normal origin/main push without history rewrite. The final execution report records local/live remote SHA equality and clean status; backup does not validate science.
+
+---
+
+# Earlier Phase 7C checkpoint — historical
+
 # Phase 7C current state — presenter scripts and timing PASS
 
 Authoritative Phase7B parent: `8e7d514ec8ad429dee88a85847d810d722101f2c` (Create final thesis defense slide deck). **Phase7C PASS:** six presenter Markdown files under defense/ provide the same13-slide scientific story at three compression levels. Planned durations: FULL11:25 (1263spoken/transition words), SHORT7:20 (712), EMERGENCY4:38 (460), at120words/minute plus declared pause budgets. These are estimates, not measured rehearsal outcomes.
