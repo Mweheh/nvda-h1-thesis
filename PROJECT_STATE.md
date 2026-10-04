@@ -1,3 +1,19 @@
+# Phase 7C current state — presenter scripts and timing PASS
+
+Authoritative Phase7B parent: `8e7d514ec8ad429dee88a85847d810d722101f2c` (Create final thesis defense slide deck). **Phase7C PASS:** six presenter Markdown files under defense/ provide the same13-slide scientific story at three compression levels. Planned durations: FULL11:25 (1263spoken/transition words), SHORT7:20 (712), EMERGENCY4:38 (460), at120words/minute plus declared pause budgets. These are estimates, not measured rehearsal outcomes.
+
+All presenter fields, numerical statements/rounding, target/split/representation/result/baseline/limit scope, transitions, cue cards and emergency one-sentence passages verified. Forbidden asserted claims:0. Independent primary-evidence reviewPASS, no remaining required fixes; see defense/qa/PRESENTER_EVIDENCE_REVIEW.md, defense/qa/presenter_validation.json and appended defense/SLIDE_QA.md.
+
+Final slide PPTX/PDF, canonical notebook, released thesis DOCX/PDF/bibliography, all frozen science/source/results/models/figures remain unchanged. No retraining/tuning/inference, new scientific metrics or Phase7D. Actual stopwatch rehearsal remains to be done by the presenter; slower speech/interruption can require the documented compression choices.
+
+Research limitations and administrative requirements remain unresolved as previously recorded: **NOT administratively sidang-ready**,0verified /11unknown /29user action /9conditional. This is presenter preparationPASS, not evidence of institutional approval or investment utility.
+
+GitHub backup uses existing private origin Mweheh/nvda-h1-thesis on main. Accepted files are prepared for exactly one local commit, subject Prepare thesis defense presenter scripts, then standard origin/main push without history rewrite. The final execution report records local/live remote SHA equality and clean status. Backup does not validate science.
+
+---
+
+# Earlier Phase7B checkpoint — historical
+
 # Phase 7B current state — final defense slide deck PASS
 
 Phase 7A parent checkpoint: `e420b810911aaab44ea6f9c6eebe3048f9818392` (Prepare thesis defense evidence pack). **Phase 7B PASS:** defense/SKRIPSI_DEFENSE_FINAL.pptx and defense/SKRIPSI_DEFENSE_FINAL.pdf contain 13 main slides + 8 backup slides, 16:9; planned main delivery 11 minutes 25 seconds. All 21 exported PDF slides directly inspected; 42 deterministic checks and independent scientific/coverage review PASS. Five editable tables and two native editable charts passed native PowerPoint edit/save/reopen checks. See defense/SLIDE_QA.md, defense/SLIDE_CONTENT_MAP.md and defense/qa/phase7b_validation.json.

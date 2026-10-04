@@ -53,3 +53,22 @@ Native charts are presentation artifacts derived solely from frozen CSVs. RMSE c
 Authored with ArtifactTool. Finalization used a stable already-materialized package to avoid a temporary staging metadata collision, then strict first-party import and native-chart gates passed. PowerPoint native SaveAs PDF supplied the final PDF. Draft failures are superseded by hash-bound final PASS receipts; no draft is delivered.
 
 This PASS verifies the defense presentation, not institutional readiness. Administrative statuses remain 0 verified / 11 unknown / 29 user action / 9 conditional. No training, tuning, inference, new model metric or released-thesis edit. Phase 7C not started. GitHub sync is backup, not scientific validation.
+
+
+---
+
+## Phase 7C presenter QA — PASS (2026-10-04)
+
+Parent checkpoint: `8e7d514ec8ad429dee88a85847d810d722101f2c`. The deck and PDF above retain exactly the same SHA-256 and content. Only speaking/presenter documentation and permitted project-state documentation changed.
+
+- Six presenter deliverables: FULL, SHORT, EMERGENCY scripts; TIMING_MAP; TRANSITIONS; CUE_CARDS. All three cover the same 13 main slides in order with the same scientific story. No backup is counted as main delivery.
+- Full: 1263 spoken/transition words, 631.5 seconds at 120 kpm +53.5 seconds planned pauses =685 seconds /11:25. Short: 712 words, 356+84=440 seconds /7:20. Emergency: 460 words, 230+48=278 seconds /4:38.
+- Timing is a transparent estimate, not a measured rehearsal. Full at 115 kpm approximately11:52; short at110 approximately7:52; emergency at110 approximately4:59, holding planned pauses constant. Every slide fits its allocation at the120kpm planning pace. Slow delivery/interruption still requires rehearsal and compression; no extreme speaking speed assumed.
+- Numerical statements checked against DEFENSE_SOURCE_OF_TRUTH.md and DEFENSE_NUMBER_SHEET.md. Spoken rounding is labelled sekitar; exact CSV values remain in authoritative source/backup tables. Principal slide titles/numbers also checked directly in the actual PPTX.
+- Forbidden asserted claims: **0 violations**. DO NOT SAY/danger examples and negative disclaimers reviewed as cautions, not positive scientific claims. Context review covers all three scripts and both guidance files.
+- Independent primary-evidence review: **PASS**, no remaining required fixes; bound to all six final file hashes in qa/PRESENTER_EVIDENCE_REVIEW.md. Deterministic evidence: qa/presenter_validation.json.
+- Corrected during presenter QA: non-final emergency transition markers now continue;12→13 introduces saran; H+1 is not always the next calendar day; emergency results/conclusions retain period scope; data count explicitly includes window construction; source section locators refined. No correction required in the frozen deck.
+- Twelve main-slide transition routes, 13 compact cue cards, all per-slide full fields, per-slide short KEEP/COMPRESS/SKIP EXPLANATION, emergency one-sentence slides3/6/7/11, pronunciation guide and six practical recovery situations verified.
+- Frozen Phase7B files checked by SHA-256. PPTX/PDF, notebook, released thesis, all frozen results/models/figures, references and other source files unchanged. Existing Phase7B QA content retained byte-for-byte before this append.
+- Graphify used read-only as a legacy relationship map (17 reachable nodes); its legacy rankings are not presenter evidence. Scope is settled under DECISIONS.md D6; grill-me stress testing is applied to speaking risks/claim limits. Research skill supplied independent source-based review, without new scientific research.
+- Actual timed rehearsal and administrative approvals remain unverified. No training/tuning/inference, new metric, significance/profit claim or Phase7D. GitHub backup is not scientific validation.

@@ -1,0 +1,901 @@
+{
+  "phase": "7C",
+  "parent": "8e7d514ec8ad429dee88a85847d810d722101f2c",
+  "precondition_clean_status_and_parent_verified": true,
+  "pass": true,
+  "checks": {
+    "six_required_files": true,
+    "FULL_13_main_slides": true,
+    "FULL_slide1_exact_title": true,
+    "FULL_slide1_required_fields": true,
+    "FULL_slide1_wordcount": true,
+    "FULL_slide1_text_matches_audited_data": true,
+    "FULL_slide1_moderate_pace_fits": true,
+    "FULL_slide2_exact_title": true,
+    "FULL_slide2_required_fields": true,
+    "FULL_slide2_wordcount": true,
+    "FULL_slide2_text_matches_audited_data": true,
+    "FULL_slide2_moderate_pace_fits": true,
+    "FULL_slide3_exact_title": true,
+    "FULL_slide3_required_fields": true,
+    "FULL_slide3_wordcount": true,
+    "FULL_slide3_text_matches_audited_data": true,
+    "FULL_slide3_moderate_pace_fits": true,
+    "FULL_slide4_exact_title": true,
+    "FULL_slide4_required_fields": true,
+    "FULL_slide4_wordcount": true,
+    "FULL_slide4_text_matches_audited_data": true,
+    "FULL_slide4_moderate_pace_fits": true,
+    "FULL_slide5_exact_title": true,
+    "FULL_slide5_required_fields": true,
+    "FULL_slide5_wordcount": true,
+    "FULL_slide5_text_matches_audited_data": true,
+    "FULL_slide5_moderate_pace_fits": true,
+    "FULL_slide6_exact_title": true,
+    "FULL_slide6_required_fields": true,
+    "FULL_slide6_wordcount": true,
+    "FULL_slide6_text_matches_audited_data": true,
+    "FULL_slide6_moderate_pace_fits": true,
+    "FULL_slide7_exact_title": true,
+    "FULL_slide7_required_fields": true,
+    "FULL_slide7_wordcount": true,
+    "FULL_slide7_text_matches_audited_data": true,
+    "FULL_slide7_moderate_pace_fits": true,
+    "FULL_slide8_exact_title": true,
+    "FULL_slide8_required_fields": true,
+    "FULL_slide8_wordcount": true,
+    "FULL_slide8_text_matches_audited_data": true,
+    "FULL_slide8_moderate_pace_fits": true,
+    "FULL_slide9_exact_title": true,
+    "FULL_slide9_required_fields": true,
+    "FULL_slide9_wordcount": true,
+    "FULL_slide9_text_matches_audited_data": true,
+    "FULL_slide9_moderate_pace_fits": true,
+    "FULL_slide10_exact_title": true,
+    "FULL_slide10_required_fields": true,
+    "FULL_slide10_wordcount": true,
+    "FULL_slide10_text_matches_audited_data": true,
+    "FULL_slide10_moderate_pace_fits": true,
+    "FULL_slide11_exact_title": true,
+    "FULL_slide11_required_fields": true,
+    "FULL_slide11_wordcount": true,
+    "FULL_slide11_text_matches_audited_data": true,
+    "FULL_slide11_moderate_pace_fits": true,
+    "FULL_slide12_exact_title": true,
+    "FULL_slide12_required_fields": true,
+    "FULL_slide12_wordcount": true,
+    "FULL_slide12_text_matches_audited_data": true,
+    "FULL_slide12_moderate_pace_fits": true,
+    "FULL_slide13_exact_title": true,
+    "FULL_slide13_required_fields": true,
+    "FULL_slide13_wordcount": true,
+    "FULL_slide13_text_matches_audited_data": true,
+    "FULL_slide13_moderate_pace_fits": true,
+    "FULL_target_duration": true,
+    "FULL_timing_calculation": true,
+    "FULL_opening_title_once": true,
+    "FULL_origin_exact": true,
+    "FULL_critical_story_kept": true,
+    "SHORT_13_main_slides": true,
+    "SHORT_slide1_exact_title": true,
+    "SHORT_slide1_required_fields": true,
+    "SHORT_slide1_wordcount": true,
+    "SHORT_slide1_text_matches_audited_data": true,
+    "SHORT_slide1_moderate_pace_fits": true,
+    "SHORT_slide1_compression_controls": true,
+    "SHORT_slide2_exact_title": true,
+    "SHORT_slide2_required_fields": true,
+    "SHORT_slide2_wordcount": true,
+    "SHORT_slide2_text_matches_audited_data": true,
+    "SHORT_slide2_moderate_pace_fits": true,
+    "SHORT_slide2_compression_controls": true,
+    "SHORT_slide3_exact_title": true,
+    "SHORT_slide3_required_fields": true,
+    "SHORT_slide3_wordcount": true,
+    "SHORT_slide3_text_matches_audited_data": true,
+    "SHORT_slide3_moderate_pace_fits": true,
+    "SHORT_slide3_compression_controls": true,
+    "SHORT_slide4_exact_title": true,
+    "SHORT_slide4_required_fields": true,
+    "SHORT_slide4_wordcount": true,
+    "SHORT_slide4_text_matches_audited_data": true,
+    "SHORT_slide4_moderate_pace_fits": true,
+    "SHORT_slide4_compression_controls": true,
+    "SHORT_slide5_exact_title": true,
+    "SHORT_slide5_required_fields": true,
+    "SHORT_slide5_wordcount": true,
+    "SHORT_slide5_text_matches_audited_data": true,
+    "SHORT_slide5_moderate_pace_fits": true,
+    "SHORT_slide5_compression_controls": true,
+    "SHORT_slide6_exact_title": true,
+    "SHORT_slide6_required_fields": true,
+    "SHORT_slide6_wordcount": true,
+    "SHORT_slide6_text_matches_audited_data": true,
+    "SHORT_slide6_moderate_pace_fits": true,
+    "SHORT_slide6_compression_controls": true,
+    "SHORT_slide7_exact_title": true,
+    "SHORT_slide7_required_fields": true,
+    "SHORT_slide7_wordcount": true,
+    "SHORT_slide7_text_matches_audited_data": true,
+    "SHORT_slide7_moderate_pace_fits": true,
+    "SHORT_slide7_compression_controls": true,
+    "SHORT_slide8_exact_title": true,
+    "SHORT_slide8_required_fields": true,
+    "SHORT_slide8_wordcount": true,
+    "SHORT_slide8_text_matches_audited_data": true,
+    "SHORT_slide8_moderate_pace_fits": true,
+    "SHORT_slide8_compression_controls": true,
+    "SHORT_slide9_exact_title": true,
+    "SHORT_slide9_required_fields": true,
+    "SHORT_slide9_wordcount": true,
+    "SHORT_slide9_text_matches_audited_data": true,
+    "SHORT_slide9_moderate_pace_fits": true,
+    "SHORT_slide9_compression_controls": true,
+    "SHORT_slide10_exact_title": true,
+    "SHORT_slide10_required_fields": true,
+    "SHORT_slide10_wordcount": true,
+    "SHORT_slide10_text_matches_audited_data": true,
+    "SHORT_slide10_moderate_pace_fits": true,
+    "SHORT_slide10_compression_controls": true,
+    "SHORT_slide11_exact_title": true,
+    "SHORT_slide11_required_fields": true,
+    "SHORT_slide11_wordcount": true,
+    "SHORT_slide11_text_matches_audited_data": true,
+    "SHORT_slide11_moderate_pace_fits": true,
+    "SHORT_slide11_compression_controls": true,
+    "SHORT_slide12_exact_title": true,
+    "SHORT_slide12_required_fields": true,
+    "SHORT_slide12_wordcount": true,
+    "SHORT_slide12_text_matches_audited_data": true,
+    "SHORT_slide12_moderate_pace_fits": true,
+    "SHORT_slide12_compression_controls": true,
+    "SHORT_slide13_exact_title": true,
+    "SHORT_slide13_required_fields": true,
+    "SHORT_slide13_wordcount": true,
+    "SHORT_slide13_text_matches_audited_data": true,
+    "SHORT_slide13_moderate_pace_fits": true,
+    "SHORT_slide13_compression_controls": true,
+    "SHORT_target_duration": true,
+    "SHORT_timing_calculation": true,
+    "SHORT_opening_title_once": true,
+    "SHORT_origin_exact": true,
+    "SHORT_critical_story_kept": true,
+    "EMERGENCY_13_main_slides": true,
+    "EMERGENCY_slide1_exact_title": true,
+    "EMERGENCY_slide1_required_fields": true,
+    "EMERGENCY_slide1_wordcount": true,
+    "EMERGENCY_slide1_text_matches_audited_data": true,
+    "EMERGENCY_slide1_moderate_pace_fits": true,
+    "EMERGENCY_slide2_exact_title": true,
+    "EMERGENCY_slide2_required_fields": true,
+    "EMERGENCY_slide2_wordcount": true,
+    "EMERGENCY_slide2_text_matches_audited_data": true,
+    "EMERGENCY_slide2_moderate_pace_fits": true,
+    "EMERGENCY_slide3_exact_title": true,
+    "EMERGENCY_slide3_required_fields": true,
+    "EMERGENCY_slide3_wordcount": true,
+    "EMERGENCY_slide3_text_matches_audited_data": true,
+    "EMERGENCY_slide3_moderate_pace_fits": true,
+    "EMERGENCY_slide3_one_sentence": true,
+    "EMERGENCY_slide4_exact_title": true,
+    "EMERGENCY_slide4_required_fields": true,
+    "EMERGENCY_slide4_wordcount": true,
+    "EMERGENCY_slide4_text_matches_audited_data": true,
+    "EMERGENCY_slide4_moderate_pace_fits": true,
+    "EMERGENCY_slide5_exact_title": true,
+    "EMERGENCY_slide5_required_fields": true,
+    "EMERGENCY_slide5_wordcount": true,
+    "EMERGENCY_slide5_text_matches_audited_data": true,
+    "EMERGENCY_slide5_moderate_pace_fits": true,
+    "EMERGENCY_slide6_exact_title": true,
+    "EMERGENCY_slide6_required_fields": true,
+    "EMERGENCY_slide6_wordcount": true,
+    "EMERGENCY_slide6_text_matches_audited_data": true,
+    "EMERGENCY_slide6_moderate_pace_fits": true,
+    "EMERGENCY_slide6_one_sentence": true,
+    "EMERGENCY_slide7_exact_title": true,
+    "EMERGENCY_slide7_required_fields": true,
+    "EMERGENCY_slide7_wordcount": true,
+    "EMERGENCY_slide7_text_matches_audited_data": true,
+    "EMERGENCY_slide7_moderate_pace_fits": true,
+    "EMERGENCY_slide7_one_sentence": true,
+    "EMERGENCY_slide8_exact_title": true,
+    "EMERGENCY_slide8_required_fields": true,
+    "EMERGENCY_slide8_wordcount": true,
+    "EMERGENCY_slide8_text_matches_audited_data": true,
+    "EMERGENCY_slide8_moderate_pace_fits": true,
+    "EMERGENCY_slide9_exact_title": true,
+    "EMERGENCY_slide9_required_fields": true,
+    "EMERGENCY_slide9_wordcount": true,
+    "EMERGENCY_slide9_text_matches_audited_data": true,
+    "EMERGENCY_slide9_moderate_pace_fits": true,
+    "EMERGENCY_slide10_exact_title": true,
+    "EMERGENCY_slide10_required_fields": true,
+    "EMERGENCY_slide10_wordcount": true,
+    "EMERGENCY_slide10_text_matches_audited_data": true,
+    "EMERGENCY_slide10_moderate_pace_fits": true,
+    "EMERGENCY_slide11_exact_title": true,
+    "EMERGENCY_slide11_required_fields": true,
+    "EMERGENCY_slide11_wordcount": true,
+    "EMERGENCY_slide11_text_matches_audited_data": true,
+    "EMERGENCY_slide11_moderate_pace_fits": true,
+    "EMERGENCY_slide11_one_sentence": true,
+    "EMERGENCY_slide12_exact_title": true,
+    "EMERGENCY_slide12_required_fields": true,
+    "EMERGENCY_slide12_wordcount": true,
+    "EMERGENCY_slide12_text_matches_audited_data": true,
+    "EMERGENCY_slide12_moderate_pace_fits": true,
+    "EMERGENCY_slide13_exact_title": true,
+    "EMERGENCY_slide13_required_fields": true,
+    "EMERGENCY_slide13_wordcount": true,
+    "EMERGENCY_slide13_text_matches_audited_data": true,
+    "EMERGENCY_slide13_moderate_pace_fits": true,
+    "EMERGENCY_target_duration": true,
+    "EMERGENCY_timing_calculation": true,
+    "EMERGENCY_opening_title_once": true,
+    "EMERGENCY_origin_exact": true,
+    "EMERGENCY_critical_story_kept": true,
+    "emergency_slow110_fits": true,
+    "short_slow110_fits": true,
+    "full_slow115_fits": true,
+    "spoken_metric_source_values_in_both_authorities": true,
+    "rounding_32.97": true,
+    "spoken_32.97_occurs": true,
+    "rounding_45.38": true,
+    "spoken_45.38_occurs": true,
+    "rounding_2.25": true,
+    "spoken_2.25_occurs": true,
+    "rounding_0.996": true,
+    "spoken_0.996_occurs": true,
+    "rounding_0.22": true,
+    "spoken_0.22_occurs": true,
+    "rounding_33.32": true,
+    "spoken_33.32_occurs": true,
+    "rounding_135.58": true,
+    "spoken_135.58_occurs": true,
+    "317_source_both": true,
+    "one_actual_tie_source_both": true,
+    "date_endpoints_source_both": true,
+    "forbidden_asserted_claims_zero": true,
+    "12_transitions": true,
+    "six_speaking_risks": true,
+    "13_compact_cue_cards": true,
+    "actual_pptx_main_titles_match": true,
+    "actual_slide8_anchor_values": true,
+    "actual_slide9_baseline_values": true,
+    "actual_slide10_price_values": true,
+    "independent_review_pass": true,
+    "independent_review_bound_to_final_six": true,
+    "frozen_files_unchanged": true,
+    "deck_pptx_hash_unchanged": true,
+    "deck_pdf_hash_unchanged": true
+  },
+  "timing_assumption": "120 spoken words/min + planned slide pause budget; not a measured rehearsal",
+  "timing": {
+    "FULL": {
+      "words": 1263,
+      "speech_seconds": 631.5,
+      "pause_seconds": 53.5,
+      "estimated_seconds": 685,
+      "slides": [
+        {
+          "slide": 1,
+          "words": 54,
+          "seconds": 30,
+          "pause_seconds": 3.0
+        },
+        {
+          "slide": 2,
+          "words": 95,
+          "seconds": 50,
+          "pause_seconds": 2.5
+        },
+        {
+          "slide": 3,
+          "words": 73,
+          "seconds": 40,
+          "pause_seconds": 3.5
+        },
+        {
+          "slide": 4,
+          "words": 116,
+          "seconds": 60,
+          "pause_seconds": 2.0
+        },
+        {
+          "slide": 5,
+          "words": 122,
+          "seconds": 70,
+          "pause_seconds": 9.0
+        },
+        {
+          "slide": 6,
+          "words": 92,
+          "seconds": 50,
+          "pause_seconds": 4.0
+        },
+        {
+          "slide": 7,
+          "words": 93,
+          "seconds": 50,
+          "pause_seconds": 3.5
+        },
+        {
+          "slide": 8,
+          "words": 113,
+          "seconds": 65,
+          "pause_seconds": 8.5
+        },
+        {
+          "slide": 9,
+          "words": 131,
+          "seconds": 70,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 10,
+          "words": 115,
+          "seconds": 60,
+          "pause_seconds": 2.5
+        },
+        {
+          "slide": 11,
+          "words": 110,
+          "seconds": 60,
+          "pause_seconds": 5.0
+        },
+        {
+          "slide": 12,
+          "words": 104,
+          "seconds": 55,
+          "pause_seconds": 3.0
+        },
+        {
+          "slide": 13,
+          "words": 45,
+          "seconds": 25,
+          "pause_seconds": 2.5
+        }
+      ]
+    },
+    "SHORT": {
+      "words": 712,
+      "speech_seconds": 356.0,
+      "pause_seconds": 84.0,
+      "estimated_seconds": 440,
+      "slides": [
+        {
+          "slide": 1,
+          "words": 54,
+          "seconds": 30,
+          "pause_seconds": 3.0
+        },
+        {
+          "slide": 2,
+          "words": 48,
+          "seconds": 30,
+          "pause_seconds": 6.0
+        },
+        {
+          "slide": 3,
+          "words": 31,
+          "seconds": 20,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 4,
+          "words": 77,
+          "seconds": 45,
+          "pause_seconds": 6.5
+        },
+        {
+          "slide": 5,
+          "words": 69,
+          "seconds": 45,
+          "pause_seconds": 10.5
+        },
+        {
+          "slide": 6,
+          "words": 46,
+          "seconds": 25,
+          "pause_seconds": 2.0
+        },
+        {
+          "slide": 7,
+          "words": 41,
+          "seconds": 25,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 8,
+          "words": 63,
+          "seconds": 45,
+          "pause_seconds": 13.5
+        },
+        {
+          "slide": 9,
+          "words": 90,
+          "seconds": 55,
+          "pause_seconds": 10.0
+        },
+        {
+          "slide": 10,
+          "words": 61,
+          "seconds": 35,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 11,
+          "words": 55,
+          "seconds": 35,
+          "pause_seconds": 7.5
+        },
+        {
+          "slide": 12,
+          "words": 53,
+          "seconds": 35,
+          "pause_seconds": 8.5
+        },
+        {
+          "slide": 13,
+          "words": 24,
+          "seconds": 15,
+          "pause_seconds": 3.0
+        }
+      ]
+    },
+    "EMERGENCY": {
+      "words": 460,
+      "speech_seconds": 230.0,
+      "pause_seconds": 48.0,
+      "estimated_seconds": 278,
+      "slides": [
+        {
+          "slide": 1,
+          "words": 53,
+          "seconds": 30,
+          "pause_seconds": 3.5
+        },
+        {
+          "slide": 2,
+          "words": 23,
+          "seconds": 16,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 3,
+          "words": 11,
+          "seconds": 8,
+          "pause_seconds": 2.5
+        },
+        {
+          "slide": 4,
+          "words": 55,
+          "seconds": 33,
+          "pause_seconds": 5.5
+        },
+        {
+          "slide": 5,
+          "words": 45,
+          "seconds": 27,
+          "pause_seconds": 4.5
+        },
+        {
+          "slide": 6,
+          "words": 18,
+          "seconds": 11,
+          "pause_seconds": 2.0
+        },
+        {
+          "slide": 7,
+          "words": 13,
+          "seconds": 9,
+          "pause_seconds": 2.5
+        },
+        {
+          "slide": 8,
+          "words": 49,
+          "seconds": 30,
+          "pause_seconds": 5.5
+        },
+        {
+          "slide": 9,
+          "words": 70,
+          "seconds": 41,
+          "pause_seconds": 6.0
+        },
+        {
+          "slide": 10,
+          "words": 50,
+          "seconds": 28,
+          "pause_seconds": 3.0
+        },
+        {
+          "slide": 11,
+          "words": 19,
+          "seconds": 13,
+          "pause_seconds": 3.5
+        },
+        {
+          "slide": 12,
+          "words": 38,
+          "seconds": 22,
+          "pause_seconds": 3.0
+        },
+        {
+          "slide": 13,
+          "words": 16,
+          "seconds": 10,
+          "pause_seconds": 2.0
+        }
+      ]
+    }
+  },
+  "numerical_claim_map": [
+    {
+      "spoken": "enam ribu empat ratus empat puluh dua",
+      "value": 6442,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "FULL slide 4"
+      ]
+    },
+    {
+      "spoken": "dua ribu tiga ratus dua puluh satu",
+      "value": 2321,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "FULL slide 4",
+        "SHORT slide 4",
+        "EMERGENCY slide 4"
+      ]
+    },
+    {
+      "spoken": "seribu delapan ratus lima puluh enam",
+      "value": 1856,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "FULL slide 5"
+      ]
+    },
+    {
+      "spoken": "empat ratus enam puluh lima",
+      "value": 465,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "FULL slide 5",
+        "FULL slide 9",
+        "FULL slide 10",
+        "SHORT slide 5",
+        "SHORT slide 9",
+        "SHORT slide 10",
+        "EMERGENCY slide 5",
+        "EMERGENCY slide 9",
+        "EMERGENCY slide 10"
+      ]
+    },
+    {
+      "spoken": "enam puluh",
+      "value": 60,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §3–5",
+      "occurrences": [
+        "FULL slide 4",
+        "FULL slide 5",
+        "FULL slide 6",
+        "FULL slide 9",
+        "FULL slide 10",
+        "SHORT slide 4",
+        "SHORT slide 5",
+        "SHORT slide 6",
+        "SHORT slide 9",
+        "SHORT slide 10",
+        "EMERGENCY slide 4",
+        "EMERGENCY slide 5",
+        "EMERGENCY slide 9",
+        "EMERGENCY slide 10"
+      ]
+    },
+    {
+      "spoken": "dua puluh lima fitur",
+      "value": 25,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §3–5",
+      "occurrences": [
+        "FULL slide 4",
+        "FULL slide 6",
+        "SHORT slide 4",
+        "EMERGENCY slide 4"
+      ]
+    },
+    {
+      "spoken": "seribu lima ratus",
+      "value": 1500,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §5",
+      "occurrences": [
+        "FULL slide 6",
+        "SHORT slide 6",
+        "EMERGENCY slide 6"
+      ]
+    },
+    {
+      "spoken": "delapan puluh persen",
+      "value": 80,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "SHORT slide 5"
+      ]
+    },
+    {
+      "spoken": "dua puluh persen",
+      "value": 20,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §4",
+      "occurrences": [
+        "SHORT slide 5"
+      ]
+    },
+    {
+      "spoken": "lima fold",
+      "value": 5,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §7",
+      "occurrences": [
+        "FULL slide 7",
+        "SHORT slide 7"
+      ]
+    },
+    {
+      "spoken": "delapan trial",
+      "value": 8,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §7",
+      "occurrences": [
+        "FULL slide 7"
+      ]
+    },
+    {
+      "spoken": "dua puluh lima kandidat",
+      "value": 25,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §7",
+      "occurrences": [
+        "FULL slide 7"
+      ]
+    },
+    {
+      "spoken": "dua puluh kandidat",
+      "value": 20,
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §7",
+      "occurrences": [
+        "FULL slide 7"
+      ]
+    },
+    {
+      "spoken": "tiga puluh dua koma sembilan tujuh",
+      "source_value": "32.969095097845752",
+      "display": "32.97",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 8",
+        "SHORT slide 8",
+        "EMERGENCY slide 8"
+      ]
+    },
+    {
+      "spoken": "empat puluh lima koma tiga delapan",
+      "source_value": "45.376344086021504",
+      "display": "45.38",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 8",
+        "SHORT slide 8",
+        "EMERGENCY slide 8"
+      ]
+    },
+    {
+      "spoken": "dua koma dua lima",
+      "source_value": "2.2456766405558195",
+      "display": "2.25",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 9",
+        "SHORT slide 9",
+        "EMERGENCY slide 9"
+      ]
+    },
+    {
+      "spoken": "nol koma sembilan sembilan enam",
+      "source_value": "0.99576265559352262",
+      "display": "0.996",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 9",
+        "SHORT slide 9"
+      ]
+    },
+    {
+      "spoken": "nol koma dua dua",
+      "source_value": "0.21505376344086022",
+      "display": "0.22",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 9",
+        "SHORT slide 9",
+        "EMERGENCY slide 9"
+      ]
+    },
+    {
+      "spoken": "tiga puluh tiga koma tiga dua",
+      "source_value": "33.32164764404297",
+      "display": "33.32",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 10",
+        "SHORT slide 10",
+        "EMERGENCY slide 10"
+      ]
+    },
+    {
+      "spoken": "seratus tiga puluh lima koma lima delapan",
+      "source_value": "135.5800018310547",
+      "display": "135.58",
+      "source": "DEFENSE_SOURCE_OF_TRUTH.md §8 or §12; DEFENSE_NUMBER_SHEET.md metrics/diagnostics",
+      "occurrences": [
+        "FULL slide 10",
+        "SHORT slide 10",
+        "EMERGENCY slide 10"
+      ]
+    },
+    {
+      "spoken": "tiga ratus tujuh belas",
+      "value": 317,
+      "source": "SOT §12 / number sheet diagnostics"
+    },
+    {
+      "spoken": "satu tanggal aktual yang tetap",
+      "value": "1 of465; persistence predicted change=0",
+      "source": "SOT §9,13 / number sheet directions"
+    },
+    {
+      "spoken": "tanggal test disebut dalam FULL slide5",
+      "value": "2022-10-21 — 2024-08-28",
+      "source": "SOT §4 / number sheet data"
+    }
+  ],
+  "forbidden_scan": {
+    "violations": [],
+    "candidate_qualified_sentences": [
+      {
+        "version": "FULL",
+        "slide": 5,
+        "category": "completely_blind_test",
+        "sentence": "Saya tetap mengakui bahwa hasil legacy pernah diamati, sehingga holdout ini tidak saya sebut sepenuhnya blind sepanjang sejarah penelitian.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "FULL",
+        "slide": 6,
+        "category": "destroyed_chronology",
+        "sentence": "Jadi, flattening mengubah bentuk tensor tanpa menghapus seluruh informasi urutan.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "FULL",
+        "slide": 8,
+        "category": "statistical_significance",
+        "sentence": "Perbedaan angka tersebut juga belum diuji sebagai perbedaan yang signifikan secara statistik.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "FULL",
+        "slide": 9,
+        "category": "profitable_trading",
+        "sentence": "Jadi, akurasi level yang baik tidak otomatis memberi kemampuan arah atau membuktikan strategi trading yang menguntungkan.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "FULL",
+        "slide": 11,
+        "category": "universal_superiority",
+        "sentence": "Karena itu, penelitian ini belum menetapkan keunggulan universal, sebab arsitektur tertentu, atau manfaat investasi.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "FULL",
+        "slide": 12,
+        "category": "universal_superiority",
+        "sentence": "Jadi, penelitian ini tidak menetapkan satu model sebagai pemenang universal.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "SHORT",
+        "slide": 5,
+        "category": "completely_blind_test",
+        "sentence": "Hasil legacy pernah terlihat, sehingga saya tidak mengklaim test sepenuhnya blind sepanjang sejarah penelitian.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "SHORT",
+        "slide": 8,
+        "category": "statistical_significance",
+        "sentence": "Keduanya berlaku pada periode test ini, tanpa satu skor kemenangan gabungan dan tanpa uji signifikansi formal.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "SHORT",
+        "slide": 9,
+        "category": "profitable_trading",
+        "sentence": "Hasil baseline ini juga tidak membuktikan keuntungan trading.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "SHORT",
+        "slide": 11,
+        "category": "universal_superiority",
+        "sentence": "Saya dapat menyatakan hasil pada metrik dan periode yang digunakan, tetapi belum menetapkan keunggulan universal, sebab arsitektur, atau manfaat investasi.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "SHORT",
+        "slide": 12,
+        "category": "universal_superiority",
+        "sentence": "Tidak ada satu pemenang universal; jawaban bergantung pada metrik dan periode.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "EMERGENCY",
+        "slide": 5,
+        "category": "completely_blind_test",
+        "sentence": "Hasil legacy pernah dilihat, sehingga saya tidak mengklaim test sepenuhnya blind.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "EMERGENCY",
+        "slide": 8,
+        "category": "statistical_significance",
+        "sentence": "Kinerja level dan arah dibedakan, tanpa uji signifikansi formal.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "EMERGENCY",
+        "slide": 9,
+        "category": "profitable_trading",
+        "sentence": "Jadi, dekat dengan harga aktual belum tentu mampu menentukan arah, dan ini bukan bukti keuntungan trading.",
+        "negative_qualifier": true
+      },
+      {
+        "version": "EMERGENCY",
+        "slide": 12,
+        "category": "universal_superiority",
+        "sentence": "Tidak ada pemenang universal; baseline sederhana penting untuk memahami hasil perbandingan.",
+        "negative_qualifier": true
+      }
+    ],
+    "do_not_say_and_danger_cells": "Excluded from positive assertion scan; independently reviewed as cautions."
+  },
+  "preservation": {
+    "tracked_count": 847,
+    "permitted_changes": {
+      "PROJECT_STATE.md": {
+        "before": "d9e1414085b8c1880d677ca4d36f7c47a0b45b33ab90236bad3568dcfc1da8b8",
+        "after": "ee7d6d456f9d1534b140927d22ce41cb04848b510e511a5760dab6e8ccc52dff"
+      },
+      "defense/SLIDE_QA.md": {
+        "before": "bb9c30c5865599559962a3775eec06e8af5d4ec14c3394f3b9a057c2c9554e9e",
+        "after": "487a9848b5996c5815c47b69513aba8fb597e0038e05ec6a28c9b1fb0f887f79"
+      }
+    }
+  },
+  "frozen_key_hashes": {
+    "defense/SKRIPSI_DEFENSE_FINAL.pptx": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7",
+    "defense/SKRIPSI_DEFENSE_FINAL.pdf": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f",
+    "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+    "release/SKRIPSI_SIDANG_CANDIDATE.docx": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+    "release/SKRIPSI_SIDANG_CANDIDATE.pdf": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+    "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+    "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a"
+  },
+  "presenter_files": {
+    "PRESENTER_SCRIPT_FULL.md": "abb6094940efdc4068145b1ac21a61276c5aeb6b15669047f139b922827bfc06",
+    "PRESENTER_SCRIPT_SHORT.md": "98487a4a0ab5cda4aeef535b73da132300211ea7493d79f837cf5341d3060008",
+    "PRESENTER_SCRIPT_EMERGENCY.md": "113b0418a14f6c6d489c5cac5f01112ae4bb08ba789192c7e045b55b9d0dc196",
+    "PRESENTER_TIMING_MAP.md": "1aeb3ffc894cbc23065a09a64188dda5a470abf433330952949b5f83f55bf69f",
+    "PRESENTER_TRANSITIONS.md": "3ee5b46e31ef36926e2c30aa0736a11157ed8170212132b3853b9dbb8dd1be86",
+    "PRESENTER_CUE_CARDS.md": "bc9c96c0ab59401de9d528beac11b34bae486baf5a4be9fd16d31b5e3640728a"
+  }
+}
