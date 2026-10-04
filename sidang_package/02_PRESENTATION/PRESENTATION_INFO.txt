@@ -1,0 +1,10 @@
+FROZEN PRESENTATION
+13 main slides + 8 backup slides = 21 PDF pages, 16:9.
+Expected full presentation: 11 minutes 25 seconds (estimate, not measured rehearsal).
+Short script target: 7:20. Emergency script estimate: 4:38 within a 5-minute scenario.
+Source: defense/SKRIPSI_DEFENSE_FINAL.pptx and defense/SKRIPSI_DEFENSE_FINAL.pdf
+PPTX SHA-256: 5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7
+PDF SHA-256: 3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f
+IF POWERPOINT FAILS: open SKRIPSI_DEFENSE_FINAL.pdf in a local PDF viewer.
+Present main slides 1–13; slides 14–21 are backup, not an extension of the normal talk.
+Test projector/resolution/fonts/Presenter View yourself before the day; package readiness is not proof that your laptop was rehearsed.

@@ -1,0 +1,11 @@
+FROZEN SIDANG THESIS RELEASE — do not edit these copies.
+Release commit: 21dc29fa8e7128ccfeb062bc39b0ba2ce7f3f5d6
+Checkpoint subject: Finalize recovered thesis references and sidang manuscript candidate
+DOCX SHA-256: a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4
+PDF SHA-256: f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205
+Page count: 62 (Word 62 / PDF 62, frozen Phase 6R visual QA 62/62).
+Canonical manuscript path: E:\Thesis\working/SKRIPSI_MASTER_NUMBERED_WORKING.docx
+Canonical release paths: release/SKRIPSI_SIDANG_CANDIDATE.docx and .pdf
+Package copies: same exact bytes as the current authoritative release.
+Technical QA PASS does not prove signatures, supervisor approval, or institutional registration.
+Do not select a different v4/v5/v6 or newer-looking file for sidang without a new authorized release.

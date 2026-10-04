@@ -1,0 +1,1190 @@
+READ-ONLY CODE SNAPSHOT — DO NOT EXECUTE OR RETRAIN DURING SIDANG.
+Source: working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb
+Cell indices zero-based (displayed count = index+1).
+
+===== CELL 2 / displayed position 3 =====
+# Jalankan cell ini sekali untuk install semua library yang dibutuhkan
+!pip install -q ta yfinance keras-tuner xgboost scikit-learn matplotlib seaborn pandas numpy tensorflow
+print("✅ Semua library berhasil diinstall!")
+
+===== CELL 4 / displayed position 5 =====
+# Read only the frozen local CSV; never download/overwrite a source fallback.
+from pathlib import Path
+import hashlib
+import pandas as pd
+
+CSV_NAME = 'NVidia_stock_history.csv'
+CSV_PATH = Path(CSV_NAME)
+if not CSV_PATH.is_file():
+    CSV_PATH = Path('..') / CSV_NAME
+if not CSV_PATH.is_file():
+    raise FileNotFoundError(f"Provide the frozen {CSV_NAME} in the project root.")
+assert hashlib.sha256(CSV_PATH.read_bytes()).hexdigest() == 'ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac'
+df_raw = pd.read_csv(CSV_PATH)
+print(f"Frozen CSV: {CSV_PATH} | raw rows: {len(df_raw)}")
+
+
+===== CELL 6 / displayed position 7 =====
+import random
+SEED = 42
+random.seed(SEED)
+RUN_PHASE3 = False  # Enable only in an explicitly authorized Phase 3 run.
+DATA_STAGE_COUNTS = {"raw": len(df_raw)}
+import numpy as np
+import pandas as pd
+np.random.seed(SEED)
+import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
+import seaborn as sns
+import warnings
+warnings.filterwarnings('ignore')
+
+sns.set_style('whitegrid')
+plt.rcParams['figure.dpi'] = 120
+plt.rcParams['font.size'] = 11
+
+# ── Load & Clean ──────────────────────────────────────────────────
+df = df_raw.copy()
+df['Date'] = pd.to_datetime(df['Date'], utc=True).dt.tz_localize(None).dt.normalize()
+df = df.sort_values('Date').reset_index(drop=True)
+df.dropna(inplace=True)
+DATA_STAGE_COUNTS["after_cleaning"] = len(df)
+
+# Gunakan data 2015-sekarang (lebih relevan, harga tidak terlalu kecil)
+df = df[df['Date'] >= '2015-01-01'].copy()
+df = df.set_index('Date')
+assert df.index.is_unique and df.index.is_monotonic_increasing
+DATA_STAGE_COUNTS['after_date_filter'] = len(df)
+
+print("=" * 55)
+print(f"  📈 Dataset NVIDIA (NVDA) — {df.shape[0]} hari trading")
+print(f"  Periode  : {df.index[0].date()} → {df.index[-1].date()}")
+print(f"  Harga Min: ${df['Close'].min():.2f}")
+print(f"  Harga Max: ${df['Close'].max():.2f}")
+print("=" * 55)
+print(df[['Open','High','Low','Close','Volume']].describe().round(2))
+
+===== CELL 7 / displayed position 8 =====
+# ── EDA Plot 1: Harga Penutupan (Close Price History) ───────────
+fig, ax = plt.subplots(figsize=(16, 5))
+ax.plot(df.index, df['Close'], color='#1d5c8a', lw=1.5, label='Close Price')
+ax.fill_between(df.index, df['Close'], alpha=0.1, color='#1d5c8a')
+ax.set_title('Gambar 4.1 — Riwayat Harga Penutupan NVIDIA (NVDA) 2015–2024',
+             fontsize=14, fontweight='bold')
+ax.set_xlabel('Tahun'); ax.set_ylabel('Harga (USD $)')
+ax.xaxis.set_major_locator(mdates.YearLocator())
+ax.xaxis.set_major_formatter(mdates.DateFormatter('%Y'))
+ax.legend(); plt.tight_layout()
+plt.savefig('fig_4_1_close_history.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_1_close_history.png")
+
+===== CELL 8 / displayed position 9 =====
+# ── EDA Plot 2: Moving Average ───────────────────────────────────
+df['MA50']  = df['Close'].rolling(50).mean()
+df['MA200'] = df['Close'].rolling(200).mean()
+
+fig, ax = plt.subplots(figsize=(16, 5))
+ax.plot(df.index, df['Close'],  color='#1d5c8a', lw=1.2, label='Close Price', alpha=0.8)
+ax.plot(df.index, df['MA50'],   color='#c8410a', lw=1.8, label='MA 50 hari')
+ax.plot(df.index, df['MA200'],  color='#2a7a4f', lw=1.8, label='MA 200 hari')
+ax.set_title('Gambar 4.2 — Analisis Tren Moving Average (MA 50 & 200 Hari)', fontsize=14, fontweight='bold')
+ax.set_xlabel('Tahun'); ax.set_ylabel('Harga (USD $)')
+ax.legend(); plt.tight_layout()
+plt.savefig('fig_4_2_moving_average.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_2_moving_average.png")
+
+
+===== CELL 9 / displayed position 10 =====
+# ── EDA Plot 3: Volume & Daily Return ───────────────────────────
+df['Daily_Return'] = df['Close'].pct_change()
+
+fig, axes = plt.subplots(2, 1, figsize=(16, 7), sharex=True)
+
+# Volume dalam Juta Lembar Saham (M) dengan area fill agar terlihat jelas dan padat
+axes[0].fill_between(df.index, df['Volume'] / 1e6, color='#1d5c8a', alpha=0.6, label='Volume Harian')
+axes[0].plot(df.index, df['Volume'] / 1e6, color='#1d5c8a', lw=0.6)
+axes[0].set_title('Volume Perdagangan (Juta Lembar Saham)', fontsize=12, fontweight='bold')
+axes[0].set_ylabel('Volume (Juta Lembar)')
+axes[0].grid(True, alpha=0.3)
+axes[0].legend(loc='upper right')
+
+# Fluktuasi Daily Return (%)
+axes[1].plot(df.index, df['Daily_Return'] * 100, color='#7c3aed', lw=0.8, alpha=0.8, label='Daily Return (%)')
+axes[1].axhline(0, color='black', lw=0.8, ls='--')
+axes[1].set_title('Daily Return (%)', fontsize=12, fontweight='bold')
+axes[1].set_ylabel('Return (%)')
+axes[1].set_xlabel('Tahun')
+axes[1].grid(True, alpha=0.3)
+axes[1].legend(loc='upper right')
+
+plt.suptitle('Gambar 4.3 — Volume Perdagangan dan Fluktuasi Daily Return Saham NVDA (2015–2024)',
+             fontsize=14, fontweight='bold', y=1.01)
+plt.tight_layout()
+plt.savefig('fig_4_3_volume_return.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_3_volume_return.png")
+
+
+===== CELL 10 / displayed position 11 =====
+# ── EDA Plot 4: Distribusi Harga & Return ────────────────────────
+fig, axes = plt.subplots(1, 2, figsize=(14, 5))
+axes[0].hist(df['Close'], bins=50, color='#1d5c8a', edgecolor='white', alpha=0.85)
+axes[0].set_title('Distribusi Harga Penutupan (Close)', fontsize=12, fontweight='bold')
+axes[0].set_xlabel('Harga (USD $)'); axes[0].set_ylabel('Frekuensi')
+axes[0].grid(True, alpha=0.3)
+
+axes[1].hist(df['Daily_Return'].dropna() * 100, bins=60, color='#c8410a', edgecolor='white', alpha=0.85)
+axes[1].set_title('Distribusi Daily Return (%)', fontsize=12, fontweight='bold')
+axes[1].set_xlabel('Return (%)'); axes[1].set_ylabel('Frekuensi')
+axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.4 — Distribusi Frekuensi Harga Penutupan dan Daily Return Saham NVDA',
+             fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_4_distributions.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_4_distributions.png")
+
+print("\n📊 Statistik Daily Return:")
+print(f"  Mean  : {df['Daily_Return'].mean()*100:.4f}%")
+print(f"  Std   : {df['Daily_Return'].std()*100:.4f}%")
+print(f"  Min   : {df['Daily_Return'].min()*100:.2f}%")
+print(f"  Max   : {df['Daily_Return'].max()*100:.2f}%")
+
+
+===== CELL 12 / displayed position 13 =====
+DATA_STAGE_COUNTS['before_feature_dropna'] = len(df)
+import ta  # technical analysis library
+
+# Bersihkan kolom MA sisa EDA sebelumnya jika ada
+df.drop(['MA50', 'MA200', 'Daily_Return'], axis=1, errors='ignore', inplace=True)
+
+# ── 1. Indikator Teknikal ─────────────────────────────────────────
+# Moving Averages
+df['MA7']  = df['Close'].rolling(7).mean()
+df['MA20'] = df['Close'].rolling(20).mean()
+df['MA50'] = df['Close'].rolling(50).mean()
+
+# RSI (Relative Strength Index)
+df['RSI'] = ta.momentum.RSIIndicator(close=df['Close'], window=14).rsi()
+
+# MACD (Moving Average Convergence Divergence)
+macd_ind          = ta.trend.MACD(close=df['Close'])
+df['MACD']        = macd_ind.macd()
+df['MACD_signal'] = macd_ind.macd_signal()
+df['MACD_diff']   = macd_ind.macd_diff()
+
+# Bollinger Bands
+bb                = ta.volatility.BollingerBands(close=df['Close'], window=20)
+df['BB_upper']    = bb.bollinger_hband()
+df['BB_lower']    = bb.bollinger_lband()
+df['BB_width']    = bb.bollinger_wband()
+
+# Volume MA & Return
+df['Volume_MA10']    = df['Volume'].rolling(10).mean()
+df['Daily_Return']   = df['Close'].pct_change()
+df['Volatility_10d'] = df['Daily_Return'].rolling(10).std()
+df['HL_range']       = df['High'] - df['Low']
+
+# ── 2. Lag Features (Sangat Penting untuk Tree-Based Models) ──────
+df['Lag_Close_1']  = df['Close'].shift(1)
+df['Lag_Close_2']  = df['Close'].shift(2)
+df['Lag_Close_3']  = df['Close'].shift(3)
+df['Lag_Close_5']  = df['Close'].shift(5)
+df['Lag_Return_1'] = df['Daily_Return'].shift(1)
+df['Lag_Return_2'] = df['Daily_Return'].shift(2)
+
+# ── 3. Formulasi Target Masa Depan (t+1) ──────────────────────────
+# Prediksi harga penutupan 1 hari ke depan:
+df['Target_Close'] = df['Close'].shift(-1)
+df['Target_Date'] = pd.Series(df.index, index=df.index).shift(-1)
+# Target_Diff: DIAGNOSTIC / NOT USED AS PRIMARY COMPARISON TARGET
+df['Target_Diff']  = df['Target_Close'] - df['Close']
+
+# Hapus baris NaN akibat rolling window dan shift
+df.dropna(inplace=True)
+DATA_STAGE_COUNTS['after_feature_dropna'] = len(df)
+
+print(f"✅ Feature engineering selesai!")
+print(f"   Shape dataset: {df.shape}")
+print(f"   Jumlah fitur : {len(df.columns)}")
+print(f"   Periode      : {df.index[0].date()} → {df.index[-1].date()}")
+
+
+===== CELL 13 / displayed position 14 =====
+from sklearn.preprocessing import MinMaxScaler
+
+# Frozen 25-feature information set, available after trading day t closes.
+FEATURE_COLS = [
+    'Open', 'High', 'Low', 'Close', 'Volume',
+    'MA7', 'MA20', 'MA50', 'RSI',
+    'MACD', 'MACD_signal', 'MACD_diff',
+    'BB_upper', 'BB_lower', 'BB_width',
+    'Volume_MA10', 'Daily_Return', 'Volatility_10d', 'HL_range',
+    'Lag_Close_1', 'Lag_Close_2', 'Lag_Close_3', 'Lag_Close_5',
+    'Lag_Return_1', 'Lag_Return_2'
+]
+SEQ_LEN = 60
+SPLIT_RATIO = 0.80
+INTERNAL_TRAIN_RATIO = 0.90
+PRIMARY_MODEL_NAMES = ('LSTM', 'GRU', 'XGBoost', 'Random Forest')
+assert len(FEATURE_COLS) == 25 and len(set(FEATURE_COLS)) == 25
+# Flatten order is oldest day to origin t, then FEATURE_COLS within each day.
+FLAT_FEATURE_COLS = [
+    f't{lag:+d}_{feature}'
+    for lag in range(-(SEQ_LEN - 1), 1) for feature in FEATURE_COLS
+]
+
+
+===== CELL 14 / displayed position 15 =====
+# One canonical sample: window t-59..t inclusive -> Close_(t+1).
+origin_positions = np.arange(SEQ_LEN - 1, len(df))
+assert len(origin_positions) > 0
+feature_values = df[FEATURE_COLS].to_numpy(dtype='float64')
+X_window_raw = np.stack([
+    feature_values[i - SEQ_LEN + 1:i + 1] for i in origin_positions
+])
+forecast_origin_dates = pd.DatetimeIndex(df.index[origin_positions])
+target_dates = pd.DatetimeIndex(df['Target_Date'].iloc[origin_positions])
+current_close_t = df['Close'].iloc[origin_positions].to_numpy(dtype='float64')
+target_close_t_plus_1 = df['Target_Close'].iloc[origin_positions].to_numpy(dtype='float64')
+assert forecast_origin_dates.is_monotonic_increasing and forecast_origin_dates.is_unique
+assert target_dates.is_monotonic_increasing and target_dates.is_unique
+assert np.all(target_dates > forecast_origin_dates)
+
+# Split canonical SAMPLES, not the underlying feature rows.
+split_idx = int(len(X_window_raw) * SPLIT_RATIO)
+assert 0 < split_idx < len(X_window_raw)
+X_train_seq = X_window_raw[:split_idx]
+X_test_seq = X_window_raw[split_idx:]
+X_train_flat = X_train_seq.reshape(len(X_train_seq), SEQ_LEN * len(FEATURE_COLS))
+X_test_flat = X_test_seq.reshape(len(X_test_seq), SEQ_LEN * len(FEATURE_COLS))
+# Both representations retain the SAME unscaled primary target.
+y_train_seq = target_close_t_plus_1[:split_idx].copy()
+y_train_flat = y_train_seq.copy()
+y_test_seq = target_close_t_plus_1[split_idx:].copy()
+y_test_flat = y_test_seq.copy()
+train_forecast_origin_dates = forecast_origin_dates[:split_idx]
+test_forecast_origin_dates = forecast_origin_dates[split_idx:]
+train_target_dates = target_dates[:split_idx]
+test_target_dates = target_dates[split_idx:]
+train_seq_target_dates = train_target_dates.copy()
+train_flat_target_dates = train_target_dates.copy()
+test_seq_target_dates = test_target_dates.copy()
+test_flat_target_dates = test_target_dates.copy()
+train_df = df.iloc[origin_positions[:split_idx]].copy()
+test_df = df.iloc[origin_positions[split_idx:]].copy()
+y_test_dollars = y_test_seq.copy()
+close_t_test = current_close_t[split_idx:].copy()
+
+assert train_target_dates[-1] < test_target_dates[0]
+assert train_target_dates.intersection(test_target_dates).empty
+# After-close contract: a training label may equal the first test ORIGIN date,
+# but must precede every test TARGET date; that origin Close is already known.
+assert train_target_dates[-1] <= test_forecast_origin_dates[0]
+assert len(X_train_seq) == len(X_train_flat) == len(y_train_seq)
+assert len(X_test_seq) == len(X_test_flat) == len(y_test_seq)
+assert X_train_seq.shape[1:] == X_test_seq.shape[1:] == (SEQ_LEN, len(FEATURE_COLS))
+assert X_train_flat.shape[1] == X_test_flat.shape[1] == SEQ_LEN * len(FEATURE_COLS)
+assert np.array_equal(y_train_seq, y_train_flat)
+assert np.array_equal(y_test_seq, y_test_flat)
+assert train_seq_target_dates.equals(train_flat_target_dates)
+assert test_seq_target_dates.equals(test_flat_target_dates)
+assert np.array_equal(X_train_flat.reshape(X_train_seq.shape), X_train_seq)
+assert np.array_equal(X_test_flat.reshape(X_test_seq.shape), X_test_seq)
+for values in (X_window_raw, X_train_flat, X_test_flat, target_close_t_plus_1, current_close_t):
+    assert np.isfinite(values).all()
+
+# Explicit chronological internal validation for neural model selection.
+internal_split_idx = int(len(X_train_seq) * INTERNAL_TRAIN_RATIO)
+assert 0 < internal_split_idx < len(X_train_seq)
+assert train_target_dates[internal_split_idx - 1] < train_target_dates[internal_split_idx]
+assert train_target_dates[internal_split_idx - 1] <= train_forecast_origin_dates[internal_split_idx]
+selection_feature_scaler = MinMaxScaler()
+selection_close_scaler = MinMaxScaler()
+selection_feature_scaler.fit(X_train_seq[:internal_split_idx].reshape(-1, len(FEATURE_COLS)))
+selection_close_scaler.fit(y_train_seq[:internal_split_idx].reshape(-1, 1))
+
+def scale_windows(scaler, windows):
+    return scaler.transform(windows.reshape(-1, len(FEATURE_COLS))).reshape(windows.shape).astype('float32')
+
+X_fit_seq = scale_windows(selection_feature_scaler, X_train_seq[:internal_split_idx])
+X_val_seq = scale_windows(selection_feature_scaler, X_train_seq[internal_split_idx:])
+y_fit_seq = selection_close_scaler.transform(y_train_seq[:internal_split_idx].reshape(-1, 1)).ravel().astype('float32')
+y_val_seq = selection_close_scaler.transform(y_train_seq[internal_split_idx:].reshape(-1, 1)).ravel().astype('float32')
+for values in (X_fit_seq, X_val_seq, y_fit_seq, y_val_seq):
+    assert np.isfinite(values).all()
+
+def prepare_final_dl_data():
+    # Phase 3 only: fresh scalers on ALL pre-test samples, after HP/epochs fixed.
+    # Fitting never uses final test; transformation is not model selection.
+    feature_scaler = MinMaxScaler()
+    close_scaler = MinMaxScaler()
+    feature_scaler.fit(X_train_seq.reshape(-1, len(FEATURE_COLS)))
+    close_scaler.fit(y_train_seq.reshape(-1, 1))
+    X_pretest_scaled = scale_windows(feature_scaler, X_train_seq)
+    y_pretest_scaled = close_scaler.transform(y_train_seq.reshape(-1, 1)).ravel().astype('float32')
+    X_final_test_scaled = scale_windows(feature_scaler, X_test_seq)
+    return X_pretest_scaled, y_pretest_scaled, X_final_test_scaled, feature_scaler, close_scaler
+
+def assert_cv_label_availability(cv):
+    for train_idx, val_idx in cv.split(X_train_flat):
+        assert train_target_dates[train_idx[-1]] < train_target_dates[val_idx[0]]
+        assert train_target_dates[train_idx[-1]] <= train_forecast_origin_dates[val_idx[0]]
+
+DATA_STAGE_COUNTS['canonical_samples'] = len(X_window_raw)
+print(f"Canonical samples: {len(X_window_raw)} | pre-test: {split_idx} | final test: {len(X_test_seq)}")
+print(f"Raw sequence train/test: {X_train_seq.shape} / {X_test_seq.shape}")
+print(f"Raw flat train/test: {X_train_flat.shape} / {X_test_flat.shape}")
+print(f"Internal selection fit/validation: {X_fit_seq.shape} / {X_val_seq.shape}")
+
+
+===== CELL 15 / displayed position 16 =====
+# One price-unit evaluator, idempotent primary results, separate reference.
+from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+
+ALL_RESULTS = []
+BASELINE_RESULTS = {}
+
+def evaluate_predictions(y_pred_dollars, model_name, reference=False):
+    y_true = np.asarray(y_test_dollars, dtype='float64')
+    y_pred = np.asarray(y_pred_dollars, dtype='float64').reshape(-1)
+    assert y_pred.shape == y_true.shape == close_t_test.shape
+    assert len(y_true) == len(test_target_dates) and test_target_dates.is_unique
+    assert np.isfinite(y_pred).all() and np.isfinite(y_true).all()
+    assert np.isfinite(close_t_test).all() and np.all(y_true > 0)
+    assert np.var(y_true) > 0
+    actual_direction = np.sign(y_true - close_t_test)
+    pred_direction = np.sign(y_pred - close_t_test)
+    result = {
+        'Model': model_name,
+        'Role': 'REFERENCE BASELINE' if reference else 'PRIMARY MODEL',
+        'RMSE': float(np.sqrt(mean_squared_error(y_true, y_pred))),
+        'MAE': float(mean_absolute_error(y_true, y_pred)),
+        'MAPE': float(np.mean(np.abs((y_true - y_pred) / y_true)) * 100),
+        'R2': float(r2_score(y_true, y_pred)),
+        'DA': float(np.mean(actual_direction == pred_direction) * 100),
+        'forecast_origin_dates': test_forecast_origin_dates.copy(),
+        'target_dates': test_target_dates.copy(),
+        'close_t': close_t_test.copy(),
+        'y_true': y_true.copy(), 'y_pred': y_pred.copy()
+    }
+    if reference:
+        assert model_name == 'Persistence'
+        BASELINE_RESULTS[model_name] = result
+    else:
+        assert model_name in PRIMARY_MODEL_NAMES
+        ALL_RESULTS[:] = [r for r in ALL_RESULTS if r['Model'] != model_name]
+        ALL_RESULTS.append(result)
+    print(f"{result['Role']} | {model_name} | RMSE={result['RMSE']:.4f} | MAE={result['MAE']:.4f} | MAPE={result['MAPE']:.2f}% | R2={result['R2']:.4f} | DA={result['DA']:.2f}%")
+    return result
+
+# Same final target dates/actual prices; not a fifth thesis algorithm.
+y_pred_persistence = close_t_test.copy()
+result_persistence = evaluate_predictions(y_pred_persistence, 'Persistence', reference=True)
+
+
+===== CELL 18 / displayed position 19 =====
+assert RUN_PHASE3, "Phase 3 is not started. Stop after preprocessing and baseline."
+# ── JALANKAN INI JIKA SESI BARU (skip jika lanjutan dari NB-00) ──
+# Copy-paste dari NB-00 agar notebook ini bisa berdiri sendiri
+
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+import seaborn as sns, warnings, ta, io
+warnings.filterwarnings('ignore')
+from google.colab import files
+from sklearn.preprocessing import MinMaxScaler
+from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+import tensorflow as tf
+
+# ── Jika variabel belum ada, jalankan ulang NB-00 dulu ──
+try:
+    _ = X_train_seq
+    print("✅ Variabel dari NB-00 sudah tersedia, lanjut!")
+except NameError:
+    print("⚠️  Variabel belum ada.")
+    print("   Opsi 1: Jalankan NB-00 dulu di tab yang sama")
+    print("   Opsi 2: Gunakan Google Colab 'Runtime > Run all' di NB-00")
+    print("   Opsi 3: Restart dan jalankan NB-00 → NB-01 berurutan")
+
+===== CELL 20 / displayed position 21 =====
+import keras_tuner as kt
+import tensorflow as tf
+tf.keras.utils.set_random_seed(SEED)
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import LSTM, Dense, Dropout
+from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau
+
+print(f"TensorFlow: {tf.__version__}")
+print(f"GPU: {tf.config.list_physical_devices('GPU')}")
+print(f"X_train shape: {X_train_seq.shape}")  # (samples, 60, 25), raw canonical representation
+print(f"y_train shape: {y_train_seq.shape}")
+
+===== CELL 21 / displayed position 22 =====
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+# ── Builder Function untuk Keras Tuner ───────────────────────────
+# Keras Tuner akan mencoba berbagai kombinasi hyperparameter secara otomatis
+# dan memilih arsitektur yang menghasilkan validation error terkecil
+
+def lstm_model_builder(hp):
+    """
+    Fungsi ini dipanggil oleh Keras Tuner untuk setiap trial.
+    hp = hyperparameter object yang menyediakan berbagai pilihan nilai.
+    """
+    model = Sequential(name='LSTM_Tuned')
+
+    # Tuning: jumlah unit LSTM layer pertama
+    units_1 = hp.Int('units_1', min_value=32, max_value=256, step=32)
+    model.add(LSTM(units_1,
+                   return_sequences=True,
+                   input_shape=(X_train_seq.shape[1], X_train_seq.shape[2])))
+
+    # Tuning: dropout rate
+    dropout = hp.Float('dropout', min_value=0.1, max_value=0.5, step=0.1)
+    model.add(Dropout(dropout))
+
+    # Tuning: jumlah unit LSTM layer kedua
+    units_2 = hp.Int('units_2', min_value=16, max_value=128, step=16)
+    model.add(LSTM(units_2, return_sequences=False))
+    model.add(Dropout(dropout))
+
+    # Dense layer
+    dense_u = hp.Int('dense_units', min_value=16, max_value=64, step=16)
+    model.add(Dense(dense_u, activation='relu'))
+
+    # Output: satu neuron, TANPA aktivasi (ini adalah regresi, bukan klasifikasi!)
+    # BUG di kode Kaggle: mereka pakai activation='relu' atau 'sigmoid' — SALAH!
+    model.add(Dense(1))  # linear (default) = benar untuk regresi
+
+    # Tuning: learning rate
+    lr = hp.Float('learning_rate', min_value=1e-4, max_value=1e-2, sampling='log')
+    model.compile(
+        optimizer=tf.keras.optimizers.Adam(learning_rate=lr),
+        loss='huber',    # Huber loss lebih robust dari MSE untuk outlier harga saham
+        metrics=['mae']
+    )
+    return model
+
+# Inisialisasi Keras Tuner
+tuner_lstm = kt.RandomSearch(
+    lstm_model_builder,
+    objective='val_mae',
+    max_trials=8,          # coba 8 kombinasi (tambah jika mau lebih akurat)
+    executions_per_trial=1,
+    directory='./kt_lstm',
+    project_name='lstm_nvda',
+    overwrite=True, seed=SEED
+)
+tuner_lstm.search_space_summary()
+
+===== CELL 22 / displayed position 23 =====
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+# ── Callbacks ────────────────────────────────────────────────────
+callbacks = [
+    EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True, verbose=1),
+    ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=7, verbose=1)
+]
+
+# ── Jalankan Hyperparameter Search ───────────────────────────────
+print("🔍 Mencari hyperparameter terbaik untuk LSTM...")
+print(f"   Ini akan mencoba {tuner_lstm.oracle.max_trials} kombinasi hyperparameter")
+print(f"   Estimasi waktu: 5-15 menit (dengan GPU lebih cepat)\n")
+
+tuner_lstm.search(
+    X_fit_seq, y_fit_seq,
+    epochs=50,          # setiap trial ditraining 50 epoch (atau sampai early stopping)
+    batch_size=64,
+    validation_data=(X_val_seq, y_val_seq), shuffle=False,
+    callbacks=callbacks,
+    verbose=0           # ganti ke 1 jika ingin lihat progress detail
+)
+
+print("\n✅ Search selesai!")
+tuner_lstm.results_summary()
+
+===== CELL 23 / displayed position 24 =====
+# Phase 3 only: select duration on internal validation, then refit from scratch.
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+best_hp_lstm = tuner_lstm.get_best_hyperparameters(num_trials=1)[0]
+print(best_hp_lstm.values)
+tf.keras.utils.set_random_seed(SEED)
+selection_lstm = tuner_lstm.hypermodel.build(best_hp_lstm)
+history_lstm = selection_lstm.fit(
+    X_fit_seq, y_fit_seq, epochs=200, batch_size=64,
+    validation_data=(X_val_seq, y_val_seq),
+    callbacks=[
+        EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True),
+        ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=7)
+    ],
+    shuffle=False, verbose=1
+)
+validation_losses_lstm = np.asarray(history_lstm.history['val_loss'])
+assert np.isfinite(validation_losses_lstm).all()
+lstm_epochs = int(np.argmin(validation_losses_lstm)) + 1
+
+# Fresh preprocessing fits the entire pre-test region after selection is locked.
+(X_train_lstm, y_train_lstm, X_test_lstm,
+ lstm_feature_scaler, lstm_close_scaler) = prepare_final_dl_data()
+tf.keras.utils.set_random_seed(SEED)
+best_lstm = tuner_lstm.hypermodel.build(best_hp_lstm)
+final_history_lstm = best_lstm.fit(
+    X_train_lstm, y_train_lstm, epochs=lstm_epochs,
+    batch_size=64, shuffle=False, verbose=1
+)
+# Final fit has a fixed duration and no validation/early-stopping callbacks.
+
+
+===== CELL 25 / displayed position 26 =====
+# ── Prediksi & Evaluasi Model LSTM ───────────────────────────────
+lstm_pred_scaled = best_lstm.predict(X_test_lstm, verbose=0).flatten()
+
+# Inverse transform ke nilai dolar harga penutupan
+lstm_pred_dollars = lstm_close_scaler.inverse_transform(lstm_pred_scaled.reshape(-1, 1)).flatten()
+
+# Evaluasi
+result_lstm = evaluate_predictions(lstm_pred_dollars, 'LSTM')
+
+
+===== CELL 26 / displayed position 27 =====
+# ── Gambar 4.5: LSTM Kurva Training & Validation Loss ─────────────
+fig, axes = plt.subplots(1, 2, figsize=(16, 5))
+
+# Huber Loss
+axes[0].plot(history_lstm.history['loss'], color='#1d5c8a', lw=2, label='Training Loss')
+axes[0].plot(history_lstm.history['val_loss'], color='#c8410a', lw=2, label='Validation Loss')
+axes[0].set_title('Huber Loss (Training vs Validation)', fontweight='bold')
+axes[0].set_xlabel('Epoch'); axes[0].set_ylabel('Huber Loss')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+# MAE
+axes[1].plot(history_lstm.history['mae'], color='#1d5c8a', lw=2, label='Training MAE')
+axes[1].plot(history_lstm.history['val_mae'], color='#c8410a', lw=2, label='Validation MAE')
+axes[1].set_title('Mean Absolute Error (Training vs Validation)', fontweight='bold')
+axes[1].set_xlabel('Epoch'); axes[1].set_ylabel('MAE')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.5 — LSTM: Kurva Training & Validation Loss', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_5_lstm_loss.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_5_lstm_loss.png")
+
+
+===== CELL 27 / displayed position 28 =====
+# ── Gambar 4.6: LSTM Hasil Prediksi vs Aktual & Scatter Plot ─────
+test_dates = test_target_dates
+fig, axes = plt.subplots(1, 2, figsize=(16, 6))
+
+# Subplot 1: Deret Waktu
+axes[0].plot(test_dates, y_test_dollars, color='#1a6b3a', lw=2, label='Harga Aktual')
+axes[0].plot(test_dates, lstm_pred_dollars, color='#185abc', lw=1.5, label='Prediksi LSTM', alpha=0.85)
+axes[0].set_title(f'Prediksi Deret Waktu (RMSE=${result_lstm["RMSE"]:.2f} | MAPE={result_lstm["MAPE"]:.2f}% | R²={result_lstm["R2"]:.4f})', fontweight='bold')
+axes[0].set_xlabel('Tanggal'); axes[0].set_ylabel('Harga NVDA ($)')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+# Subplot 2: Scatter Plot
+axes[1].scatter(y_test_dollars, lstm_pred_dollars, alpha=0.5, color='#185abc', s=22)
+lims = [min(y_test_dollars.min(), lstm_pred_dollars.min()), max(y_test_dollars.max(), lstm_pred_dollars.max())]
+axes[1].plot(lims, lims, 'r--', lw=1.5, label='Garis Ideal (y = x)')
+axes[1].set_title('Scatter Plot: Prediksi vs Aktual', fontweight='bold')
+axes[1].set_xlabel('Harga Aktual ($)'); axes[1].set_ylabel('Harga Prediksi ($)')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.6 — LSTM: Hasil Prediksi Deret Waktu dan Scatter Plot', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_6_lstm_prediction.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_6_lstm_prediction.png")
+
+
+===== CELL 30 / displayed position 31 =====
+# ── Setup (skip jika lanjutan dari NB-00/NB-01 di sesi yang sama) ──
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+import warnings, keras_tuner as kt, tensorflow as tf
+tf.keras.utils.set_random_seed(SEED)
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import GRU, Dense, Dropout
+from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau
+from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+warnings.filterwarnings('ignore')
+
+print(f"TensorFlow: {tf.__version__}")
+try:
+    _ = X_train_seq
+    print("✅ Variabel dari NB-00 tersedia!")
+except NameError:
+    print("⚠️  Jalankan NB-00 dulu!")
+
+===== CELL 32 / displayed position 33 =====
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+# ── GRU Builder untuk Keras Tuner ────────────────────────────────
+# Arsitektur IDENTIK dengan LSTM — hanya ganti layer LSTM → GRU
+# Ini memastikan perbandingan yang ADIL dan valid secara akademis
+
+def gru_model_builder(hp):
+    model = Sequential(name='GRU_Tuned')
+
+    units_1 = hp.Int('units_1', min_value=32, max_value=256, step=32)
+    model.add(GRU(units_1,
+                  return_sequences=True,
+                  input_shape=(X_train_seq.shape[1], X_train_seq.shape[2])))
+
+    dropout = hp.Float('dropout', min_value=0.1, max_value=0.5, step=0.1)
+    model.add(Dropout(dropout))
+
+    units_2 = hp.Int('units_2', min_value=16, max_value=128, step=16)
+    model.add(GRU(units_2, return_sequences=False))
+    model.add(Dropout(dropout))
+
+    dense_u = hp.Int('dense_units', min_value=16, max_value=64, step=16)
+    model.add(Dense(dense_u, activation='relu'))
+    model.add(Dense(1))  # linear — regresi
+
+    lr = hp.Float('learning_rate', min_value=1e-4, max_value=1e-2, sampling='log')
+    model.compile(optimizer=tf.keras.optimizers.Adam(learning_rate=lr),
+                  loss='huber', metrics=['mae'])
+    return model
+
+callbacks = [
+    EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True, verbose=1),
+    ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=7, verbose=1)
+]
+
+tuner_gru = kt.RandomSearch(
+    gru_model_builder,
+    objective='val_mae',
+    max_trials=8,
+    executions_per_trial=1,
+    directory='./kt_gru',
+    project_name='gru_nvda',
+    overwrite=True, seed=SEED
+)
+
+print("🔍 Mencari hyperparameter terbaik untuk GRU...")
+tuner_gru.search(
+    X_fit_seq, y_fit_seq,
+    epochs=50, batch_size=64,
+    validation_data=(X_val_seq, y_val_seq), shuffle=False,
+    callbacks=callbacks, verbose=0
+)
+print("\n✅ Search selesai!")
+tuner_gru.results_summary()
+
+===== CELL 33 / displayed position 34 =====
+# Phase 3 only: select duration on internal validation, then refit from scratch.
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+best_hp_gru = tuner_gru.get_best_hyperparameters(num_trials=1)[0]
+print(best_hp_gru.values)
+tf.keras.utils.set_random_seed(SEED)
+selection_gru = tuner_gru.hypermodel.build(best_hp_gru)
+history_gru = selection_gru.fit(
+    X_fit_seq, y_fit_seq, epochs=200, batch_size=64,
+    validation_data=(X_val_seq, y_val_seq),
+    callbacks=[
+        EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True),
+        ReduceLROnPlateau(monitor='val_loss', factor=0.5, patience=7)
+    ],
+    shuffle=False, verbose=1
+)
+validation_losses_gru = np.asarray(history_gru.history['val_loss'])
+assert np.isfinite(validation_losses_gru).all()
+gru_epochs = int(np.argmin(validation_losses_gru)) + 1
+
+# Fresh preprocessing fits the entire pre-test region after selection is locked.
+(X_train_gru, y_train_gru, X_test_gru,
+ gru_feature_scaler, gru_close_scaler) = prepare_final_dl_data()
+tf.keras.utils.set_random_seed(SEED)
+best_gru = tuner_gru.hypermodel.build(best_hp_gru)
+final_history_gru = best_gru.fit(
+    X_train_gru, y_train_gru, epochs=gru_epochs,
+    batch_size=64, shuffle=False, verbose=1
+)
+# Final fit has a fixed duration and no validation/early-stopping callbacks.
+
+
+===== CELL 34 / displayed position 35 =====
+# ── Gambar 4.7: GRU Kurva Training & Validation Loss ─────────────
+fig, axes = plt.subplots(1, 2, figsize=(16, 5))
+
+# Huber Loss
+axes[0].plot(history_gru.history['loss'], color='#7c3aed', lw=2, label='Training Loss')
+axes[0].plot(history_gru.history['val_loss'], color='#c8410a', lw=2, label='Validation Loss')
+axes[0].set_title('Huber Loss (Training vs Validation)', fontweight='bold')
+axes[0].set_xlabel('Epoch'); axes[0].set_ylabel('Huber Loss')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+# MAE
+axes[1].plot(history_gru.history['mae'], color='#7c3aed', lw=2, label='Training MAE')
+axes[1].plot(history_gru.history['val_mae'], color='#c8410a', lw=2, label='Validation MAE')
+axes[1].set_title('Mean Absolute Error (Training vs Validation)', fontweight='bold')
+axes[1].set_xlabel('Epoch'); axes[1].set_ylabel('MAE')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.7 — GRU: Kurva Training & Validation Loss', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_7_gru_loss.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_7_gru_loss.png")
+
+
+===== CELL 36 / displayed position 37 =====
+# ── Prediksi & Evaluasi Model GRU ────────────────────────────────
+gru_pred_scaled = best_gru.predict(X_test_gru, verbose=0).flatten()
+
+# Inverse transform ke nilai dolar
+gru_pred_dollars = gru_close_scaler.inverse_transform(gru_pred_scaled.reshape(-1, 1)).flatten()
+
+# Evaluasi
+result_gru = evaluate_predictions(gru_pred_dollars, 'GRU')
+
+
+===== CELL 37 / displayed position 38 =====
+# ── Gambar 4.8: GRU Hasil Prediksi vs Aktual & Scatter Plot ───────
+test_dates = test_target_dates
+fig, axes = plt.subplots(1, 2, figsize=(16, 6))
+
+# Subplot 1: Deret Waktu
+axes[0].plot(test_dates, y_test_dollars, color='#1a6b3a', lw=2, label='Harga Aktual')
+axes[0].plot(test_dates, gru_pred_dollars, color='#7c3aed', lw=1.5, label='Prediksi GRU', alpha=0.85)
+axes[0].set_title(f'Prediksi Deret Waktu (RMSE=${result_gru["RMSE"]:.2f} | MAPE={result_gru["MAPE"]:.2f}% | R²={result_gru["R2"]:.4f})', fontweight='bold')
+axes[0].set_xlabel('Tanggal'); axes[0].set_ylabel('Harga NVDA ($)')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+# Subplot 2: Scatter Plot
+axes[1].scatter(y_test_dollars, gru_pred_dollars, alpha=0.5, color='#7c3aed', s=22)
+lims = [min(y_test_dollars.min(), gru_pred_dollars.min()), max(y_test_dollars.max(), gru_pred_dollars.max())]
+axes[1].plot(lims, lims, 'r--', lw=1.5, label='Garis Ideal (y = x)')
+axes[1].set_title('Scatter Plot: Prediksi vs Aktual', fontweight='bold')
+axes[1].set_xlabel('Harga Aktual ($)'); axes[1].set_ylabel('Harga Prediksi ($)')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.8 — GRU: Hasil Prediksi Deret Waktu dan Scatter Plot', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_8_gru_prediction.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_8_gru_prediction.png")
+print("\n✅ Model GRU selesai! Lanjutkan ke model XGBoost.")
+
+
+===== CELL 40 / displayed position 41 =====
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+import warnings
+warnings.filterwarnings('ignore')
+from xgboost import XGBRegressor
+from sklearn.model_selection import RandomizedSearchCV, TimeSeriesSplit
+from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
+from scipy.stats import randint, uniform
+
+try:
+    _ = X_train_flat
+    print("✅ Variabel dari NB-00 tersedia!")
+    print(f"   X_train: {X_train_flat.shape}, X_test: {X_test_flat.shape}")
+except NameError:
+    print("⚠️  Jalankan NB-00 dulu!")
+
+===== CELL 42 / displayed position 43 =====
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+# ── TimeSeriesSplit untuk Tuning XGBoost ─────────────────────────
+# Trees predict the SAME Close_(t+1) using unscaled, flattened 60x25 windows.
+tscv = TimeSeriesSplit(n_splits=5)
+assert_cv_label_availability(tscv)
+
+param_dist = {
+    'n_estimators'    : [100, 200, 300, 500],
+    'learning_rate'   : [0.01, 0.03, 0.05, 0.1],
+    'max_depth'       : [3, 4, 5, 6, 7],
+    'subsample'       : [0.7, 0.8, 0.9, 1.0],
+    'colsample_bytree': [0.6, 0.7, 0.8, 0.9],
+    'min_child_weight': [1, 3, 5],
+    'gamma'           : [0, 0.1, 0.2],
+}
+
+xgb_base = XGBRegressor(
+    objective='reg:squarederror',
+    random_state=SEED, n_jobs=-1, verbosity=0,
+    tree_method='hist'
+)
+
+print("🔍 Menjalankan RandomizedSearchCV untuk XGBoost (TimeSeriesSplit)...")
+rs_xgb = RandomizedSearchCV(
+    xgb_base, param_dist,
+    n_iter=25,
+    cv=tscv,
+    scoring='neg_root_mean_squared_error',
+    n_jobs=-1, verbose=1,
+    random_state=SEED
+)
+rs_xgb.fit(X_train_flat, y_train_flat)
+
+print(f"\n🏆 Hyperparameter Terbaik XGBoost:")
+for k, v in rs_xgb.best_params_.items():
+    print(f"   {k:20s}: {v}")
+print(f"\n   Best CV RMSE: {-rs_xgb.best_score_:.6f}")
+
+
+===== CELL 43 / displayed position 44 =====
+# Phase 3 only: selected n_estimators is retained; final test is never an eval_set.
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+best_params_xgb = rs_xgb.best_params_.copy()
+xgb_model = XGBRegressor(
+    **best_params_xgb, objective='reg:squarederror',
+    random_state=SEED, n_jobs=-1, verbosity=0, tree_method='hist'
+)
+xgb_model.fit(X_train_flat, y_train_flat)
+
+
+===== CELL 45 / displayed position 46 =====
+# Direct Close_(t+1) prediction on the shared final target dates.
+xgb_pred_dollars = xgb_model.predict(X_test_flat)
+result_xgb = evaluate_predictions(xgb_pred_dollars, 'XGBoost')
+
+
+===== CELL 46 / displayed position 47 =====
+# ── Gambar 4.9 & 4.10: XGBoost Feature Importance & Prediksi ─────
+test_dates = test_target_dates
+importances = pd.Series(xgb_model.feature_importances_, index=FLAT_FEATURE_COLS).sort_values(ascending=True)
+
+# 1. Gambar 4.9: Feature Importance
+fig, ax = plt.subplots(figsize=(10, 6))
+colors_fi = ['#c8410a' if v == importances.max() else '#94a3b8' for v in importances.tail(15)]
+importances.tail(15).plot(kind='barh', ax=ax, color=colors_fi, edgecolor='none')
+ax.set_title('Gambar 4.9 — XGBoost: Top 15 Feature Importance', fontsize=13, fontweight='bold')
+ax.set_xlabel('Importance Score')
+ax.grid(True, alpha=0.3)
+plt.tight_layout()
+plt.savefig('fig_4_9_xgboost_feature_importance.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_9_xgboost_feature_importance.png")
+
+# 2. Gambar 4.10: Prediksi Deret Waktu & Scatter Plot
+fig, axes = plt.subplots(1, 2, figsize=(16, 6))
+
+axes[0].plot(test_dates, y_test_dollars, color='#1a6b3a', lw=2, label='Harga Aktual')
+axes[0].plot(test_dates, xgb_pred_dollars, color='#c8410a', lw=1.5, label='Prediksi XGBoost', alpha=0.85)
+axes[0].set_title(f'Prediksi Deret Waktu (RMSE=${result_xgb["RMSE"]:.2f} | MAPE={result_xgb["MAPE"]:.2f}% | R²={result_xgb["R2"]:.4f})', fontweight='bold')
+axes[0].set_xlabel('Tanggal'); axes[0].set_ylabel('Harga NVDA ($)')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+axes[1].scatter(y_test_dollars, xgb_pred_dollars, alpha=0.5, color='#c8410a', s=22)
+lims = [min(y_test_dollars.min(), xgb_pred_dollars.min()), max(y_test_dollars.max(), xgb_pred_dollars.max())]
+axes[1].plot(lims, lims, 'r--', lw=1.5, label='Garis Ideal (y = x)')
+axes[1].set_title('Scatter Plot: Prediksi vs Aktual', fontweight='bold')
+axes[1].set_xlabel('Harga Aktual ($)'); axes[1].set_ylabel('Harga Prediksi ($)')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.10 — XGBoost: Hasil Prediksi Deret Waktu dan Scatter Plot', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_10_xgboost_prediction.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_10_xgboost_prediction.png")
+print("\n✅ Model XGBoost selesai! Lanjutkan ke model Random Forest.")
+
+
+===== CELL 48 / displayed position 49 =====
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+import warnings
+warnings.filterwarnings('ignore')
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.model_selection import RandomizedSearchCV, TimeSeriesSplit
+
+try:
+    X_train_flat; y_train_flat
+    print("✅ Variabel dari NB-00 tersedia, siap training Random Forest!")
+except NameError:
+    print("⚠️ Jalankan NB-00 dulu!")
+
+
+===== CELL 50 / displayed position 51 =====
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+# ── Hyperparameter Tuning Random Forest (TimeSeriesSplit) ─────────
+from scipy.stats import randint
+
+tscv = TimeSeriesSplit(n_splits=5)
+assert_cv_label_availability(tscv)
+
+param_dist_rf = {
+    'n_estimators'     : [100, 200, 300],
+    'max_depth'        : [None, 5, 10, 15, 20],
+    'min_samples_split': randint(2, 15),
+    'min_samples_leaf' : randint(1, 8),
+    'max_features'     : ['sqrt', 'log2', 0.5, 0.7],
+}
+
+print("🔍 Menjalankan RandomizedSearchCV untuk Random Forest...")
+rs_rf = RandomizedSearchCV(
+    RandomForestRegressor(random_state=SEED, n_jobs=-1),
+    param_distributions=param_dist_rf,
+    n_iter=20, cv=tscv,
+    scoring='neg_root_mean_squared_error',
+    n_jobs=-1, verbose=1, random_state=SEED
+)
+rs_rf.fit(X_train_flat, y_train_flat)
+
+print(f"\n🏆 Hyperparameter Terbaik Random Forest:")
+for k, v in rs_rf.best_params_.items():
+    print(f"   {k:20s}: {v}")
+
+
+===== CELL 51 / displayed position 52 =====
+# Phase 3 only: raw canonical windows and the shared Close_(t+1) target.
+assert RUN_PHASE3, "Phase 3 execution is disabled."
+rf_model = RandomForestRegressor(
+    **rs_rf.best_params_, random_state=SEED, n_jobs=-1, oob_score=True
+)
+rf_model.fit(X_train_flat, y_train_flat)
+# OOB is a bootstrap diagnostic, not chronological selection/evaluation evidence.
+print(f"OOB diagnostic R2 on Close_(t+1): {rf_model.oob_score_:.4f}")
+rf_pred_dollars = rf_model.predict(X_test_flat)
+result_rf = evaluate_predictions(rf_pred_dollars, 'Random Forest')
+
+
+===== CELL 52 / displayed position 53 =====
+# ── Gambar 4.11 & 4.12: Random Forest Feature Importance & Prediksi 
+test_dates = test_target_dates
+rf_importances = pd.Series(rf_model.feature_importances_, index=FLAT_FEATURE_COLS).sort_values(ascending=True)
+
+# 1. Gambar 4.11: Top 15 Features
+fig, ax = plt.subplots(figsize=(10, 6))
+colors_rf = ['#2563eb' if v == rf_importances.max() else '#94a3b8' for v in rf_importances.tail(15)]
+rf_importances.tail(15).plot(kind='barh', ax=ax, color=colors_rf, edgecolor='none')
+ax.set_title('Gambar 4.11 — Random Forest: Top 15 Feature Importance', fontsize=13, fontweight='bold')
+ax.set_xlabel('Importance Score')
+ax.grid(True, alpha=0.3)
+plt.tight_layout()
+plt.savefig('fig_4_11_rf_feature_importance.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_11_rf_feature_importance.png")
+
+# 2. Gambar 4.12: Prediksi Deret Waktu & Scatter Plot
+fig, axes = plt.subplots(1, 2, figsize=(16, 6))
+
+axes[0].plot(test_dates, y_test_dollars, color='#1a6b3a', lw=2, label='Harga Aktual')
+axes[0].plot(test_dates, rf_pred_dollars, color='#2563eb', lw=1.5, label='Prediksi Random Forest', alpha=0.85)
+axes[0].set_title(f'Prediksi Deret Waktu (RMSE=${result_rf["RMSE"]:.2f} | MAPE={result_rf["MAPE"]:.2f}% | R²={result_rf["R2"]:.4f})', fontweight='bold')
+axes[0].set_xlabel('Tanggal'); axes[0].set_ylabel('Harga NVDA ($)')
+axes[0].legend(); axes[0].grid(True, alpha=0.3)
+
+axes[1].scatter(y_test_dollars, rf_pred_dollars, alpha=0.5, color='#2563eb', s=22)
+lims = [min(y_test_dollars.min(), rf_pred_dollars.min()), max(y_test_dollars.max(), rf_pred_dollars.max())]
+axes[1].plot(lims, lims, 'r--', lw=1.5, label='Garis Ideal (y = x)')
+axes[1].set_title('Scatter Plot: Prediksi vs Aktual', fontweight='bold')
+axes[1].set_xlabel('Harga Aktual ($)'); axes[1].set_ylabel('Harga Prediksi ($)')
+axes[1].legend(); axes[1].grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.12 — Random Forest: Hasil Prediksi Deret Waktu dan Scatter Plot', fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_12_rf_prediction.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_12_rf_prediction.png")
+print("\n✅ Model Random Forest selesai! Lanjutkan ke perbandingan final.")
+
+
+===== CELL 54 / displayed position 55 =====
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+import matplotlib.gridspec as gridspec
+
+# Fail visibly if a model is missing; reject stale/extra/duplicate entries.
+assert len(ALL_RESULTS) == len(PRIMARY_MODEL_NAMES)
+assert {r['Model'] for r in ALL_RESULTS} == set(PRIMARY_MODEL_NAMES)
+assert len({r['Model'] for r in ALL_RESULTS}) == len(ALL_RESULTS)
+by_model = {r['Model']: r for r in ALL_RESULTS}
+ALL_RESULTS[:] = [by_model[name] for name in PRIMARY_MODEL_NAMES]
+for r in ALL_RESULTS:
+    assert r['target_dates'].equals(test_target_dates)
+    assert np.array_equal(r['y_true'], y_test_dollars)
+    print(f"{r['Model']}: RMSE={r['RMSE']:.4f}")
+assert set(BASELINE_RESULTS) == {'Persistence'}
+print("Persistence is stored separately as REFERENCE BASELINE.")
+
+
+===== CELL 56 / displayed position 57 =====
+# ── Buat DataFrame perbandingan ──────────────────────────────────
+summary = []
+for r in ALL_RESULTS:
+    summary.append({
+        'Model'   : r['Model'],
+        'RMSE ($)': round(r['RMSE'], 4),
+        'MAE ($)' : round(r['MAE'],  4),
+        'MAPE (%)': round(r['MAPE'], 2),
+        'R²'      : round(r['R2'],   4),
+        'DA (%)'  : round(r['DA'],   1),
+    })
+
+df_summary = pd.DataFrame(summary).sort_values('RMSE ($)')
+df_summary.insert(0, 'Peringkat', range(1, len(df_summary)+1))
+
+print("=" * 72)
+print("  TABEL 4.X — PERBANDINGAN KINERJA SEMUA ALGORITMA")
+print("  Prediksi Harga Saham NVIDIA (NVDA) — Final chronological holdout")
+print("=" * 72)
+print(df_summary.to_string(index=False))
+print("=" * 72)
+print("Keterangan: RMSE & MAE dalam dolar ($) — lebih kecil lebih baik")
+print("            R² & DA (%) — lebih besar lebih baik")
+print("            Peringkat berdasarkan RMSE")
+
+===== CELL 58 / displayed position 59 =====
+# ── Gambar 4.13: Mega Comparison Plot (4 Algoritma Utama) ────────
+test_dates = test_target_dates
+fig, axes = plt.subplots(2, 2, figsize=(18, 10), sharex=True, sharey=True)
+axes = axes.flatten()
+
+colors_map = {
+    'LSTM': '#185abc',
+    'GRU': '#7c3aed',
+    'XGBoost': '#c8410a',
+    'Random Forest': '#2563eb'
+}
+
+for i, r in enumerate(ALL_RESULTS):
+    if i >= 4:
+        break
+    ax = axes[i]
+    m_name = r['Model']
+    color = colors_map.get(m_name, '#0284c7')
+    ax.plot(test_dates, y_test_dollars, color='#1a6b3a', lw=2, label='Harga Aktual', alpha=0.8)
+    ax.plot(test_dates, r['y_pred'], color=color, lw=1.6, label=f'Prediksi {m_name}')
+    ax.set_title(f"{m_name} — RMSE: ${r['RMSE']:.2f} | MAPE: {r['MAPE']:.2f}% | R²: {r['R2']:.4f}", fontweight='bold', fontsize=12)
+    ax.set_ylabel('Harga NVDA ($)')
+    ax.legend(loc='upper left')
+    ax.grid(True, alpha=0.3)
+
+plt.suptitle('Gambar 4.13 — Perbandingan Hasil Prediksi 4 Algoritma terhadap Harga Aktual NVDA (final target dates)',
+             fontsize=14, fontweight='bold', y=0.98)
+plt.tight_layout()
+plt.savefig('fig_4_13_mega_comparison.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_13_mega_comparison.png")
+
+
+===== CELL 60 / displayed position 61 =====
+# ── Gambar 4.14: Perbandingan Metrik Evaluasi (4 Algoritma) ───────
+fig, axes = plt.subplots(1, 3, figsize=(18, 5.5))
+
+model_names = [r['Model'] for r in ALL_RESULTS]
+rmse_vals   = [r['RMSE']  for r in ALL_RESULTS]
+r2_vals     = [r['R2']    for r in ALL_RESULTS]
+da_vals     = [r['DA']    for r in ALL_RESULTS]
+
+palette = ['#185abc', '#7c3aed', '#c8410a', '#2563eb']
+
+# 1. RMSE Bar Chart
+bars0 = axes[0].bar(model_names, rmse_vals, color=palette, edgecolor='black', alpha=0.85)
+axes[0].set_title('RMSE (USD $) — Semakin Kecil Semakin Baik', fontweight='bold')
+axes[0].set_ylabel('RMSE ($)')
+axes[0].grid(True, alpha=0.3, axis='y')
+for bar in bars0:
+    h = bar.get_height()
+    axes[0].text(bar.get_x() + bar.get_width()/2, h + 0.05, f"${h:.2f}", ha='center', va='bottom', fontweight='bold')
+
+# 2. R² Score Bar Chart
+bars1 = axes[1].bar(model_names, r2_vals, color=palette, edgecolor='black', alpha=0.85)
+axes[1].set_title('R² Score — Semakin Besar Semakin Baik', fontweight='bold')
+axes[1].set_ylabel('R²')
+axes[1].axhline(0, color='gray', lw=1)  # Autoscale includes negative R2.
+axes[1].grid(True, alpha=0.3, axis='y')
+for bar in bars1:
+    h = bar.get_height()
+    axes[1].text(bar.get_x() + bar.get_width()/2, h + 0.01, f"{h:.4f}", ha='center', va='bottom', fontweight='bold')
+
+# 3. Directional Accuracy Bar Chart
+bars2 = axes[2].bar(model_names, da_vals, color=palette, edgecolor='black', alpha=0.85)
+axes[2].axhline(result_persistence['DA'], color='red', ls='--', lw=1.5, label='Persistence: REFERENCE BASELINE')
+axes[2].set_title('Directional Accuracy (%) — Semakin Besar Semakin Baik', fontweight='bold')
+axes[2].set_ylabel('DA (%)')
+axes[2].set_ylim(0, 100)
+axes[2].grid(True, alpha=0.3, axis='y')
+axes[2].legend(loc='lower right')
+for bar in bars2:
+    h = bar.get_height()
+    axes[2].text(bar.get_x() + bar.get_width()/2, h + 1, f"{h:.1f}%", ha='center', va='bottom', fontweight='bold')
+
+plt.suptitle('Gambar 4.14 — Perbandingan Metrik Evaluasi 4 Algoritma (LSTM, GRU, XGBoost, Random Forest)',
+             fontsize=14, fontweight='bold', y=1.02)
+plt.tight_layout()
+plt.savefig('fig_4_14_metrics_comparison.png', dpi=150, bbox_inches='tight')
+plt.show()
+print("✅ Gambar disimpan: fig_4_14_metrics_comparison.png")
+
+
+===== CELL 62 / displayed position 63 =====
+# Phase 3 export: preserve dates and reject alignment errors, never truncate.
+df_summary.to_csv('tabel_perbandingan_final.csv', index=False)
+baseline_summary = pd.DataFrame([
+    {k: r[k] for k in ('Model', 'Role', 'RMSE', 'MAE', 'MAPE', 'R2', 'DA')}
+    for r in BASELINE_RESULTS.values()
+])
+detail_dict = {
+    'forecast_origin_date': test_forecast_origin_dates,
+    'target_date': test_target_dates,
+    'Close_t': close_t_test,
+    'actual_Close_t_plus_1': y_test_dollars,
+    'Persistence_REFERENCE_BASELINE': y_pred_persistence
+}
+assert len(ALL_RESULTS) == len(PRIMARY_MODEL_NAMES)
+for r in ALL_RESULTS:
+    assert r['target_dates'].equals(test_target_dates)
+    assert np.array_equal(r['y_true'], y_test_dollars)
+    assert len(r['y_pred']) == len(test_target_dates)
+    detail_dict[r['Model']] = r['y_pred']
+detail_df = pd.DataFrame(detail_dict)
+with pd.ExcelWriter('skripsi_hasil_lengkap.xlsx') as writer:
+    df_summary.to_excel(writer, sheet_name='Perbandingan Final', index=False)
+    baseline_summary.to_excel(writer, sheet_name='Reference Baseline', index=False)
+    detail_df.to_excel(writer, sheet_name='Prediksi Detail', index=False)
+print("Exported aligned primary-model results and separate reference baseline.")
+from google.colab import files
+files.download('tabel_perbandingan_final.csv')
+files.download('skripsi_hasil_lengkap.xlsx')
+
+
+===== CELL 63 / displayed position 64 =====
+# ── Download Semua Gambar Skripsi (14 Gambar Terurut) ─────────────
+import os, zipfile
+from google.colab import files
+
+gambar_list = [
+    'fig_4_1_close_history.png',
+    'fig_4_2_moving_average.png',
+    'fig_4_3_volume_return.png',
+    'fig_4_4_distributions.png',
+    'fig_4_5_lstm_loss.png',
+    'fig_4_6_lstm_prediction.png',
+    'fig_4_7_gru_loss.png',
+    'fig_4_8_gru_prediction.png',
+    'fig_4_9_xgboost_feature_importance.png',
+    'fig_4_10_xgboost_prediction.png',
+    'fig_4_11_rf_feature_importance.png',
+    'fig_4_12_rf_prediction.png',
+    'fig_4_13_mega_comparison.png',
+    'fig_4_14_metrics_comparison.png',
+]
+
+ada = [f for f in gambar_list if os.path.exists(f)]
+print(f"📊 {len(ada)} dari {len(gambar_list)} gambar ditemukan:")
+for f in gambar_list:
+    if f in ada:
+        print(f"  ✅ {f}")
+    else:
+        print(f"  ⚠️  {f} belum ada (jalankan cell terkait dulu)")
+
+if ada:
+    with zipfile.ZipFile('semua_gambar_skripsi.zip', 'w') as zipf:
+        for f in ada:
+            zipf.write(f)
+    files.download('semua_gambar_skripsi.zip')
+    print("\n📦 Zip berhasil didownload: semua_gambar_skripsi.zip")
+
+
+===== CELL 65 / displayed position 66 =====
+# Descriptive Phase 3 summary only; no significance/readiness/trading claims.
+assert len(ALL_RESULTS) == len(PRIMARY_MODEL_NAMES)
+best_rmse = min(ALL_RESULTS, key=lambda r: r['RMSE'])
+print(f"Lowest observed RMSE: {best_rmse['Model']} = {best_rmse['RMSE']:.4f}")
+print(f"Shared final targets: {len(test_target_dates)} | {test_target_dates[0].date()} through {test_target_dates[-1].date()}")
+print(f"Persistence REFERENCE BASELINE RMSE: {result_persistence['RMSE']:.4f}")
+print("Descriptive results require run provenance. H1/significance and defense readiness remain separate evidence questions.")
+
+

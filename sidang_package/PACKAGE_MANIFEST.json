@@ -1,0 +1,641 @@
+{
+  "phase": "7E",
+  "purpose": "Frozen offline sidang preparation; technical package only",
+  "git_commit": "db06d7b8a4a276cb74e241c8139ae09407ca98b3",
+  "origin_main_sha": "db06d7b8a4a276cb74e241c8139ae09407ca98b3",
+  "git_snapshot_role": "Verified source checkpoint at package creation. The later Phase 7E package commit is its child; these fields are not its future self-referential SHA.",
+  "package_created_at_utc": "2026-10-04T16:52:00.331187+00:00",
+  "repository": "https://github.com/Mweheh/nvda-h1-thesis.git",
+  "repository_visibility": "private; verified through GitHub repository metadata during Phase 7E",
+  "manifest_self_hash_policy": "Manifest excludes itself from files to avoid a checksum cycle. External defense/qa/phase7e_validation.json and phase7e_inventory.json record its size/SHA and the complete inventory.",
+  "payload_file_count": 61,
+  "payload_total_bytes": 7423026,
+  "scientific_frozen_result_hashes": {
+    "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+    "results/predictions_final.csv": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+    "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+    "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+    "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+    "results/environment.json": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538",
+    "results/requirements_frozen.txt": "1df8359ea49f7f55c8ee58a01f8deff2db930730d83a15c54d5f03eb24a66fe8",
+    "results/models/lstm.keras": "fe951d043c1edb1fe4b228fd7fac05e0f7e6b58c2b978f5cea14d4d5ea197ed5",
+    "results/models/gru.keras": "6154d6080a4438a3c6d659dece396ed34133fa366ac0bbd72648a285a4c3ac72",
+    "results/models/xgboost.json": "6adc9f1f66677bf8d31274fb7f175b0f95b185f429e6a3e400a12f8792600e46",
+    "results/models/random_forest.joblib": "af57b6232864b874718696d056c7c74bbd8205837f736e1e27ccf7cdb95fdb38"
+  },
+  "scientific_source_hashes": {
+    "canonical_notebook": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+    "source_csv": "ad017c25fff2dacc38a7c4cf0f13daf30bf62bbbe7a520e4bb08a5a83a0cacac"
+  },
+  "full_model_runtime_bundled": false,
+  "files": [
+    {
+      "relative_path": ".gitattributes",
+      "size_bytes": 79,
+      "sha256": "8c1c62d436cc0d763d9727211405161944fd40f84aa8505945eb6a00d85749ed",
+      "source_canonical_path": "sidang_package/.gitattributes",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "sidang_package/README_START_HERE.md"
+      ],
+      "transformation": "Package-local Git byte-preservation policy; no root/source attributes changed.",
+      "source_sha256": "8c1c62d436cc0d763d9727211405161944fd40f84aa8505945eb6a00d85749ed",
+      "source_evidence_hashes": {
+        "sidang_package/README_START_HERE.md": "f30451be22304da7d497f95aab5f4ce657e4186f64a965156e7d5224c29a46cb"
+      }
+    },
+    {
+      "relative_path": "01_THESIS/RELEASE_MANIFEST.json",
+      "size_bytes": 3816,
+      "sha256": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+      "source_canonical_path": "release/RELEASE_MANIFEST.json",
+      "provenance": "exact_copy",
+      "source_sha256": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe"
+    },
+    {
+      "relative_path": "01_THESIS/SKRIPSI_SIDANG_CANDIDATE.docx",
+      "size_bytes": 2471363,
+      "sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4",
+      "source_canonical_path": "release/SKRIPSI_SIDANG_CANDIDATE.docx",
+      "provenance": "exact_copy",
+      "source_sha256": "a76f593666d33972f70588a769a467c046e362641ac7e8ccb45c257ffea9dcf4"
+    },
+    {
+      "relative_path": "01_THESIS/SKRIPSI_SIDANG_CANDIDATE.pdf",
+      "size_bytes": 1617672,
+      "sha256": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205",
+      "source_canonical_path": "release/SKRIPSI_SIDANG_CANDIDATE.pdf",
+      "provenance": "exact_copy",
+      "source_sha256": "f7a0f4af315e885882dd279a8fa6db1473946ed229d7c7c509bf3349f95e7205"
+    },
+    {
+      "relative_path": "01_THESIS/THESIS_RELEASE_INFO.txt",
+      "size_bytes": 854,
+      "sha256": "ed17b893824aadf7bdcd6f602536aa0b9fe7ebb074f555c5484212e0f6747cf9",
+      "source_canonical_path": "sidang_package/01_THESIS/THESIS_RELEASE_INFO.txt",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "release/RELEASE_MANIFEST.json",
+        "FINAL_MANUSCRIPT_QA_RECOVERY.md"
+      ],
+      "source_sha256": "ed17b893824aadf7bdcd6f602536aa0b9fe7ebb074f555c5484212e0f6747cf9",
+      "source_evidence_hashes": {
+        "release/RELEASE_MANIFEST.json": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+        "FINAL_MANUSCRIPT_QA_RECOVERY.md": "b43927b716172c6ffc68fcfc5dac881486b8bd475add731c9063b2d6d8029a12"
+      }
+    },
+    {
+      "relative_path": "02_PRESENTATION/PRESENTATION_INFO.txt",
+      "size_bytes": 788,
+      "sha256": "af8cbff3ee9dd56bb943c9fab83ef6d0ad395a4c8f256fc2cebea472e722b2a1",
+      "source_canonical_path": "sidang_package/02_PRESENTATION/PRESENTATION_INFO.txt",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "defense/SLIDE_QA.md",
+        "defense/PRESENTER_TIMING_MAP.md"
+      ],
+      "source_sha256": "af8cbff3ee9dd56bb943c9fab83ef6d0ad395a4c8f256fc2cebea472e722b2a1",
+      "source_evidence_hashes": {
+        "defense/SLIDE_QA.md": "487a9848b5996c5815c47b69513aba8fb597e0038e05ec6a28c9b1fb0f887f79",
+        "defense/PRESENTER_TIMING_MAP.md": "1aeb3ffc894cbc23065a09a64188dda5a470abf433330952949b5f83f55bf69f"
+      }
+    },
+    {
+      "relative_path": "02_PRESENTATION/SKRIPSI_DEFENSE_FINAL.pdf",
+      "size_bytes": 522924,
+      "sha256": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f",
+      "source_canonical_path": "defense/SKRIPSI_DEFENSE_FINAL.pdf",
+      "provenance": "exact_copy",
+      "source_sha256": "3fe253596f5b7664701dd7e23378a16d3c898875e3fb0bed9efbf44422218e2f"
+    },
+    {
+      "relative_path": "02_PRESENTATION/SKRIPSI_DEFENSE_FINAL.pptx",
+      "size_bytes": 843701,
+      "sha256": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7",
+      "source_canonical_path": "defense/SKRIPSI_DEFENSE_FINAL.pptx",
+      "provenance": "exact_copy",
+      "source_sha256": "5804c7fd4525d4b8974dc78c302a6be0dd355276b81622015870f7ca8b99fde7"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_CUE_CARDS.md",
+      "size_bytes": 1932,
+      "sha256": "bc9c96c0ab59401de9d528beac11b34bae486baf5a4be9fd16d31b5e3640728a",
+      "source_canonical_path": "defense/PRESENTER_CUE_CARDS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "bc9c96c0ab59401de9d528beac11b34bae486baf5a4be9fd16d31b5e3640728a"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_ONE_PAGE.md",
+      "size_bytes": 1871,
+      "sha256": "9a103eb203d66d85672950c807b8ef43cfed946889c8e78cc42ea8c923effd25",
+      "source_canonical_path": "sidang_package/03_PRESENTER/PRESENTER_ONE_PAGE.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "DEFENSE_SOURCE_OF_TRUTH.md",
+        "DEFENSE_NUMBER_SHEET.md",
+        "defense/PRESENTER_SCRIPT_FULL.md"
+      ],
+      "source_sha256": "9a103eb203d66d85672950c807b8ef43cfed946889c8e78cc42ea8c923effd25",
+      "source_evidence_hashes": {
+        "DEFENSE_SOURCE_OF_TRUTH.md": "464a2783e0b859cf5da792cb5666d322e929d4dfc6601832fc2aa243597c38a4",
+        "DEFENSE_NUMBER_SHEET.md": "eb8c1dff45a32b26d04f4cc409601aa69f3dfb4b7147bba4db1c188841af4795",
+        "defense/PRESENTER_SCRIPT_FULL.md": "abb6094940efdc4068145b1ac21a61276c5aeb6b15669047f139b922827bfc06"
+      }
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_SCRIPT_EMERGENCY.md",
+      "size_bytes": 12464,
+      "sha256": "113b0418a14f6c6d489c5cac5f01112ae4bb08ba789192c7e045b55b9d0dc196",
+      "source_canonical_path": "defense/PRESENTER_SCRIPT_EMERGENCY.md",
+      "provenance": "exact_copy",
+      "source_sha256": "113b0418a14f6c6d489c5cac5f01112ae4bb08ba789192c7e045b55b9d0dc196"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_SCRIPT_FULL.md",
+      "size_bytes": 17689,
+      "sha256": "abb6094940efdc4068145b1ac21a61276c5aeb6b15669047f139b922827bfc06",
+      "source_canonical_path": "defense/PRESENTER_SCRIPT_FULL.md",
+      "provenance": "exact_copy",
+      "source_sha256": "abb6094940efdc4068145b1ac21a61276c5aeb6b15669047f139b922827bfc06"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_SCRIPT_SHORT.md",
+      "size_bytes": 15830,
+      "sha256": "98487a4a0ab5cda4aeef535b73da132300211ea7493d79f837cf5341d3060008",
+      "source_canonical_path": "defense/PRESENTER_SCRIPT_SHORT.md",
+      "provenance": "exact_copy",
+      "source_sha256": "98487a4a0ab5cda4aeef535b73da132300211ea7493d79f837cf5341d3060008"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_TIMING_MAP.md",
+      "size_bytes": 8024,
+      "sha256": "1aeb3ffc894cbc23065a09a64188dda5a470abf433330952949b5f83f55bf69f",
+      "source_canonical_path": "defense/PRESENTER_TIMING_MAP.md",
+      "provenance": "exact_copy",
+      "source_sha256": "1aeb3ffc894cbc23065a09a64188dda5a470abf433330952949b5f83f55bf69f"
+    },
+    {
+      "relative_path": "03_PRESENTER/PRESENTER_TRANSITIONS.md",
+      "size_bytes": 6183,
+      "sha256": "3ee5b46e31ef36926e2c30aa0736a11157ed8170212132b3853b9dbb8dd1be86",
+      "source_canonical_path": "defense/PRESENTER_TRANSITIONS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "3ee5b46e31ef36926e2c30aa0736a11157ed8170212132b3853b9dbb8dd1be86"
+    },
+    {
+      "relative_path": "03_PRESENTER/REHEARSAL_PLAN.md",
+      "size_bytes": 4466,
+      "sha256": "515761c56c716f0aaaa66a6bc7dbb05672dc70524d3a85297df94300e03f5c64",
+      "source_canonical_path": "defense/REHEARSAL_PLAN.md",
+      "provenance": "exact_copy",
+      "source_sha256": "515761c56c716f0aaaa66a6bc7dbb05672dc70524d3a85297df94300e03f5c64"
+    },
+    {
+      "relative_path": "03_PRESENTER/SIDANG_DAY_CHECKLIST.md",
+      "size_bytes": 2785,
+      "sha256": "eb8fc098c0e811f087fb0183919eafa10daf60e36e843378f506a1772462073c",
+      "source_canonical_path": "defense/SIDANG_DAY_CHECKLIST.md",
+      "provenance": "exact_copy",
+      "source_sha256": "eb8fc098c0e811f087fb0183919eafa10daf60e36e843378f506a1772462073c"
+    },
+    {
+      "relative_path": "04_QA/DEFENSE_MOCK_SESSION.md",
+      "size_bytes": 17997,
+      "sha256": "b3c674735683641c289d47d22285b574effca59d764d12512594dcb735ff0911",
+      "source_canonical_path": "defense/DEFENSE_MOCK_SESSION.md",
+      "provenance": "exact_copy",
+      "source_sha256": "b3c674735683641c289d47d22285b574effca59d764d12512594dcb735ff0911"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_FOLLOWUP_CHAINS.md",
+      "size_bytes": 13949,
+      "sha256": "4da5791c7ce985dc688d3c7a7f598c6c3549a0db07e3da8331237246d7578fd9",
+      "source_canonical_path": "defense/EXAMINER_FOLLOWUP_CHAINS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "4da5791c7ce985dc688d3c7a7f598c6c3549a0db07e3da8331237246d7578fd9"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_QA_HARD.md",
+      "size_bytes": 26740,
+      "sha256": "17b26533018683f4130c63fb0ab4c48781d88e5607af0724a966c02a64c3b865",
+      "source_canonical_path": "defense/EXAMINER_QA_HARD.md",
+      "provenance": "exact_copy",
+      "source_sha256": "17b26533018683f4130c63fb0ab4c48781d88e5607af0724a966c02a64c3b865"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_QA_MASTER.md",
+      "size_bytes": 51157,
+      "sha256": "3a32fb71b8cbd48a613a1aa12444f0e35cad0d23d0d4e4edcbd59f8b2161e3a4",
+      "source_canonical_path": "defense/EXAMINER_QA_MASTER.md",
+      "provenance": "exact_copy",
+      "source_sha256": "3a32fb71b8cbd48a613a1aa12444f0e35cad0d23d0d4e4edcbd59f8b2161e3a4"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_RAPID_FIRE.md",
+      "size_bytes": 13411,
+      "sha256": "7f97861f16f608c1b97dabaa5ee997c162d20d161c0722e5d338673ffa405f2d",
+      "source_canonical_path": "defense/EXAMINER_RAPID_FIRE.md",
+      "provenance": "exact_copy",
+      "source_sha256": "7f97861f16f608c1b97dabaa5ee997c162d20d161c0722e5d338673ffa405f2d"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_TRAPS.md",
+      "size_bytes": 7338,
+      "sha256": "8942466f19bc148cf4109f70de42446f586b51db19b9740e5f09c7180f857dec",
+      "source_canonical_path": "defense/EXAMINER_TRAPS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "8942466f19bc148cf4109f70de42446f586b51db19b9740e5f09c7180f857dec"
+    },
+    {
+      "relative_path": "04_QA/EXAMINER_WHITEBOARD.md",
+      "size_bytes": 8946,
+      "sha256": "5313fb7113585cf7c0a528efdb0650c91006a2f530921ac6cf8769a210a362c9",
+      "source_canonical_path": "defense/EXAMINER_WHITEBOARD.md",
+      "provenance": "exact_copy",
+      "source_sha256": "5313fb7113585cf7c0a528efdb0650c91006a2f530921ac6cf8769a210a362c9"
+    },
+    {
+      "relative_path": "04_QA/TOP_20_EXAMINER_QUESTIONS.md",
+      "size_bytes": 7501,
+      "sha256": "8e32c84a641f3cc6a7a5d46e9e7d834e9e2e295001d2205e626964124dd1cb56",
+      "source_canonical_path": "sidang_package/04_QA/TOP_20_EXAMINER_QUESTIONS.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "defense/EXAMINER_QA_MASTER.md",
+        "defense/EXAMINER_QA_HARD.md",
+        "DEFENSE_NUMBER_SHEET.md"
+      ],
+      "source_sha256": "8e32c84a641f3cc6a7a5d46e9e7d834e9e2e295001d2205e626964124dd1cb56",
+      "source_evidence_hashes": {
+        "defense/EXAMINER_QA_MASTER.md": "3a32fb71b8cbd48a613a1aa12444f0e35cad0d23d0d4e4edcbd59f8b2161e3a4",
+        "defense/EXAMINER_QA_HARD.md": "17b26533018683f4130c63fb0ab4c48781d88e5607af0724a966c02a64c3b865",
+        "DEFENSE_NUMBER_SHEET.md": "eb8c1dff45a32b26d04f4cc409601aa69f3dfb4b7147bba4db1c188841af4795"
+      }
+    },
+    {
+      "relative_path": "04_QA/qa/EXAMINER_EVIDENCE_REVIEW.md",
+      "size_bytes": 10622,
+      "sha256": "7ad45c192f0556df324a8eb29cff8301ecd4d951a0e1b1043ca8f084b05d48a0",
+      "source_canonical_path": "defense/qa/EXAMINER_EVIDENCE_REVIEW.md",
+      "provenance": "exact_copy",
+      "source_sha256": "7ad45c192f0556df324a8eb29cff8301ecd4d951a0e1b1043ca8f084b05d48a0"
+    },
+    {
+      "relative_path": "04_QA/qa/examiner_validation.json",
+      "size_bytes": 231643,
+      "sha256": "045b9365316c9d31945f2bb8e0bf75e12661638645be615ed856d1734f2bf38d",
+      "source_canonical_path": "defense/qa/examiner_validation.json",
+      "provenance": "exact_copy",
+      "source_sha256": "045b9365316c9d31945f2bb8e0bf75e12661638645be615ed856d1734f2bf38d"
+    },
+    {
+      "relative_path": "05_CODE_WALKTHROUGH/CODE_DEFENSE_MAP.md",
+      "size_bytes": 6855,
+      "sha256": "c20e54230c4464f801ef1e00e18a5948b57035dcc123d4b66a1acb050112dec0",
+      "source_canonical_path": "sidang_package/05_CODE_WALKTHROUGH/CODE_DEFENSE_MAP.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+        "CODE_WALKTHROUGH.md",
+        "results/hyperparameters_final.json"
+      ],
+      "source_sha256": "c20e54230c4464f801ef1e00e18a5948b57035dcc123d4b66a1acb050112dec0",
+      "source_evidence_hashes": {
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+        "CODE_WALKTHROUGH.md": "9e0767a7ae0bcfe86eafe0314d97b6432df07b3135142aca53e21aa6ca1ca563",
+        "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f"
+      }
+    },
+    {
+      "relative_path": "05_CODE_WALKTHROUGH/CODE_WALKTHROUGH.md",
+      "size_bytes": 19423,
+      "sha256": "9e0767a7ae0bcfe86eafe0314d97b6432df07b3135142aca53e21aa6ca1ca563",
+      "source_canonical_path": "CODE_WALKTHROUGH.md",
+      "provenance": "exact_copy",
+      "source_sha256": "9e0767a7ae0bcfe86eafe0314d97b6432df07b3135142aca53e21aa6ca1ca563"
+    },
+    {
+      "relative_path": "05_CODE_WALKTHROUGH/NOTEBOOK_CODE_READONLY.txt",
+      "size_bytes": 52990,
+      "sha256": "01a1052861b08f38c0dd685071b73b2a4cff3ea6b3a61801f488550728b8592c",
+      "source_canonical_path": "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "provenance": "derived_verbatim_code_cells",
+      "transformation": "Every code cell source copied verbatim with indexed separators; no execution or code change.",
+      "source_sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f"
+    },
+    {
+      "relative_path": "05_CODE_WALKTHROUGH/PAPER_WALKTHROUGH.md",
+      "size_bytes": 10969,
+      "sha256": "fbe9199b3cd9755f844c21566e4cba8b977dcbac208059af4549618de34dfc0d",
+      "source_canonical_path": "PAPER_WALKTHROUGH.md",
+      "provenance": "exact_copy",
+      "source_sha256": "fbe9199b3cd9755f844c21566e4cba8b977dcbac208059af4549618de34dfc0d"
+    },
+    {
+      "relative_path": "06_EVIDENCE/BACKUP_READINESS.md",
+      "size_bytes": 2998,
+      "sha256": "86f669c6dfccf71fbd753151afbb08ccdef25ff3cb8b13b83bacdc8f645ba329",
+      "source_canonical_path": "BACKUP_READINESS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "86f669c6dfccf71fbd753151afbb08ccdef25ff3cb8b13b83bacdc8f645ba329"
+    },
+    {
+      "relative_path": "06_EVIDENCE/DEFENSE_NUMBER_SHEET.md",
+      "size_bytes": 3630,
+      "sha256": "eb8c1dff45a32b26d04f4cc409601aa69f3dfb4b7147bba4db1c188841af4795",
+      "source_canonical_path": "DEFENSE_NUMBER_SHEET.md",
+      "provenance": "exact_copy",
+      "source_sha256": "eb8c1dff45a32b26d04f4cc409601aa69f3dfb4b7147bba4db1c188841af4795"
+    },
+    {
+      "relative_path": "06_EVIDENCE/DEFENSE_SOURCE_OF_TRUTH.md",
+      "size_bytes": 13948,
+      "sha256": "464a2783e0b859cf5da792cb5666d322e929d4dfc6601832fc2aa243597c38a4",
+      "source_canonical_path": "DEFENSE_SOURCE_OF_TRUTH.md",
+      "provenance": "exact_copy",
+      "source_sha256": "464a2783e0b859cf5da792cb5666d322e929d4dfc6601832fc2aa243597c38a4"
+    },
+    {
+      "relative_path": "06_EVIDENCE/FINAL_SIDANG_READINESS.md",
+      "size_bytes": 6223,
+      "sha256": "50c46d272d8db5b8a94ada24dfa7e1ff8eca1e6a270d6b48958923c77cf36429",
+      "source_canonical_path": "FINAL_SIDANG_READINESS.md",
+      "provenance": "exact_copy",
+      "source_sha256": "50c46d272d8db5b8a94ada24dfa7e1ff8eca1e6a270d6b48958923c77cf36429"
+    },
+    {
+      "relative_path": "06_EVIDENCE/LEAKAGE_CHECKLIST.md",
+      "size_bytes": 4303,
+      "sha256": "c7d4114178941c66a61742ee349a5dfcc6c3c0bd1ea67038e4639af4076eed9a",
+      "source_canonical_path": "LEAKAGE_CHECKLIST.md",
+      "provenance": "exact_copy",
+      "source_sha256": "c7d4114178941c66a61742ee349a5dfcc6c3c0bd1ea67038e4639af4076eed9a"
+    },
+    {
+      "relative_path": "06_EVIDENCE/STATISTICAL_CLAIMS_DECISION.md",
+      "size_bytes": 3467,
+      "sha256": "1cbb29053dd21cbd2ce5514b7d06d47e0b9b2a16f5e49dac003b9666ab1ee574",
+      "source_canonical_path": "STATISTICAL_CLAIMS_DECISION.md",
+      "provenance": "exact_copy",
+      "source_sha256": "1cbb29053dd21cbd2ce5514b7d06d47e0b9b2a16f5e49dac003b9666ab1ee574"
+    },
+    {
+      "relative_path": "06_EVIDENCE/data_split_audit.json",
+      "size_bytes": 4111,
+      "sha256": "202e728be63637538b596ce7c9e96cb77cfd686f038d3d461ff9d4854c8b0aba",
+      "source_canonical_path": "results/phase4/data_split_audit.json",
+      "provenance": "exact_copy",
+      "source_sha256": "202e728be63637538b596ce7c9e96cb77cfd686f038d3d461ff9d4854c8b0aba"
+    },
+    {
+      "relative_path": "06_EVIDENCE/diagnostic_summary.csv",
+      "size_bytes": 907,
+      "sha256": "843fa57cbd67d63dee2b53fa78c7b9e851c53e90665b18a153e26396f7baea79",
+      "source_canonical_path": "results/phase4/diagnostic_summary.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "843fa57cbd67d63dee2b53fa78c7b9e851c53e90665b18a153e26396f7baea79"
+    },
+    {
+      "relative_path": "06_EVIDENCE/metrics_by_year.csv",
+      "size_bytes": 2563,
+      "sha256": "425488adc2aebcb0021f93763b5538006935cab841d6b40d134bf3d6408b0eaf",
+      "source_canonical_path": "results/phase4/metrics_by_year.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "425488adc2aebcb0021f93763b5538006935cab841d6b40d134bf3d6408b0eaf"
+    },
+    {
+      "relative_path": "06_EVIDENCE/phase3_local_final_verification.json",
+      "size_bytes": 48188,
+      "sha256": "e2adbb3043db716854c741d935208ab80bdd082ec0e4833eb010cf2bfc23138c",
+      "source_canonical_path": "logs/phase3_local_final_verification.json",
+      "provenance": "exact_copy",
+      "source_sha256": "e2adbb3043db716854c741d935208ab80bdd082ec0e4833eb010cf2bfc23138c"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/DEMO_POLICY.md",
+      "size_bytes": 1679,
+      "sha256": "7bd7f17fbeb56b7fc6d9b0a9e4b33e6209ef88feffbc89d396961fc4bce0f35a",
+      "source_canonical_path": "sidang_package/07_DEMO_FALLBACK/DEMO_POLICY.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "CODE_WALKTHROUGH.md",
+        "results/run_manifest.json",
+        "results/environment.json"
+      ],
+      "source_sha256": "7bd7f17fbeb56b7fc6d9b0a9e4b33e6209ef88feffbc89d396961fc4bce0f35a",
+      "source_evidence_hashes": {
+        "CODE_WALKTHROUGH.md": "9e0767a7ae0bcfe86eafe0314d97b6432df07b3135142aca53e21aa6ca1ca563",
+        "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+        "results/environment.json": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538"
+      }
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/DEMO_RESULTS_SUMMARY.md",
+      "size_bytes": 4272,
+      "sha256": "f68dfc82748df1a9ebf254f3118a4a63298e339ba9e0edff62f3f3e639ff5a71",
+      "source_canonical_path": "sidang_package/07_DEMO_FALLBACK/DEMO_RESULTS_SUMMARY.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "results/run_manifest.json",
+        "results/metrics_final.csv",
+        "results/baseline_metrics.csv",
+        "results/hyperparameters_final.json",
+        "DEFENSE_SOURCE_OF_TRUTH.md"
+      ],
+      "source_sha256": "f68dfc82748df1a9ebf254f3118a4a63298e339ba9e0edff62f3f3e639ff5a71",
+      "source_evidence_hashes": {
+        "results/run_manifest.json": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+        "results/metrics_final.csv": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+        "results/baseline_metrics.csv": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+        "results/hyperparameters_final.json": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+        "DEFENSE_SOURCE_OF_TRUTH.md": "464a2783e0b859cf5da792cb5666d322e929d4dfc6601832fc2aa243597c38a4"
+      }
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "size_bytes": 81530,
+      "sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+      "source_canonical_path": "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+      "provenance": "exact_copy",
+      "source_sha256": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/NOTEBOOK_FALLBACK.md",
+      "size_bytes": 2063,
+      "sha256": "f39a02ba22faf7b75d0259af6811c4ad286ed4d04c5ea476d162d693d70472ec",
+      "source_canonical_path": "sidang_package/07_DEMO_FALLBACK/NOTEBOOK_FALLBACK.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "CODE_WALKTHROUGH.md",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb",
+        "EXPERIMENT_PROTOCOL.md"
+      ],
+      "source_sha256": "f39a02ba22faf7b75d0259af6811c4ad286ed4d04c5ea476d162d693d70472ec",
+      "source_evidence_hashes": {
+        "CODE_WALKTHROUGH.md": "9e0767a7ae0bcfe86eafe0314d97b6432df07b3135142aca53e21aa6ca1ca563",
+        "working/ML_Algoritma_Prediksi_NVDA_H1_WORKING.ipynb": "931b9cb982af1e53e64eb813224729561e71e250a98d49d3a4ffd65dd187fc3f",
+        "EXPERIMENT_PROTOCOL.md": "5ce70834379b60477d26022aec1d36d1f76af7bcfd24137aa2d77c97bc158513"
+      }
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/baseline_metrics.csv",
+      "size_bytes": 177,
+      "sha256": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc",
+      "source_canonical_path": "results/baseline_metrics.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "258c900a833bd23d8abe5c2236f90f47e6b2bbe986a5186e15f048fe93336abc"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/environment.json",
+      "size_bytes": 1364,
+      "sha256": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538",
+      "source_canonical_path": "results/environment.json",
+      "provenance": "exact_copy",
+      "source_sha256": "82474969338a2d7981e8197438dcbf3284a87a92258c0db281978e04f2845538"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/hyperparameters_final.json",
+      "size_bytes": 19623,
+      "sha256": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f",
+      "source_canonical_path": "results/hyperparameters_final.json",
+      "provenance": "exact_copy",
+      "source_sha256": "bc48b0cbe0ddb452bc339bb23ac318839b6004ef92f465ad2e2c4c148e62b32f"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/metrics_final.csv",
+      "size_bytes": 462,
+      "sha256": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c",
+      "source_canonical_path": "results/metrics_final.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "55efb0883a0165f1ad592f4dcbeef21a353cb0ce670d3ffdff0b596ce745c69c"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/predictions_final.csv",
+      "size_bytes": 71554,
+      "sha256": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a",
+      "source_canonical_path": "results/predictions_final.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "5436dd4b1d9e5bf50fdcecbcac9619c7458d14b0e5c5bbc78b7479cc8ce2120a"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/requirements_frozen.txt",
+      "size_bytes": 14138,
+      "sha256": "1df8359ea49f7f55c8ee58a01f8deff2db930730d83a15c54d5f03eb24a66fe8",
+      "source_canonical_path": "results/requirements_frozen.txt",
+      "provenance": "exact_copy",
+      "source_sha256": "1df8359ea49f7f55c8ee58a01f8deff2db930730d83a15c54d5f03eb24a66fe8"
+    },
+    {
+      "relative_path": "07_DEMO_FALLBACK/run_manifest.json",
+      "size_bytes": 9253,
+      "sha256": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5",
+      "source_canonical_path": "results/run_manifest.json",
+      "provenance": "exact_copy",
+      "source_sha256": "210bcd5faaef129e6a6f7afab9e1fe9549fe908d8db3d2612d8aa2a8dd24d7a5"
+    },
+    {
+      "relative_path": "08_ADMIN/ADMIN_ACTION_PLAN.md",
+      "size_bytes": 33948,
+      "sha256": "95417c97e5542d745fafa7f98663c2b9037ff0b53846b54cc885b7bc15f93809",
+      "source_canonical_path": "sidang_package/08_ADMIN/ADMIN_ACTION_PLAN.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "ADMIN_READINESS_CHECKLIST.md",
+        "FACULTY_SOP_AUDIT.md",
+        "results/phase6/sop_requirements.csv",
+        "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt"
+      ],
+      "source_sha256": "95417c97e5542d745fafa7f98663c2b9037ff0b53846b54cc885b7bc15f93809",
+      "source_evidence_hashes": {
+        "ADMIN_READINESS_CHECKLIST.md": "42f4c4dfa0f8b7e3fca6b01a458b0701930c5013b4277266a2e337a244ef12f3",
+        "FACULTY_SOP_AUDIT.md": "b42a89c3e38da6c29c4c83f990b94e488cc254964d8d06566cd48d18eea29b6f",
+        "results/phase6/sop_requirements.csv": "a4dd442b93452e33602e33f773c6ca1fe6770a42878276d798769c25bc662c07",
+        "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt": "7df51fdbfd7b063dee299d441aab0ff05846686ba064ef2e045275f41f9ffc91"
+      }
+    },
+    {
+      "relative_path": "08_ADMIN/ADMIN_READINESS_CHECKLIST.md",
+      "size_bytes": 10968,
+      "sha256": "42f4c4dfa0f8b7e3fca6b01a458b0701930c5013b4277266a2e337a244ef12f3",
+      "source_canonical_path": "ADMIN_READINESS_CHECKLIST.md",
+      "provenance": "exact_copy",
+      "source_sha256": "42f4c4dfa0f8b7e3fca6b01a458b0701930c5013b4277266a2e337a244ef12f3"
+    },
+    {
+      "relative_path": "08_ADMIN/FACULTY_SOP_AUDIT.md",
+      "size_bytes": 18385,
+      "sha256": "b42a89c3e38da6c29c4c83f990b94e488cc254964d8d06566cd48d18eea29b6f",
+      "source_canonical_path": "FACULTY_SOP_AUDIT.md",
+      "provenance": "exact_copy",
+      "source_sha256": "b42a89c3e38da6c29c4c83f990b94e488cc254964d8d06566cd48d18eea29b6f"
+    },
+    {
+      "relative_path": "08_ADMIN/GUIDE_2017_REV2.pdf",
+      "size_bytes": 590210,
+      "sha256": "05f535309e9d2b6bfae85c8395e2f99c9d03282960aaa1ce9ce4b00bcb7e7d92",
+      "source_canonical_path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi/Panduan Skripsi 2017-rev2.pdf",
+      "provenance": "exact_copy",
+      "source_sha256": "05f535309e9d2b6bfae85c8395e2f99c9d03282960aaa1ce9ce4b00bcb7e7d92"
+    },
+    {
+      "relative_path": "08_ADMIN/SOP_2023_REV4.pdf",
+      "size_bytes": 373047,
+      "sha256": "6fac26f4ae9003c129b008893232f192f2d4ad4a969ff6cef244c8f82e861c80",
+      "source_canonical_path": "logs/phase6_sop/extracted/SOP Jur TI/SOP Proposal dan Skripsi 2023/SOP Proposal dan Skripsi - rev4.pdf",
+      "provenance": "exact_copy",
+      "source_sha256": "6fac26f4ae9003c129b008893232f192f2d4ad4a969ff6cef244c8f82e861c80"
+    },
+    {
+      "relative_path": "08_ADMIN/SOP_2023_REV4_PROCESS_AND_FORMS.txt",
+      "size_bytes": 21646,
+      "sha256": "7df51fdbfd7b063dee299d441aab0ff05846686ba064ef2e045275f41f9ffc91",
+      "source_canonical_path": "logs/phase6_sop/32_SOP Proposal dan Skripsi - rev4.txt",
+      "provenance": "exact_copy",
+      "source_sha256": "7df51fdbfd7b063dee299d441aab0ff05846686ba064ef2e045275f41f9ffc91"
+    },
+    {
+      "relative_path": "08_ADMIN/SUPERVISOR_CONFIRMATION_REQUIRED.md",
+      "size_bytes": 1617,
+      "sha256": "ccc0984610f01b7b25e6307c87b18c26fcd37379fa0009aae02d0c2c68526473",
+      "source_canonical_path": "sidang_package/08_ADMIN/SUPERVISOR_CONFIRMATION_REQUIRED.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "FACULTY_SOP_AUDIT.md",
+        "release/RELEASE_MANIFEST.json",
+        "ADMIN_READINESS_CHECKLIST.md"
+      ],
+      "source_sha256": "ccc0984610f01b7b25e6307c87b18c26fcd37379fa0009aae02d0c2c68526473",
+      "source_evidence_hashes": {
+        "FACULTY_SOP_AUDIT.md": "b42a89c3e38da6c29c4c83f990b94e488cc254964d8d06566cd48d18eea29b6f",
+        "release/RELEASE_MANIFEST.json": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+        "ADMIN_READINESS_CHECKLIST.md": "42f4c4dfa0f8b7e3fca6b01a458b0701930c5013b4277266a2e337a244ef12f3"
+      }
+    },
+    {
+      "relative_path": "08_ADMIN/sop_requirements.csv",
+      "size_bytes": 62060,
+      "sha256": "a4dd442b93452e33602e33f773c6ca1fe6770a42878276d798769c25bc662c07",
+      "source_canonical_path": "results/phase6/sop_requirements.csv",
+      "provenance": "exact_copy",
+      "source_sha256": "a4dd442b93452e33602e33f773c6ca1fe6770a42878276d798769c25bc662c07"
+    },
+    {
+      "relative_path": "README_START_HERE.md",
+      "size_bytes": 2710,
+      "sha256": "f30451be22304da7d497f95aab5f4ce657e4186f64a965156e7d5224c29a46cb",
+      "source_canonical_path": "sidang_package/README_START_HERE.md",
+      "provenance": "phase7e_generated",
+      "source_evidence": [
+        "release/RELEASE_MANIFEST.json",
+        "defense/PRESENTER_TIMING_MAP.md",
+        "defense/EXAMINER_QA_HARD.md"
+      ],
+      "source_sha256": "f30451be22304da7d497f95aab5f4ce657e4186f64a965156e7d5224c29a46cb",
+      "source_evidence_hashes": {
+        "release/RELEASE_MANIFEST.json": "ca84d5245f69c18f1aa44293f3ac8c00c611ef2094f78136df162d36f45c13fe",
+        "defense/PRESENTER_TIMING_MAP.md": "1aeb3ffc894cbc23065a09a64188dda5a470abf433330952949b5f83f55bf69f",
+        "defense/EXAMINER_QA_HARD.md": "17b26533018683f4130c63fb0ab4c48781d88e5607af0724a966c02a64c3b865"
+      }
+    }
+  ]
+}
